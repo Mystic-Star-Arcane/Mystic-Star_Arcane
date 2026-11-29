@@ -6,6 +6,6 @@
 
 推送 dev 分支中 minecraft/ 的变更会触发构建。工作流上传解压后的 CurseForge 包 Artifact，保留 4 天；也可以在 GitHub Actions 中手动运行该工作流，但只会在 dev 分支构建。
 
-本地导出需要安装 Packwiz CLI，然后在 minecraft/ 目录执行命令 packwiz curseforge export。
+GitHub Actions 会自动合并本地模组并导出。手动导出时，需要先把 minecraft/mods/submods/client/ 中的文件临时移到 minecraft/mods/，再在 minecraft/ 目录执行 packwiz curseforge export；导出后将文件移回，并再次运行 packwiz refresh。
 
 minecraft/.packwizignore 与仓库 .gitignore 会排除不参与发布的本地目录和文件。
