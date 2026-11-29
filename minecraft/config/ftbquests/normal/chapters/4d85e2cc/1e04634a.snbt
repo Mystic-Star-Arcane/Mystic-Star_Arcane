@@ -1,0 +1,29 @@
+{
+	title: "魔力鸡尾酒",
+	x: -8.5d,
+	y: -0.5d,
+	text: [
+		"要来瓶魔力鸡尾酒吗？用魔法玻璃空瓶右键一下魔力池即可获得。",
+		"",
+		"魔力鸡尾酒还可以与植物魔法酿造的药水混合，调配成药水鸡尾酒哦！",
+		"",
+		"如果药水鸡尾酒再配上爆裂紫颂果，可以获得药水手雷。"
+	],
+	dependencies: [
+		"58015451"
+	],
+	tasks: [{
+		uid: "fda6fe1f",
+		type: "item",
+		items: [{
+			item: "extrabotany:material 1 4"
+		}]
+	},
+	{
+		uid: "c71446f3",
+		type: "item",
+		items: [{
+			item: "extrabotany:manadrink"
+		}]
+	}]
+}

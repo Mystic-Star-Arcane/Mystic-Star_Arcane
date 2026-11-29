@@ -1,0 +1,21 @@
+{
+	title: "墓室幻影",
+	x: 16.0d,
+	y: 4.0d,
+	text: [
+		"听闻古老强大的骑士文明曾是暮色森林中最辉煌的那一支，但如今他们已经衰落。",
+		"",
+		"或许骑士们不安的亡灵正游荡在黑暗林中的骑士要塞，你觉得应该去看看，无论是拜访还是征服。"
+	],
+	dependencies: [
+		"f458eda6"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "cc20deb3",
+		type: "kill",
+		icon: "twilightforest:trophy 1 4",
+		entity: "twilightforest:knight_phantom",
+		value: 1L
+	}]
+}

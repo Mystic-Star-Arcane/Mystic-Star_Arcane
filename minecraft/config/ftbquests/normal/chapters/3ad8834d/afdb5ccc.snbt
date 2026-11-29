@@ -1,0 +1,26 @@
+{
+	title: "粉碎",
+	x: 9.5d,
+	y: -2.0d,
+	text: [
+		"粉碎机的作用主要是将锭等打成粉。当然，它还有一些独特的配方，比如燧石转火药、制作生物燃料等。"
+	],
+	dependencies: [
+		"797d24fe"
+	],
+	tasks: [{
+		uid: "289c0fbf",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock 1 3"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "de8f5665",
+		type: "item",
+		item: "mekanism:biofuel",
+		count: 32,
+		only_one: 1b
+	}]
+}

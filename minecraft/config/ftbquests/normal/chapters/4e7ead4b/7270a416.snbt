@@ -1,0 +1,21 @@
+{
+	title: "牛头人巢穴",
+	x: 16.0d,
+	y: 0.0d,
+	text: [
+		"没想到沼泽林地下还藏有偌大的双层迷宫，看样子是这群牛头人的巢穴。",
+		"",
+		"太阴暗了，纯爱战士出击！扒他们皮吃它们肉！"
+	],
+	dependencies: [
+		"f458eda6"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "cf0cabf1",
+		type: "kill",
+		icon: "twilightforest:trophy 1 6",
+		entity: "twilightforest:minoshroom",
+		value: 1L
+	}]
+}

@@ -1,0 +1,19 @@
+{
+	title: "大型中子活化",
+	x: 6.0d,
+	y: 5.0d,
+	text: [
+		"显而易见，更大、更快、更强！"
+	],
+	dependencies: [
+		"2932cf4b"
+	],
+	tasks: [{
+		uid: "5cdfb0df",
+		type: "item",
+		items: [{
+			item: "mekanismmultiblockmachine:largesolarneutronactivator"
+		}],
+		ignore_nbt: 1b
+	}]
+}

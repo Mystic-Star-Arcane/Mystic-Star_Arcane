@@ -1,0 +1,18 @@
+{
+	title: "居里的镭",
+	x: 9.0d,
+	y: 14.0d,
+	text: [
+		"裂变堆第一个中子源的制作需要镭，可由铀-238衰变而来。"
+	],
+	dependencies: [
+		"24895245"
+	],
+	tasks: [{
+		uid: "f05f6990",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:fission_dust 1 1"
+		}]
+	}]
+}

@@ -1,0 +1,25 @@
+{
+	title: "经验银行",
+	x: -11.0d,
+	y: 4.0d,
+	text: [
+		"经验方尖碑是用来存取经验的机器。",
+		"",
+		"你可以打开经验方尖碑GUI将自己的经验以液态形式存入，然后可再被你或者他人取出，同时，经验方尖碑也支持管道存取。"
+	],
+	dependencies: [
+		"113fe958"
+	],
+	tasks: [{
+		uid: "6071094e",
+		type: "item",
+		items: [{
+			item: "enderio:block_experience_obelisk"
+		}]
+	}],
+	rewards: [{
+		uid: "ff620640",
+		type: "xp_levels",
+		xp_levels: 10
+	}]
+}

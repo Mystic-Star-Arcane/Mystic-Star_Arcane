@@ -1,0 +1,27 @@
+{
+	title: "窥探魔力的轨迹",
+	x: -7.0d,
+	y: 0.5d,
+	text: [
+		"魔法玻璃算是一种重要的材料，先用它做个窥魔之镜吧，能帮助你很好地看到花和设备的有关魔力的路径或范围。"
+	],
+	dependencies: [
+		"8336d293"
+	],
+	tasks: [{
+		uid: "249a477f",
+		type: "item",
+		items: [{
+			item: "botania:managlass"
+		}]
+	},
+	{
+		uid: "352c610b",
+		type: "item",
+		items: [{
+			item: "botania:monocle"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

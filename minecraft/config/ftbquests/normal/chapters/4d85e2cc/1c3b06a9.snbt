@@ -1,0 +1,31 @@
+{
+	x: 1.0d,
+	y: -12.5d,
+	text: [
+		"这玩意做起来有点肝，提前共鸣好12个星座的水晶石了吗?"
+	],
+	dependencies: [
+		"be5e2682"
+	],
+	tasks: [{
+		uid: "a419c4bc",
+		type: "item",
+		items: [{
+			item: "packagedastral:trait_crafter"
+		}]
+	},
+	{
+		uid: "4b748fda",
+		type: "item",
+		items: [{
+			item: "packagedastral:marked_relay"
+		}],
+		count: 16L
+	}],
+	rewards: [{
+		uid: "82325ee3",
+		type: "item",
+		item: "astralsorcery:blockmarble",
+		count: 64
+	}]
+}

@@ -1,0 +1,18 @@
+{
+	title: "纵横虚空",
+	icon: "minecraft:end_portal_frame",
+	x: 0.0d,
+	y: -6.0d,
+	shape: "square",
+	text: [
+		"虚空是万物的底色，但万物为我所用！"
+	],
+	dependencies: [
+		"94965f3c"
+	],
+	tasks: [{
+		uid: "cdf1ecea",
+		type: "dimension",
+		dim: 1
+	}]
+}

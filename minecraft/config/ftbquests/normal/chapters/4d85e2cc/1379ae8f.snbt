@@ -1,0 +1,34 @@
+{
+	title: "圣水手雷",
+	x: -9.5d,
+	y: -0.5d,
+	text: [
+		"将药水鸡尾酒和爆裂紫颂果混合合成，可以获得对应的药水手雷。",
+		"",
+		"药水手雷在爆炸时会对敌对生物造成伤害，同时对你施加相应的药水增益效果，它应该会对你的BOSS战有所帮助。"
+	],
+	dependencies: [
+		"ccd0c844"
+	],
+	tasks: [{
+		uid: "b1e07579",
+		type: "item",
+		items: [{
+			id: "extrabotany:splashgrenade",
+			tag: {
+				brewKey: "healing"
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "265e9a79",
+		type: "item",
+		item: {
+			id: "extrabotany:splashgrenade",
+			tag: {
+				brewKey: "healing"
+			}
+		},
+		count: 32
+	}]
+}

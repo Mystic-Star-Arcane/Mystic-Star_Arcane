@@ -1,0 +1,13 @@
+name = "PackagedFluidCrafting"
+filename = "PackagedFluidCrafting-1.12.2-1.0.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "166ce2383fc73e1c6620720bddc376c8ecc34f11"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9688250
+project-id = 1334937

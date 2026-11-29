@@ -1,0 +1,17 @@
+{
+	x: 1.0d,
+	y: 3.0d,
+	text: [
+		"普通的电解核心不足以充分分解物品，制作一个大型的电解核心应该可以解决这一问题。"
+	],
+	dependencies: [
+		"893333a0"
+	],
+	tasks: [{
+		uid: "114edcfa",
+		type: "item",
+		items: [{
+			item: "mekanismmultiblockmachine:advanced_electrolysis_core"
+		}]
+	}]
+}

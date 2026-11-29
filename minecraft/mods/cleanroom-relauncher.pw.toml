@@ -1,0 +1,13 @@
+name = "Cleanroom Relauncher"
+filename = "!cleanroom-relauncher-1.4.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "000202f2d3ce9b6988496c0370cd49b04ab7438c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9745614
+project-id = 1214490

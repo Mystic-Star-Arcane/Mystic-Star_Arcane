@@ -1,0 +1,14 @@
+{
+	x: -8.5d,
+	y: 9.0d,
+	dependencies: [
+		"27e0ba44"
+	],
+	tasks: [{
+		uid: "d2f963cb",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:gelatin"
+		}]
+	}]
+}

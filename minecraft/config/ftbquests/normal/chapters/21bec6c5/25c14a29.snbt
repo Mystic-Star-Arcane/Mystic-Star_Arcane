@@ -1,0 +1,61 @@
+{
+	title: "冰火两极天",
+	x: -6.0d,
+	y: -9.0d,
+	text: [
+		"将炽焱粉和凛冰粉利用高温液化后，即可获得温度最高和最低的流体。",
+		"",
+		"烈焰之炽焱在矿物增产冶炼方面用处颇多，极寒之凛冰在许多科技模组中常用作顶尖冷却液。"
+	],
+	dependencies: [
+		"19d1e887"
+	],
+	tasks: [{
+		uid: "418213b0",
+		type: "item",
+		items: [{
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "cryotheum",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "df246f21",
+		type: "item",
+		items: [{
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "pyrotheum",
+				Amount: 1000
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "b1fc5a9b",
+		type: "item",
+		item: {
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "cryotheum",
+				Amount: 1000
+			}
+		}
+	},
+	{
+		uid: "881dda9e",
+		type: "item",
+		item: {
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "pyrotheum",
+				Amount: 1000
+			}
+		}
+	}]
+}

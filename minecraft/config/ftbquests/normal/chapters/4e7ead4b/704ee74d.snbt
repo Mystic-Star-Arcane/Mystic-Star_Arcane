@@ -1,0 +1,18 @@
+{
+	title: "万恶之源",
+	x: -3.0d,
+	y: 16.0d,
+	text: [
+		"锻造模板不可复制，这使得它更加珍贵。"
+	],
+	dependencies: [
+		"b283609b"
+	],
+	tasks: [{
+		uid: "657ac56c",
+		type: "item",
+		items: [{
+			item: "contenttweaker:smithing_template"
+		}]
+	}]
+}

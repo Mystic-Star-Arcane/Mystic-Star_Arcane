@@ -1,0 +1,25 @@
+{
+	x: 8.0d,
+	y: -1.0d,
+	text: [
+		"网络工具是对石英扳手的进一步升级，自然具有调整设备方向、SHIFT右键拆卸网络元件等功能。",
+		"",
+		"它的新功能为：",
+		"1、右击ae2网络中任意设备或线缆，可查看整个网络的储能、耗能以及整个网络包含那些网络元件等。",
+		"",
+		"2、右击空气可打开其内部存储空间，用于存放升级卡，在调整ae2设备时会直接显示在GUI中便于直接拿取。"
+	],
+	dependencies: [
+		"263b7f85",
+		"f29f5a84"
+	],
+	tasks: [{
+		uid: "3c7dc310",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:network_tool"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

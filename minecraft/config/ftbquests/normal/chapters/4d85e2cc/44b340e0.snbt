@@ -1,0 +1,30 @@
+{
+	x: 0.0d,
+	y: -8.0d,
+	shape: "hexagon",
+	text: [
+		"星辉矿石是铁矿石受星能光束照射转变而来，是星辉魔法的重要原料。",
+		"",
+		"一般来说，你的第一个星辉矿石，需要回到大理石神殿，利用链接器牵引浮动水晶的星能光束照射铁矿石获得。",
+		"",
+		"需要一提的是，浮动水晶需要在夜晚且其上方露天才能发挥其最大转化能力，其它情况浮动水晶的转化能力极弱。"
+	],
+	dependencies: [
+		"1891388c"
+	],
+	hide_text_until_complete: 1b,
+	tasks: [{
+		uid: "557632f8",
+		type: "item",
+		items: [{
+			item: "astralsorcery:blockcustomore 1 1"
+		}],
+		count: 16L
+	}],
+	rewards: [{
+		uid: "2cc3f617",
+		type: "item",
+		item: "astralsorcery:blockcustomore 1 1",
+		count: 32
+	}]
+}

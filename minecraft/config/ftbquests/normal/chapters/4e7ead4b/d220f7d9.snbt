@@ -1,0 +1,27 @@
+{
+	title: "澄澈之空",
+	x: 18.0d,
+	y: 2.0d,
+	text: [
+		"冰川之上很美，还有座突兀的极光宫殿，听说那是独裁者冰雪女王的藏身之地。",
+		"",
+		"如果她真在里面……"
+	],
+	dependencies: [
+		"0713323a"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "fffb5b41",
+		type: "kill",
+		icon: "twilightforest:trophy 1 5",
+		entity: "twilightforest:snow_queen",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "cd68c436",
+		type: "item",
+		item: "twilightforest:trophy_pedestal",
+		count: 4
+	}]
+}

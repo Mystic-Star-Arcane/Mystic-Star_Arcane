@@ -1,0 +1,23 @@
+{
+	x: 1.0d,
+	y: 10.5d,
+	text: [
+		"容量500。"
+	],
+	dependencies: [
+		"2425af70"
+	],
+	tasks: [{
+		uid: "ea6575bb",
+		type: "item",
+		items: [{
+			item: "thaumadditions:jar_eldritch"
+		}]
+	}],
+	rewards: [{
+		uid: "b610ade7",
+		type: "item",
+		item: "thaumcraft:ingot 1 1",
+		count: 3
+	}]
+}

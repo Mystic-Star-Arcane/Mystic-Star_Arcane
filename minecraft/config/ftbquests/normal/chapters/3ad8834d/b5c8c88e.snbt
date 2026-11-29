@@ -1,0 +1,62 @@
+{
+	title: "压缩物质",
+	x: 1.0d,
+	y: 1.0d,
+	text: [
+		"这些压缩物质没有别的用处，单纯是为了减少冶金灌注机中额外槽辅料的消耗，前提是你把富集仓制作出来。",
+		"",
+		"原始辅料仅能进行1次生产（10），而对应的压缩辅料则能进行8次生产（80）。"
+	],
+	dependencies: [
+		"384842bc"
+	],
+	tasks: [{
+		uid: "10763e29",
+		type: "item",
+		items: [{
+			item: "mekanism:compressedcarbon"
+		}]
+	},
+	{
+		uid: "5b2f0ee7",
+		type: "item",
+		items: [{
+			item: "mekanism:compressedredstone"
+		}]
+	},
+	{
+		uid: "d326332a",
+		type: "item",
+		items: [{
+			item: "mekanism:compresseddiamond"
+		}]
+	},
+	{
+		uid: "659c241f",
+		type: "item",
+		items: [{
+			item: "mekanism:compressedobsidian"
+		}]
+	},
+	{
+		uid: "e77ab497",
+		type: "item",
+		items: [{
+			item: "contenttweaker:compressedethernetherite"
+		}]
+	},
+	{
+		uid: "83590612",
+		type: "item",
+		items: [{
+			item: "contenttweaker:compressedetherstarnetherstar"
+		}]
+	},
+	{
+		uid: "8790b257",
+		type: "item",
+		items: [{
+			item: "contenttweaker:compressedetherneutron"
+		}]
+	}]
+}

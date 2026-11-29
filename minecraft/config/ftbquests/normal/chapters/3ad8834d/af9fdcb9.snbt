@@ -1,0 +1,27 @@
+{
+	title: "模块化反应堆升级组件",
+	x: 16.0d,
+	y: 1.0d,
+	text: [
+		"燃料催化加速升级能够缩短模块化反应堆的工作时间，并提升其输出功率。",
+		"",
+		"通量阳极则会延长模块化反应堆的工作时间，但会提升其总产量。"
+	],
+	dependencies: [
+		"9d65eb91"
+	],
+	tasks: [{
+		uid: "b31a6915",
+		type: "item",
+		items: [{
+			item: "contenttweaker:dynamo_efficiency"
+		}]
+	},
+	{
+		uid: "810c223a",
+		type: "item",
+		items: [{
+			item: "contenttweaker:machine_furnace_ore"
+		}]
+	}]
+}

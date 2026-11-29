@@ -1,0 +1,27 @@
+{
+	title: "炽厄之泪",
+	x: 18.0d,
+	y: 4.0d,
+	text: [
+		"没人知道在过去发生了什么，这片黑暗林的中央高塔只是伴随着一场灾难永远地成为了文明的遗迹。",
+		"",
+		"如今被称作暮色恶魂的生物盘踞在黑暗高塔顶部，终日徘徊在破碎不堪的塔楼遗址上空，对此，身为花园主人的你，定要一探究竟。"
+	],
+	dependencies: [
+		"2c27e1f5"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "b5a566b1",
+		type: "kill",
+		icon: "twilightforest:trophy 1 3",
+		entity: "twilightforest:ur_ghast",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "ddb11009",
+		type: "item",
+		item: "twilightforest:trophy_pedestal",
+		count: 4
+	}]
+}

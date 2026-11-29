@@ -1,0 +1,68 @@
+{
+	title: "升级卡",
+	x: 0.0d,
+	y: 1.0d,
+	text: [
+		"mek中还有一些升级卡，它们在提升效率和节约原料方面作用巨大。",
+		"",
+		"速度升级可加快机器工作速度，n个速度升级可以将速率增加至初始的10^(n/8)或2^n倍，相应的会将能耗增加至初始的10^(n/4)或2^n倍。",
+		"",
+		"能量升级可降低机器能耗并增大能量缓存，n个能量升级可以将机器能耗降低到初始的0.1^(n/8)倍，将能量缓存提高到初始的10^(n/8)倍。（但是对于电解分离器，能量升级只会增大能量缓存而不会降低能耗。）",
+		"",
+		"化学品升级可降低化学溶解室、化学压射室、提纯仓三类机器的化学品消耗率。",
+		"但是以上三类机器的化学品消耗速度实际上同时受速度升级和化学品升级的影响，且化学品消耗速度每游戏刻随机，目前仅知其化学品平均消耗速度=最大升级倍率^(2*速度升级数/最大速度升级数-化学品升级数/最大化学品升级数)。",
+		"",
+		"过滤升级则是电动泵的专用升级，安装后使电动泵能从水中抽取重水，同时效率降为原来的1%，每台电动泵只能安装一个。",
+		"",
+		"",
+		"注：",
+		"拿着升级卡，按住shift，右键机器可以一键放入升级卡。",
+		"",
+		"升级卡的作用效果事实上是指数级的，只要数量突破某一限制，效果将会爆炸式猛增。"
+	],
+	dependencies: [
+		"d8846797"
+	],
+	tasks: [{
+		uid: "cae6cbfc",
+		type: "item",
+		items: [{
+			item: "mekanism:speedupgrade"
+		}]
+	},
+	{
+		uid: "c3a47c23",
+		type: "item",
+		items: [{
+			item: "mekanism:energyupgrade"
+		}]
+	},
+	{
+		uid: "acc0e965",
+		type: "item",
+		items: [{
+			item: "mekanism:gasupgrade"
+		}]
+	},
+	{
+		uid: "2e7ea35f",
+		type: "item",
+		items: [{
+			item: "mekanism:filterupgrade"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "23c85eeb",
+		type: "item",
+		item: "mekanism:speedupgrade",
+		count: 7
+	},
+	{
+		uid: "c476c11e",
+		type: "item",
+		item: "mekanism:energyupgrade",
+		count: 7
+	}]
+}

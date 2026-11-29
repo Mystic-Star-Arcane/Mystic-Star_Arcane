@@ -1,0 +1,17 @@
+{
+	x: -1.0d,
+	y: 0.0d,
+	text: [
+		"玩家手持安山合金对放置的去皮原木右击获得。"
+	],
+	dependencies: [
+		"00973e9e"
+	],
+	tasks: [{
+		uid: "bcf60e52",
+		type: "item",
+		items: [{
+			item: "contenttweaker:andesite_casing"
+		}]
+	}]
+}

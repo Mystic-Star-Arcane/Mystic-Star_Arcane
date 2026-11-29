@@ -1,0 +1,40 @@
+{
+	title: "重要厨具",
+	x: -8.0d,
+	y: 2.0d,
+	text: [
+		"水槽的制作挺麻烦的，所以，，，（小点声///）",
+		"",
+		"厨柜可以勉强存点东西，而厨房转角纯装饰。"
+	],
+	dependencies: [
+		"cf5ecd6b"
+	],
+	tasks: [{
+		uid: "76595d63",
+		type: "item",
+		items: [{
+			item: "cookingforblockheads:counter"
+		}]
+	},
+	{
+		uid: "e9b9f1bf",
+		type: "item",
+		items: [{
+			item: "cookingforblockheads:corner"
+		}]
+	},
+	{
+		uid: "3bc61664",
+		type: "item",
+		items: [{
+			item: "harvestcraft:well"
+		}],
+		consume_items: 1b
+	}],
+	rewards: [{
+		uid: "d10554bd",
+		type: "item",
+		item: "cookingforblockheads:sink"
+	}]
+}

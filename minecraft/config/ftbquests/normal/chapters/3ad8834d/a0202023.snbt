@@ -1,0 +1,18 @@
+{
+	title: "全麦饼干",
+	x: 3.0d,
+	y: 8.0d,
+	text: [
+		"能忍受压过无数工业材料的压缩机用来压食物嘛？<:"
+	],
+	dependencies: [
+		"f9b342e9"
+	],
+	tasks: [{
+		uid: "636940b3",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:graham_cracker"
+		}]
+	}]
+}

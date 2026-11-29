@@ -1,0 +1,23 @@
+{
+	title: "能源还原",
+	x: -15.0d,
+	y: 15.0d,
+	text: [
+		"与能量液化相对，能源还原机能将液化的能量进行原封不动地还原。"
+	],
+	dependencies: [
+		"9da58de8"
+	],
+	dependency_requirement: "all_started",
+	tasks: [{
+		uid: "9ec6af38",
+		type: "item",
+		items: [{
+			item: "modularmachinery:energyreducer_controller"
+		},
+		{
+			item: "modularmachinery:energyreducer_factory_controller"
+		}],
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,41 @@
+{
+	title: "刻印1",
+	x: 5.0d,
+	y: 3.0d,
+	text: [
+		"刻印类似于部件替换，但它不会真的替换部件，只会替换词条特性，效果为永久不可再变且只能进行一次，但不消耗强化槽。",
+		"",
+		"看样子，你可以把基础属性低但词条特性强大的部件用于刻印，使得你的工具获得强大的词条特性，而不会替换部件导致同时获得低的基础属性。"
+	],
+	dependencies: [
+		"e1cc336e"
+	],
+	tasks: [{
+		uid: "d228ea5c",
+		type: "item",
+		items: [{
+			item: "tconstruct:materials 1 9"
+		}]
+	},
+	{
+		uid: "a19d54c9",
+		type: "item",
+		items: [{
+			item: "tconstruct:materials 1 10"
+		}]
+	},
+	{
+		uid: "6c872c33",
+		type: "item",
+		items: [{
+			item: "tconstruct:materials 1 11"
+		}]
+	},
+	{
+		uid: "dcea0a72",
+		type: "item",
+		items: [{
+			item: "minecraft:gold_block"
+		}]
+	}]
+}

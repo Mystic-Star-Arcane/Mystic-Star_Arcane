@@ -1,0 +1,18 @@
+{
+	title: "“速率升级”",
+	x: -9.0d,
+	y: 18.0d,
+	text: [
+		"如升。"
+	],
+	dependencies: [
+		"99a1fb91"
+	],
+	tasks: [{
+		uid: "e35bb073",
+		type: "item",
+		items: [{
+			item: "forestry:thermionic_tubes 1 7"
+		}]
+	}]
+}

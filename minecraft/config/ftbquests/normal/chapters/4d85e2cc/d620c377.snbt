@@ -1,0 +1,25 @@
+{
+	title: "培植虚空",
+	x: -1.0d,
+	y: 9.5d,
+	text: [
+		"如果虚空种子只能通过咒波裂隙坍缩而获得的话，简直要肝命。",
+		"",
+		"所幸，神秘基础学和神秘领域重构都提供了种植法，量产不成问题了。"
+	],
+	dependencies: [
+		"0cb57380"
+	],
+	tasks: [{
+		uid: "44fb24ff",
+		type: "item",
+		items: [{
+			item: "thaumicbases:voidseed"
+		}]
+	}],
+	rewards: [{
+		uid: "036ab25e",
+		type: "item",
+		item: "thaumadditions:void_seed"
+	}]
+}

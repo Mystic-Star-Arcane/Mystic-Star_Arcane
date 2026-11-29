@@ -1,0 +1,89 @@
+{
+	title: "匠魂冶炼炉",
+	x: 4.0d,
+	y: -5.0d,
+	text: [
+		"什么你问我这个怎么搭建？额，额，，，谔谔。",
+		"",
+		"匠魂炉的搭建类似于无顶面无棱边长方体，外围长宽最大11*11（内部9*9），高度可以很高；（为了好看可以拿建筑装饰方块搭棱边）",
+		"",
+		"其底面只能用焦黑石砖搭建，四个侧面可以用焦黑石砖或焦黑玻璃搭建；",
+		"",
+		"控制器、燃料容器、排液口都是外部组件，这些外部组件也只能搭在面上而不能放在棱上；",
+		"",
+		"排液口需要大黑孔朝内、小黑孔朝外放置，浇注口放在排液口的朝外的小黑孔上，浇铸台或铸造盆放在浇注口下面即可。",
+		"",
+		"右键浇注口即可将冶炼炉内最底层熔融液体浇出，将装液容器右键排液口即可将液体送进冶炼炉；",
+		"",
+		"排液口也可用液体管道输入输出，浇注口也可用红石控制开关。"
+	],
+	dependencies: [
+		"2db81f06"
+	],
+	tasks: [{
+		uid: "2d58592b",
+		type: "item",
+		items: [{
+			item: "tconstruct:seared 1 3"
+		}]
+	},
+	{
+		uid: "7b5f0b8f",
+		type: "item",
+		items: [{
+			item: "tconstruct:seared_glass"
+		}]
+	},
+	{
+		uid: "7e66d508",
+		type: "item",
+		items: [{
+			item: "tconstruct:seared_tank"
+		},
+		{
+			item: "tconstruct:seared_tank 1 2"
+		},
+		{
+			item: "tconstruct:seared_tank 1 1"
+		}]
+	},
+	{
+		uid: "a4f0c6bd",
+		type: "item",
+		items: [{
+			item: "tconstruct:smeltery_io"
+		}]
+	},
+	{
+		uid: "47674465",
+		type: "item",
+		items: [{
+			item: "tconstruct:faucet"
+		}]
+	},
+	{
+		uid: "5a919bd7",
+		type: "item",
+		items: [{
+			item: "tconstruct:casting"
+		}]
+	},
+	{
+		uid: "3718ed0b",
+		type: "item",
+		items: [{
+			item: "tconstruct:casting 1 1"
+		}]
+	}],
+	rewards: [{
+		uid: "a227b61b",
+		type: "item",
+		item: "minecraft:lava_bucket"
+	},
+	{
+		uid: "3c99681e",
+		type: "item",
+		item: "minecraft:gold_ore",
+		count: 32
+	}]
+}

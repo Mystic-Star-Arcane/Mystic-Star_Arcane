@@ -1,0 +1,19 @@
+{
+	x: -16.5d,
+	y: 13.0d,
+	text: [
+		"标定框架是养蜂村民售卖的无法合成的物品，其性能在所有框架中最好，遇见买爆就行了。"
+	],
+	dependencies: [
+		"d775405a"
+	],
+	tasks: [{
+		uid: "051c074c",
+		type: "item",
+		items: [{
+			item: "forestry:frame_proven"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

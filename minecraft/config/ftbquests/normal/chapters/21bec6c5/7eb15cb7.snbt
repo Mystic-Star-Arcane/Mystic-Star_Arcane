@@ -1,0 +1,56 @@
+{
+	title: "合成子系统搭建",
+	x: 23.0d,
+	y: 5.0d,
+	text: [
+		"合成子系统可根据其核心在jei中提供的多方块结构图纸进行搭建，最大长度12指的是FX工作核心那一列最多可搭建数为12。",
+		"",
+		"正确搭建完成后，右键核心即可成型，矩阵通讯接口用线缆接入ae2网络即可连网。",
+		"",
+		"合成子系统的机械流体总线用于输入输出冷却液（如凛冰），从而用于启动超频的主动冷却模式并大幅增加工作效率。"
+	],
+	dependencies: [
+		"e1a03890"
+	],
+	tasks: [{
+		uid: "a77c6ee7",
+		type: "item",
+		items: [{
+			item: "ecoaeextension:efabricator_me_channel"
+		}]
+	},
+	{
+		uid: "49036e4d",
+		type: "item",
+		items: [{
+			item: "ecoaeextension:efabricator_parallel_proc_l4"
+		},
+		{
+			item: "ecoaeextension:efabricator_parallel_proc_l6"
+		},
+		{
+			item: "ecoaeextension:efabricator_parallel_proc_l9"
+		}]
+	},
+	{
+		uid: "342f2297",
+		type: "item",
+		items: [{
+			item: "ecoaeextension:efabricator_worker"
+		}]
+	},
+	{
+		uid: "596952ee",
+		type: "item",
+		items: [{
+			item: "ecoaeextension:efabricator_pattern_bus"
+		}]
+	},
+	{
+		uid: "4be7a61d",
+		type: "item",
+		items: [{
+			item: "ecoaeextension:efabricator_vent"
+		}]
+	}]
+}

@@ -1,0 +1,20 @@
+{
+	x: -5.0d,
+	y: -7.0d,
+	text: [
+		"热力膨胀磨粉机的上位。",
+		"",
+		"速度更快了…耗能也是……"
+	],
+	dependencies: [
+		"d96e0ff7",
+		"277d3dc7"
+	],
+	tasks: [{
+		uid: "5fe6108a",
+		type: "item",
+		items: [{
+			item: "modularmachinery:ternary_pulverizer_controller"
+		}]
+	}]
+}

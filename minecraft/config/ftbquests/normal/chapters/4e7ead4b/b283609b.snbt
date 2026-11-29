@@ -1,0 +1,25 @@
+{
+	x: -3.0d,
+	y: 14.0d,
+	text: [
+		"1.12.2怎么会有这个？",
+		"",
+		"算了，慢慢吃。。。。。"
+	],
+	dependencies: [
+		"14228c5f"
+	],
+	tasks: [{
+		uid: "dc99dea7",
+		type: "item",
+		items: [{
+			item: "nb:netherite_ore"
+		}]
+	}],
+	rewards: [{
+		uid: "82d06944",
+		type: "item",
+		item: "nb:netherite_ore",
+		count: 32
+	}]
+}

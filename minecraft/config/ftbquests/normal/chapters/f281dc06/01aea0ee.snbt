@@ -1,0 +1,27 @@
+{
+	title: "末地矿物",
+	x: 8.0d,
+	y: 1.0d,
+	text: [
+		"末影晶体——生成于末地高度坐标在12~24的末地石中；",
+		"",
+		"回音石——生成于末地高度坐标在12~48的末地石中。"
+	],
+	dependencies: [
+		"a4a4c93b"
+	],
+	tasks: [{
+		uid: "017d605a",
+		type: "item",
+		items: [{
+			item: "moretcon:gemenderal"
+		}]
+	},
+	{
+		uid: "3d60036a",
+		type: "item",
+		items: [{
+			item: "moretcon:gemechostone"
+		}]
+	}]
+}

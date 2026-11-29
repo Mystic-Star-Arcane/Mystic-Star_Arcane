@@ -1,0 +1,45 @@
+{
+	title: "燃料温度等级",
+	x: 6.5d,
+	y: -7.0d,
+	text: [
+		"各个燃料温度等级：",
+		"",
+		"过热蒸汽——300℃；",
+		"",
+		"炽血精华——700℃；",
+		"",
+		"熔岩——1000℃；",
+		"",
+		"熔融双锂——1200℃；（被翻译成熔融泰伯利亚）",
+		"",
+		"熔融岩浆、聚变熔岩、火焰水——1700℃；",
+		"",
+		"熔融硝化合金——2800℃；",
+		"",
+		"烈焰之炽焱——3700℃。（用它就对了）"
+	],
+	dependencies: [
+		"a8f35e41"
+	],
+	tasks: [{
+		uid: "58148ddf",
+		type: "item",
+		items: [{
+			item: "minecraft:magma"
+		}],
+		count: 8L
+	}],
+	rewards: [{
+		uid: "b1e8a27c",
+		type: "item",
+		item: {
+			id: "forge:bucketfilled",
+			tag: {
+				FluidName: "pyrotheum",
+				Amount: 1000
+			}
+		},
+		count: 4
+	}]
+}

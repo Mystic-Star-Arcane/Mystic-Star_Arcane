@@ -1,0 +1,21 @@
+{
+	title: "无中生有植魔版",
+	x: 7.5d,
+	y: 2.5d,
+	text: [
+		"无尽之力可以使源质无限，自然也能使魔力无限！用无尽之力打造的这朵产魔花，既不会枯萎也不会消耗资源，只会不断地产魔。"
+	],
+	dependencies: [
+		"314d6963"
+	],
+	tasks: [{
+		uid: "86b0744d",
+		type: "item",
+		items: [{
+			id: "botania:specialflower",
+			tag: {
+				type: "asgardandelion_tier_one"
+			}
+		}]
+	}]
+}

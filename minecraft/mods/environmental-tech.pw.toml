@@ -1,0 +1,13 @@
+name = "Environmental Tech"
+filename = "environmentaltech-1.12.2-2.1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "746800e102877defa9b0be53836a7e063c763b26"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9414640
+project-id = 245453

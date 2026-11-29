@@ -1,0 +1,17 @@
+{
+	x: -12.0d,
+	y: 16.0d,
+	text: [
+		"强化并行，增强型的并行，每个最多为机器提供16并行。"
+	],
+	dependencies: [
+		"febeb8e5"
+	],
+	tasks: [{
+		uid: "1b8055da",
+		type: "item",
+		items: [{
+			item: "modularmachinery:blockparallelcontroller 1 1"
+		}]
+	}]
+}

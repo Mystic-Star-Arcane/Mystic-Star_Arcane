@@ -1,0 +1,35 @@
+{
+	title: "无限氟石",
+	x: 15.0d,
+	y: 1.0d,
+	text: [
+		"裂变反应堆的构建昂贵但一次成型即可，最消耗材料的物资已是需要不断产出的裂变燃料。",
+		"",
+		"在此基础上，你研发出了无限氟石。",
+		"",
+		"它的合成配方中的控制器不会被消耗哦！"
+	],
+	dependencies: [
+		"9d65eb91"
+	],
+	tasks: [{
+		uid: "94fa9ad1",
+		type: "item",
+		items: [{
+			id: "extendedae:infinity_cell",
+			tag: {
+				r: {
+					Req: 0L,
+					Damage: 7s,
+					id: "mekanism:otherdust",
+					Count: 1,
+					Cnt: 1L,
+					Craft: 0b
+				},
+				t: "i"
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

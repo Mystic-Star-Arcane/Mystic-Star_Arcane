@@ -1,0 +1,19 @@
+{
+	title: "气体收集",
+	x: 9.0d,
+	y: 1.0d,
+	text: [
+		"环境气体收集器一个自动收集当前维度稀有气体的机器，不耗能，但也无法插入升级卡。"
+	],
+	dependencies: [
+		"797d24fe"
+	],
+	tasks: [{
+		uid: "558e1d5f",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock3 1 2"
+		}],
+		ignore_nbt: 1b
+	}]
+}

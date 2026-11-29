@@ -1,0 +1,46 @@
+{
+	title: "冷却单元",
+	x: -17.0d,
+	y: -3.0d,
+	text: [
+		" ic2的冷却单元是一种能够提高核反应堆最大热量上限的核反应堆配件，也是用来制作超频升级的核心材料。"
+	],
+	dependencies: [
+		"ad9eddc4"
+	],
+	tasks: [{
+		uid: "b796c96e",
+		type: "item",
+		items: [{
+			item: "ic2:heat_storage"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "57b26773",
+		type: "item",
+		items: [{
+			item: "ic2:tri_heat_storage"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "60abe37b",
+		type: "item",
+		items: [{
+			item: "ic2:hex_heat_storage"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "898c9028",
+		type: "item",
+		item: {
+			id: "ic2:hex_heat_storage",
+			tag: {
+				advDmg: 0
+			}
+		},
+		count: 4
+	}]
+}

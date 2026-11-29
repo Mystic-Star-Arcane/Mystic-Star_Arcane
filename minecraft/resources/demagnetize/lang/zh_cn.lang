@@ -1,0 +1,14 @@
+itemGroup.demagnetize=消磁器
+tile.demagnetize.demagnetizer.name=消磁器
+tile.demagnetize.demagnetizer_advanced.name=高级消磁器
+label.demagnetize.demagnetizer.filter.name=过滤
+label.demagnetize.demagnetizer.range.name=范围
+label.demagnetize.demagnetizer.blacklist.name=物品黑名单
+label.demagnetize.demagnetizer.whitelist.name=物品白名单
+label.demagnetize.demagnetizer.rsignored.name=忽略红石信号
+label.demagnetize.demagnetizer.rson.name=红石信号开启
+label.demagnetize.demagnetizer.rsoff.name=红石信号关闭
+description.demagnetize.demagnetizer.1=消磁器可阻止各类模组中的物品磁铁拾取其周围的物品。
+description.demagnetize.demagnetizer.2=可设置过滤规则或通过红石信号控制。
+description.demagnetize.demagnetizer.3=高级消磁器拥有更大的作用范围与更多的过滤槽位。
+tooltip.demagnetize.configured.name=已配置

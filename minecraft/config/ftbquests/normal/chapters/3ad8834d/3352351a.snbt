@@ -1,0 +1,26 @@
+{
+	title: "精密之果",
+	x: 2.0d,
+	y: 0.0d,
+	shape: "hexagon",
+	text: [
+		"历经“乏味”的反复“压铸”后，你终于获得了这种精密的仪器。不过你实在忍不了了，一定有什么办法可以让它一步成型，这已然是首要之事！"
+	],
+	dependencies: [
+		"d8846797",
+		"8b6e6ba1"
+	],
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "86d6812b",
+		type: "item",
+		items: [{
+			item: "contenttweaker:precisionmechanism"
+		}]
+	}],
+	rewards: [{
+		uid: "2502436d",
+		type: "item",
+		item: "contenttweaker:precisionmechanism"
+	}]
+}

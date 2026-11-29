@@ -1,0 +1,21 @@
+{
+	title: "合金炉",
+	x: -4.0d,
+	y: 11.0d,
+	shape: "gear",
+	text: [
+		"独属于nco的合金炉在这呢！它能熔炼两种金属物质为一种合金，除了制作nco自己的合金外，还能制作eio、te5等模组的合金哦！",
+		"",
+		"考虑到eio前期的电容等级较低机器难以提速，所以nco的合金炉在那时反而能高效地生产eio所需用的合金。"
+	],
+	dependencies: [
+		"c46bfc1a"
+	],
+	tasks: [{
+		uid: "42aaa975",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:alloy_furnace"
+		}]
+	}]
+}

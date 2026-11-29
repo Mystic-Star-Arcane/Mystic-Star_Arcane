@@ -1,0 +1,23 @@
+{
+	x: 0.0d,
+	y: -10.0d,
+	text: [
+		"它们的壳似乎很好用，可惜难以再生。"
+	],
+	dependencies: [
+		"bb7c1174"
+	],
+	tasks: [{
+		uid: "4c90b74a",
+		type: "item",
+		items: [{
+			item: "minecraft:shulker_shell"
+		}]
+	}],
+	rewards: [{
+		uid: "96ddebc4",
+		type: "item",
+		item: "minecraft:shulker_shell",
+		count: 4
+	}]
+}

@@ -1,0 +1,31 @@
+{
+	title: "晶金座矿机",
+	x: 0.0d,
+	y: -14.0d,
+	text: [
+		"苦尽甘来的你终于获得了三满晶金座天辉水晶石，是时候展现它的力量，让不断挖矿的生活终结了！"
+	],
+	dependencies: [
+		"be5e2682"
+	],
+	tasks: [{
+		uid: "4c11fca1",
+		type: "item",
+		items: [{
+			id: "astralsorcery:itemtunedcelestialcrystal",
+			tag: {
+				astralsorcery: {
+					crystalProperties: {
+						size: 900,
+						purity: 100,
+						collectiveCapability: 100,
+						fract: 0,
+						sizeOverride: -1
+					},
+					constellationName: "astralsorcery.constellation.mineralis"
+				}
+			}
+		}],
+		ignore_nbt: 1b
+	}]
+}

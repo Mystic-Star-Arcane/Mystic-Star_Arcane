@@ -1,0 +1,20 @@
+{
+	title: "印记催化器",
+	x: -8.0d,
+	y: 4.5d,
+	text: [
+		"印记催化器可以剥离众神符文的印记，并使它们完全发挥作用。",
+		"",
+		"这些印记配合热力膨胀5的升级套件，可以实现对魔力池的升级。"
+	],
+	dependencies: [
+		"c73d7f58"
+	],
+	tasks: [{
+		uid: "f31d4b90",
+		type: "item",
+		items: [{
+			item: "contenttweaker:imprint_catalyst"
+		}]
+	}]
+}

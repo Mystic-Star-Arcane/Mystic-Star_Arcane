@@ -1,0 +1,27 @@
+{
+	title: "1 经验：1x赛特斯石英水晶",
+	icon: "appliedenergistics2:material",
+	disable_toast: 1b,
+	x: -5.0d,
+	y: -2.0d,
+	text: [
+		""
+	],
+	can_repeat: 1b,
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"041af502",
+		"41ff9c31"
+	],
+	tasks: [{
+		uid: "de4c67b3",
+		type: "xp",
+		value: 1L,
+		points: 0b
+	}],
+	rewards: [{
+		uid: "4cbcf8e4",
+		type: "item",
+		item: "appliedenergistics2:material"
+	}]
+}

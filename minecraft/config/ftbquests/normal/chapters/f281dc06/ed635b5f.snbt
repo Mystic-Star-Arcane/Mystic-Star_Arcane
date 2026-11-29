@@ -1,0 +1,18 @@
+{
+	title: "热带蜂的培育",
+	x: -15.5d,
+	y: 13.0d,
+	text: [
+		"百分百获得蜂蜜滴，高概率获得丝滑蜂胶。"
+	],
+	dependencies: [
+		"d775405a"
+	],
+	tasks: [{
+		uid: "7c86ddda",
+		type: "item",
+		items: [{
+			item: "forestry:bee_combs 1 6"
+		}]
+	}]
+}

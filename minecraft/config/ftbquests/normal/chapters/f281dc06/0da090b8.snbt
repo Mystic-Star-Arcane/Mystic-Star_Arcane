@@ -1,0 +1,17 @@
+{
+	x: 10.0d,
+	y: -2.5d,
+	text: [
+		"它拥有更快的浇注速度。"
+	],
+	dependencies: [
+		"fbabcb57"
+	],
+	tasks: [{
+		uid: "e06545c1",
+		type: "item",
+		items: [{
+			item: "moretcon:blockgravitoniumfaucet"
+		}]
+	}]
+}

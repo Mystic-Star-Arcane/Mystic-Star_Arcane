@@ -1,0 +1,13 @@
+name = "AE2 Quick Encoding"
+filename = "ae2_quick_encoding-1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "058049e0e9e4e272fdb75dd9992246b9c5ad4156"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8768240
+project-id = 1645150

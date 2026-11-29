@@ -1,0 +1,31 @@
+{
+	title: "弹射起步",
+	loot_size: 1,
+	rewards: [{
+		item: {
+			id: "tconstruct:slime_boots",
+			tag: {}
+		}
+	},
+	{
+		item: {
+			id: "tconstruct:slime_boots",
+			Damage: 1s,
+			tag: {}
+		}
+	},
+	{
+		item: {
+			id: "tconstruct:slime_boots",
+			Damage: 2s,
+			tag: {}
+		}
+	},
+	{
+		item: {
+			id: "tconstruct:slime_boots",
+			Damage: 4s,
+			tag: {}
+		}
+	}]
+}

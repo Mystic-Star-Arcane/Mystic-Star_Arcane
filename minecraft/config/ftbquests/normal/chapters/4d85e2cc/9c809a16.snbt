@@ -1,0 +1,18 @@
+{
+	title: "源质数据化存储",
+	x: 13.0d,
+	y: 2.5d,
+	text: [
+		"把源质数据化存储在这种组件中，不比那破罐子强多了？"
+	],
+	dependencies: [
+		"b19d0b38"
+	],
+	tasks: [{
+		uid: "94267bd7",
+		type: "item",
+		items: [{
+			item: "thaumicenergistics:essentia_component_1k"
+		}]
+	}]
+}

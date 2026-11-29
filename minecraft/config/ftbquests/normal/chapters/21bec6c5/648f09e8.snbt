@@ -1,0 +1,21 @@
+{
+	x: 8.0d,
+	y: 2.0d,
+	text: [
+		"可以无限存储所有类型的物质。"
+	],
+	dependencies: [
+		"ac59067d",
+		"83f57167"
+	],
+	tasks: [{
+		uid: "1d81aa5f",
+		type: "checkmark",
+		title: "无限存储"
+	}],
+	rewards: [{
+		uid: "1d08444a",
+		type: "item",
+		item: "whimcraft:infinity_storage_all_cell"
+	}]
+}

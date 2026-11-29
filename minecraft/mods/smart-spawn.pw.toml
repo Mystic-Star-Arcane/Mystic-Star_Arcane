@@ -1,0 +1,13 @@
+name = "Smart Spawn"
+filename = "smart-spawn.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0a0a4af4019c0123621a3ad15947f64e5f2e4087"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7651797
+project-id = 1300045

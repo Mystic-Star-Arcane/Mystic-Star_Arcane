@@ -1,0 +1,48 @@
+{
+	title: "精灵交易",
+	x: -11.0d,
+	y: -6.5d,
+	shape: "gear",
+	text: [
+		"精灵门的搭建和启动教程植物魔法词典上有。",
+		"",
+		"",
+		"补充的是：",
+		"",
+		"自然水晶及其所在的魔力池可以放置在以精灵门核心为中心的11×11×11的立方体的范围；",
+		"",
+		"魔力池魔力的补充推荐聚集火花；",
+		"",
+		"将你的魔法植物辞典从阿卡什宝典中取下来，丢进精灵门后，你的辞典将获得更全面的知识。",
+		"",
+		"注魔时风险值为0，请安心注魔。"
+	],
+	dependencies: [
+		"19ca75b2",
+		"54e6845f",
+		"930a9ea0"
+	],
+	tasks: [{
+		uid: "aaa59d8b",
+		type: "item",
+		items: [{
+			item: "botania:alfheimportal"
+		}]
+	},
+	{
+		uid: "0c2b8f57",
+		type: "item",
+		items: [{
+			item: "botania:livingwood 1 5"
+		}],
+		count: 3L
+	},
+	{
+		uid: "9a5b8af1",
+		type: "item",
+		items: [{
+			item: "botania:pylon 1 1"
+		}],
+		count: 2L
+	}]
+}

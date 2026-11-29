@@ -1,0 +1,26 @@
+{
+	title: "营养精华",
+	x: 3.5d,
+	y: 0.0d,
+	description: "魔女锅与发霉肉丸",
+	text: [
+		"那些潘马斯的农作物去哪儿了？"
+	],
+	dependencies: [
+		"fd49c4e3"
+	],
+	tasks: [{
+		uid: "0e2f5238",
+		type: "item",
+		items: [{
+			item: "avaritia:ultimate_stew"
+		}]
+	},
+	{
+		uid: "879a1808",
+		type: "item",
+		items: [{
+			item: "avaritia:cosmic_meatballs"
+		}]
+	}]
+}

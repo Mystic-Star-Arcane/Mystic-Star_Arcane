@@ -1,0 +1,13 @@
+name = "Flux Applied"
+filename = "flux_applied-1.2.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1604813432a7f481d9585db85318aca467b15936"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9379528
+project-id = 1541797

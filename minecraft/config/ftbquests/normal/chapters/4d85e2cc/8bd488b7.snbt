@@ -1,0 +1,27 @@
+{
+	title: "冶金炼化",
+	disable_toast: 1b,
+	x: -12.5d,
+	y: -6.5d,
+	shape: "hexagon",
+	text: [
+		"这种花可以消耗mana将对应下界岩转化成下界矿石，就像凝矿兰那样。",
+		"",
+		"但是它尤其消耗mana，感觉不如......",
+		"",
+		"不过用它来获取远古残骸等下界矿是挺不错的。"
+	],
+	dependencies: [
+		"ac0ce1d7"
+	],
+	tasks: [{
+		uid: "812a1009",
+		type: "item",
+		items: [{
+			id: "botania:specialflower",
+			tag: {
+				type: "orechidIgnem"
+			}
+		}]
+	}]
+}

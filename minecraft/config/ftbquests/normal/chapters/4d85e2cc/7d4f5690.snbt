@@ -1,0 +1,25 @@
+{
+	x: 1.0d,
+	y: -4.5d,
+	text: [
+		"如果你是未雨绸缪之人，不妨现在开始制作星辉的封包合成工作台，并开始循序升级。",
+		"",
+		"这些星辉封包工作台现在可能没有用，但可以存储起来，在你建设ae2自动化产线时，将不再废手。"
+	],
+	dependencies: [
+		"c57829b6"
+	],
+	tasks: [{
+		uid: "f508d188",
+		type: "item",
+		items: [{
+			item: "packagedastral:discovery_crafter"
+		}]
+	}],
+	rewards: [{
+		uid: "ecc5d1c7",
+		type: "item",
+		item: "astralsorcery:blockmarble",
+		count: 64
+	}]
+}

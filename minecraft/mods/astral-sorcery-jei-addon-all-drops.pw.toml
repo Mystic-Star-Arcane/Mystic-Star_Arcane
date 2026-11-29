@@ -1,0 +1,13 @@
+name = "Astral Sorcery JEI Addon (All Drops)"
+filename = "ASJeiAllDrops-0.4.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f851305eebccc291530465a21497d7495d5db345"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9556208
+project-id = 1748290

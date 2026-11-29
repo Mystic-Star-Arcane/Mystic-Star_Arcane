@@ -1,0 +1,32 @@
+{
+	title: "公式处理",
+	x: -10.0d,
+	y: -3.0d,
+	text: [
+		"公式处理器主要用于1分9式分解或9合1式合成，可以执行任何“9个相同物品→1个物品”或“1个物品→9个相同物品”式的合成或分解。"
+	],
+	dependencies: [
+		"b6fc69d7"
+	],
+	tasks: [{
+		uid: "cf2ea3ac",
+		type: "item",
+		items: [{
+			id: "thermalexpansion:device",
+			Damage: 10s,
+			tag: {
+				Facing: 3b,
+				SideCache: [B;
+					2b,
+					1b,
+					1b,
+					1b,
+					1b,
+					1b
+				],
+				RSControl: 0b,
+				Energy: 0
+			}
+		}]
+	}]
+}

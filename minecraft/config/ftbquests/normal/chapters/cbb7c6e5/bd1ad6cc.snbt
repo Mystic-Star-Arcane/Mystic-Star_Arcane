@@ -1,0 +1,25 @@
+{
+	title: "钓鱼大师",
+	x: 3.0d,
+	y: 5.0d,
+	text: [
+		"无处不钓，无物不得！"
+	],
+	dependencies: [
+		"4f1d8980"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "a682b7f2",
+		type: "stat",
+		icon: "minecraft:fishing_rod",
+		stat: "stat.fishCaught",
+		value: 1000
+	}],
+	rewards: [{
+		uid: "f4d7e9e7",
+		type: "choice",
+		icon: "minecraft:fish 1 2",
+		table: 3
+	}]
+}

@@ -1,0 +1,13 @@
+name = "Thaumic Energistics Extended Life"
+filename = "thaumic-energistics-extended-life-1.12.2-2.5.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1e4bfc3ff156841e25c05d781bed0b8478ffc7ac"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8416527
+project-id = 849094

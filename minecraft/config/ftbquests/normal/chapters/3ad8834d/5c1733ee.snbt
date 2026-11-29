@@ -1,0 +1,25 @@
+{
+	title: "铀-235燃料",
+	x: 8.0d,
+	y: 14.0d,
+	text: [
+		"铀-235燃料几乎是nco裂变的开端燃料，其它燃料的制作要么需要裂变堆的中子辐照，要么需要从枯竭燃料中提取的新元素。"
+	],
+	dependencies: [
+		"f79c596c"
+	],
+	tasks: [{
+		uid: "d72d218e",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:pellet_uranium 1 4"
+		}]
+	},
+	{
+		uid: "62c88ff5",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:pellet_uranium 1 6"
+		}]
+	}]
+}

@@ -1,0 +1,31 @@
+{
+	title: "无限硫磺",
+	x: 5.0d,
+	y: -7.0d,
+	text: [
+		"硫酸的快速消耗可能会使你对硫磺有着巨大的需求，嗯，试试这款包含无尽硫磺的存储元件吧？"
+	],
+	dependencies: [
+		"598dd733"
+	],
+	tasks: [{
+		uid: "c9ccd46f",
+		type: "item",
+		items: [{
+			id: "extendedae:infinity_cell",
+			tag: {
+				r: {
+					Cnt: 1L,
+					Count: 1,
+					id: "thermalfoundation:material",
+					Damage: 771s,
+					Req: 0L,
+					Craft: 0b
+				},
+				t: "i"
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

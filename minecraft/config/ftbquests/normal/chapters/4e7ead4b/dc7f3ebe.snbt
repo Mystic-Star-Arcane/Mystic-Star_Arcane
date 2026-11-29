@@ -1,0 +1,21 @@
+{
+	title: "娜迦猎人",
+	x: 12.0d,
+	y: 2.0d,
+	text: [
+		"这只长蛇在你的花园里破坏森林、到处乱串。",
+		"",
+		"真是叼虫一枚！你决定让它尝尝花园主人的大棒！"
+	],
+	dependencies: [
+		"b0f276dc"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "dd81f067",
+		type: "kill",
+		icon: "twilightforest:trophy",
+		entity: "twilightforest:naga",
+		value: 1L
+	}]
+}

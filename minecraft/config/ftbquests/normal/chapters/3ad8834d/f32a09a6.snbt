@@ -1,0 +1,21 @@
+{
+	title: "电炉",
+	x: -14.5d,
+	y: -2.0d,
+	shape: "gear",
+	text: [
+		"电炉是一种使用电力EU烧制物品的熔炉，速度比普通熔炉快一点。",
+		"",
+		"其功率为3EU/t，工作一次耗时5s。"
+	],
+	dependencies: [
+		"173c0ff1"
+	],
+	tasks: [{
+		uid: "58801d54",
+		type: "item",
+		items: [{
+			item: "ic2:te 1 44"
+		}]
+	}]
+}

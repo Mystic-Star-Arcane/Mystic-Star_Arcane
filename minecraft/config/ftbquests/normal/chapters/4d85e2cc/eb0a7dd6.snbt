@@ -1,0 +1,17 @@
+{
+	x: -7.0d,
+	y: -1.5d,
+	text: [
+		"炼造催化剂类比炼金催化器，不过它的功能只是用魔力复制一些原料。"
+	],
+	dependencies: [
+		"657a2467"
+	],
+	tasks: [{
+		uid: "7051aac6",
+		type: "item",
+		items: [{
+			item: "botania:conjurationcatalyst"
+		}]
+	}]
+}

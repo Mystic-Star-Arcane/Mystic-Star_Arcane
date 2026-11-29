@@ -1,0 +1,31 @@
+{
+	title: "超越永恒魔力池",
+	x: 7.0d,
+	y: 4.5d,
+	text: [
+		"加大功率！有了它们还要什么永恒魔力池啊？"
+	],
+	dependencies: [
+		"e9b60406"
+	],
+	tasks: [{
+		uid: "7b83f2d2",
+		type: "item",
+		items: [{
+			id: "botania:specialflower",
+			tag: {
+				type: "asgardandelion_tier_two"
+			}
+		}]
+	},
+	{
+		uid: "b9968d9a",
+		type: "item",
+		items: [{
+			id: "botania:specialflower",
+			tag: {
+				type: "asgardandelion_tier_three"
+			}
+		}]
+	}]
+}

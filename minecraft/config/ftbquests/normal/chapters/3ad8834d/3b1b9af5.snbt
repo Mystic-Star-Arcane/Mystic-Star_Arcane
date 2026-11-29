@@ -1,0 +1,21 @@
+{
+	title: "分子重组",
+	x: -27.0d,
+	y: 0.0d,
+	shape: "gear",
+	text: [
+		"分子重组仪是来自工业附属模组asp的强悍装置，主要通过消耗大量电力改变物品的性质，让廉价进化为珍稀！",
+		"",
+		"曾经人们用它合成工业钻石和下界之星，但现在，你已经不缺那些了，你将用它疯狂合成阳光化合物！"
+	],
+	dependencies: [
+		"7204a3a5"
+	],
+	tasks: [{
+		uid: "e730d523",
+		type: "item",
+		items: [{
+			item: "advanced_solar_panels:machines"
+		}]
+	}]
+}

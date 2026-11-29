@@ -1,0 +1,22 @@
+{
+	title: "敬业蜂的培育",
+	x: -18.5d,
+	y: 15.5d,
+	text: [
+		"寻常+田野=勤奋——10%；",
+		"",
+		"勤奋+田野=不倦——8%；",
+		"",
+		"勤奋+不倦=敬业——8%。"
+	],
+	dependencies: [
+		"d775405a"
+	],
+	tasks: [{
+		uid: "4ad9f5ff",
+		type: "item",
+		items: [{
+			item: "forestry:pollen"
+		}]
+	}]
+}

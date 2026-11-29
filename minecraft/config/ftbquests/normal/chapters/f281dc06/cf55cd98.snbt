@@ -1,0 +1,27 @@
+{
+	title: "另辟蹊径",
+	x: 4.5d,
+	y: -9.0d,
+	text: [
+		"匠魂炉还可以用来制作其他模组的合金，这种制作方式有时甚至比那些模组本身的还要简便。",
+		"",
+		"例如，强化荧石、强化黑曜石都是来自mek的合金材料，主要用于制作强力装备、武器和一些特殊的机器。在初期阶段，你可以使用匠魂法提前获取它们，尽管这个方法可能较低效。"
+	],
+	dependencies: [
+		"c2a0aa9b"
+	],
+	tasks: [{
+		uid: "bd450af6",
+		type: "item",
+		items: [{
+			item: "mekanism:ingot"
+		}]
+	},
+	{
+		uid: "b073056c",
+		type: "item",
+		items: [{
+			item: "mekanism:ingot 1 3"
+		}]
+	}]
+}

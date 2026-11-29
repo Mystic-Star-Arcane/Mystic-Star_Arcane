@@ -1,0 +1,54 @@
+{
+	title: "ae2模块化输入与输出",
+	x: -15.0d,
+	y: 11.0d,
+	text: [
+		"原始模块化机械的输入输出端口要想随时随地与你的ae2系统建立联系，还要另接新的管道或接口，那为何不直接让这些原始端口AE化呢？",
+		"",
+		"这些AE化的端口，既能作为模块化多方块机器的输入输出部分，又可以直接接入ae2线缆从而接入ae2网络。"
+	],
+	dependencies: [
+		"e31fbdde"
+	],
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "9413a117",
+		type: "item",
+		items: [{
+			item: "modularmachinery:blockmeiteminputbus"
+		},
+		{
+			item: "modularmachinery:blockmeitemoutputbus"
+		}]
+	},
+	{
+		uid: "99ed4b1e",
+		type: "item",
+		items: [{
+			item: "modularmachinery:blockmefluidinputbus"
+		},
+		{
+			item: "modularmachinery:blockmefluidoutputbus"
+		}]
+	},
+	{
+		uid: "b719c568",
+		type: "item",
+		items: [{
+			item: "modularmachinery:blockmegasinputbus"
+		},
+		{
+			item: "modularmachinery:blockmegasoutputbus"
+		}]
+	},
+	{
+		uid: "07566042",
+		type: "item",
+		items: [{
+			item: "modularmachinery:blockmepatternprovider"
+		},
+		{
+			item: "modularmachinery:blockmepatternmirrorimage"
+		}]
+	}]
+}

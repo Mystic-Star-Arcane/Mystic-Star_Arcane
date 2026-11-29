@@ -1,0 +1,18 @@
+{
+	title: "离心",
+	x: 10.0d,
+	y: -5.0d,
+	text: [
+		"同位素离心机主要用于生产裂变燃料和钚，当然这些都是化学品。"
+	],
+	dependencies: [
+		"598dd733"
+	],
+	tasks: [{
+		uid: "585125b7",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock3 1 9"
+		}]
+	}]
+}

@@ -1,0 +1,25 @@
+{
+	title: "浴火前行",
+	x: 1.0d,
+	y: 3.5d,
+	text: [
+		"无限复活，堆命前行！"
+	],
+	dependencies: [
+		"f1abd400"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "c47eb755",
+		type: "stat",
+		icon: "minecraft:skull",
+		stat: "stat.deaths",
+		value: 100
+	}],
+	rewards: [{
+		uid: "c9967271",
+		type: "item",
+		item: "nb:netherite_block",
+		count: 32
+	}]
+}

@@ -1,0 +1,40 @@
+{
+	title: "便携处理",
+	x: -2.0d,
+	y: 2.5d,
+	text: [
+		"杵和臼可将神秘花花粉研磨成对应的花粉，十六色花粉等价于十六种颜料。",
+		"",
+		"杵和臼的合成模式就像潘马斯农场的厨具一样，不会被消耗，且能参与ae2的合成。",
+		"",
+		"",
+		"而采花袋用于前期采摘神秘花时的便携存储。"
+	],
+	dependencies: [
+		"52044d0f"
+	],
+	tasks: [{
+		uid: "05704af9",
+		type: "item",
+		items: [{
+			item: "botania:pestleandmortar"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "c07524b1",
+		type: "item",
+		items: [{
+			item: "botania:flowerbag"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "c6ecb6d3",
+		type: "item",
+		item: "botania:flower 1 15",
+		count: 4
+	}]
+}

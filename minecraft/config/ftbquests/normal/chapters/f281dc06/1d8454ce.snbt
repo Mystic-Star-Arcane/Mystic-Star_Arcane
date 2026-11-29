@@ -1,0 +1,19 @@
+{
+	x: -2.0d,
+	y: -1.0d,
+	text: [
+		"空白模具是所有木制模具和匠魂工作台的基础。",
+		"",
+		"它还可以用来合成书。（如果你缺皮革的话。）"
+	],
+	dependencies: [
+		"f1f27840"
+	],
+	tasks: [{
+		uid: "7f59803b",
+		type: "item",
+		items: [{
+			item: "tconstruct:pattern"
+		}]
+	}]
+}

@@ -1,0 +1,41 @@
+{
+	title: "生物材料",
+	x: -2.0d,
+	y: 2.0d,
+	text: [
+		"别样的生物材料。"
+	],
+	dependencies: [
+		"82b64903"
+	],
+	tasks: [{
+		uid: "4e6d713e",
+		type: "kill",
+		entity: "minecraft:zombie",
+		value: 1L
+	},
+	{
+		uid: "cb975e35",
+		type: "kill",
+		entity: "minecraft:skeleton",
+		value: 1L
+	},
+	{
+		uid: "9a34efec",
+		type: "kill",
+		entity: "minecraft:spider",
+		value: 1L
+	},
+	{
+		uid: "e64cb836",
+		type: "kill",
+		entity: "minecraft:creeper",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "da1bd7b1",
+		type: "item",
+		item: "minecraft:egg",
+		count: 8
+	}]
+}

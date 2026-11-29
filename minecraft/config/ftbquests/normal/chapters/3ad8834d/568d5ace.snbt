@@ -1,0 +1,42 @@
+{
+	title: "夹心饼干",
+	x: 4.0d,
+	y: 7.0d,
+	text: [
+		"这种小吃竟然需要三道工业产线！",
+		"",
+		"好吧，它还可以提供一些不错的buff，或许值得。"
+	],
+	dependencies: [
+		"69811511",
+		"dcfaad21",
+		"a0202023"
+	],
+	tasks: [{
+		uid: "305e2d27",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:smore"
+		}]
+	},
+	{
+		uid: "50122825",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:moresmore"
+		}]
+	},
+	{
+		uid: "21be1e84",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:foursmore"
+		}]
+	}],
+	rewards: [{
+		uid: "a5e378a5",
+		type: "item",
+		item: "nuclearcraft:foursmore",
+		count: 64
+	}]
+}

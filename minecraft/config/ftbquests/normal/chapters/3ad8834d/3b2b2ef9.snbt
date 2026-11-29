@@ -1,0 +1,20 @@
+{
+	title: "“开门板”",
+	x: -6.5d,
+	y: -0.5d,
+	text: [
+		"这种PCB板太高贵了！它融合了沉浸工程、ae2、eio和oc这四大模组的组件！",
+		"",
+		"对此你不知是好是坏，你只知道你终于可以手搓出冶金灌注机了。"
+	],
+	dependencies: [
+		"f5103926"
+	],
+	tasks: [{
+		uid: "ba7fac4a",
+		type: "item",
+		items: [{
+			item: "contenttweaker:pcb_board"
+		}]
+	}]
+}

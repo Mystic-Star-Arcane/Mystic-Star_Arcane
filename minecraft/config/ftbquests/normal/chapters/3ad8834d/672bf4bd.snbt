@@ -1,0 +1,83 @@
+{
+	title: "涡轮机的外壳组件",
+	x: 11.5d,
+	y: 8.0d,
+	text: [
+		"涡轮机的外壳组件有很多。",
+		"",
+		"其具体作用如下：",
+		"",
+		"涡轮机外壳——用作棱和面，且棱上只能放置它。",
+		"",
+		"涡轮机观察窗——用作面。",
+		"",
+		"涡轮机流体输入/输出端口——放置于面，输入蒸汽/输出废汽。",
+		"",
+		"涡轮机红石端口——放置于面，代替控制器接收红石信号。",
+		"",
+		"涡轮机转子轴承——以一对为基数，分别放置于相对的两面且相对的方格上，用以承载横穿涡轮机内部的转子轴。",
+		"",
+		"涡轮机发电机线圈——与转子轴承或另外的线圈紧挨放置于面，用来外接线缆并直接输出能量。不同的线圈有不同的输出效率，也有不同的具体摆放需求，但总体来讲线圈越多总输出效率越高。",
+		"",
+		"涡轮机发电机线圈连接器——用来连接线圈并扩大镁线圈的可放置空间，从而进一步扩大整个线圈群的布局空间。"
+	],
+	dependencies: [
+		"5ac0990a"
+	],
+	tasks: [{
+		uid: "a581458f",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:turbine_casing"
+		}]
+	},
+	{
+		uid: "38de739a",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:turbine_glass"
+		}]
+	},
+	{
+		uid: "fb444dba",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:turbine_inlet"
+		}]
+	},
+	{
+		uid: "5e954e3d",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:turbine_outlet"
+		}]
+	},
+	{
+		uid: "e1de2ad6",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:turbine_redstone_port"
+		}]
+	},
+	{
+		uid: "3033865c",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:turbine_rotor_bearing"
+		}]
+	},
+	{
+		uid: "3568c71d",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:turbine_dynamo_coil"
+		}]
+	},
+	{
+		uid: "6fb7bbb0",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:turbine_coil_connector"
+		}]
+	}]
+}

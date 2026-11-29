@@ -1,0 +1,40 @@
+{
+	title: "模块工具",
+	x: -12.0d,
+	y: 11.0d,
+	text: [
+		"机械结构投影仪能为你在复杂多方块结构的建造中指引方向。",
+		"",
+		"高级机械组装/拆卸器能为让你更快捷自动地组装/拆卸多方块结构机器。"
+	],
+	dependencies: [
+		"1ab16185"
+	],
+	tasks: [{
+		uid: "e766dc3a",
+		type: "item",
+		items: [{
+			item: "modularmachinery:machine_projector"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "878b01a9",
+		type: "item",
+		items: [{
+			item: "modularmachineryaddons:advancedmachineassembler"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "542d6941",
+		type: "item",
+		items: [{
+			item: "modularmachineryaddons:advancedmachinedisassembler"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

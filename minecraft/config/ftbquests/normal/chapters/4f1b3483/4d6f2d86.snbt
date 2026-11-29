@@ -1,0 +1,19 @@
+{
+	title: "坍缩质变",
+	x: 9.5d,
+	y: 0.5d,
+	description: "哈！一定是压缩彩虹铁吧？",
+	text: [
+		"无尽之力本身的性质就使其可以被无限浓缩，准备好重蹈覆辙、追根问底了吗？"
+	],
+	dependencies: [
+		"314d6963"
+	],
+	tasks: [{
+		uid: "08300fd9",
+		type: "item",
+		items: [{
+			item: "more_avaritia:compressed_infinity_ingot"
+		}]
+	}]
+}

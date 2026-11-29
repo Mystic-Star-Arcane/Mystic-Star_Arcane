@@ -1,0 +1,19 @@
+{
+	title: "超限压缩",
+	x: 21.5d,
+	y: -2.0d,
+	text: [
+		"将极限压缩机和炼狱熔炉的集成控制器塞进矿物采集机里真是天才般的设想！如此一来，产矿、烧矿、压矿不就三位一体了？"
+	],
+	dependencies: [
+		"ebed99ae"
+	],
+	tasks: [{
+		uid: "c05b78fc",
+		type: "item",
+		items: [{
+			item: "modularmachinery:extremecompressor_factory_controller"
+		}],
+		ignore_nbt: 1b
+	}]
+}

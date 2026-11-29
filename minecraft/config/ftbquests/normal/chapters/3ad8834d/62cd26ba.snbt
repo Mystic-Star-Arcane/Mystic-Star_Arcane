@@ -1,0 +1,47 @@
+{
+	title: "独特元素",
+	x: 1.0d,
+	y: 15.0d,
+	shape: "hexagon",
+	text: [
+		"氟、锰、锆、铍、砷，这些元素中的大多数在自然界中没有原矿，只能通过岩石粉碎机获得。"
+	],
+	dependencies: [
+		"59996d46"
+	],
+	tasks: [{
+		uid: "e9c840dd",
+		type: "item",
+		items: [{
+			item: "mekanism:otherdust 1 7"
+		}]
+	},
+	{
+		uid: "dca7d78e",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:gem_dust 1 1"
+		}]
+	},
+	{
+		uid: "5af11421",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:dust 1 10"
+		}]
+	},
+	{
+		uid: "399d3d0d",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:dust 1 9"
+		}]
+	},
+	{
+		uid: "5b42caab",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:gem_dust 1 10"
+		}]
+	}]
+}

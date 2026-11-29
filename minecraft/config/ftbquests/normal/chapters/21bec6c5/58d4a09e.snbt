@@ -1,0 +1,18 @@
+{
+	title: "印刷电路",
+	x: 5.0d,
+	y: -1.5d,
+	text: [
+		"凭借芯片基底，你闲暇之际刻录出了一种独特电子结构，它似乎有着无比强大的无线感应性能。"
+	],
+	dependencies: [
+		"e18a9abc"
+	],
+	tasks: [{
+		uid: "b5c89e8d",
+		type: "item",
+		items: [{
+			item: "opencomputers:material 1 4"
+		}]
+	}]
+}

@@ -1,0 +1,18 @@
+{
+	title: "元始晶粒",
+	x: 1.0d,
+	y: 12.5d,
+	text: [
+		"元始晶粒主要用于制作元始珍珠或元始魔力粉，它的增殖需要虚域空气。"
+	],
+	dependencies: [
+		"ef128c53"
+	],
+	tasks: [{
+		uid: "9ef5866c",
+		type: "item",
+		items: [{
+			item: "thaumicwonders:primordial_grain"
+		}]
+	}]
+}

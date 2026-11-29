@@ -1,0 +1,49 @@
+{
+	title: "存储子系统搭建",
+	x: 18.5d,
+	y: 5.0d,
+	text: [
+		"存储子系统可根据其核心在jei中提供的多方块结构图纸进行搭建，最大长度12指的是LD存储矩阵驱动器那一列最多可搭建数为12。",
+		"",
+		"正确搭建完成后，右键核心即可成型，矩阵通讯接口用线缆接入ae2网络即可连网。",
+		"",
+		"此外，存储子系统中还有着和能源元件功能一致的高密度能量元件，用于ae2网络的超大能量缓存。"
+	],
+	dependencies: [
+		"3967e837"
+	],
+	tasks: [{
+		uid: "d2bf6f2d",
+		type: "item",
+		items: [{
+			item: "ecoaeextension:estorage_me_channel"
+		}]
+	},
+	{
+		uid: "a8c10533",
+		type: "item",
+		items: [{
+			item: "ecoaeextension:estorage_cell_drive"
+		}]
+	},
+	{
+		uid: "b8ef5462",
+		type: "item",
+		items: [{
+			item: "ecoaeextension:estorage_energy_cell_l4"
+		},
+		{
+			item: "ecoaeextension:estorage_energy_cell_l6"
+		},
+		{
+			item: "ecoaeextension:estorage_energy_cell_l9"
+		}]
+	},
+	{
+		uid: "521059e7",
+		type: "item",
+		items: [{
+			item: "ecoaeextension:estorage_vent"
+		}]
+	}]
+}

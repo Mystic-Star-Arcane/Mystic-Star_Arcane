@@ -1,0 +1,21 @@
+{
+	title: "电动扳手",
+	x: -14.5d,
+	y: -9.0d,
+	text: [
+		"扳手的电力版本，虽然储电量不多用一会就没电了，但是可以充电，比普通扳手用一会就彻底没了要好。"
+	],
+	dependencies: [
+		"bc288baf"
+	],
+	tasks: [{
+		uid: "59869f16",
+		type: "item",
+		items: [{
+			id: "ic2:electric_wrench",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

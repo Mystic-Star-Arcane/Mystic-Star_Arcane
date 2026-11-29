@@ -1,0 +1,20 @@
+{
+	title: "氮收集",
+	x: 1.0d,
+	y: 17.0d,
+	text: [
+		"氮收集器是一种无限产生氮的机器，它可自动向邻近的有效容器或管道输出产物，且本身具有一定的缓存容量。",
+		"",
+		"依旧是最初形态，缓存容量为600mB，产出速度为5mB/t，慢。"
+	],
+	dependencies: [
+		"62cd26ba"
+	],
+	tasks: [{
+		uid: "3e19a2c3",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:nitrogen_collector"
+		}]
+	}]
+}

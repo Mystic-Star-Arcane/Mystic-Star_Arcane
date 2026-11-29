@@ -1,0 +1,18 @@
+{
+	title: "效率突变",
+	x: -20.0d,
+	y: 9.0d,
+	text: [
+		"所有虚空采掘机从4级安装好强化部件后，工作效率将迎来突变，你会喜欢上那种感觉的。"
+	],
+	dependencies: [
+		"b4117ebe"
+	],
+	tasks: [{
+		uid: "d5b0afef",
+		type: "item",
+		items: [{
+			item: "environmentaltech:void_res_miner_cont_4"
+		}]
+	}]
+}

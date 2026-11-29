@@ -1,0 +1,21 @@
+{
+	title: "不起眼的染料",
+	x: 2.0d,
+	y: 2.0d,
+	text: [
+		"十六色起源。"
+	],
+	dependencies: [
+		"82b64903"
+	],
+	tasks: [{
+		uid: "95e62c2e",
+		type: "item",
+		items: [{
+			item: "minecraft:yellow_flower"
+		},
+		{
+			item: "minecraft:red_flower"
+		}]
+	}]
+}

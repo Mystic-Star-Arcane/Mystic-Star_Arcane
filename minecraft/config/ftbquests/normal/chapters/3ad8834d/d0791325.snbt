@@ -1,0 +1,18 @@
+{
+	title: "致密氮收集",
+	x: 1.0d,
+	y: 18.0d,
+	text: [
+		"致密氮收集的缓存容量为38400mB，产出速率为320mB/t。"
+	],
+	dependencies: [
+		"7a7f9793"
+	],
+	tasks: [{
+		uid: "8c0be714",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:nitrogen_collector_dense"
+		}]
+	}]
+}

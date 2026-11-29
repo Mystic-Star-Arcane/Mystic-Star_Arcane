@@ -1,0 +1,28 @@
+{
+	title: "扭时之钟",
+	x: 3.5d,
+	y: 2.5d,
+	text: [
+		"扭时之钟是来自“神秘奇境非官方版”的，通过消耗灵气来改变世界时间的装置。",
+		"",
+		"",
+		"注意：",
+		"",
+		"扭时之钟每次使用时，所在区域灵气场中会产生7点咒波；",
+		"",
+		"扭时之钟自身有100Vis的充能上限，使用一次消耗25Vis，并且你所有的扭时之钟都会进入1min的CD。"
+	],
+	dependencies: [
+		"5b91738b",
+		"d41846ab"
+	],
+	tasks: [{
+		uid: "1f824ae0",
+		type: "item",
+		items: [{
+			item: "thaumicwonders:timewinder"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

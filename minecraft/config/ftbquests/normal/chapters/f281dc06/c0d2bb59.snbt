@@ -1,0 +1,39 @@
+{
+	title: "太阳钢原材料",
+	x: 13.0d,
+	y: -2.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"fbabcb57"
+	],
+	tasks: [{
+		uid: "f09ab732",
+		type: "item",
+		items: [{
+			item: "moretcon:gemigniglomerate"
+		}]
+	},
+	{
+		uid: "9a6706c7",
+		type: "item",
+		items: [{
+			item: "moretcon:ingotfusionite"
+		}]
+	},
+	{
+		uid: "d98110fa",
+		type: "item",
+		items: [{
+			item: "moretcon:hydrogenrichredstonepowder"
+		}]
+	},
+	{
+		uid: "cb4e2988",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:material 1 160"
+		}]
+	}]
+}

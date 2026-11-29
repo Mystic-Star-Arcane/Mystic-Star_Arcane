@@ -1,0 +1,25 @@
+{
+	title: "将游戏难度设置为困难模式",
+	x: 4.0d,
+	y: 0.0d,
+	text: [
+		"困难模式也许对玩家来说并不困难，却可以让怪物刷新的更频繁。"
+	],
+	can_repeat: 1b,
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"94965f3c"
+	],
+	tasks: [{
+		uid: "f4708318",
+		type: "checkmark",
+		title: "开启困难模式"
+	}],
+	rewards: [{
+		uid: "236ddebc",
+		type: "command",
+		title: "开启困难模式",
+		icon: "forbiddenmagicre:diabolist_fork",
+		command: "/difficulty hard"
+	}]
+}

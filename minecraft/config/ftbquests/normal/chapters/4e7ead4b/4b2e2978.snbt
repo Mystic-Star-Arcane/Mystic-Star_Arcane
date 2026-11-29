@@ -1,0 +1,36 @@
+{
+	title: "炼化地心！",
+	x: 0.0d,
+	y: 4.0d,
+	text: [
+		"是时候启动矿透了！",
+		"",
+		"默认情况按小键盘8打开菜单；",
+		"默认情况按小键盘7开启矿透。",
+		"",
+		"",
+		"关于矿透插件的提醒：",
+		"",
+		"因为nbt的原因，通过搜索物品或手持物品而添加的矿透对象，很多都会模糊不定。",
+		"",
+		"这种情况下，唯有通过目视物品而添加的矿透对象才能准确，所以当你挖掘到深层钻石矿石、铝土矿石、锇矿石等时，记得目视添加来帮助你更好地矿透哦！"
+	],
+	dependencies: [
+		"82b64903"
+	],
+	dependency_requirement: "all_started",
+	tasks: [{
+		uid: "a383d194",
+		type: "item",
+		items: [{
+			item: "minecraft:cobblestone"
+		}],
+		count: 64L
+	}],
+	rewards: [{
+		uid: "8d1fbd1f",
+		type: "item",
+		item: "minecraft:cobblestone",
+		count: 64
+	}]
+}

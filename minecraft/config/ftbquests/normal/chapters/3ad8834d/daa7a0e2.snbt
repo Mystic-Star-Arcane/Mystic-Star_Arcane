@@ -1,0 +1,39 @@
+{
+	title: "三大模块",
+	x: 12.0d,
+	y: 0.0d,
+	text: [
+		"这三大模块原本是数字组装机的工作辅料，现在，模块化组装机将是其上位替代。"
+	],
+	dependencies: [
+		"1753c0b8",
+		"e436c071"
+	],
+	tasks: [{
+		uid: "557368c0",
+		type: "item",
+		items: [{
+			item: "mekanismmultiblockmachine:laserlenses"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "65d2bd6b",
+		type: "item",
+		items: [{
+			item: "mekanismmultiblockmachine:high_frequency_fusion_molding_module"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "1e859411",
+		type: "item",
+		items: [{
+			item: "mekanismmultiblockmachine:gas_adsorption_fractionation_module"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

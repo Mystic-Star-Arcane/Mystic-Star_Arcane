@@ -1,0 +1,20 @@
+{
+	title: "meka工具",
+	x: 21.5d,
+	y: -1.0d,
+	text: [
+		"原子分解机是你第一个用于试验的工具，你打算将其升级成为能加装升级单元的meka工具，进一步提升它的适用性。"
+	],
+	dependencies: [
+		"0ddfd081"
+	],
+	tasks: [{
+		uid: "e638a279",
+		type: "item",
+		items: [{
+			item: "mekanism:meka_tool"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

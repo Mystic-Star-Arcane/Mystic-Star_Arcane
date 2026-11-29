@@ -1,0 +1,20 @@
+{
+	title: "走开！讨厌的咒波",
+	x: 6.5d,
+	y: 2.5d,
+	text: [
+		"咒波也不过是无尽的一粒沙~"
+	],
+	dependencies: [
+		"314d6963"
+	],
+	tasks: [{
+		uid: "e36104f8",
+		type: "item",
+		items: [{
+			item: "thaumcraft:creative_flux_sponge"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

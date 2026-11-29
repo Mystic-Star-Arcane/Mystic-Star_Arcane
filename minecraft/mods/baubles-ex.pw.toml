@@ -1,0 +1,13 @@
+name = "BaublesEX"
+filename = "BaublesEX-1.12.2-2.3.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "51e1cc2e70601ac34c595f772a80e547f57fa138"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8769637
+project-id = 1096600

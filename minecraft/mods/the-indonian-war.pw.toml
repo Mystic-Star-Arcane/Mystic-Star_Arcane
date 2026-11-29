@@ -1,0 +1,13 @@
+name = "THE INDONIAN WAR"
+filename = "ImmersiveEngineering-core-0.12-98.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c38e4693e209fa8edc16a7558f0e332e9d448fd5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7146894
+project-id = 1371866

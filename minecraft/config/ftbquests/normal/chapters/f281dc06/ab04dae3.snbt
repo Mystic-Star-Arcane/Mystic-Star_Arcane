@@ -1,0 +1,29 @@
+{
+	title: "巫师",
+	x: 2.0d,
+	y: 9.0d,
+	text: [
+		"魔法绸缎是用于制作巫师套的基础材料，除此外则没有其它用处了。",
+		"",
+		"巫师套是所有巫师的基础防具，在此后，普通巫师们可根据自己需求转向三大专精职业：巫术士、战斗法师、贤者。",
+		"",
+		"但是，三大职业各自都有代表的核心魔力材料，你需要找到它们才能开始专精哦。"
+	],
+	dependencies: [
+		"43894b50"
+	],
+	tasks: [{
+		uid: "d64336b9",
+		type: "item",
+		items: [{
+			item: "ebwizardry:magic_silk"
+		}],
+		count: 8L
+	}],
+	rewards: [{
+		uid: "176dfcae",
+		type: "item",
+		item: "ebwizardry:magic_silk",
+		count: 16
+	}]
+}

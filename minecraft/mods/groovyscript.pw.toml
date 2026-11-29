@@ -1,0 +1,13 @@
+name = "GroovyScript"
+filename = "groovyscript-1.5.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8df80398fe5d1ef6dea499a6a9901dcd90592dd7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9367380
+project-id = 687577

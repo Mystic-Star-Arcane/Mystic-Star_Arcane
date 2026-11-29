@@ -1,0 +1,23 @@
+{
+	title: "会在哪？",
+	x: -8.0d,
+	y: -2.0d,
+	text: [
+		"不在天空的天空之物"
+	],
+	dependencies: [
+		"2698fd29"
+	],
+	tasks: [{
+		uid: "45e1f472",
+		type: "item",
+		items: [{
+			item: "tconstruct:slime_congealed 1 4"
+		}]
+	}],
+	rewards: [{
+		uid: "a92aeee2",
+		type: "item",
+		item: "tconstruct:slime_congealed 1 3"
+	}]
+}

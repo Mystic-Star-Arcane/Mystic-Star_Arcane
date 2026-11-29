@@ -1,0 +1,33 @@
+{
+	title: "充能",
+	x: -3.0d,
+	y: -6.0d,
+	text: [
+		"能量灌注机是一种配方很简单的充能设备，在前期具有很广泛的用途。"
+	],
+	dependencies: [
+		"00b48e0a"
+	],
+	tasks: [{
+		uid: "4a53a502",
+		type: "item",
+		items: [{
+			id: "thermalexpansion:machine",
+			Damage: 9s,
+			tag: {
+				Facing: 3b,
+				SideCache: [B;
+					1b,
+					1b,
+					2b,
+					2b,
+					2b,
+					2b
+				],
+				RSControl: 0b,
+				Energy: 0,
+				Level: 0b
+			}
+		}]
+	}]
+}

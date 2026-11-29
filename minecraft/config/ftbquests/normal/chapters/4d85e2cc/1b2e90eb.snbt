@@ -1,0 +1,41 @@
+{
+	title: "四季",
+	x: -7.0d,
+	y: -4.5d,
+	text: [
+		"四季符文。",
+		"",
+		"要不是有其它模组，光是这蜘蛛眼和蛋糕就想叫人马娘！"
+	],
+	dependencies: [
+		"3d1b2256"
+	],
+	tasks: [{
+		uid: "84bc35f6",
+		type: "item",
+		items: [{
+			item: "botania:rune 1 4"
+		}]
+	},
+	{
+		uid: "75193e19",
+		type: "item",
+		items: [{
+			item: "botania:rune 1 5"
+		}]
+	},
+	{
+		uid: "d88df7ea",
+		type: "item",
+		items: [{
+			item: "botania:rune 1 6"
+		}]
+	},
+	{
+		uid: "932a091c",
+		type: "item",
+		items: [{
+			item: "botania:rune 1 7"
+		}]
+	}]
+}

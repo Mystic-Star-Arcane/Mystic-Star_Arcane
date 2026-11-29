@@ -1,0 +1,25 @@
+{
+	title: "火花升级",
+	x: -6.0d,
+	y: 3.5d,
+	text: [
+		"通过火花的扩散和聚集等升级装置，可以实现魔力的长距离无消耗传输。"
+	],
+	dependencies: [
+		"d603fccd"
+	],
+	tasks: [{
+		uid: "d301cca2",
+		type: "item",
+		items: [{
+			item: "botania:sparkupgrade 1 2"
+		}]
+	},
+	{
+		uid: "ff2a99f4",
+		type: "item",
+		items: [{
+			item: "botania:sparkupgrade 1 1"
+		}]
+	}]
+}

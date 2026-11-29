@@ -1,0 +1,18 @@
+{
+	title: "天象笔记",
+	x: 3.0d,
+	y: 3.5d,
+	text: [
+		"用魔导透镜观测日、月或星空即可获得天象笔记，每天能够观测的次数是有限的，且需随身携带纸和笔与墨。"
+	],
+	dependencies: [
+		"d06ad143"
+	],
+	tasks: [{
+		uid: "9001e7f9",
+		type: "item",
+		items: [{
+			item: "thaumcraft:celestial_notes"
+		}]
+	}]
+}

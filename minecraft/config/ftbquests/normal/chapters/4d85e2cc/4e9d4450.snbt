@@ -1,0 +1,17 @@
+{
+	x: 11.0d,
+	y: -3.5d,
+	text: [
+		"自动投喂咒波，元动自由！"
+	],
+	dependencies: [
+		"97dcd9d0"
+	],
+	tasks: [{
+		uid: "395389fc",
+		type: "item",
+		items: [{
+			item: "modularmachinery:impetusnode_factory_controller"
+		}]
+	}]
+}

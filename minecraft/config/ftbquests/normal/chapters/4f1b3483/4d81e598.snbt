@@ -1,0 +1,45 @@
+{
+	title: "终局",
+	x: 13.5d,
+	y: 0.5d,
+	description: "蕴转万能亿物，载于微粒之点。",
+	text: [
+		"接近上万次的压缩后，令人欣喜的质变发生了！无尽奇点诞生所爆发的磅礴力量瞬间充斥无数的维度。但这真的就是所谓的极限嘛？"
+	],
+	dependencies: [
+		"18193318"
+	],
+	tasks: [{
+		uid: "d912f365",
+		type: "item",
+		items: [{
+			item: "more_avaritia:infinity_singularity"
+		}]
+	},
+	{
+		uid: "2c44052b",
+		type: "item",
+		items: [{
+			item: "more_avaritia:charging_crystal"
+		}],
+		consume_items: 1b
+	}],
+	rewards: [{
+		uid: "62ea4def",
+		type: "item",
+		item: "thermalfoundation:upgrade 1 256",
+		count: 64,
+		only_one: 1b
+	},
+	{
+		uid: "0caea5b2",
+		type: "item",
+		item: {
+			id: "thermalexpansion:strongbox",
+			tag: {
+				Facing: 3b,
+				Level: 0b
+			}
+		}
+	}]
+}

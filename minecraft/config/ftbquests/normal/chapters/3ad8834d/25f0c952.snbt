@@ -1,0 +1,22 @@
+{
+	title: "高级充电电池",
+	x: -18.0d,
+	y: -6.0d,
+	text: [
+		"相比于充电电池，高级充电电池是一种电容量更高的移动储电设备，容量为100kEU，不过它不能再给玩家所携带的工具充电了，只能放入机器对其供电。"
+	],
+	dependencies: [
+		"66d343ff"
+	],
+	tasks: [{
+		uid: "4f6fd84c",
+		type: "item",
+		items: [{
+			id: "ic2:advanced_re_battery",
+			Damage: 26s,
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

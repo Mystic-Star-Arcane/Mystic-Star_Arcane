@@ -1,0 +1,39 @@
+{
+	title: "水晶提纯1",
+	x: 4.0d,
+	y: -5.0d,
+	text: [
+		"绝大多数情况下，高纯水晶都能1：1取代配方里对应的普通水晶，而普通水晶不一定能取代配方中的高纯水晶。",
+		"",
+		"由于普通水晶与对应高纯水晶转化比为1：2，所以高纯水晶的使用不仅必要，还节约。",
+		"",
+		"实际上，ae2模组本身制备高纯水晶的方法是制作水晶种子，丢进某格水里等它生长，且可在这格水周围放置晶体催生器，供给ae能量，使其加速生长。但是即便如此，其效率依旧是非常低下的，而且还有实体存在，增加卡顿风险。",
+		"",
+		"所以，高纯水晶的制作，更推荐用其它模组的设备。"
+	],
+	dependencies: [
+		"041af502"
+	],
+	tasks: [{
+		uid: "f15e865b",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 10"
+		},
+		{
+			item: "appliedenergistics2:material 1 11"
+		}]
+	}],
+	rewards: [{
+		uid: "8646bfc0",
+		type: "item",
+		item: "appliedenergistics2:material 1 10",
+		count: 4
+	},
+	{
+		uid: "3c4f10c7",
+		type: "item",
+		item: "appliedenergistics2:material 1 11",
+		count: 4
+	}]
+}

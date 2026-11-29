@@ -1,0 +1,41 @@
+{
+	title: "冷热厨具",
+	x: -8.0d,
+	y: 3.0d,
+	text: [
+		"烤箱可以使用任意燃料烹饪食品，燃料燃烧的速度与熔炉相同，但烧制3个物品的时间可以烧制9个食物。",
+		"",
+		"若安装了潘马斯农场Mod，可在烤箱GUI左侧放置烤盘、罐、炖锅、平底锅。",
+		"",
+		"潜行时右键烤箱，可以令其保持打开状态，打开状态下可以直接右键放入手持的可烧制食物，无需打开烤箱GUI。",
+		"",
+		"",
+		"冰箱用于放置食物（其实什么都可以放进去），一个冰箱有3X9格的存储空间。",
+		"",
+		"可以竖直放置2个冰箱成为1个大冰箱，相应地，存储空间也会叠加，也可以染色冰箱，染色方法与染色羊的方法相同。",
+		"",
+		"Shift右键可以保持冰箱的打开状态。"
+	],
+	dependencies: [
+		"cf5ecd6b"
+	],
+	tasks: [{
+		uid: "8336de7a",
+		type: "item",
+		items: [{
+			item: "cookingforblockheads:oven"
+		}]
+	},
+	{
+		uid: "fa81b0f4",
+		type: "item",
+		items: [{
+			item: "cookingforblockheads:fridge"
+		}]
+	}],
+	rewards: [{
+		uid: "2af89518",
+		type: "item",
+		item: "cookingforblockheads:fridge"
+	}]
+}

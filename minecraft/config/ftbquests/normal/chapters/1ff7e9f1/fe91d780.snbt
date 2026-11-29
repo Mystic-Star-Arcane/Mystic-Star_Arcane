@@ -1,0 +1,28 @@
+{
+	title: "1 经验：4x铁锭",
+	icon: "minecraft:iron_ingot",
+	disable_toast: 1b,
+	x: -4.0d,
+	y: -2.0d,
+	text: [
+		""
+	],
+	can_repeat: 1b,
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"edb47426",
+		"41ff9c31"
+	],
+	tasks: [{
+		uid: "019dc38e",
+		type: "xp",
+		value: 1L,
+		points: 0b
+	}],
+	rewards: [{
+		uid: "90127687",
+		type: "item",
+		item: "minecraft:iron_ingot",
+		count: 4
+	}]
+}

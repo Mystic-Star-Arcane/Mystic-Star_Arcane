@@ -1,0 +1,62 @@
+{
+	title: "七罪",
+	x: -9.0d,
+	y: -4.5d,
+	text: [
+		"七罪符文。",
+		"",
+		"配方是简单了，但是这是在拿魔力和钻石当玩具吗？"
+	],
+	dependencies: [
+		"1b2e90eb"
+	],
+	tasks: [{
+		uid: "e5bba659",
+		type: "item",
+		items: [{
+			item: "botania:rune 1 9"
+		}]
+	},
+	{
+		uid: "fffcc3dc",
+		type: "item",
+		items: [{
+			item: "botania:rune 1 10"
+		}]
+	},
+	{
+		uid: "8a751f48",
+		type: "item",
+		items: [{
+			item: "botania:rune 1 11"
+		}]
+	},
+	{
+		uid: "ef0990a3",
+		type: "item",
+		items: [{
+			item: "botania:rune 1 12"
+		}]
+	},
+	{
+		uid: "31161fb5",
+		type: "item",
+		items: [{
+			item: "botania:rune 1 13"
+		}]
+	},
+	{
+		uid: "4c7485d0",
+		type: "item",
+		items: [{
+			item: "botania:rune 1 14"
+		}]
+	},
+	{
+		uid: "346d64ac",
+		type: "item",
+		items: [{
+			item: "botania:rune 1 15"
+		}]
+	}]
+}

@@ -1,0 +1,22 @@
+{
+	title: "流体存储",
+	x: -8.0d,
+	y: 2.0d,
+	text: [
+		"液体储罐是mek中储存单种液体的便携式容器，同mek的许多设备一样，它拥有基础、高级、精英、终极四个等级，是mek产线中缓存流体的优选。"
+	],
+	dependencies: [
+		"f5103926"
+	],
+	tasks: [{
+		uid: "0d2061ce",
+		type: "item",
+		items: [{
+			id: "mekanism:machineblock2",
+			Damage: 11s,
+			tag: {
+				tier: 0
+			}
+		}]
+	}]
+}

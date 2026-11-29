@@ -1,0 +1,27 @@
+{
+	x: -8.0d,
+	y: 1.5d,
+	text: [
+		"精神燃料可以通过玩家吃掉梦魇燃料获得，不过副作用挺大。",
+		"",
+		"当然，精神燃料也可以通过精灵交易获得，比吃好多了。",
+		"",
+		"（光明之魂，，）"
+	],
+	dependencies: [
+		"3923593c"
+	],
+	tasks: [{
+		uid: "26f53166",
+		type: "item",
+		items: [{
+			item: "extrabotany:spiritfuel"
+		}]
+	}],
+	rewards: [{
+		uid: "efffa6d2",
+		type: "item",
+		item: "extrabotany:spiritfuel",
+		count: 8
+	}]
+}

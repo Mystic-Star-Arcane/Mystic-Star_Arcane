@@ -1,0 +1,20 @@
+{
+	title: "扩大吸收",
+	x: 9.0d,
+	y: 7.5d,
+	text: [
+		"奥术工作台充能器，只能放置于奥术工作台或核心镶饰台上方，用于扩展工作台可用灵气范围。",
+		"",
+		"加装后的奥术工作台灵力使用范围从当前区块扩展至周边共计9个区块，消耗的灵力也会平均从9个区块抽取。"
+	],
+	dependencies: [
+		"7a7ce10c"
+	],
+	tasks: [{
+		uid: "3eceb687",
+		type: "item",
+		items: [{
+			item: "thaumcraft:arcane_workbench_charger"
+		}]
+	}]
+}

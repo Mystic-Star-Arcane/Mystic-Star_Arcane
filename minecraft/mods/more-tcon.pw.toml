@@ -1,0 +1,13 @@
+name = "Moar TCon"
+filename = "moretcon-V14hf2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "16fe6cc84d4c45c6f73679b6d6e74fa875798b27"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7254880
+project-id = 396545

@@ -1,0 +1,31 @@
+{
+	title: "更多工作面",
+	x: 3.5d,
+	y: -1.5d,
+	text: [
+		"当你把这个东西做出来时，你就可以嘲笑那些说一个方块只有六个面的人了。",
+		"",
+		"矢量变换借口相当于给方块加一个分身，当用矢量变换绑定器将矢量变换接口和一个方块绑定时，矢量变换接口就会成为所绑定方块的新的六个面，这六个面可以像所绑定方块那样与管道，导线之类的东西连接。",
+		"",
+		"然而这东西并非完美，它的工作范围非常小，最大范围为3格。"
+	],
+	dependencies: [
+		"93974caf"
+	],
+	tasks: [{
+		uid: "ecaa2cd0",
+		type: "item",
+		items: [{
+			item: "thaumictinkerer:transvector_interface"
+		}]
+	},
+	{
+		uid: "bd027be9",
+		type: "item",
+		items: [{
+			item: "thaumictinkerer:connector"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

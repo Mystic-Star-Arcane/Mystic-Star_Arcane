@@ -1,0 +1,20 @@
+{
+	title: "硅",
+	x: 5.5d,
+	y: -6.0d,
+	text: [
+		"在ae2模组本身中，硅是通过烧炼石英粉末而得的，比较昂贵。",
+		"",
+		"但是，其它模组的存在，使得硅可以通过粉碎沙子获得，廉价易得。"
+	],
+	dependencies: [
+		"c51d2bc5"
+	],
+	tasks: [{
+		uid: "d7ff9b58",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:gem 1 6"
+		}]
+	}]
+}

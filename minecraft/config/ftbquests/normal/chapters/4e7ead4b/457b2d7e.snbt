@@ -1,0 +1,23 @@
+{
+	title: "相信我的劈刀",
+	x: 0.0d,
+	y: 16.0d,
+	text: [
+		"比起奖励，更需要一把斩头武器。"
+	],
+	dependencies: [
+		"151977c6"
+	],
+	tasks: [{
+		uid: "0a3ed8ef",
+		type: "kill",
+		entity: "minecraft:wither_skeleton",
+		value: 9L
+	}],
+	rewards: [{
+		uid: "168c369d",
+		type: "item",
+		item: "minecraft:skull 1 1",
+		count: 3
+	}]
+}

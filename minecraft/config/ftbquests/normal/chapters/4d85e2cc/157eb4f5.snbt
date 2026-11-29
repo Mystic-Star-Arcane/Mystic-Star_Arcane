@@ -1,0 +1,24 @@
+{
+	x: -10.0d,
+	y: -3.5d,
+	text: [
+		"寰宇植物学的火花是传输魔力的大将。",
+		"",
+		"阿斯加德火花的魔力传输半径为36格，拥有每t传输接近1.5个普通魔力池的超级速度。"
+	],
+	dependencies: [
+		"54e6845f"
+	],
+	tasks: [{
+		uid: "f281da17",
+		type: "item",
+		items: [{
+			item: "botaniverse:spark_asgard"
+		}]
+	}],
+	rewards: [{
+		uid: "f79152bd",
+		type: "item",
+		item: "botaniverse:spark_asgard"
+	}]
+}

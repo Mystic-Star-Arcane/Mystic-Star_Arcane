@@ -1,0 +1,19 @@
+{
+	x: -14.5d,
+	y: 13.0d,
+	text: [
+		"存储各种蜜蜂的便携容器。"
+	],
+	dependencies: [
+		"d775405a"
+	],
+	tasks: [{
+		uid: "bf577ad4",
+		type: "item",
+		items: [{
+			item: "forestry:apiarist_bag"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

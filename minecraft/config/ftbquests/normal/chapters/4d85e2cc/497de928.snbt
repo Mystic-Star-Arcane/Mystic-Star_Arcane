@@ -1,0 +1,24 @@
+{
+	title: "下界之星产魔",
+	x: -16.0d,
+	y: -2.5d,
+	text: [
+		"如果接近中后期，已经量产下界之星的话，试试这朵花，产魔挺猛的。",
+		"",
+		"最好一颗一颗投喂它，不然它是一点魔力都不会吐出来的。"
+	],
+	dependencies: [
+		"c86326f6"
+	],
+	tasks: [{
+		uid: "d21537e6",
+		type: "item",
+		items: [{
+			id: "botania:specialflower",
+			tag: {
+				type: "wither_aconite"
+			}
+		}],
+		consume_items: 0b
+	}]
+}

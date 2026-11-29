@@ -1,0 +1,49 @@
+{
+	title: "神秘使的交易",
+	x: 8.0d,
+	y: -2.5d,
+	text: [
+		"你可以用珍品和神秘使交易，获得三种笔记：",
+		"",
+		"研究笔记：导魔谐振器、",
+		"研究笔记：核心媒介：冲击、",
+		"研究笔记：核心效果：疗愈迸发。",
+		"",
+		"（只要你不缺珍品）",
+		"",
+		"各个研究都有自己的前置要求，满足后才能右键开启研究。",
+		"",
+		"以导魔谐振器为例，其前置是：“基础学：神秘议会”、“神秘学：充能基座”、“炼金术：源质管道”、“奥术注魔：注魔”。",
+		"",
+		"“神秘议会：导魔谐振器”的研究是必要的。",
+		"",
+		"“神秘议会：去物质化”的研究有两个前置，其一则是它，其二则是“基础学：关闭咒波裂隙”。"
+	],
+	dependencies: [
+		"9acbd53e"
+	],
+	tasks: [{
+		uid: "00d8c715",
+		type: "item",
+		items: [{
+			item: "thaumicconcilium:research_page 1 5"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "36b0bb67",
+		type: "item",
+		items: [{
+			item: "thaumicconcilium:research_page 1 1"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "459e3a88",
+		type: "item",
+		items: [{
+			item: "thaumicconcilium:research_page 1 2"
+		}],
+		ignore_nbt: 1b
+	}]
+}

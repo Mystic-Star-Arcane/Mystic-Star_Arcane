@@ -1,0 +1,19 @@
+{
+	title: "熔化",
+	x: 3.0d,
+	y: 13.0d,
+	shape: "gear",
+	text: [
+		"熔化机的主要作用是将固体熔融成对应的流体，从而参与化学反应或其它只对流体进行处理的机器。"
+	],
+	dependencies: [
+		"766389da"
+	],
+	tasks: [{
+		uid: "d1a82c0e",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:melter"
+		}]
+	}]
+}

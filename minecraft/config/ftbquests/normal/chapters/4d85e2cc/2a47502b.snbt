@@ -1,0 +1,20 @@
+{
+	x: -1.0d,
+	y: -9.5d,
+	dependencies: [
+		"f08ddfee"
+	],
+	tasks: [{
+		uid: "18a8ad3b",
+		type: "item",
+		items: [{
+			item: "packagedastral:constellation_crafter"
+		}]
+	}],
+	rewards: [{
+		uid: "5f4915de",
+		type: "item",
+		item: "astralsorcery:blockmarble",
+		count: 64
+	}]
+}

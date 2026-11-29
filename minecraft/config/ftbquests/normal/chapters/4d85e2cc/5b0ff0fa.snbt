@@ -1,0 +1,18 @@
+{
+	x: 1.0d,
+	y: -14.0d,
+	description: "永恒为一物",
+	text: [
+		"在圣芒的光耀下，奇点凝聚于一块，其为永恒奇点。"
+	],
+	dependencies: [
+		"be5e2682"
+	],
+	tasks: [{
+		uid: "21f0a893",
+		type: "item",
+		items: [{
+			item: "contenttweaker:combined_singularity"
+		}]
+	}]
+}

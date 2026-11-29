@@ -1,0 +1,13 @@
+name = "Farmer's Delight Legacy"
+filename = "FarmersDelightLegacy-1.2.0-beta3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cd8c0a4ccad1e107be89a6934e29c6bb8174c041"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9701005
+project-id = 1517486

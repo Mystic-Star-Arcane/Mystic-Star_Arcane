@@ -1,0 +1,13 @@
+name = "BetterBuildersWandsFix"
+filename = "BetterBuildersWandsFix-1.2.10.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "58b4840cf192e963ae881c3558c096f394c80e03"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9606479
+project-id = 1198068

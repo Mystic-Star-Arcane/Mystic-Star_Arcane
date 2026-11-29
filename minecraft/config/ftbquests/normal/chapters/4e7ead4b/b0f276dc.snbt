@@ -1,0 +1,19 @@
+{
+	title: "黄昏后花园",
+	icon: "twilightforest:miniature_structure",
+	x: 10.0d,
+	y: 2.0d,
+	shape: "square",
+	text: [
+		"泥土、花卉、水与钻石，出征之刻！"
+	],
+	dependencies: [
+		"66dc08de"
+	],
+	tasks: [{
+		uid: "4eca8fed",
+		type: "dimension",
+		title: "访问暮色",
+		dim: 7
+	}]
+}

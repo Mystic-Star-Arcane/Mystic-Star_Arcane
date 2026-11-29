@@ -1,0 +1,33 @@
+{
+	title: "天辉水晶石",
+	x: 1.0d,
+	y: -8.0d,
+	shape: "hexagon",
+	text: [
+		"星辉锭磨碎后可得到星尘。",
+		"",
+		"有了星尘，就可以制作水晶石宝贵的完全上位替代品——天辉水晶石。",
+		"",
+		"将水晶石与星尘扔进星能液中，等待一段时间后即可诞生天辉水晶簇，注意星能液底下不能是透明方块。",
+		"",
+		"天辉水晶簇共有5个生长阶段，被星能光束照射时才能生长，完全生长后，挖掘可得到一个天辉水晶石和一定数量的星尘。",
+		"",
+		"在星辉矿石上的天辉水晶簇生长地更快，且挖掘后有33.3%几率额外得到一个天辉水晶石，收获的水晶石的纯度也会得到显著提升。"
+	],
+	dependencies: [
+		"44b340e0"
+	],
+	tasks: [{
+		uid: "0a6cb475",
+		type: "item",
+		items: [{
+			item: "astralsorcery:itemcraftingcomponent 1 2"
+		}]
+	}],
+	rewards: [{
+		uid: "852ffe9a",
+		type: "item",
+		item: "astralsorcery:itemcraftingcomponent 1 2",
+		count: 4
+	}]
+}

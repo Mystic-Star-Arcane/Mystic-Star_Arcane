@@ -1,0 +1,21 @@
+{
+	title: "时运强化",
+	x: 0.0d,
+	y: 3.0d,
+	text: [
+		"对于工具是时运，对于武器则是抢夺，二者没有本质区别。"
+	],
+	dependencies: [
+		"e1cc336e"
+	],
+	tasks: [{
+		uid: "2744e44c",
+		type: "item",
+		items: [{
+			item: "minecraft:lapis_block"
+		},
+		{
+			item: "minecraft:dye 1 4"
+		}]
+	}]
+}

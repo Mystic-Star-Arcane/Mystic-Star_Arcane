@@ -1,0 +1,18 @@
+{
+	title: "宇宙物质",
+	x: 12.0d,
+	y: 1.5d,
+	text: [
+		"将空晶体注入UU物质可形成宇宙物质，这种珍稀资源是各种强力装备和尖端设备的制造基础。"
+	],
+	dependencies: [
+		"62daf6d2"
+	],
+	tasks: [{
+		uid: "60e3fab2",
+		type: "item",
+		items: [{
+			item: "mekanism:cosmicmatter"
+		}]
+	}]
+}

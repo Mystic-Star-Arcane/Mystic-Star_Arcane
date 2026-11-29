@@ -1,0 +1,18 @@
+{
+	title: "简易合金炉",
+	x: -8.0d,
+	y: 3.0d,
+	text: [
+		"简易合金炉是eio的起步合金炉，不需要电容，无法响应红石信号，只能进行合金配方，一般在进行完起步发展的合金冶炼工作后即可退役升级。"
+	],
+	dependencies: [
+		"742cdbf1"
+	],
+	tasks: [{
+		uid: "565f9454",
+		type: "item",
+		items: [{
+			item: "enderio:block_simple_alloy_smelter"
+		}]
+	}]
+}

@@ -1,0 +1,20 @@
+{
+	title: "水动",
+	x: 0.0d,
+	y: 6.5d,
+	text: [
+		"水车可对着一台动能发电机放置以实现连接来产生RF，且可并排放置最多三个水车。",
+		"",
+		"水车需使用流动水来推动转动，其转速会随着时间推移而增加，直到达到最高值。"
+	],
+	dependencies: [
+		"f85b6e67"
+	],
+	tasks: [{
+		uid: "db192a13",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:wooden_device1"
+		}]
+	}]
+}

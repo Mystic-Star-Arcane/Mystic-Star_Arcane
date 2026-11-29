@@ -1,0 +1,41 @@
+{
+	x: -1.0d,
+	y: -11.0d,
+	text: [
+		"虽然天文望远镜能搜寻到很多星座，但仍然有所遗漏，无法发现四个朦胧星座，为此有了观星台，它能发现所有的星座。",
+		"",
+		"观星台正上方不能被任何不透明方块遮挡。",
+		"",
+		"按右键坐上去，移动鼠标以寻找星座，按SHIFT锁定视角并划线；",
+		"要离开瞭望台，先按ESC或E键关闭GUI界面，再按SHIFT下来。",
+		"",
+		"朦胧星座主要用于共鸣水晶石的二次共鸣：",
+		"寒冰座——范围扩大3倍，效果削弱为1/6",
+		"避役座——效果提升4倍，范围缩减为1/5",
+		"贪狼座——效果与范围均扩大2倍，增加碎裂几率",
+		"振变座——“反转”星座效果，增加碎裂几率，详见MC百科"
+	],
+	dependencies: [
+		"f08ddfee"
+	],
+	tasks: [{
+		uid: "e27cb70f",
+		type: "item",
+		items: [{
+			item: "astralsorcery:blockobservatory"
+		}]
+	}],
+	rewards: [{
+		uid: "d3b00783",
+		type: "item",
+		title: "星辉全解",
+		item: {
+			id: "astralsorcery:itemknowledgeshare",
+			tag: {
+				astralsorcery: {
+					creativeKnowledge: 1b
+				}
+			}
+		}
+	}]
+}

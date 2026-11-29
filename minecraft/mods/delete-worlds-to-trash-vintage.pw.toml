@@ -1,0 +1,13 @@
+name = "Delete Worlds To Trash Vintage"
+filename = "deleteworldstotrash-forge-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "44d28a21fcb102cb313cb4b2aed96782db044206"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7121858
+project-id = 1367667

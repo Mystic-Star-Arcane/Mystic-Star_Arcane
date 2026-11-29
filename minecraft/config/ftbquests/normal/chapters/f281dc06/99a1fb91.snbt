@@ -1,0 +1,14 @@
+{
+	x: -8.5d,
+	y: 17.0d,
+	dependencies: [
+		"fbf1b9ca"
+	],
+	tasks: [{
+		uid: "242bcc3d",
+		type: "item",
+		items: [{
+			item: "forestry:fabricator"
+		}]
+	}]
+}

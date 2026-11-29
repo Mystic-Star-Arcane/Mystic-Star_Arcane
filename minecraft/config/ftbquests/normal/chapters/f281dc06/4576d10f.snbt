@@ -1,0 +1,23 @@
+{
+	title: "紫色诱惑",
+	x: 3.5d,
+	y: -9.0d,
+	text: [
+		"玛玉灵算是原版匠魂最顶级的材料，它的数值和词条都很不错，在前期具有很高的攻击性能。"
+	],
+	dependencies: [
+		"c2a0aa9b"
+	],
+	tasks: [{
+		uid: "83a5bf3b",
+		type: "item",
+		items: [{
+			item: "tconstruct:ingots 1 2"
+		}]
+	}],
+	rewards: [{
+		uid: "e2ea2fd9",
+		type: "item",
+		item: "tconstruct:metal 1 2"
+	}]
+}

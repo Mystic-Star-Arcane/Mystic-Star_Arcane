@@ -1,0 +1,22 @@
+{
+	x: 9.0d,
+	y: -1.5d,
+	text: [
+		"了解虚域的存在后，你借助新的知识，搞出了新的发明。",
+		"",
+		"这个东西搭配不稳定晶簇，应该可以用来给预见六方供给源质。"
+	],
+	dependencies: [
+		"1810dbb0",
+		"41e43a50",
+		"d545fdcc"
+	],
+	dependency_requirement: "all_started",
+	tasks: [{
+		uid: "a2267953",
+		type: "item",
+		items: [{
+			item: "thaumicconcilium:vis_condenser"
+		}]
+	}]
+}

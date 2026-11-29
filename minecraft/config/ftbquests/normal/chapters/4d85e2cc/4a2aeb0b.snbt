@@ -1,0 +1,21 @@
+{
+	x: 9.0d,
+	y: -6.5d,
+	text: [
+		"似乎召唤出了一头不可伤害的精灵怪？",
+		"",
+		"万物皆有克星，不妨试试以其人之道还其人之身，操控从它身上分裂出的精灵，狠狠甩它脸上。"
+	],
+	dependencies: [
+		"d1322b41"
+	],
+	tasks: [{
+		uid: "bb36451f",
+		type: "item",
+		items: [{
+			item: "thaumicconcilium:primordial_life"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,42 @@
+{
+	title: "xnet网络构建",
+	x: -15.0d,
+	y: -9.0d,
+	text: [
+		"网络线缆用于连接控制器、连接器或高级连接器，是构建xnet网络的网线。",
+		"",
+		"连接器是xnet网络与外部设备相连的节点，而高级连接器是连接器的升级版，速度更快且能访问一个方块的所有面而不仅仅是它与连接器相连的那一面。",
+		"",
+		"放置连接器后，它会自动连接到周围可识别的设备上，右击可以打开连接器的GUI，为这个连接器命名，这样你可以在控制器中更方便的找到它，也可以选择关闭/打开它对自身某个方向的访问。"
+	],
+	dependencies: [
+		"12d4af98"
+	],
+	tasks: [{
+		uid: "8894a5ef",
+		type: "item",
+		items: [{
+			item: "xnet:netcable"
+		}],
+		count: 16L
+	},
+	{
+		uid: "f4af46e1",
+		type: "item",
+		items: [{
+			item: "xnet:advanced_connector"
+		}]
+	}],
+	rewards: [{
+		uid: "b4ad8bf1",
+		type: "item",
+		item: "xnet:netcable",
+		count: 64
+	},
+	{
+		uid: "9fb6197a",
+		type: "item",
+		item: "xnet:advanced_connector",
+		count: 16
+	}]
+}

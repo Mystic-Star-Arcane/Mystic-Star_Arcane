@@ -1,0 +1,17 @@
+{
+	x: -5.0d,
+	y: 2.5d,
+	text: [
+		"活石桶可以说是花药台专属的自动化辅助设备，它能自动为紧挨着的花药台补水。"
+	],
+	dependencies: [
+		"0fc46903"
+	],
+	tasks: [{
+		uid: "b3bc4c64",
+		type: "item",
+		items: [{
+			item: "extrabotany:elfjar"
+		}]
+	}]
+}

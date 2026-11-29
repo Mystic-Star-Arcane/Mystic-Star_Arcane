@@ -1,0 +1,51 @@
+{
+	title: "meka套",
+	x: -3.5d,
+	y: 0.5d,
+	text: [
+		"meka套的升级方向包罗万象，具有无尽般的潜力，是你融合四大顶级装备的得意之作！"
+	],
+	dependencies: [
+		"7a1dd675"
+	],
+	tasks: [{
+		uid: "6f79a589",
+		type: "item",
+		items: [{
+			id: "mekanism:mekasuit_helmet",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "f7b8e132",
+		type: "item",
+		items: [{
+			id: "mekanism:mekasuit_bodyarmor",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "ea3e6729",
+		type: "item",
+		items: [{
+			id: "mekanism:mekasuit_pants",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "176f3592",
+		type: "item",
+		items: [{
+			id: "mekanism:mekasuit_boots",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

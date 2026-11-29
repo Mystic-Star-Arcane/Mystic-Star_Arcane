@@ -1,0 +1,18 @@
+{
+	title: "贫铀",
+	x: 7.0d,
+	y: 17.0d,
+	text: [
+		"贫铀板是比高级板更好的板材，但是用处不大，可以用来做做重型辐射防护板。"
+	],
+	dependencies: [
+		"f79c596c"
+	],
+	tasks: [{
+		uid: "a68a7331",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:part 1 2"
+		}]
+	}]
+}

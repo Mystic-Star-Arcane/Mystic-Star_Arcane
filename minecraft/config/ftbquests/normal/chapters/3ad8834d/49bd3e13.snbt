@@ -1,0 +1,20 @@
+{
+	title: "辐射洗涤",
+	x: 24.5d,
+	y: 6.5d,
+	text: [
+		"右键后清理附近区块的Mek辐射。"
+	],
+	dependencies: [
+		"5d1984d9"
+	],
+	tasks: [{
+		uid: "d885949d",
+		type: "item",
+		items: [{
+			item: "contenttweaker:radiation_cleaner"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

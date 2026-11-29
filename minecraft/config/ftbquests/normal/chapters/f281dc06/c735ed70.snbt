@@ -1,0 +1,14 @@
+{
+	x: -8.0d,
+	y: 12.0d,
+	dependencies: [
+		"279a5616"
+	],
+	tasks: [{
+		uid: "6dc6e785",
+		type: "item",
+		items: [{
+			item: "forestry:honey_drop"
+		}]
+	}]
+}

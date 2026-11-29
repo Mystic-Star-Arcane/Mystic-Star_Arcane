@@ -1,0 +1,24 @@
+{
+	title: "能源液化",
+	x: -14.0d,
+	y: 15.0d,
+	text: [
+		"能源液化机能将能量液化，使其能以流体形态进行转移或存储，转化比例为1mb:100MRF。",
+		"",
+		"（这到底是什么超科技？）"
+	],
+	dependencies: [
+		"1ab16185"
+	],
+	tasks: [{
+		uid: "14cbc070",
+		type: "item",
+		items: [{
+			item: "modularmachinery:energyliquefactionmachine_controller"
+		},
+		{
+			item: "modularmachinery:energyliquefactionmachine_factory_controller"
+		}],
+		ignore_nbt: 1b
+	}]
+}

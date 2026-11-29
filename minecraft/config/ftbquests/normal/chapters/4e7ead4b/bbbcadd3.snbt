@@ -1,0 +1,23 @@
+{
+	title: "雨林",
+	x: -2.0d,
+	y: -1.5d,
+	text: [
+		"来自丛林的狂野。"
+	],
+	dependencies: [
+		"55dbad15"
+	],
+	tasks: [{
+		uid: "6f748f05",
+		type: "biome",
+		icon: "minecraft:sapling 1 3",
+		biome: "minecraft:jungle"
+	}],
+	rewards: [{
+		uid: "f1e7cef5",
+		type: "item",
+		item: "minecraft:dye 1 3",
+		count: 32
+	}]
+}

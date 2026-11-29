@@ -1,0 +1,27 @@
+{
+	title: "芯片压印",
+	x: 14.0d,
+	y: -1.0d,
+	shape: "gear",
+	text: [
+		"压印器是进一步发展ae2的重要设备，其功能是用芯片模板制作出ae2的处理芯片，或用铁块复制芯片模板。",
+		"",
+		"压印器需要通入能量才能工作，可以直接用ae2线缆接入AE能量（也可接入EU或RF能量），可用扳手改变朝向。"
+	],
+	dependencies: [
+		"7a9b0acf"
+	],
+	tasks: [{
+		uid: "580008d9",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:inscriber"
+		}]
+	}],
+	rewards: [{
+		uid: "b4e64eeb",
+		type: "item",
+		item: "appliedenergistics2:inscriber",
+		count: 3
+	}]
+}

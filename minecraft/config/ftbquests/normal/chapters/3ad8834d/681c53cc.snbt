@@ -1,0 +1,24 @@
+{
+	title: "高级合金炉",
+	x: -16.0d,
+	y: 13.0d,
+	text: [
+		"高级合金炉录用了几乎所有合金的制作配方，以1k为一次合成基数，还兼具粒、锭、块三种合成形态。",
+		"",
+		"没有什么能阻挡你熔合万物的脚步了！"
+	],
+	dependencies: [
+		"ed0ab80c"
+	],
+	tasks: [{
+		uid: "fda67eaa",
+		type: "item",
+		items: [{
+			item: "modularmachinery:ancientalloyfurnace_controller"
+		},
+		{
+			item: "modularmachinery:ancientalloyfurnace_factory_controller"
+		}],
+		ignore_nbt: 1b
+	}]
+}

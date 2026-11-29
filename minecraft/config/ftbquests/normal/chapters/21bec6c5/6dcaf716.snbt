@@ -1,0 +1,20 @@
+{
+	title: "炉渣",
+	x: 2.0d,
+	y: -6.0d,
+	text: [
+		"炉渣一般通过感应炉冶炼圆石来稳定获得，除了合成一些特别材料外，更可以在mek的压射室中进化为富矿融渣，进而在nco的燃料再处理机中分解为大量矿物。",
+		"",
+		"这都是为了更多的矿物！"
+	],
+	dependencies: [
+		"f07f2dce"
+	],
+	tasks: [{
+		uid: "053d23ec",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:material 1 864"
+		}]
+	}]
+}

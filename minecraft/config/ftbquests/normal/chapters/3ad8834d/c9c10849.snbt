@@ -1,0 +1,35 @@
+{
+	title: "销毁辐射物质ae2版",
+	x: -5.0d,
+	y: -2.0d,
+	text: [
+		"实际上，ae2网络一般不能接收放射性化学品，但你可以巧妙地通过化学品存储总线和ME-IO端口，强制将放射性化学品存入ME化学品虚空存储元件。"
+	],
+	dependencies: [
+		"4c5b699f"
+	],
+	tasks: [{
+		uid: "54ca64bc",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:io_port"
+		}]
+	},
+	{
+		uid: "d4f3972d",
+		type: "item",
+		items: [{
+			item: "mekeng:gas_storage_bus"
+		}]
+	},
+	{
+		uid: "74aebfee",
+		type: "item",
+		items: [{
+			id: "nae2:gas_storage_cell_void",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

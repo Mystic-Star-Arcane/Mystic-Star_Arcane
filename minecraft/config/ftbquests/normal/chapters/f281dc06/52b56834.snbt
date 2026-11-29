@@ -1,0 +1,17 @@
+{
+	x: 22.0d,
+	y: 1.0d,
+	dependencies: [
+		"4195ebcd"
+	],
+	tasks: [{
+		uid: "819ea73f",
+		type: "item",
+		items: [{
+			id: "tconstruct:bow_limb",
+			tag: {
+				Material: "moretcon.spacetimedisruption"
+			}
+		}]
+	}]
+}

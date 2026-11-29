@@ -1,0 +1,17 @@
+{
+	x: 18.0d,
+	y: -2.0d,
+	dependencies: [
+		"585628f5"
+	],
+	tasks: [{
+		uid: "f82b864c",
+		type: "item",
+		items: [{
+			id: "tconstruct:knife_blade",
+			tag: {
+				Material: "moretcon.trailblazer"
+			}
+		}]
+	}]
+}

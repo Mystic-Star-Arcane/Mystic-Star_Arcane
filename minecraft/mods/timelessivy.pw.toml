@@ -1,0 +1,13 @@
+name = "TimelessIvy"
+filename = "TimelessIvy-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "21df035340573c8af479c5143abeb7eb7e7d0261"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4561418
+project-id = 866617

@@ -1,0 +1,18 @@
+{
+	title: "金苹果种植",
+	x: 1.0d,
+	y: 0.5d,
+	text: [
+		"黄金橡树来自“神秘基础学”，这种树能够像普通橡树一样生长,而其树叶会掉落金苹果。"
+	],
+	dependencies: [
+		"d41846ab"
+	],
+	tasks: [{
+		uid: "980ecd2c",
+		type: "item",
+		items: [{
+			item: "thaumicbases:goldenleaves"
+		}]
+	}]
+}

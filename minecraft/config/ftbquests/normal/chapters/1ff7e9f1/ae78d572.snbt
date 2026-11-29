@@ -1,0 +1,27 @@
+{
+	title: "8 经验：1x铂锭",
+	icon: "thermalfoundation:material 1 134",
+	disable_toast: 1b,
+	x: -3.0d,
+	y: 4.0d,
+	text: [
+		""
+	],
+	can_repeat: 1b,
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"fbd661f3",
+		"41ff9c31"
+	],
+	tasks: [{
+		uid: "55c5f217",
+		type: "xp",
+		value: 8L,
+		points: 0b
+	}],
+	rewards: [{
+		uid: "e9f5a8bb",
+		type: "item",
+		item: "thermalfoundation:material 1 134"
+	}]
+}

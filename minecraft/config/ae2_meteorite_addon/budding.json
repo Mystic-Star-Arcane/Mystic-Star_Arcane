@@ -1,0 +1,182 @@
+[
+  {
+    "type": "block",
+    "name": "budding_certus_quartz",
+    "metaCount": 4,
+    "hardness": 3.0,
+    "resistance": 5.0,
+    "harvestTool": "pickaxe",
+    "harvestLevel": 0
+  },
+  {
+    "type": "bud",
+    "name": "certus_quartz_bud",
+    "metaCount": 4,
+    "variants": [
+      {"height": 3, "shrink": 4, "lightLevel": 1, "isCluster": false},
+      {"height": 4, "shrink": 3, "lightLevel": 2, "isCluster": false},
+      {"height": 5, "shrink": 3, "lightLevel": 4, "isCluster": false},
+      {"height": 7, "shrink": 3, "lightLevel": 5, "isCluster": true}
+    ]
+  },
+  {
+    "type": "block",
+    "name": "budding_flux_quartz",
+    "metaCount": 4,
+    "hardness": 3.0,
+    "resistance": 5.0,
+    "harvestTool": "pickaxe",
+    "harvestLevel": 0
+  },
+  {
+    "type": "bud",
+    "name": "flux_quartz_bud",
+    "metaCount": 4,
+    "variants": [
+      {"height": 3, "shrink": 4, "lightLevel": 1, "isCluster": false},
+      {"height": 4, "shrink": 3, "lightLevel": 2, "isCluster": false},
+      {"height": 5, "shrink": 3, "lightLevel": 4, "isCluster": false},
+      {"height": 7, "shrink": 3, "lightLevel": 5, "isCluster": true}
+    ]
+  },
+  {
+    "type": "item",
+    "name": "flux_quartz",
+    "metaCount": 1
+  },
+  {
+    "type": "item",
+    "name": "flux_quartz_dust",
+    "metaCount": 1
+  },
+  {
+    "type": "item",
+    "name": "flux_quartz_charged",
+    "metaCount": 1
+  },
+  {
+    "type": "item",
+    "name": "purified_flux_quartz_crystal",
+    "metaCount": 1
+  },
+  {
+    "type": "block",
+    "name": "budding_mana_quartz",
+    "metaCount": 4,
+    "hardness": 3.0,
+    "resistance": 5.0,
+    "harvestTool": "pickaxe",
+    "harvestLevel": 0
+  },
+  {
+    "type": "bud",
+    "name": "mana_quartz_bud",
+    "metaCount": 4,
+    "variants": [
+      {"height": 3, "shrink": 4, "lightLevel": 1, "isCluster": false},
+      {"height": 4, "shrink": 3, "lightLevel": 2, "isCluster": false},
+      {"height": 5, "shrink": 3, "lightLevel": 4, "isCluster": false},
+      {"height": 7, "shrink": 3, "lightLevel": 5, "isCluster": true}
+    ]
+  },
+  {
+    "type": "item",
+    "name": "mana_quartz",
+    "metaCount": 1
+  },
+  {
+    "type": "item",
+    "name": "mana_quartz_dust",
+    "metaCount": 1
+  },
+  {
+    "type": "item",
+    "name": "mana_quartz_charged",
+    "metaCount": 1
+  },
+  {
+    "type": "item",
+    "name": "purified_mana_quartz_crystal",
+    "metaCount": 1
+  },
+  {
+    "type": "block",
+    "name": "budding_chemical_quartz",
+    "metaCount": 4,
+    "hardness": 3.0,
+    "resistance": 5.0,
+    "harvestTool": "pickaxe",
+    "harvestLevel": 0
+  },
+  {
+    "type": "bud",
+    "name": "chemical_quartz_bud",
+    "metaCount": 4,
+    "variants": [
+      {"height": 3, "shrink": 4, "lightLevel": 1, "isCluster": false},
+      {"height": 4, "shrink": 3, "lightLevel": 2, "isCluster": false},
+      {"height": 5, "shrink": 3, "lightLevel": 4, "isCluster": false},
+      {"height": 7, "shrink": 3, "lightLevel": 5, "isCluster": true}
+    ]
+  },
+  {
+    "type": "item",
+    "name": "chemical_quartz",
+    "metaCount": 1
+  },
+  {
+    "type": "item",
+    "name": "chemical_quartz_dust",
+    "metaCount": 1
+  },
+  {
+    "type": "item",
+    "name": "chemical_quartz_charged",
+    "metaCount": 1
+  },
+  {
+    "type": "item",
+    "name": "purified_chemical_quartz_crystal",
+    "metaCount": 1
+  },
+  {
+    "type": "block",
+    "name": "budding_liquid_quartz",
+    "metaCount": 4,
+    "hardness": 3.0,
+    "resistance": 5.0,
+    "harvestTool": "pickaxe",
+    "harvestLevel": 0
+  },
+  {
+    "type": "bud",
+    "name": "liquid_quartz_bud",
+    "metaCount": 4,
+    "variants": [
+      {"height": 3, "shrink": 4, "lightLevel": 1, "isCluster": false},
+      {"height": 4, "shrink": 3, "lightLevel": 2, "isCluster": false},
+      {"height": 5, "shrink": 3, "lightLevel": 4, "isCluster": false},
+      {"height": 7, "shrink": 3, "lightLevel": 5, "isCluster": true}
+    ]
+  },
+  {
+    "type": "item",
+    "name": "liquid_quartz",
+    "metaCount": 1
+  },
+  {
+    "type": "item",
+    "name": "liquid_quartz_dust",
+    "metaCount": 1
+  },
+  {
+    "type": "item",
+    "name": "liquid_quartz_charged",
+    "metaCount": 1
+  },
+  {
+    "type": "item",
+    "name": "purified_liquid_quartz_crystal",
+    "metaCount": 1
+  }
+]

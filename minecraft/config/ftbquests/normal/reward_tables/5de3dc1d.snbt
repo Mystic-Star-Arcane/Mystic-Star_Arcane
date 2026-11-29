@@ -1,0 +1,41 @@
+{
+	title: "自动输出与输入",
+	icon: {
+		id: "ic2:upgrade",
+		Damage: 4s,
+		tag: {}
+	},
+	loot_size: 1,
+	rewards: [{
+		item: {
+			id: "ic2:upgrade",
+			Damage: 4s,
+			tag: {}
+		},
+		count: 4
+	},
+	{
+		item: {
+			id: "ic2:upgrade",
+			Damage: 6s,
+			tag: {}
+		},
+		count: 4
+	},
+	{
+		item: {
+			id: "ic2:upgrade",
+			Damage: 8s,
+			tag: {}
+		},
+		count: 4
+	},
+	{
+		item: {
+			id: "ic2:upgrade",
+			Damage: 9s,
+			tag: {}
+		},
+		count: 4
+	}]
+}

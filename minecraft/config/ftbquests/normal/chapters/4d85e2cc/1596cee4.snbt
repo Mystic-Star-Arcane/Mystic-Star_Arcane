@@ -1,0 +1,14 @@
+{
+	x: 16.0d,
+	y: 2.5d,
+	dependencies: [
+		"ff08d1fc"
+	],
+	tasks: [{
+		uid: "174caad0",
+		type: "item",
+		items: [{
+			item: "thaumicenergistics:essentia_component_64k"
+		}]
+	}]
+}

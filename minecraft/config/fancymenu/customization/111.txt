@@ -1,0 +1,194 @@
+type = menu
+
+customization-meta {
+  identifier = DummyCore.Client.GuiMainMenuVanilla
+  randomgroup = 1
+  renderorder = foreground
+  randommode = false
+  randomonlyfirsttime = false
+}
+
+customization {
+  name = name_of_your_panorama
+  action = setbackgroundpanorama
+}
+
+customization {
+  keepaspectratio = false
+  action = backgroundoptions
+}
+
+customization {
+  identifier = %id=604346%
+  action = hidebutton
+}
+
+customization {
+  identifier = %id=400322%
+  orientation = mid-centered
+  x = -69
+  action = movebutton
+  y = -8
+}
+
+customization {
+  identifier = %id=400322%
+  width = 138
+  action = resizebutton
+  height = 20
+}
+
+customization {
+  identifier = %id=400322%
+  loopbackgroundanimations = true
+  restartbackgroundanimations = true
+  action = setbuttontexture
+  backgroundhovered = resources/TTT/xzk.png
+  backgroundnormal = resources/TTT/fxzk.png
+}
+
+customization {
+  identifier = %id=400382%
+  orientation = mid-centered
+  x = -69
+  action = movebutton
+  y = 15
+}
+
+customization {
+  identifier = %id=400382%
+  width = 68
+  action = resizebutton
+  height = 20
+}
+
+customization {
+  identifier = %id=400382%
+  loopbackgroundanimations = true
+  restartbackgroundanimations = true
+  action = setbuttontexture
+  backgroundhovered = resources/TTT/xzk.png
+  backgroundnormal = resources/TTT/fxzk.png
+}
+
+customization {
+  identifier = %id=502382%
+  orientation = mid-centered
+  x = -69
+  action = movebutton
+  y = 38
+}
+
+customization {
+  identifier = %id=502382%
+  width = 138
+  action = resizebutton
+  height = 20
+}
+
+customization {
+  identifier = %id=502382%
+  loopbackgroundanimations = true
+  restartbackgroundanimations = true
+  action = setbuttontexture
+  backgroundhovered = resources/TTT/xzk.png
+  backgroundnormal = resources/TTT/fxzk.png
+}
+
+customization {
+  identifier = %id=376382%
+  orientation = mid-centered
+  x = -91
+  action = movebutton
+  y = 15
+}
+
+customization {
+  identifier = %id=376382%
+  width = 19
+  action = resizebutton
+  height = 20
+}
+
+customization {
+  identifier = %id=376382%
+  action = setbuttonlabel
+  value = A文
+}
+
+customization {
+  identifier = %id=376382%
+  loopbackgroundanimations = true
+  restartbackgroundanimations = true
+  action = setbuttontexture
+  backgroundhovered = resources/TTT/bar.png
+  backgroundnormal = resources/TTT/bar.png
+}
+
+customization {
+  identifier = %id=400298%
+  orientation = mid-centered
+  x = -69
+  action = movebutton
+  y = -31
+}
+
+customization {
+  identifier = %id=400298%
+  width = 138
+  action = resizebutton
+  height = 20
+}
+
+customization {
+  identifier = %id=400298%
+  loopbackgroundanimations = true
+  restartbackgroundanimations = true
+  action = setbuttontexture
+  backgroundhovered = resources/TTT/xzk.png
+  backgroundnormal = resources/TTT/fxzk.png
+}
+
+customization {
+  identifier = %id=400346%
+  orientation = mid-centered
+  x = 1
+  action = movebutton
+  y = 15
+}
+
+customization {
+  identifier = %id=400346%
+  width = 68
+  action = resizebutton
+  height = 20
+}
+
+customization {
+  identifier = %id=400346%
+  loopbackgroundanimations = true
+  restartbackgroundanimations = true
+  action = setbuttontexture
+  backgroundhovered = resources/TTT/xzk.png
+  backgroundnormal = resources/TTT/fxzk.png
+}
+
+customization {
+  identifier = %id=502346%
+  action = hidebutton
+}
+
+customization {
+  showname = true
+  orientation = mid-centered
+  crouching = false
+  x = 107
+  slim = false
+  actionid = 7fb6e813-0f5b-436d-8173-10fd6b9fa91e1763993440402
+  action = addentity
+  y = 38
+  scale = 30
+  playername = %playername%
+  parrot = false
+}
+

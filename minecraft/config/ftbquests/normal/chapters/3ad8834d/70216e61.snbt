@@ -1,0 +1,19 @@
+{
+	title: "锇压缩",
+	x: 8.5d,
+	y: 2.0d,
+	text: [
+		"锇压缩机的用处不多，但很关键，专门用于制作强化黑曜石锭、强化萤石锭或废料盒，且要消耗矿物锇。"
+	],
+	dependencies: [
+		"797d24fe"
+	],
+	tasks: [{
+		uid: "33ed41ca",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock 1 1"
+		}],
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,26 @@
+{
+	title: "句芒锄",
+	x: -1.0d,
+	y: 10.5d,
+	text: [
+		"这是一把自带类似骨粉催化特性的锄头，甚至可以用于催熟虚空种子植株，每次催熟消耗一定耐久。"
+	],
+	dependencies: [
+		"d620c377"
+	],
+	tasks: [{
+		uid: "aea203bb",
+		type: "item",
+		items: [{
+			item: "thaumcraft:elemental_hoe"
+		}],
+		consume_items: 0b,
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "aa9d91a2",
+		type: "item",
+		item: "timeless_ivy:regenivy"
+	}]
+}

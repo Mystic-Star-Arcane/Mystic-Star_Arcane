@@ -1,0 +1,20 @@
+{
+	title: "便携末影箱",
+	x: 0.0d,
+	y: 9.0d,
+	text: [
+		"便携末影箱是一个可以携带在身上的“末影箱”，右击可以打开内部空间，且其与原版的末影箱共用一个空间。",
+		"",
+		"（这是？泰拉瑞亚的虚空袋？）"
+	],
+	dependencies: [
+		"02d381ae"
+	],
+	tasks: [{
+		uid: "ff4cdcd9",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:portable_ender_chest"
+		}]
+	}]
+}

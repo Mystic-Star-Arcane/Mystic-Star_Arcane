@@ -1,0 +1,20 @@
+{
+	title: "符文钢",
+	x: 10.0d,
+	y: 0.0d,
+	text: [
+		"一种古老强大的合金。",
+		"",
+		"（已解决和玄钢配方冲突的问题！）"
+	],
+	dependencies: [
+		"a4a4c93b"
+	],
+	tasks: [{
+		uid: "ebecab03",
+		type: "item",
+		items: [{
+			item: "moretcon:ingotrunesteel"
+		}]
+	}]
+}

@@ -1,0 +1,35 @@
+{
+	title: "导管过滤",
+	x: -4.0d,
+	y: 4.0d,
+	text: [
+		"基础过滤器可以让eio导管进行最基础的过滤，提供了5个待标记格。",
+		"",
+		"潜行时右键基础过滤器，或将其放入eio导管接口里，均可打开其GUI进行过滤配置。",
+		"",
+		"",
+		"注：",
+		"eio的物品、红石等管道有更多更高级的过滤器，分别具有更独特或更全面的功能，例如，高级物品过滤器提供10个标记格，有着矿词匹配等更多功能。"
+	],
+	dependencies: [
+		"2e89ace5"
+	],
+	tasks: [{
+		uid: "9ae2f4b4",
+		type: "item",
+		items: [{
+			item: "enderio:item_basic_item_filter"
+		},
+		{
+			item: "enderio:item_fluid_filter"
+		},
+		{
+			item: "gasconduits:item_gas_filter"
+		}]
+	}],
+	rewards: [{
+		uid: "067a4673",
+		type: "item",
+		item: "enderio:item_advanced_item_filter"
+	}]
+}

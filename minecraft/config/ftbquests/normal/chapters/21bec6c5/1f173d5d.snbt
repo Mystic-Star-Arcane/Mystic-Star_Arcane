@@ -1,0 +1,19 @@
+{
+	title: "强化磨粉机",
+	x: -16.0d,
+	y: 1.0d,
+	shape: "gear",
+	text: [
+		"强化磨粉机的性能是普通磨粉机的全位提升版，你可以通过普通磨粉机升级而来，以此实现“废物”利用，但你也可以直接一步合成它，不需要再制作简易或普通的了。"
+	],
+	dependencies: [
+		"9e53bfa9"
+	],
+	tasks: [{
+		uid: "140de5e9",
+		type: "item",
+		items: [{
+			item: "enderio:block_enhanced_sag_mill"
+		}]
+	}]
+}

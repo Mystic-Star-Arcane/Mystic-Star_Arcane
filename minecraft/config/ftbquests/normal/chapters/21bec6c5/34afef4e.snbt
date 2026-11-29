@@ -1,0 +1,25 @@
+{
+	title: "高炉",
+	x: 1.0d,
+	y: 4.0d,
+	description: "沉浸式炼钢",
+	text: [
+		"高炉是沉浸工程中前期生产钢的多方块结构设备，不耗能。",
+		"",
+		"高炉能将铁锭/铁块冶炼为钢锭/钢块，并产出矿渣，它仅接收木炭、木炭块、焦煤、焦煤块作为燃料。",
+		"",
+		"建造指南：",
+		"将27个高炉砖建成3*3*3的实心立方体，随后用工程师锤右击任意侧面的高炉砖。"
+	],
+	dependencies: [
+		"b3edcd96"
+	],
+	tasks: [{
+		uid: "f7b948bb",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:stone_decoration 1 1"
+		}],
+		count: 27L
+	}]
+}

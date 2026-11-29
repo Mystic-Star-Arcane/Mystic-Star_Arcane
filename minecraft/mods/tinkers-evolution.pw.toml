@@ -1,0 +1,13 @@
+name = "Tinkers' Evolution"
+filename = "tconevo-1.12.2-1.1.10.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1f0dfdb2a1c34d97496dc3986a2b6970bdd120c1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9867095
+project-id = 384589

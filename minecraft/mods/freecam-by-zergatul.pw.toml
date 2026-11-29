@@ -1,0 +1,13 @@
+name = "FreeCam by Zergatul"
+filename = "zergatul.freecam-2.3.0-forge-1.12.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bed124ddd9f9d9219bffda51876f3e7db66e6c77"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8588777
+project-id = 618947

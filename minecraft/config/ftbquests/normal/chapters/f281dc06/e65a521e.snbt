@@ -1,0 +1,17 @@
+{
+	x: -12.0d,
+	y: 13.0d,
+	text: [
+		"通过研究个体（“玩游戏”）获得奖励的装置。"
+	],
+	dependencies: [
+		"8da57550"
+	],
+	tasks: [{
+		uid: "0e0d074b",
+		type: "item",
+		items: [{
+			item: "forestry:escritoire"
+		}]
+	}]
+}

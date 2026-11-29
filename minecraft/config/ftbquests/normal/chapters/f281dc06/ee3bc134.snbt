@@ -1,0 +1,50 @@
+{
+	title: "空灵精华",
+	x: 11.0d,
+	y: 9.0d,
+	text: [
+		"除防具外，巫术士有着自己独特的额外魔杖——术士魔球。",
+		"",
+		"它的升级需要奥术工作台和奥法宝典。"
+	],
+	dependencies: [
+		"508e627d"
+	],
+	tasks: [{
+		uid: "d58a1874",
+		type: "item",
+		items: [{
+			item: "ancientspellcraft:ethereal_essence"
+		}]
+	},
+	{
+		uid: "a4498e2c",
+		type: "item",
+		items: [{
+			item: "ancientspellcraft:warlock_orb_novice_magic"
+		},
+		{
+			item: "ancientspellcraft:warlock_orb_novice_fire"
+		},
+		{
+			item: "ancientspellcraft:warlock_orb_novice_ice"
+		},
+		{
+			item: "ancientspellcraft:warlock_orb_novice_lightning"
+		},
+		{
+			item: "ancientspellcraft:warlock_orb_novice_necromancy"
+		},
+		{
+			item: "ancientspellcraft:warlock_orb_novice_earth"
+		},
+		{
+			item: "ancientspellcraft:warlock_orb_novice_healing"
+		},
+		{
+			item: "ancientspellcraft:warlock_orb_novice_sorcery"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

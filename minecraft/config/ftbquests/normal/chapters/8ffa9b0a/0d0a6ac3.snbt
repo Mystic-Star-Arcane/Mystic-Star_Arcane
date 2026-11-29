@@ -1,0 +1,18 @@
+{
+	x: 0.0d,
+	y: -1.0d,
+	text: [
+		"一种需要经过复杂工序才能制作的高级构件，用于钢质机壳的制作。",
+		"是时候考验一下你的产线了。"
+	],
+	dependencies: [
+		"94965f3c"
+	],
+	tasks: [{
+		uid: "b3d357a3",
+		type: "item",
+		items: [{
+			item: "contenttweaker:precisionmechanism"
+		}]
+	}]
+}

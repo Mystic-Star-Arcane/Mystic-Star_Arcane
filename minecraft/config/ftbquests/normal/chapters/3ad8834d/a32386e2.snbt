@@ -1,0 +1,25 @@
+{
+	title: "电极",
+	x: 9.0d,
+	y: 8.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"dd36de11"
+	],
+	tasks: [{
+		uid: "e9c5b408",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:electrolyzer_anode_terminal"
+		}]
+	},
+	{
+		uid: "b8bda68b",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:electrolyzer_cathode_terminal"
+		}]
+	}]
+}

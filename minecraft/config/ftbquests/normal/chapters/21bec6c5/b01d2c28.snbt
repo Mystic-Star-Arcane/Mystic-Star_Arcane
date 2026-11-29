@@ -1,0 +1,27 @@
+{
+	title: "工业升级材料",
+	x: -9.0d,
+	y: 2.0d,
+	text: [
+		"石英粉增加硬度？青金石粉增加防潮度？那有机黑和有机绿是单纯染色吗还是？",
+		"",
+		"将黑曜石和钢锭混烧即可获得玄钢锭，这么看来，黑曜石混入是为了进一步增加钢的硬度？"
+	],
+	dependencies: [
+		"742cdbf1"
+	],
+	tasks: [{
+		uid: "a316834b",
+		type: "item",
+		items: [{
+			item: "enderio:item_material 1 51"
+		}]
+	},
+	{
+		uid: "a695b55f",
+		type: "item",
+		items: [{
+			item: "enderio:item_alloy_ingot 1 6"
+		}]
+	}]
+}

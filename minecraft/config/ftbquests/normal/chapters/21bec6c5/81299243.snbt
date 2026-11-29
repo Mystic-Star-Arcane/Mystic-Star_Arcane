@@ -1,0 +1,103 @@
+{
+	title: "电弧炉",
+	x: 0.0d,
+	y: -2.0d,
+	text: [
+		"电弧炉是用于快速冶炼/加工/回收金属材料的重型设备，它将消耗大量能源以获得更高的效率和产量。",
+		"",
+		"",
+		"在电弧炉的GUI中：",
+		"",
+		"顶部3格用于放入石墨电极，放满才会在工作，且石墨电极有耐久；",
+		"",
+		"右上为内置储能条，最高储能64000RF，能源需要从背面上方三个接口输入；",
+		"",
+		"左侧12格用于输入原料，右侧4格用于输入辅料，原料和辅料可从电弧炉顶部左右两导管分别输入；",
+		"",
+		"底部6格将输出成品，成品可通过电弧炉正面的通道自动输出；",
+		"",
+		"右下1格将输出矿渣，矿渣可从电弧炉背面下方自动导出。"
+	],
+	dependencies: [
+		"5936f974"
+	],
+	tasks: [{
+		uid: "89cd8f4e",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration0 1 4"
+		}],
+		count: 10L
+	},
+	{
+		uid: "ada09209",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration0 1 5"
+		}],
+		count: 5L
+	},
+	{
+		uid: "ae6f9abb",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration0 1 3"
+		}]
+	},
+	{
+		uid: "14549e32",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:stone_decoration 1 2"
+		}],
+		count: 27L
+	},
+	{
+		uid: "7862f279",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration1 1 1"
+		}],
+		count: 5L
+	},
+	{
+		uid: "287f0363",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:storage_alloy"
+		}],
+		count: 6L
+	},
+	{
+		uid: "e9dc9345",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:sheetmetal 1 8"
+		}],
+		count: 8L
+	},
+	{
+		uid: "479762c3",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:sheetmetal_slab 1 8"
+		}],
+		count: 14L
+	},
+	{
+		uid: "2d7a8328",
+		type: "item",
+		items: [{
+			item: "minecraft:cauldron"
+		}]
+	},
+	{
+		uid: "ac12560d",
+		type: "observation",
+		title: "放置一个电弧炉指引器",
+		icon: "modularmachinery:arcfurnacehelp_controller",
+		match_type: "block_id",
+		match: "modularmachinery:arcfurnacehelp_controller",
+		timer: 0L
+	}]
+}

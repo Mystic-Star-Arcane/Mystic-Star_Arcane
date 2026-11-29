@@ -1,0 +1,19 @@
+{
+	title: "高级合金",
+	x: -23.0d,
+	y: -0.5d,
+	shape: "hexagon",
+	text: [
+		"高级合金由合金锭经压缩处理而成，是许多高级设备的制造原料。"
+	],
+	dependencies: [
+		"1ff8ea22"
+	],
+	tasks: [{
+		uid: "bb25565e",
+		type: "item",
+		items: [{
+			item: "ic2:crafting 1 3"
+		}]
+	}]
+}

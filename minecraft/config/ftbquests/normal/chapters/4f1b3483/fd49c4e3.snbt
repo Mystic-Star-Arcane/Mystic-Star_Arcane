@@ -1,0 +1,20 @@
+{
+	title: "排山倒海",
+	x: 0.5d,
+	y: 0.5d,
+	shape: "gear",
+	description: "由无尽催化剂转化而来",
+	text: [
+		"无尽催化剂的神力源源不竭，将其用于拓宽工序的话，必能开启新的篇章。"
+	],
+	dependencies: [
+		"7a1dd675"
+	],
+	tasks: [{
+		uid: "89a70ffa",
+		type: "item",
+		items: [{
+			item: "avaritia:extreme_crafting_table"
+		}]
+	}]
+}

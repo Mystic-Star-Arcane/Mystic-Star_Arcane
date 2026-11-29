@@ -1,0 +1,13 @@
+name = "Recast"
+filename = "recast_1.12.2-1.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c234aed1dd9f893bdf5959c4090f5730231096fe"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3414062
+project-id = 444729

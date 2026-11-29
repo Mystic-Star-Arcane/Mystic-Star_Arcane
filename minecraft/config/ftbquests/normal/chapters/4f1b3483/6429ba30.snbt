@@ -1,0 +1,18 @@
+{
+	title: "无限匠魂强化",
+	x: -1.5d,
+	y: 2.5d,
+	text: [
+		"无限催化剂蕴含无限性质，应用于匠魂工具也未尝不可。用无尽催化剂制作的创造强化头颅将能无限制地为匠魂工具提升1个强化槽。"
+	],
+	dependencies: [
+		"7a1dd675"
+	],
+	tasks: [{
+		uid: "51d364d4",
+		type: "item",
+		items: [{
+			item: "tconstruct:materials 1 50"
+		}]
+	}]
+}

@@ -1,0 +1,20 @@
+{
+	title: "科技产魔",
+	x: 8.0d,
+	y: 4.5d,
+	text: [
+		"万能的meka套哦，你到底还有多少可能性呢？"
+	],
+	dependencies: [
+		"e9b60406"
+	],
+	tasks: [{
+		uid: "0f82d901",
+		type: "item",
+		items: [{
+			item: "moremekasuitmodules:module_creative_band_of_aura_unit"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

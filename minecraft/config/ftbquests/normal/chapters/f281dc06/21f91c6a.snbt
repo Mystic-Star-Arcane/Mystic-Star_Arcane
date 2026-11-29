@@ -1,0 +1,46 @@
+{
+	title: "阿特尼亚原材料",
+	x: 13.0d,
+	y: 1.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"fbabcb57"
+	],
+	tasks: [{
+		uid: "e2c3b3e0",
+		type: "item",
+		items: [{
+			item: "moretcon:gemerythynite"
+		}]
+	},
+	{
+		uid: "33cfd42e",
+		type: "item",
+		items: [{
+			item: "moretcon:ingotgallium"
+		}]
+	},
+	{
+		uid: "a9c1a1c0",
+		type: "item",
+		items: [{
+			item: "moretcon:ingotfusionite"
+		}]
+	},
+	{
+		uid: "2dd12a5b",
+		type: "item",
+		items: [{
+			item: "moretcon:ingotrunesteel"
+		}]
+	},
+	{
+		uid: "6c7bd1d7",
+		type: "item",
+		items: [{
+			item: "minecraft:gold_ingot"
+		}]
+	}]
+}

@@ -1,0 +1,20 @@
+{
+	title: "熔岩炼矿",
+	x: 2.0d,
+	y: -3.0d,
+	text: [
+		"从熔岩、硅和炉渣中提取出各种矿物！",
+		"",
+		"（不过，都能发展mek了，还愁没有更高效的产矿装置吗？）"
+	],
+	dependencies: [
+		"7c55eab1"
+	],
+	tasks: [{
+		uid: "aaf4d2e3",
+		type: "item",
+		items: [{
+			item: "contenttweaker:enrichedmineralslag"
+		}]
+	}]
+}

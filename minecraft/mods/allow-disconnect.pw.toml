@@ -1,0 +1,13 @@
+name = "Allow Disconnect"
+filename = "1785716959920-allowdisconnect-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2f82aefb141921159fb79e2c960de1f65d82c728"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8565706
+project-id = 1637024

@@ -1,0 +1,18 @@
+{
+	title: "八位电容",
+	x: -6.0d,
+	y: -1.0d,
+	text: [
+		"八位电容是3级电容，能为机器提供高等（5倍）的性能。"
+	],
+	dependencies: [
+		"7d16a66f"
+	],
+	tasks: [{
+		uid: "025a70c2",
+		type: "item",
+		items: [{
+			item: "enderio:item_basic_capacitor 1 2"
+		}]
+	}]
+}

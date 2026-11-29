@@ -1,0 +1,27 @@
+{
+	title: "风动",
+	x: 0.0d,
+	y: 5.5d,
+	text: [
+		"风车能和动能发电机组合来产生RF，它的速度取决于它的高度和前方运作空间，在雨天或雷雨天来临时它会运作得更快。",
+		"",
+		"同时，摆放的风车范围也内不能有实体方块，因为它们会阻挡风车转动。"
+	],
+	dependencies: [
+		"f85b6e67"
+	],
+	tasks: [{
+		uid: "1597d76e",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:wooden_device1 1 1"
+		}]
+	},
+	{
+		uid: "94df9ea0",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:material 1 12"
+		}]
+	}]
+}

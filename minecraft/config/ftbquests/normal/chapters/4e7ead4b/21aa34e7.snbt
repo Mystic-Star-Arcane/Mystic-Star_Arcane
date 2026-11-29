@@ -1,0 +1,23 @@
+{
+	title: "云端之上",
+	x: 20.0d,
+	y: 2.0d,
+	text: [
+		"三大权柄终于到手，你决定向高地王座进军，彻底宣布世界的归属权。",
+		"",
+		"迎面而来的守卫，是来自云端之上的巨人……"
+	],
+	dependencies: [
+		"bddf505f",
+		"d220f7d9",
+		"942fa4c6"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "fdea97b0",
+		type: "kill",
+		icon: "twilightforest:giant_pickaxe",
+		entity: "twilightforest:giant_miner",
+		value: 1L
+	}]
+}

@@ -1,0 +1,47 @@
+{
+  "baubles:bauble": {
+    "name": "bauble",
+    "amount":0,
+    "priority": 0
+  },
+  "baubles:cape": {
+    "name": "cape",
+    "amount": 1,
+    "priority": 0,
+    "parent": [
+    "baubles:bauble"
+    ],
+    "texture": "baubles:gui/slots/cape",
+    "translateKey": "baubles.cape"
+  },
+  "baubles:glasses": {
+    "name": "glasses",
+    "amount": 1,
+    "priority": 0,
+    "parent": [
+    "baubles:bauble"
+    ],
+    "texture": "baubles:gui/slots/glasses",
+    "translateKey": "baubles.glasses"
+  },
+  "baubles:tf_storage": {
+    "name": "tf_storage",
+    "amount": 1,
+    "priority": 0,
+    "parent": [
+    "baubles:bauble"
+    ],
+    "texture": "baubles:gui/slots/tf_storage",
+    "translateKey": "baubles.tf_storage"
+  },
+  "baubles:letter": {
+    "name": "letter",
+    "amount": 1,
+    "priority": 0,
+    "parent": [
+    "baubles:bauble"
+    ],
+    "texture": "baubles:gui/slots/letter",
+    "translateKey": "baubles.letter"
+  }
+}

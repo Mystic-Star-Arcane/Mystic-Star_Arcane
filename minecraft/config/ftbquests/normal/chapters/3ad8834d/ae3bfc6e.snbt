@@ -1,0 +1,20 @@
+{
+	x: -19.0d,
+	y: 2.0d,
+	text: [
+		"将物品数据化的能力，使得打粉机可以快速粉碎一切物品。",
+		"",
+		"打粉机的上位替代。"
+	],
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"d96e0ff7"
+	],
+	tasks: [{
+		uid: "756d33bf",
+		type: "item",
+		items: [{
+			item: "modularmachinery:materializing_pulverizer_controller"
+		}]
+	}]
+}

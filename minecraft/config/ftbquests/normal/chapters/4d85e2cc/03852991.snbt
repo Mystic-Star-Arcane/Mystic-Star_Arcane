@@ -1,0 +1,44 @@
+{
+	title: "护手升级组件",
+	x: 7.0d,
+	y: 2.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"49509a54"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "72f8f5af",
+		type: "item",
+		items: [{
+			id: "thaumicaugmentation:augment_builder_power",
+			tag: {
+				id: "thaumicaugmentation:strength_elemental"
+			}
+		}]
+	},
+	{
+		uid: "5bd48dd8",
+		type: "item",
+		items: [{
+			id: "thaumicaugmentation:augment_builder_effect",
+			tag: {
+				id: "thaumicaugmentation:effect_power"
+			}
+		},
+		{
+			id: "thaumicaugmentation:augment_builder_effect",
+			tag: {
+				id: "thaumicaugmentation:effect_cast_speed"
+			}
+		},
+		{
+			id: "thaumicaugmentation:augment_builder_effect",
+			tag: {
+				id: "thaumicaugmentation:effect_cost"
+			}
+		}]
+	}]
+}

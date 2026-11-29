@@ -1,0 +1,26 @@
+{
+	title: "这就是光",
+	x: 3.0d,
+	y: -11.0d,
+	shape: "diamond",
+	text: [
+		"虽然不能帮你解决过多问题，但是可以送你这个。"
+	],
+	dependencies: [
+		"389ba906"
+	],
+	tasks: [{
+		uid: "7cee0549",
+		type: "item",
+		items: [{
+			item: "astralsorcery:itemcraftingcomponent 1 4"
+		}],
+		count: 16L
+	}],
+	rewards: [{
+		uid: "29541960",
+		type: "item",
+		item: "astralsorcery:itemcraftingcomponent 1 4",
+		count: 32
+	}]
+}

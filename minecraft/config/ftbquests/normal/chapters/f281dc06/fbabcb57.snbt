@@ -1,0 +1,28 @@
+{
+	title: "最终基底材料",
+	x: 10.0d,
+	y: -1.0d,
+	text: [
+		"重力鎓矿一般出现在末地高空的实体浮空岛上。"
+	],
+	dependencies: [
+		"a4a4c93b"
+	],
+	tasks: [{
+		uid: "870d61e3",
+		type: "item",
+		items: [{
+			item: "moretcon:oregravitonium"
+		},
+		{
+			item: "moretcon:oregravitoniumdense"
+		}]
+	},
+	{
+		uid: "b4101b82",
+		type: "item",
+		items: [{
+			item: "moretcon:gravitoniumsponge"
+		}]
+	}]
+}

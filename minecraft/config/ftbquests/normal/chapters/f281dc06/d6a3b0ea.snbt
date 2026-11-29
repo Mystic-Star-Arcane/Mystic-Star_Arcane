@@ -1,0 +1,18 @@
+{
+	title: "造雨",
+	x: -19.0d,
+	y: 17.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"ae91a4bb"
+	],
+	tasks: [{
+		uid: "fa34cf56",
+		type: "item",
+		items: [{
+			item: "forestry:iodine_capsule"
+		}]
+	}]
+}

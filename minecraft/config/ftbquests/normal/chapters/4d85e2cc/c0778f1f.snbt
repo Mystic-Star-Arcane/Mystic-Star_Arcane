@@ -1,0 +1,22 @@
+{
+	title: "自由附魔",
+	x: 3.5d,
+	y: -5.0d,
+	shape: "heart",
+	text: [
+		"这是一台只消耗经验，并自由给物品指定附魔或祛魔的装置。",
+		"",
+		"其实这个附魔台的配方，原本挺简单的来着？"
+	],
+	dependencies: [
+		"3aed5521",
+		"f9d47bd6"
+	],
+	tasks: [{
+		uid: "d8771758",
+		type: "item",
+		items: [{
+			item: "eplus:advanced_table"
+		}]
+	}]
+}

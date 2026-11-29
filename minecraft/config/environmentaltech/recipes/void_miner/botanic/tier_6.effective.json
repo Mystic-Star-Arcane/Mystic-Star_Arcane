@@ -1,0 +1,240 @@
+{
+  "_readme": "The recipes environmentaltech:void_miner/botanic/tier_6 loaded with. Rewritten every launch: change them in tier_6.json.",
+  "recipes": [
+    {
+      "id": "OD_PREFIX:logWood",
+      "target": "log",
+      "weight": 24
+    },
+    {
+      "id": "OD_PREFIX:treeSapling",
+      "target": "sapling",
+      "weight": 4
+    },
+    {
+      "id": "ic2:sapling",
+      "target": "sapling",
+      "weight": 4
+    },
+    {
+      "id": "OD_PREFIX:treeLeaves",
+      "target": "leaves",
+      "weight": 48
+    },
+    {
+      "id": "minecraft:yellow_flower",
+      "target": "flowers",
+      "weight": 8
+    },
+    {
+      "id": "minecraft:red_flower",
+      "target": "flowers",
+      "weight": 8
+    },
+    {
+      "id": "minecraft:red_flower:1",
+      "target": "flowers",
+      "weight": 8
+    },
+    {
+      "id": "minecraft:red_flower:2",
+      "target": "flowers",
+      "weight": 8
+    },
+    {
+      "id": "minecraft:red_flower:3",
+      "target": "flowers",
+      "weight": 8
+    },
+    {
+      "id": "minecraft:red_flower:4",
+      "target": "flowers",
+      "weight": 8
+    },
+    {
+      "id": "minecraft:red_flower:5",
+      "target": "flowers",
+      "weight": 8
+    },
+    {
+      "id": "minecraft:red_flower:6",
+      "target": "flowers",
+      "weight": 8
+    },
+    {
+      "id": "minecraft:red_flower:7",
+      "target": "flowers",
+      "weight": 8
+    },
+    {
+      "id": "minecraft:red_flower:8",
+      "target": "flowers",
+      "weight": 8
+    },
+    {
+      "id": "minecraft:double_plant",
+      "target": "flowers",
+      "weight": 8
+    },
+    {
+      "id": "minecraft:double_plant:1",
+      "target": "flowers",
+      "weight": 8
+    },
+    {
+      "id": "minecraft:double_plant:4",
+      "target": "flowers",
+      "weight": 8
+    },
+    {
+      "id": "minecraft:double_plant:5",
+      "target": "flowers",
+      "weight": 8
+    },
+    {
+      "id": "minecraft:carrot",
+      "target": "food",
+      "weight": 6
+    },
+    {
+      "id": "minecraft:potato",
+      "target": "food",
+      "weight": 6
+    },
+    {
+      "id": "minecraft:poisonous_potato",
+      "target": "food",
+      "weight": 2
+    },
+    {
+      "id": "minecraft:beetroot",
+      "target": "food",
+      "weight": 6
+    },
+    {
+      "id": "minecraft:pumpkin",
+      "target": "food",
+      "weight": 3
+    },
+    {
+      "id": "minecraft:lit_pumpkin",
+      "target": "food",
+      "weight": 1
+    },
+    {
+      "id": "minecraft:melon_block",
+      "target": "food",
+      "weight": 2
+    },
+    {
+      "id": "minecraft:melon",
+      "target": "food",
+      "weight": 4
+    },
+    {
+      "id": "minecraft:chorus_fruit",
+      "target": "food",
+      "weight": 3
+    },
+    {
+      "id": "minecraft:apple",
+      "target": "food",
+      "weight": 6
+    },
+    {
+      "id": "minecraft:wheat",
+      "target": "food",
+      "weight": 7
+    },
+    {
+      "id": "minecraft:reeds",
+      "target": "food",
+      "weight": 6
+    },
+    {
+      "id": "minecraft:red_mushroom",
+      "target": "seed",
+      "weight": 4
+    },
+    {
+      "id": "minecraft:brown_mushroom",
+      "target": "seed",
+      "weight": 4
+    },
+    {
+      "id": "minecraft:chorus_flower",
+      "target": "plant",
+      "weight": 1
+    },
+    {
+      "id": "minecraft:wheat_seeds",
+      "target": "plant",
+      "weight": 3
+    },
+    {
+      "id": "minecraft:pumpkin_seeds",
+      "target": "plant",
+      "weight": 2
+    },
+    {
+      "id": "minecraft:melon_seeds",
+      "target": "plant",
+      "weight": 3
+    },
+    {
+      "id": "minecraft:cactus",
+      "target": "plant",
+      "weight": 6
+    },
+    {
+      "id": "minecraft:beetroot_seeds",
+      "target": "plant",
+      "weight": 3
+    },
+    {
+      "id": "minecraft:nether_wart",
+      "target": "plant",
+      "weight": 3
+    },
+    {
+      "id": "minecraft:tallgrass:1",
+      "target": "green",
+      "weight": 3
+    },
+    {
+      "id": "minecraft:tallgrass:2",
+      "target": "green",
+      "weight": 3
+    },
+    {
+      "id": "minecraft:deadbush",
+      "target": "brown",
+      "weight": 3
+    },
+    {
+      "id": "minecraft:vine",
+      "target": "green",
+      "weight": 3
+    },
+    {
+      "id": "minecraft:waterlily",
+      "target": "green",
+      "weight": 3
+    },
+    {
+      "id": "minecraft:double_plant:2",
+      "target": "green",
+      "weight": 8
+    },
+    {
+      "id": "minecraft:double_plant:3",
+      "target": "green",
+      "weight": 8
+    },
+    {
+      "id": "OD_PREFIX:mysticFlower",
+      "target": "flowers",
+      "weight": 8
+    }
+  ]
+}

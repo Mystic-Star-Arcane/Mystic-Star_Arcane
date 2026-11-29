@@ -1,0 +1,20 @@
+{
+	title: "流体混合",
+	x: 4.0d,
+	y: 9.0d,
+	text: [
+		"流体混合机的主要功能是将两种流体混合，从而用于流体工艺生产合金，它也参与本模组下的许多食物的制造。",
+		"",
+		"（这种混合可不是发生化学反应。）"
+	],
+	dependencies: [
+		"766389da"
+	],
+	tasks: [{
+		uid: "b0fd83ac",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:salt_mixer"
+		}]
+	}]
+}

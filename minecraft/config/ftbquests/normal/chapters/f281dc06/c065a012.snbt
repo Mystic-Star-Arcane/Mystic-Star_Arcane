@@ -1,0 +1,17 @@
+{
+	x: -18.0d,
+	y: 17.0d,
+	text: [
+		"百分百获得蜂胶。"
+	],
+	dependencies: [
+		"ae91a4bb"
+	],
+	tasks: [{
+		uid: "104b2922",
+		type: "item",
+		items: [{
+			item: "forestry:bee_combs 1 3"
+		}]
+	}]
+}

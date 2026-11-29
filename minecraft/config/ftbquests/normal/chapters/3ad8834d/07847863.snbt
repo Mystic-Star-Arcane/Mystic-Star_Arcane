@@ -1,0 +1,21 @@
+{
+	title: "熔炼",
+	x: 7.0d,
+	y: -4.0d,
+	text: [
+		"充能冶炼炉就是利用能量烧炼物品的熔炉，当然，即便它塞上8个速度升级，也比不过ic2超频的电炉。",
+		"",
+		"但是速度升级是指数级升级，如果可以塞上更多速度升级的话？"
+	],
+	dependencies: [
+		"797d24fe"
+	],
+	tasks: [{
+		uid: "a01953b6",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock 1 10"
+		}],
+		ignore_nbt: 1b
+	}]
+}

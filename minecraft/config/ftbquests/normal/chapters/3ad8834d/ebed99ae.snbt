@@ -1,0 +1,26 @@
+{
+	title: "极限压缩",
+	x: 19.5d,
+	y: -2.0d,
+	text: [
+		"什么垃圾“吞金兽”？！吃的还没有产的快！模块化启动！见证七彩奇点的量产！",
+		"",
+		"……",
+		"",
+		"压来压去还是太麻烦了，为什么不能让产矿机直接产奇点呢？"
+	],
+	dependencies: [
+		"37fc83b6"
+	],
+	tasks: [{
+		uid: "23c677c1",
+		type: "item",
+		items: [{
+			item: "modularmachinery:extremecompressor_controller"
+		},
+		{
+			item: "modularmachinery:extremecompressor_factory_controller"
+		}],
+		ignore_nbt: 1b
+	}]
+}

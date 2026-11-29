@@ -1,0 +1,19 @@
+{
+	title: "艺术派大星",
+	x: 3.5d,
+	y: 1.0d,
+	description: "谨慎右键",
+	text: [
+		"这种炸弹首先会如黑洞般吸引周围的实体，然后在boom的一声中毁坏你的心血。"
+	],
+	dependencies: [
+		"fd49c4e3"
+	],
+	tasks: [{
+		uid: "18ff75a9",
+		type: "item",
+		items: [{
+			item: "avaritia:endest_pearl"
+		}]
+	}]
+}

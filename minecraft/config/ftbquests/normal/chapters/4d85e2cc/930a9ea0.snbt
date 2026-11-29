@@ -1,0 +1,18 @@
+{
+	x: -5.0d,
+	y: -6.5d,
+	shape: "hexagon",
+	text: [
+		"有点眼熟来着，依稀记得它是战士的信仰......"
+	],
+	dependencies: [
+		"2d7af0be"
+	],
+	tasks: [{
+		uid: "19e5d83f",
+		type: "item",
+		items: [{
+			item: "botania:manaresource 1 4"
+		}]
+	}]
+}

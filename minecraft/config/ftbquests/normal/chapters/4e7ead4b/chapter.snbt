@@ -1,0 +1,7 @@
+{
+	title: "初入世界",
+	icon: "biomesoplenty:sapling_1 1 7",
+	always_invisible: 0b,
+	group: 0,
+	default_quest_shape: ""
+}

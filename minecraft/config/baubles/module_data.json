@@ -1,0 +1,38 @@
+{
+  "farewell": {
+    "module": "potion",
+    "potionName": "minecraft:strength",
+    "perLevel": 3,
+    "limit": 0
+  },
+  "eager": {
+    "module": "potion",
+    "potionName": "minecraft:speed",
+    "perLevel": 1,
+    "limit": 0
+  },
+  "brave": {
+    "module": "potion",
+    "potionName": "minecraft:resistance",
+    "perLevel": 1,
+    "limit": 5
+  },
+  "hope": {
+    "module": "potion",
+    "potionName": "minecraft:regeneration",
+    "perLevel": 3,
+    "limit": 0
+  },
+  "inspire": {
+    "module": "potion",
+    "potionName": "minecraft:haste",
+    "perLevel": 2,
+    "limit": 0
+  },
+  "calm": {
+    "module": "potion",
+    "potionName": "minecraft:saturation",
+    "perLevel": 1,
+    "limit": 1
+  }
+}

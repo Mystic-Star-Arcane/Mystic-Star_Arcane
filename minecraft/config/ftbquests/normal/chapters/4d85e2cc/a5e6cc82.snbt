@@ -1,0 +1,18 @@
+{
+	x: 12.5d,
+	y: -2.0d,
+	text: [
+		"转圈圈的监狱令人头疼。"
+	],
+	dependencies: [
+		"b6b7c54d"
+	],
+	tasks: [{
+		uid: "d2a9ac7a",
+		type: "item",
+		items: [{
+			item: "thaumicaugmentation:eldritch_lock_key 1 2"
+		}],
+		ignore_nbt: 1b
+	}]
+}

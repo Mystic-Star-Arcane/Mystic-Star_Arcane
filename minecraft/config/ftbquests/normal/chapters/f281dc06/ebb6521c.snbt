@@ -1,0 +1,17 @@
+{
+	x: 18.0d,
+	y: 1.0d,
+	text: [
+		"具有“以太收割”词条的工具，才能开采这种出现在末地高空的虚体浮空岛上的矿物与资源。"
+	],
+	dependencies: [
+		"3de6a9dc"
+	],
+	tasks: [{
+		uid: "c55623db",
+		type: "item",
+		items: [{
+			item: "moretcon:gemetherstone"
+		}]
+	}]
+}

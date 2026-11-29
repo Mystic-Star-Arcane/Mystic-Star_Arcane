@@ -1,0 +1,45 @@
+{
+	title: "魔杖",
+	x: 0.0d,
+	y: 11.0d,
+	text: [
+		"魔杖是所有巫师的初始施法工具，由1个魔法水晶、1个木棍、1个金粒在工作台上合成。",
+		"",
+		"同样的，由于存在七大变种水晶，魔杖也有对应七种属性的魔杖，将合成配方里的普通魔法水晶替换成变种水晶即可合成对应属性的魔杖。",
+		"",
+		"有属性的魔杖自带对应属性法术强度的加成，而无属性的普通魔杖则没有任何加成。"
+	],
+	dependencies: [
+		"ec6af85c"
+	],
+	tasks: [{
+		uid: "81e1a75b",
+		type: "item",
+		items: [{
+			item: "ebwizardry:magic_wand"
+		},
+		{
+			item: "ebwizardry:novice_fire_wand"
+		},
+		{
+			item: "ebwizardry:novice_ice_wand"
+		},
+		{
+			item: "ebwizardry:novice_lightning_wand"
+		},
+		{
+			item: "ebwizardry:novice_necromancy_wand"
+		},
+		{
+			item: "ebwizardry:novice_earth_wand"
+		},
+		{
+			item: "ebwizardry:novice_healing_wand"
+		},
+		{
+			item: "ebwizardry:novice_sorcery_wand"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

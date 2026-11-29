@@ -1,0 +1,23 @@
+{
+	x: -3.0d,
+	y: 10.5d,
+	text: [
+		"容量1000。"
+	],
+	dependencies: [
+		"f2c1614b"
+	],
+	tasks: [{
+		uid: "7fd30f3c",
+		type: "item",
+		items: [{
+			item: "thaumadditions:jar_mithrillium"
+		}]
+	}],
+	rewards: [{
+		uid: "fc3562df",
+		type: "item",
+		item: "thaumadditions:mithrillium_ingot",
+		count: 3
+	}]
+}

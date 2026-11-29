@@ -1,0 +1,425 @@
+{
+  "_readme": "The recipes environmentaltech:void_miner/resource/tier_4 loaded with. Rewritten every launch: change them in tier_4.json.",
+  "recipes": [
+    {
+      "id": "minecraft:stone",
+      "target": "gray",
+      "weight": 32
+    },
+    {
+      "id": "minecraft:stone:1",
+      "target": "pink",
+      "weight": 32
+    },
+    {
+      "id": "minecraft:stone:3",
+      "target": "white",
+      "weight": 32
+    },
+    {
+      "id": "minecraft:stone:5",
+      "target": "silver",
+      "weight": 32
+    },
+    {
+      "id": "minecraft:gravel",
+      "target": "silver",
+      "weight": 30
+    },
+    {
+      "id": "minecraft:dirt",
+      "target": "brown",
+      "weight": 20
+    },
+    {
+      "id": "minecraft:sand",
+      "target": "yellow",
+      "weight": 30
+    },
+    {
+      "id": "minecraft:sandstone",
+      "target": "yellow",
+      "weight": 10
+    },
+    {
+      "id": "minecraft:cobblestone",
+      "target": "gray",
+      "weight": 28
+    },
+    {
+      "id": "minecraft:obsidian",
+      "target": "purple",
+      "weight": 9
+    },
+    {
+      "id": "minecraft:clay",
+      "target": "silver",
+      "weight": 12
+    },
+    {
+      "id": "minecraft:netherrack",
+      "target": "red",
+      "weight": 28
+    },
+    {
+      "id": "minecraft:soul_sand",
+      "target": "brown",
+      "weight": 16
+    },
+    {
+      "id": "minecraft:end_stone",
+      "target": "yellow",
+      "weight": 13
+    },
+    {
+      "id": "minecraft:hardened_clay",
+      "target": "orange",
+      "weight": 12
+    },
+    {
+      "id": "minecraft:sponge",
+      "target": "yellow",
+      "weight": 28
+    },
+    {
+      "id": "environmentalmaterials:alabaster",
+      "target": "white",
+      "weight": 12
+    },
+    {
+      "id": "environmentalmaterials:alabaster:1",
+      "target": "orange",
+      "weight": 6
+    },
+    {
+      "id": "environmentalmaterials:alabaster:2",
+      "target": "magenta",
+      "weight": 6
+    },
+    {
+      "id": "environmentalmaterials:alabaster:3",
+      "target": "light_blue",
+      "weight": 6
+    },
+    {
+      "id": "environmentalmaterials:alabaster:4",
+      "target": "yellow",
+      "weight": 6
+    },
+    {
+      "id": "environmentalmaterials:alabaster:5",
+      "target": "lime",
+      "weight": 6
+    },
+    {
+      "id": "environmentalmaterials:alabaster:6",
+      "target": "pink",
+      "weight": 6
+    },
+    {
+      "id": "environmentalmaterials:alabaster:7",
+      "target": "gray",
+      "weight": 6
+    },
+    {
+      "id": "environmentalmaterials:alabaster:8",
+      "target": "silver",
+      "weight": 6
+    },
+    {
+      "id": "environmentalmaterials:alabaster:9",
+      "target": "cyan",
+      "weight": 6
+    },
+    {
+      "id": "environmentalmaterials:alabaster:10",
+      "target": "purple",
+      "weight": 6
+    },
+    {
+      "id": "environmentalmaterials:alabaster:11",
+      "target": "blue",
+      "weight": 6
+    },
+    {
+      "id": "environmentalmaterials:alabaster:12",
+      "target": "brown",
+      "weight": 6
+    },
+    {
+      "id": "environmentalmaterials:alabaster:13",
+      "target": "green",
+      "weight": 6
+    },
+    {
+      "id": "environmentalmaterials:alabaster:14",
+      "target": "red",
+      "weight": 6
+    },
+    {
+      "id": "environmentalmaterials:alabaster:15",
+      "target": "black",
+      "weight": 6
+    },
+    {
+      "id": "quark:crystal",
+      "target": "white",
+      "weight": 4
+    },
+    {
+      "id": "quark:crystal:1",
+      "target": "red",
+      "weight": 4
+    },
+    {
+      "id": "quark:crystal:2",
+      "target": "orange",
+      "weight": 4
+    },
+    {
+      "id": "quark:crystal:3",
+      "target": "yellow",
+      "weight": 4
+    },
+    {
+      "id": "quark:crystal:4",
+      "target": "lime",
+      "weight": 4
+    },
+    {
+      "id": "quark:crystal:5",
+      "target": "cyan",
+      "weight": 4
+    },
+    {
+      "id": "quark:crystal:6",
+      "target": "blue",
+      "weight": 4
+    },
+    {
+      "id": "quark:crystal:7",
+      "target": "purple",
+      "weight": 4
+    },
+    {
+      "id": "environmentalmaterials:basalt",
+      "target": "black",
+      "weight": 30
+    },
+    {
+      "id": "environmentalmaterials:hardened_stone",
+      "target": "gray",
+      "weight": 20
+    },
+    {
+      "id": "OD:stoneLimestone",
+      "target": "yellow",
+      "weight": 30
+    },
+    {
+      "id": "OD:stoneMarble",
+      "target": "white",
+      "weight": 30
+    },
+    {
+      "id": "chisel:brownstone",
+      "target": "brown",
+      "weight": 20
+    },
+    {
+      "id": "minecraft:ice",
+      "target": "light_blue",
+      "weight": 8
+    },
+    {
+      "id": "minecraft:packed_ice",
+      "target": "light_blue",
+      "weight": 8
+    },
+    {
+      "id": "immersivehempcraft:hemcraft_hardened",
+      "target": "light_blue",
+      "weight": 8
+    },
+    {
+      "id": "thebetweenlands:betweenstone",
+      "target": "green",
+      "weight": 20
+    },
+    {
+      "id": "thebetweenlands:generic_stone",
+      "target": "green",
+      "weight": 5
+    },
+    {
+      "id": "thebetweenlands:pitstone",
+      "target": "green",
+      "weight": 15
+    },
+    {
+      "id": "thebetweenlands:limestone",
+      "target": "silver",
+      "weight": 15
+    },
+    {
+      "id": "thebetweenlands:mud",
+      "target": "brown",
+      "weight": 7
+    },
+    {
+      "id": "thebetweenlands:swamp_dirt",
+      "target": "brown",
+      "weight": 7
+    },
+    {
+      "id": "thebetweenlands:swamp_grass",
+      "target": "green",
+      "weight": 7
+    },
+    {
+      "id": "thebetweenlands:slimy_dirt",
+      "target": "green",
+      "weight": 7
+    },
+    {
+      "id": "thebetweenlands:slimy_grass",
+      "target": "green",
+      "weight": 7
+    },
+    {
+      "id": "environmentaltech:mica",
+      "target": "white",
+      "weight": 2
+    },
+    {
+      "id": "cogworkbridge:ochrum",
+      "target": "yellow",
+      "weight": 32
+    },
+    {
+      "id": "farmers_future_delight:deepslate",
+      "target": "black",
+      "weight": 32
+    },
+    {
+      "id": "cogworkbridge:crimsite",
+      "target": "red",
+      "weight": 32
+    },
+    {
+      "id": "cogworkbridge:veridium",
+      "target": "green",
+      "weight": 32
+    },
+    {
+      "id": "cogworkbridge:limestone",
+      "target": "white",
+      "weight": 32
+    },
+    {
+      "id": "farmers_future_delight:dripstone_block",
+      "target": "brown",
+      "weight": 32
+    },
+    {
+      "id": "cogworkbridge:cut_asurine",
+      "target": "blue",
+      "weight": 32
+    },
+    {
+      "id": "farmers_future_delight:calcite",
+      "target": "white",
+      "weight": 32
+    },
+    {
+      "id": "farmers_future_delight:basalt",
+      "target": "gray",
+      "weight": 32
+    },
+    {
+      "id": "farmers_future_delight:tuff",
+      "target": "silver",
+      "weight": 32
+    },
+    {
+      "id": "appliedenergistics2:sky_stone_block",
+      "target": "black",
+      "weight": 2
+    },
+    {
+      "id": "fluxnetworks:flux",
+      "target": "black",
+      "weight": 24
+    },
+    {
+      "id": "environmentaltech:litherite_crystal",
+      "target": "crystal",
+      "weight": 24
+    },
+    {
+      "id": "environmentaltech:erodium_crystal",
+      "target": "crystal",
+      "weight": 24
+    },
+    {
+      "id": "environmentaltech:kyronite_crystal",
+      "target": "crystal",
+      "weight": 24
+    },
+    {
+      "id": "environmentaltech:pladium_crystal",
+      "target": "crystal",
+      "weight": 24
+    },
+    {
+      "id": "environmentaltech:ionite_crystal",
+      "target": "crystal",
+      "weight": 24
+    },
+    {
+      "id": "environmentaltech:aethium_crystal",
+      "target": "crystal",
+      "weight": 24
+    },
+    {
+      "id": "environmentaltech:lonsdaleite_crystal",
+      "target": "crystal",
+      "weight": 24
+    },
+    {
+      "id": "thaumcraft:crystal_aer",
+      "target": "crystal",
+      "weight": 24
+    },
+    {
+      "id": "thaumcraft:crystal_ignis",
+      "target": "crystal",
+      "weight": 24
+    },
+    {
+      "id": "thaumcraft:crystal_aqua",
+      "target": "crystal",
+      "weight": 24
+    },
+    {
+      "id": "thaumcraft:crystal_terra",
+      "target": "crystal",
+      "weight": 24
+    },
+    {
+      "id": "thaumcraft:crystal_ordo",
+      "target": "crystal",
+      "weight": 24
+    },
+    {
+      "id": "thaumcraft:crystal_perditio",
+      "target": "crystal",
+      "weight": 24
+    },
+    {
+      "id": "thaumcraft:crystal_vitium",
+      "target": "crystal",
+      "weight": 24
+    }
+  ]
+}

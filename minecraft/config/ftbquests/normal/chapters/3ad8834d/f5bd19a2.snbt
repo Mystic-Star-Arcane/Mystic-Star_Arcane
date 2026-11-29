@@ -1,0 +1,104 @@
+{
+	title: "核元件",
+	x: -24.0d,
+	y: 3.5d,
+	text: [
+		"核反应堆GUI中可以放置许多核元件，包括燃料棒、散热片、热交换器、冷却单元，中子反射板和反应堆隔板等。",
+		"",
+		"不同核元件有着不同的作用和效果，想要你的核反应堆获得最满意的发电量和稳定度，则要依靠大脑来计算与考量了！"
+	],
+	dependencies: [
+		"c7739771"
+	],
+	tasks: [{
+		uid: "fb8f4de2",
+		type: "item",
+		items: [{
+			id: "ic2:heat_exchanger",
+			tag: {
+				advDmg: 0
+			}
+		},
+		{
+			id: "ic2:reactor_heat_exchanger",
+			tag: {
+				advDmg: 0
+			}
+		},
+		{
+			id: "ic2:component_heat_exchanger",
+			tag: {
+				advDmg: 0
+			}
+		},
+		{
+			id: "ic2:advanced_heat_exchanger",
+			tag: {
+				advDmg: 0
+			}
+		}]
+	},
+	{
+		uid: "fb0f69c1",
+		type: "item",
+		items: [{
+			id: "ic2:heat_vent",
+			tag: {
+				advDmg: 0
+			}
+		},
+		{
+			id: "ic2:reactor_heat_vent",
+			tag: {
+				advDmg: 0
+			}
+		},
+		{
+			id: "ic2:overclocked_heat_vent",
+			tag: {
+				advDmg: 0
+			}
+		},
+		{
+			item: "ic2:component_heat_vent"
+		},
+		{
+			id: "ic2:advanced_heat_vent",
+			tag: {
+				advDmg: 0
+			}
+		}]
+	},
+	{
+		uid: "6079d437",
+		type: "item",
+		items: [{
+			id: "ic2:neutron_reflector",
+			tag: {
+				advDmg: 0
+			}
+		},
+		{
+			id: "ic2:thick_neutron_reflector",
+			tag: {
+				advDmg: 0
+			}
+		},
+		{
+			item: "ic2:iridium_reflector"
+		}]
+	},
+	{
+		uid: "2d1090fb",
+		type: "item",
+		items: [{
+			item: "ic2:plating"
+		},
+		{
+			item: "ic2:containment_plating"
+		},
+		{
+			item: "ic2:heat_plating"
+		}]
+	}]
+}

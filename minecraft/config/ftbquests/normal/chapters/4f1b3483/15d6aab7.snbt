@@ -1,0 +1,21 @@
+{
+	title: "无敌之意",
+	x: 15.5d,
+	y: -3.5d,
+	text: [
+		"怎么会忘记meka套呢？无尽潜力即是无敌！"
+	],
+	dependencies: [
+		"16bd837d"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "f1f1d318",
+		type: "item",
+		items: [{
+			item: "moremekasuitmodules:module_infinite_interception_and_rescue_system_unit"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

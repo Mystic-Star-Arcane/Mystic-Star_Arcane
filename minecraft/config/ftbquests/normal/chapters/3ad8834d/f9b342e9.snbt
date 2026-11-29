@@ -1,0 +1,20 @@
+{
+	title: "压缩",
+	x: 3.0d,
+	y: 9.0d,
+	text: [
+		"这是nco的压缩机，它能以巨大的压力压缩材料，将粉末材料挤压形成对应的晶体或块状形式。",
+		"",
+		"一些特殊材料，如立方氮化硼、热解碳以及全麦饼干也需要压缩机来制作。"
+	],
+	dependencies: [
+		"766389da"
+	],
+	tasks: [{
+		uid: "66777165",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:pressurizer"
+		}]
+	}]
+}

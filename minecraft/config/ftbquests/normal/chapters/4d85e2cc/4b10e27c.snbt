@@ -1,0 +1,25 @@
+{
+	title: "机械魔力池",
+	x: -8.5d,
+	y: 5.5d,
+	text: [
+		"机械魔力池兼容了魔力池和精灵交易几乎所有的合成配方，有了它，再也不用去搞什么废手的掉落物式合成了。",
+		"",
+		"简便与高效果然还是大家的不变的信仰。",
+		"",
+		"§c工作逻辑还处于试验阶段，所以和机械符文祭坛有差别。"
+	],
+	dependencies: [
+		"c73d7f58"
+	],
+	tasks: [{
+		uid: "76c14554",
+		type: "item",
+		items: [{
+			item: "modularmachinery:mechanicaldreammanapool_controller"
+		},
+		{
+			item: "modularmachinery:mechanicaldreammanapool_factory_controller"
+		}]
+	}]
+}

@@ -1,0 +1,36 @@
+{
+	title: "魔力转化",
+	x: -3.0d,
+	y: 0.5d,
+	shape: "hexagon",
+	text: [
+		"一般情况下，你的第一个活石和活木都来自于白雏菊的转化。"
+	],
+	dependencies: [
+		"c97b3436",
+		"52044d0f"
+	],
+	tasks: [{
+		uid: "b748d70d",
+		type: "item",
+		items: [{
+			id: "botania:specialflower",
+			tag: {
+				type: "puredaisy"
+			}
+		}],
+		count: 8L,
+		consume_items: 1b
+	}],
+	rewards: [{
+		uid: "3fa293f5",
+		type: "item",
+		item: {
+			id: "botania:floatingspecialflower",
+			tag: {
+				type: "puredaisy"
+			}
+		},
+		count: 8
+	}]
+}

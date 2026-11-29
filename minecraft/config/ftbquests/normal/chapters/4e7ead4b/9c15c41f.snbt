@@ -1,0 +1,23 @@
+{
+	title: "荣耀时刻",
+	x: 0.0d,
+	y: 18.0d,
+	text: [
+		"迸发玩家之力，挖出它的心脏！"
+	],
+	dependencies: [
+		"457b2d7e"
+	],
+	tasks: [{
+		uid: "fcd41b75",
+		type: "kill",
+		entity: "minecraft:wither",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "127645e1",
+		type: "item",
+		item: "minecraft:nether_star",
+		count: 4
+	}]
+}

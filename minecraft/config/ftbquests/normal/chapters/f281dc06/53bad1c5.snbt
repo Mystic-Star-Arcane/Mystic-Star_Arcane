@@ -1,0 +1,31 @@
+{
+	title: "BOSS模型",
+	x: 0.0d,
+	y: 17.0d,
+	text: [
+		"你甚至可以直接制作这些原版BOSS的模型。",
+		"",
+		"它们将是你刷取下界之星和龙蛋龙息的基础。"
+	],
+	dependencies: [
+		"e0a669e1"
+	],
+	tasks: [{
+		uid: "d563c174",
+		type: "item",
+		items: [{
+			item: "deepmoblearning:data_model_wither"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "bee296ef",
+		type: "item",
+		items: [{
+			item: "deepmoblearning:data_model_dragon"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

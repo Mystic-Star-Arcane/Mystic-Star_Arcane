@@ -1,0 +1,26 @@
+{
+	title: "有用吗？",
+	x: -8.0d,
+	y: -4.0d,
+	text: [
+		"如果想要持续性量产的话，树苗是很有必要的，而且它只能种植于史莱姆泥土上。",
+		"",
+		"但是，以后我们用科技或魔法设备进行培养，是更好的选择。"
+	],
+	dependencies: [
+		"2698fd29"
+	],
+	tasks: [{
+		uid: "c068e305",
+		type: "item",
+		items: [{
+			item: "tconstruct:slime_sapling"
+		},
+		{
+			item: "tconstruct:slime_sapling 1 1"
+		},
+		{
+			item: "tconstruct:slime_sapling 1 2"
+		}]
+	}]
+}

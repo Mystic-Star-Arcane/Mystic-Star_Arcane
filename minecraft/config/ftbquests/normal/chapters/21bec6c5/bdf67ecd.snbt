@@ -1,0 +1,28 @@
+{
+	title: "虚假的随身终端",
+	x: 21.0d,
+	y: -3.0d,
+	text: [
+		"ae2网络装上ME无线访问点，玩家就可以从与这个网络绑定的无线终端中向网络提取或储存物品。",
+		"",
+		"ME无线访问点能通过安装无线信号增幅器增加有效范围，但每增加一个都会增加较大的能耗。",
+		"",
+		"（有距离限制的无线终端还是太假了吧？！）"
+	],
+	dependencies: [
+		"fa0af5df"
+	],
+	tasks: [{
+		uid: "b0bba828",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:wireless_access_point"
+		}]
+	}],
+	rewards: [{
+		uid: "4f6c76c6",
+		type: "item",
+		item: "appliedenergistics2:material 1 42",
+		count: 8
+	}]
+}

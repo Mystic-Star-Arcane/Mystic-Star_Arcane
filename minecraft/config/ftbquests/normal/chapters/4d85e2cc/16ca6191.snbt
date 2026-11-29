@@ -1,0 +1,20 @@
+{
+	x: -10.0d,
+	y: 1.5d,
+	shape: "gear",
+	text: [
+		"活石祭坛是开启额外植物学的初始工作台，用处不大，但不得不用。",
+		"",
+		"用植物魔法辞典右键带有精神燃料的祭坛，即可获取有关额外植物学的全新知识。"
+	],
+	dependencies: [
+		"098788b9"
+	],
+	tasks: [{
+		uid: "5d49ba7b",
+		type: "item",
+		items: [{
+			item: "extrabotany:pedestal"
+		}]
+	}]
+}

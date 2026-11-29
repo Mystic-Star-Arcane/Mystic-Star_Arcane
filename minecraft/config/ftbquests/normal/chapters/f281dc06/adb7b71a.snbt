@@ -1,0 +1,33 @@
+{
+	title: "建炉材料",
+	x: 0.0d,
+	y: -5.0d,
+	text: [
+		"经过烧制的水泥变成了这种耐高温的焦黑砖，这将是一种很不错的高温炉建材。"
+	],
+	dependencies: [
+		"bff1527a"
+	],
+	tasks: [{
+		uid: "32bdd717",
+		type: "item",
+		items: [{
+			item: "tconstruct:materials"
+		}],
+		count: 4L
+	},
+	{
+		uid: "db6caef7",
+		type: "item",
+		items: [{
+			item: "tconstruct:seared 1 3"
+		}],
+		count: 6L
+	}],
+	rewards: [{
+		uid: "92777ad2",
+		type: "item",
+		item: "tconstruct:materials",
+		count: 128
+	}]
+}

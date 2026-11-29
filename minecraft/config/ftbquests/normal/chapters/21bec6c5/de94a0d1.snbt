@@ -1,0 +1,20 @@
+{
+	title: "充能堆肥",
+	x: -1.5d,
+	y: -8.0d,
+	text: [
+		"充能光合堆肥是同系列三种堆肥中效果最强的肥料，可用于有机灌注器等种植设备的提产剂。",
+		"",
+		"右键使用它时，效果等同于骨粉，但能影响7×7的范围。"
+	],
+	dependencies: [
+		"fb5950d3"
+	],
+	tasks: [{
+		uid: "20d9800d",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:fertilizer 1 2"
+		}]
+	}]
+}

@@ -1,0 +1,30 @@
+{
+	title: "魔力材料",
+	x: -5.0d,
+	y: -0.5d,
+	text: [
+		"这些魔力材料均是原版材料通过魔力池的魔力转化而来，它们也将是最基础最常用的魔力材料。"
+	],
+	dependencies: [
+		"8336d293"
+	],
+	tasks: [{
+		uid: "976f96f1",
+		type: "item",
+		items: [{
+			item: "botania:manaresource 1 23"
+		},
+		{
+			item: "botania:manaresource"
+		},
+		{
+			item: "botania:manaresource 1 2"
+		},
+		{
+			item: "botania:manaresource 1 1"
+		},
+		{
+			item: "botania:manaresource 1 16"
+		}]
+	}]
+}

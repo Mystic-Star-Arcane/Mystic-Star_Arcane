@@ -1,0 +1,76 @@
+{
+	title: "裂变堆的内部组件",
+	x: 11.0d,
+	y: 15.0d,
+	text: [
+		"裂变堆内部主要由燃料单元、减速剂、散热器构成。需要注意的是，这些内部组件最终要与外部组件相连才能被多方块结构识别。（纯悬空的内部组件是无法被识别的。）",
+		"",
+		"其具体作用如下：",
+		"",
+		"裂变燃料单元——放置于裂变堆内部，是核燃料进行裂变反应的场所，在裂变堆运行时将消耗燃料并生成热量，会和与之相邻的裂变堆内部组件（减速器除外）形成集群并计算平均效率。它在受中子源照射后会向六面直线发散高速中子流（0N/t）。",
+		"",
+		"减速剂——直线放置于燃料单元与另一燃料单元/中子反射器之间，能将燃料单元发散的高速中子流（0N/t）减速成能引发进一步裂变反应的低速中子流（xN/t）。一道中子流最多经过4个减速剂，且中子流被反射前后算同一道中子流。",
+		"",
+		"中子反射器——放置于减速剂直线的一端，能将接收的中子流按原路反射回去，且能进一步减速中子流。",
+		"",
+		"中子防护屏——放置于减速剂直线内，且占用1个中子流经过减速剂的数量限制，用于允许/阻断中子流的通过从而实现开/关裂变堆，能够被连接到中子防护屏管理器从而实现对所有中子防护屏状态的切换。",
+		"",
+		"散热器——不同散热器有不同的放置规则，用以对反应堆进行散热，未按正确规则放置将无法散热。",
+		"",
+		"裂变堆导体——用于将两个不同的集群相连使这两个集群合并为一个，还能连接散热器和燃料单元使燃料单元产出的热量被不相连的散热器冷却。"
+	],
+	dependencies: [
+		"a828382d"
+	],
+	tasks: [{
+		uid: "237a2426",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:solid_fission_cell"
+		}]
+	},
+	{
+		uid: "b5a35125",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:ingot_block 1 8"
+		},
+		{
+			item: "nuclearcraft:ingot_block 1 9"
+		},
+		{
+			item: "nuclearcraft:heavy_water_moderator"
+		}]
+	},
+	{
+		uid: "7af1a726",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:fission_reflector 1 1"
+		},
+		{
+			item: "nuclearcraft:fission_reflector"
+		}]
+	},
+	{
+		uid: "628dc7d5",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:fission_shield"
+		}]
+	},
+	{
+		uid: "f3ff7b27",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:part 1 14"
+		}]
+	},
+	{
+		uid: "716e8e3c",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:fission_conductor"
+		}]
+	}]
+}

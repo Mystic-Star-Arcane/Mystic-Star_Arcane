@@ -1,0 +1,19 @@
+{
+	title: "晶体粘合剂",
+	x: 5.0d,
+	y: 18.0d,
+	shape: "hexagon",
+	text: [
+		"晶体粘合剂是由锰、硫酸钙、黑曜石粉、镁混合而成的物质，其唯一的用途就是合成最高级的板材——精英板。"
+	],
+	dependencies: [
+		"6d59c6b8"
+	],
+	tasks: [{
+		uid: "cebcd0e7",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:compound 1 1"
+		}]
+	}]
+}

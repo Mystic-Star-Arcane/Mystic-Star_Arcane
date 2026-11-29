@@ -1,0 +1,19 @@
+{
+	title: "灵液",
+	x: 5.0d,
+	y: -6.5d,
+	text: [
+		"融合天地诡异，制成的古老材料。"
+	],
+	dependencies: [
+		"c1202c50",
+		"cb1e9734"
+	],
+	tasks: [{
+		uid: "1535a070",
+		type: "item",
+		items: [{
+			item: "thaumictinkerer:ichor_block"
+		}]
+	}]
+}

@@ -1,0 +1,27 @@
+{
+	x: 0.0d,
+	y: -6.5d,
+	shape: "gear",
+	text: [
+		"星辉祭坛作为星辉合成台的升级产物，拥有更大的合成槽和星能条，也开始需要与之匹配的多方块结构进行工作。",
+		"",
+		"星芒宝典上有其多方块结构的布局，可自行查阅。"
+	],
+	dependencies: [
+		"64db36e5"
+	],
+	tasks: [{
+		uid: "9ee52586",
+		type: "item",
+		items: [{
+			item: "astralsorcery:blockaltar 1 1"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "f112076b",
+		type: "item",
+		item: "astralsorcery:blockmarble",
+		count: 64
+	}]
+}

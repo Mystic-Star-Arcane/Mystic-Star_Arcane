@@ -1,0 +1,117 @@
+{
+    "cape": {
+    "content": [
+      "botania:holycloak",
+      "botania:unholycloak",
+      "botania:balancecloak",
+      "botania:invisibilitycloak"
+    ],
+    "types": "baubles:cape"
+  },
+  "glasses": 
+  {
+    "content": [
+      "botania:cosmetic:2",
+      "botania:cosmetic:4",
+      "botania:cosmetic:25",
+      "botania:cosmetic:26",
+      "ebwizardry:charm_spell_discovery",
+      "extrabotany:cosmetic:2",
+      "extrabotany:cosmetic:3",
+      "extrabotany:cosmetic:4",
+      "extrabotany:cosmetic:5",
+      "extrabotany:cosmetic:9",
+      "extrabotany:cosmetic:6",
+      "thaumcraft:goggles",
+      "botania:monocle",
+      "thaumicwonders:night_vision_goggles"
+    ],
+    "types": "baubles:glasses"
+  },
+  "nyonio":
+  {
+    "content": [
+    "contenttweaker:nyonio"
+    ],
+    "types":
+    [
+    "baubles:head"
+    ],
+    "render":
+    {
+    "from":"load",
+    "path":"contenttweaker:nyonio#inventory",
+    "pos":"head"
+    }
+  },
+  "tf_storage":
+  {
+    "content": [
+    "tfstorage:tfbag"
+    ],
+    "types":
+    [
+    "baubles:tf_storage"
+    ]
+  },
+  "farewell_letter": 
+  {
+    "content": [
+    "contenttweaker:farewell_letter"
+    ],
+    "types": [
+    "baubles:letter"
+    ],
+    "modules": "farewell"
+  },
+  "eager_letter": 
+  {
+    "content": [
+    "contenttweaker:eager_letter"
+    ],
+    "types": [
+    "baubles:letter"
+    ],
+    "modules": "eager"
+  },
+  "brave_letter": 
+  {
+    "content": [
+    "contenttweaker:brave_letter"
+    ],
+    "types": [
+    "baubles:letter"
+    ],
+    "modules": "brave"
+  },
+  "hope_letter": 
+  {
+    "content": [
+    "contenttweaker:hope_letter"
+    ],
+    "types": [
+    "baubles:letter"
+    ],
+    "modules": "hope"
+  },
+  "inspire_letter": 
+  {
+    "content": [
+    "contenttweaker:inspire_letter"
+    ],
+    "types": [
+    "baubles:letter"
+    ],
+    "modules": "inspire"
+  },
+  "calm_letter": 
+  {
+    "content": [
+    "contenttweaker:calm_letter"
+    ],
+    "types": [
+    "baubles:letter"
+    ],
+    "modules": "calm"
+  }
+}

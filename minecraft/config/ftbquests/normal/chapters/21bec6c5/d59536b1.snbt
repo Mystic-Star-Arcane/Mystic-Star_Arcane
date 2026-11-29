@@ -1,0 +1,17 @@
+{
+	x: -15.0d,
+	y: -3.0d,
+	text: [
+		"机器基座是rftools系列制作传信设备的基础材料。"
+	],
+	dependencies: [
+		"2941162c"
+	],
+	tasks: [{
+		uid: "ae9ca437",
+		type: "item",
+		items: [{
+			item: "rftools:machine_base"
+		}]
+	}]
+}

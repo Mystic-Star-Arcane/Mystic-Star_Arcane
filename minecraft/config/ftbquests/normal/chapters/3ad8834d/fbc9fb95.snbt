@@ -1,0 +1,20 @@
+{
+	title: "裂变燃料",
+	x: 13.5d,
+	y: -2.0d,
+	text: [
+		"将裂变燃料液化并装入专门的存罐中，即可制成小的裂变燃料单元。",
+		"",
+		"若能构建出它的产线，你则可以实现裂变科技三分之一的完成度。"
+	],
+	dependencies: [
+		"2b6504cb"
+	],
+	tasks: [{
+		uid: "9cb7aa60",
+		type: "item",
+		items: [{
+			item: "contenttweaker:canned_fissile_fuel"
+		}]
+	}]
+}

@@ -1,0 +1,34 @@
+{
+	title: "炼化学",
+	x: 7.0d,
+	y: 8.5d,
+	shape: "hexagon",
+	text: [
+		"揭示之护目镜是神秘6的重要装备，属于头饰，可装备在饰品头饰栏或头部盔甲。",
+		"",
+		"它的功能对神秘使来说十分便携：",
+		"",
+		"用于观察源质含量、注魔祭坛稳定性、生物所含源质，以及音符盒与奥术之耳的音高等。",
+		"",
+		"",
+		"它可以与一些强力的头盔合二为一，因此可以不占用装备栏位。"
+	],
+	dependencies: [
+		"a23e0f50"
+	],
+	tasks: [{
+		uid: "b6c43bcd",
+		type: "item",
+		items: [{
+			item: "thaumcraft:mechanism_simple"
+		}]
+	}],
+	rewards: [{
+		uid: "42033927",
+		type: "item",
+		item: {
+			id: "thaumcraft:goggles",
+			tag: {}
+		}
+	}]
+}

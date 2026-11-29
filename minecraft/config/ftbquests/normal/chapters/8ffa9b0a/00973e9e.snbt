@@ -1,0 +1,17 @@
+{
+	x: -1.0d,
+	y: -1.0d,
+	text: [
+		"机械动力中最基本同时是最重要的一种材料，常用于合成器械，是工业的源泉之一。"
+	],
+	dependencies: [
+		"94965f3c"
+	],
+	tasks: [{
+		uid: "3a1cf986",
+		type: "item",
+		items: [{
+			item: "contenttweaker:andesite_alloy"
+		}]
+	}]
+}

@@ -1,0 +1,23 @@
+{
+	title: "击杀盖亚2",
+	x: -15.0d,
+	y: -1.0d,
+	text: [
+		"献上盖亚魂锭，挑战盖亚2。"
+	],
+	dependencies: [
+		"c86326f6"
+	],
+	tasks: [{
+		uid: "04aebd82",
+		type: "kill",
+		entity: "botania:doppleganger",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "5fe19db3",
+		type: "item",
+		item: "botania:manaresource 1 14",
+		count: 4
+	}]
+}

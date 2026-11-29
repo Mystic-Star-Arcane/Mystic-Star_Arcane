@@ -1,0 +1,13 @@
+name = "FallingAlchemy"
+filename = "fallingalchemy-1.4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "92693bbe2174ad398a55deadb9a8ea6dc5a01027"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7637271
+project-id = 1268372

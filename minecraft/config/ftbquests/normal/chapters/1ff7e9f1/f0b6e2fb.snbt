@@ -1,0 +1,27 @@
+{
+	title: "1 经验：1x铝锭",
+	icon: "thermalfoundation:material 1 132",
+	disable_toast: 1b,
+	x: -3.0d,
+	y: 2.0d,
+	text: [
+		""
+	],
+	can_repeat: 1b,
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"e7b570f5",
+		"41ff9c31"
+	],
+	tasks: [{
+		uid: "f9ce218d",
+		type: "xp",
+		value: 1L,
+		points: 0b
+	}],
+	rewards: [{
+		uid: "8f689e01",
+		type: "item",
+		item: "thermalfoundation:material 1 132"
+	}]
+}

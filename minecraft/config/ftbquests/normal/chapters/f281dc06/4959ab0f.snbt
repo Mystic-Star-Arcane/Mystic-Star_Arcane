@@ -1,0 +1,32 @@
+{
+	title: "5级材料",
+	x: 10.0d,
+	y: -4.5d,
+	text: [
+		"这些矿物所处位置不是很恶心，但依旧稀少。"
+	],
+	dependencies: [
+		"a8f35e41"
+	],
+	tasks: [{
+		uid: "e3a94895",
+		type: "item",
+		items: [{
+			item: "taiga:duranite_ore"
+		}]
+	},
+	{
+		uid: "b3535aa5",
+		type: "item",
+		items: [{
+			item: "taiga:prometheum_ore"
+		}]
+	},
+	{
+		uid: "afbf78ec",
+		type: "item",
+		items: [{
+			item: "taiga:palladium_ore"
+		}]
+	}]
+}

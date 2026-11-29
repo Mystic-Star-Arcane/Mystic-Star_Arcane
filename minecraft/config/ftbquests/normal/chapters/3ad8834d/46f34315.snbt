@@ -1,0 +1,19 @@
+{
+	title: "硼铁",
+	x: -2.0d,
+	y: 11.0d,
+	shape: "hexagon",
+	text: [
+		"硼铁，现实中的一种铁基合金，多用作冶金中的添硼剂和脱氧剂，且钢中添加微量硼可改善其强度、韧性、耐磨性、焊接性……游戏中，它更贴切的称呼应该是含硼钢，是本模组的基础工业材料。"
+	],
+	dependencies: [
+		"c69240f5"
+	],
+	tasks: [{
+		uid: "cd41b755",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:alloy 1 6"
+		}]
+	}]
+}

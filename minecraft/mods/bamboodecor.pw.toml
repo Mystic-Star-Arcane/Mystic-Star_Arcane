@@ -1,0 +1,13 @@
+name = "bamboodecor"
+filename = "BambooDecor-1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1a49742ab55c7a9aa37cbba9b700670803c1eea4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7823822
+project-id = 1496607

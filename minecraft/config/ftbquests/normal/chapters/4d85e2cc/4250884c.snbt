@@ -1,0 +1,17 @@
+{
+	x: 11.0d,
+	y: 6.5d,
+	text: [
+		"借助傀儡学的知识，你成功造出了用于神秘的封包组件。"
+	],
+	dependencies: [
+		"b19d0b38"
+	],
+	tasks: [{
+		uid: "ae847b55",
+		type: "item",
+		items: [{
+			item: "packagedthaumic:thaumic_package_component"
+		}]
+	}]
+}

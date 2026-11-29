@@ -1,0 +1,19 @@
+{
+	title: "mek型电池",
+	x: -5.0d,
+	y: 2.0d,
+	text: [
+		"能量板相当于一种电池，可存储400kFE的能量，是各种机器的材料，前期必备。"
+	],
+	dependencies: [
+		"d8846797"
+	],
+	tasks: [{
+		uid: "129f054b",
+		type: "item",
+		items: [{
+			item: "mekanism:energytablet"
+		}],
+		ignore_nbt: 1b
+	}]
+}

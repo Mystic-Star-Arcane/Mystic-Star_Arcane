@@ -1,0 +1,16 @@
+{
+	title: "接近天空！",
+	loot_size: 1,
+	rewards: [{
+		item: "tconstruct:slime_congealed",
+		count: 32
+	},
+	{
+		item: "tconstruct:slime_congealed 1 1",
+		count: 32
+	},
+	{
+		item: "tconstruct:slime_congealed 1 2",
+		count: 32
+	}]
+}

@@ -1,0 +1,25 @@
+{
+	title: "挖取基岩的其它材料",
+	x: 7.0d,
+	y: -2.5d,
+	text: [
+		"虽然主世界的虚空晶体和硬胶都很稀有，但血石在地狱基岩上层随处可见哦！"
+	],
+	dependencies: [
+		"a4a4c93b"
+	],
+	tasks: [{
+		uid: "a23e5bbd",
+		type: "item",
+		items: [{
+			item: "moretcon:gembloodstone"
+		}]
+	},
+	{
+		uid: "36d3ded6",
+		type: "item",
+		items: [{
+			item: "moretcon:oreebonite"
+		}]
+	}]
+}

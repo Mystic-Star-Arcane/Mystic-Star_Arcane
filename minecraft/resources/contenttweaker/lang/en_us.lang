@@ -1,0 +1,240 @@
+# 流体（Fluid）
+fluid.plasma_=Liquid Plasma
+fluid.shimmer=Shimmer
+fluid.CrystalGrowingSolution=Crystal Growing Solution
+fluid.gemigniglomerate=Molten Gemigniglomerate
+fluid.gemenderal=Molten Gemenderal
+fluid.gemerythynite=Molten Gemerythynite
+fluid.radiant_steam=Radiant steam
+fluid.bullion_lead=Bullion lead
+fluid.fault_singularity_liquid=Fault Singularity Liquid
+
+# 物品 - 材料/粉末
+item.contenttweaker.cf_powder_fix_sand.name=Foam Sand Mixture
+item.contenttweaker.compressedetherStarnetherStar.name=Compressed Nether Star
+item.contenttweaker.plasma.name=§6Solidified Plasma
+item.contenttweaker.orichalcos_nugget.name=Orichalcum Nugget
+item.contenttweaker.dustDebris.name=Debris Dust
+item.contenttweaker.dustNetherite.name=Netherite Dust
+item.contenttweaker.dustiridium.name=Crushed Iridium Ore
+item.contenttweaker.dustmithril.name=Crushed Enchanted Mithril Ore
+item.contenttweaker.dustaluminum.name=Crushed Aluminum Ore
+item.contenttweaker.dustnickel.name=Crushed Nickel Ore
+item.contenttweaker.dustplatinum.name=Crushed Platinum Ore
+
+item.contenttweaker.compressedetherNetherite.name=Compressed Netherite
+item.contenttweaker.glowstone_singularitie.name=Glowstone Singularity
+item.contenttweaker.sunnarium_singularitie.name=Sunnarium Singularity
+item.contenttweaker.Compressed_biscuits.name=§6Compressed Biscuit
+item.contenttweaker.Mineralis_tuten.name=Mineral Totem
+item.contenttweaker.quasar.name=§6Quasar
+item.contenttweaker.enrichedMineralSlag.name=Enriched Mineral Slag
+item.contenttweaker.mechanical_induction_rotor.name=Mechanical Induction Rotor
+
+# 物品 - 反应堆相关
+item.contenttweaker.Canned_fissile_fuel.name=§cCanned Fissile Fuel
+item.contenttweaker.Empty_defense_radiation_canister.name=Empty Radiation-Shielded Canister
+
+# 物品 - 武器（参考Terraria模组术语）
+item.contenttweaker.Meowmur.name=Meowmere
+item.contenttweaker.Star_Wrath.name=Star Wrath
+item.contenttweaker.Influx_Waver.name=Influx Waver
+item.contenttweaker.The_Horsemans_Blade.name=The Horseman's Blade
+item.contenttweaker.Seedler.name=Seedler
+item.contenttweaker.Bee_Keeper.name=Bee Keeper
+
+# 物品 - 其他
+item.contenttweaker.damaged_cutting_knife.name=Damaged cutting knife
+item.contenttweaker.andesite_alloy.name=Andesite Alloy
+item.contenttweaker.compressedetherNeutron.name=Compressedether Neutron
+item.contenttweaker.scroll_constellation.name=Empty Scroll Constellation
+item.contenttweaker.aerialite_ingot.name=Aerialite Nugget
+
+# 方块（Tile）- 反应堆相关
+tile.contenttweaker.fission_reactor_casing.name=§4Fission Reactor Casing
+tile.contenttweaker.fission_fuel_assembly.name=§4Fission Fuel Assembly
+tile.contenttweaker.control_rod_assembly.name=§4Control Rod Assembly
+tile.contenttweaker.null_control_rod_assembly.name=§3Empty Control Rod Assembly
+
+# 方块 - 其他
+tile.contenttweaker.reedBlock.name=Sugar Cane Block
+
+tile.contenttweaker.Imprint_Catalyst.name=Imprint Catalyst
+
+#植物魔法花
+tile.botania:flower.wither_aconite.name=Wither Aconite
+tile.botania:flower.wither_aconite.reference=I Saw a Shooting Star
+
+#印记
+item.contenttweaker.NilfheimUpgrade.name=Nilfheim Seal
+item.contenttweaker.MuspelheimUpgrade.name=Muspelheim Seal
+item.contenttweaker.AlfheimUpgrade.name=Alfheim Seal
+item.contenttweaker.AsgardUpgrade.name=Asgard Seal
+item.contenttweaker.GodsUpgrade.name=Seal of the Gods
+
+#升级套件
+item.contenttweaker.NilfheimUpgradeincremental.name=Nilfheim Upgrade Kit
+item.contenttweaker.MuspelheimUpgradeincremental.name=Muspelheim Upgrade Kit
+item.contenttweaker.AlfheimUpgradeincremental.name=Alfheim Upgrade Kit
+item.contenttweaker.AsgardUpgradeincremental.name=Asgard Upgrade Kit
+item.contenttweaker.GodUpgradeincremental.name=Gods Upgrade Kit
+
+item.contenttweaker.combined_singularity.name=§4§kCombined Singularity
+
+item.contenttweaker.nyonio.name=Nyonio Fumo
+
+item.contenttweaker.PCB_board.name=PCB board
+
+item.contenttweaker.rune_null.name=Null Rune
+item.contenttweaker.rune_octans.name=Octans Rune
+item.contenttweaker.rune_fornax.name=Fornax Rune
+item.contenttweaker.rune_vorux.name=Vorux Rune
+item.contenttweaker.rune_bootes.name=Bootes Rune
+item.contenttweaker.rune_mineralis.name=Mineralis Rune
+item.contenttweaker.rune_pelotrio.name=Pelotrio Rune
+item.contenttweaker.rune_gelu.name=Gelu Rune
+item.contenttweaker.rune_ulteria.name=Ulteria Rune
+item.contenttweaker.rune_discidia.name=Discidia Rune
+item.contenttweaker.rune_vicio.name=Vicio Rune
+item.contenttweaker.rune_aevitas.name=Aevitas Rune
+item.contenttweaker.rune_lucerna.name=Lucerna Rune
+item.contenttweaker.rune_armara.name=Armara Rune
+item.contenttweaker.rune_horologium.name=Horologium Rune
+item.contenttweaker.rune_alcara.name=Alcara Rune
+item.contenttweaker.rune_evorsio.name=Evorsio Rune
+
+tile.contenttweaker.module_reactor_frame.name=Modular Fusion Reactor Frame
+
+tile.contenttweaker.flux_quartz_block.name=Flux Quartz Crystal Block
+tile.contenttweaker.mana_quartz_block.name=Mana Quartz Crystal Block
+tile.contenttweaker.chemical_quartz_block.name=Chemical Quartz Crystal Block
+tile.contenttweaker.liquid_quartz_block.name=Liquid Quartz Crystal Block
+
+item.contenttweaker.radiation_cleaner.name=Radiation Cleaner
+
+item.contenttweaker.infinity_nugget.name=§c§lInfinity Nugget
+
+item.contenttweaker.neutron_matter_singularity.name=Neutron Matter Singularity
+
+item.contenttweaker.laputa_fragment.name=§3Laputa fragment
+
+item.contenttweaker.refined_bare_glass.name=Refined bare glass
+item.contenttweaker.fiberglass.name=Fiberglass
+
+item.contenttweaker.precision_cutting_machine.name=Precision Cutting Machine
+
+item.contenttweaker.Engineers_screwdriver.name=precision_cutting_machine
+
+item.contenttweaker.electric_soldering_iron.name=Electric soldering iron
+
+item.contenttweaker.Void_Teleporter.name=Void Teleporter
+
+item.contenttweaker.rescue_platform.name=Rescue platform
+item.contenttweaker.dome_platform.name=Dome platform
+
+item.contenttweaker.Basic_compressedetherstarnetherstar.name=§aBasic Enriched Nether Star
+item.contenttweaker.Advanced_compressedetherstarnetherstar.name=§4Advanced Enriched Nether Star
+item.contenttweaker.Elite_compressedetherstarnetherstar.name=§1Elite Enriched Nether Star
+item.contenttweaker.Ultimate_compressedetherstarnetherstar.name=§5Ultimate Enriched Nether Star
+
+item.contenttweaker.Basic_compressedethernetherite.name=§aBasic Enriched Netherite
+item.contenttweaker.Advanced_compressedethernetherite.name=§4Advanced Enriched Netherite
+item.contenttweaker.Elite_compressedethernetherite.name=§1Elite Enriched Netherite
+item.contenttweaker.Ultimate_compressedethernetherite.name=§5Ultimate Enriched Netherite
+
+item.contenttweaker.Basic_compressedetherneutron.name=§aBasic Enriched Neutron
+item.contenttweaker.Advanced_compressedetherneutron.name=§4Advanced Enriched Neutron
+item.contenttweaker.Elite_compressedetherneutron.name=§1Elite Enriched Neutron
+item.contenttweaker.Ultimate_compressedetherneutron.name=§5Ultimate Enriched Neutron
+
+item.contenttweaker.Basic_compressedcarbon.name=§aBasic Enriched Carbon
+item.contenttweaker.Advanced_compressedcarbon.name=§4Advanced Enriched Carbon
+item.contenttweaker.Elite_compressedcarbon.name=§1Elite Enriched Carbon
+item.contenttweaker.Ultimate_compressedcarbon.name=§5Ultimate Enriched Carbon
+
+item.contenttweaker.Basic_compressedredstone.name=§aBasic Enriched Redstone
+item.contenttweaker.Advanced_compressedredstone.name=§4Advanced Enriched Redstone
+item.contenttweaker.Elite_compressedredstone.name=§1Elite Enriched Redstone
+item.contenttweaker.Ultimate_compressedredstone.name=§5Ultimate Enriched Redstone
+
+item.contenttweaker.Basic_compresseddiamond.name=§aBasic Enriched Diamond
+item.contenttweaker.Advanced_compresseddiamond.name=§4Advanced Enriched Diamond
+item.contenttweaker.Elite_compresseddiamond.name=§1Elite Enriched Diamond
+item.contenttweaker.Ultimate_compresseddiamond.name=§5Ultimate Enriched Diamond
+
+item.contenttweaker.Basic_compressedobsidian.name=§aBasic Enriched Obsidian
+item.contenttweaker.Advanced_compressedobsidian.name=§4Advanced Enriched Obsidian
+item.contenttweaker.Elite_compressedobsidian.name=§1Elite Enriched Obsidian
+item.contenttweaker.Ultimate_compressedobsidian.name=§5Ultimate Enriched Obsidian
+
+item.contenttweaker.farewell_letter.name=Farewell Letter
+item.contenttweaker.eager_letter.name=Eager Letter
+item.contenttweaker.brave_letter.name=Brave Letter
+item.contenttweaker.hope_letter.name=Hope Letter
+item.contenttweaker.inspire_letter.name=Inspire Letter
+item.contenttweaker.calm_letter.name=Calm Letter
+
+item.contenttweaker.unshaped_seared_brick.name=Unshaped Seared Brick
+
+tile.contenttweaker.base_engineering_block.name=Base Engineering Block
+
+item.contenttweaker.unassembled_electrolytic_core.name=Unassembled Electrolytic Core
+
+item.contenttweaker.enginee_s_toolbox.name=Engineer's Toolbox
+
+item.contenttweaker.electrumflux_stick.name=Redstone Electrum Stick
+item.contenttweaker.gold_stick.name=Gold Stick
+item.contenttweaker.copper_stick.name=Copper Stick
+item.contenttweaker.silver_stick.name=Silver Stick
+item.contenttweaker.lead_stick.name=Lead Stick
+item.contenttweaker.nickel_stick.name=Nickel Stick
+item.contenttweaker.platinum_stick.name=Platinum Stick
+item.contenttweaker.iridium_stick.name=Iridium Stick
+item.contenttweaker.mithril_stick.name=Mithril Stick
+item.contenttweaker.electrum_stick.name=Electrum Stick
+item.contenttweaker.invar_stick.name=Invar Stick
+item.contenttweaker.bronze_stick.name=Bronze Stick
+item.contenttweaker.constantan_stick.name=Constantan Stick
+item.contenttweaker.signalum_stick.name=Signalum Stick
+item.contenttweaker.lumium_stick.name=Lumium Stick
+item.contenttweaker.enderium_stick.name=Enderium Stick
+item.contenttweaker.tin_stick.name=Tin Stick
+
+item.contenttweaker.basic_carbon_material.name=Basic Carbon Material
+item.contenttweaker.shaped_basic_carbon.name=Shaped Basic Carbon
+
+contenttweaker.part.rawore=Raw %s
+contenttweaker.part.clump=%s Clump
+contenttweaker.part.shard=%s Shard
+contenttweaker.part.nugget=%s Nugget
+contenttweaker.part.crushed=Crushed %s Ore
+contenttweaker.part.dirty=Dirty %s Dust
+contenttweaker.part.dust=%s Dust
+
+base.material.cinnabar=Cinnabar
+base.material.lead=Lead
+base.material.nickel=Nickel
+base.material.silver=Silver
+base.material.tin=Tin
+base.material.aluminum=Aluminum
+base.material.uranium=Uranium
+base.material.osmium=Osmium
+base.material.astral_starmetal=Astral Starmetal
+base.material.thorium=Thorium
+base.material.boron=Boron
+base.material.lithium=Lithium
+base.material.magnesium=Magnesium
+base.material.iridium=Iridium
+base.material.mithril=Mithril
+base.material.zracohlium=Zracohlium
+base.material.gravitonium=Gravitonium
+base.material.irradium=Irradium
+
+item.contenttweaker.metallurgy_pig_golden_elixir.name=Metallurgy Pig Golden Elixir
+
+tile.contenttweaker.oreboarface.name=Ore Boar Face
+
+item.contenttweaker.burning_resentment.name=Burning Resentment
+
+item.contenttweaker.coal_gangue.name=Coal Gangue
+

@@ -1,0 +1,22 @@
+{
+	title: "模块化蒸馏塔",
+	x: 7.0d,
+	y: 3.0d,
+	text: [
+		"普通热力蒸馏塔的效率还是太低了，而模块化蒸馏塔能提供更高的效率。"
+	],
+	dependencies: [
+		"979f6afe"
+	],
+	tasks: [{
+		uid: "c85b5835",
+		type: "item",
+		items: [{
+			item: "modularmachinery:high-temperature_molten_salt_tower_controller"
+		},
+		{
+			item: "modularmachinery:high-temperature_molten_salt_tower_factory_controller"
+		}],
+		ignore_nbt: 1b
+	}]
+}

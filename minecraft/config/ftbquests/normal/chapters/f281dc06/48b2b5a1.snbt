@@ -1,0 +1,19 @@
+{
+	x: 2.5d,
+	y: 13.0d,
+	text: [
+		"与魔杖的长效使用性相反，卷轴是专门用于一次性法术的施法工具。",
+		"",
+		"空白卷轴则是制作一次性法术的基础卷轴。"
+	],
+	dependencies: [
+		"43894b50"
+	],
+	tasks: [{
+		uid: "7023988b",
+		type: "item",
+		items: [{
+			item: "ebwizardry:blank_scroll"
+		}]
+	}]
+}

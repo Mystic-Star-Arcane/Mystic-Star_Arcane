@@ -1,0 +1,13 @@
+name = "Thaumic Meme"
+filename = "ThaumicMeme-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ee5ca029d32ba3a6e83acf68633a45c1052c0c27"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6219011
+project-id = 1205510

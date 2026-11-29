@@ -1,0 +1,18 @@
+{
+	title: "合成监控",
+	x: 14.0d,
+	y: 4.0d,
+	text: [
+		"合成监控器是构成合成CPU的方块之一，但并非必要，它会显示当前合成CPU正在进行的合成任务，让你更清晰地分辨哪些合成CPU是正在工作的。"
+	],
+	dependencies: [
+		"36a52921"
+	],
+	tasks: [{
+		uid: "8c8af536",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:crafting_monitor"
+		}]
+	}]
+}

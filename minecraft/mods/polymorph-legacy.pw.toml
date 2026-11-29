@@ -1,0 +1,13 @@
+name = "Polymorph Legacy"
+filename = "polymorph_legacy-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "beac269eb631188aed6a7620d191210626c72864"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8987225
+project-id = 1694024

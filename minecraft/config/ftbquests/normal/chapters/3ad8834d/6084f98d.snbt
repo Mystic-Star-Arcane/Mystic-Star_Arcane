@@ -1,0 +1,19 @@
+{
+	title: "溶解",
+	x: 5.0d,
+	y: 13.0d,
+	shape: "gear",
+	text: [
+		"一些盐类物质只有溶于水形成溶液才能参与化学反应，这也是溶解器的工作目的。"
+	],
+	dependencies: [
+		"766389da"
+	],
+	tasks: [{
+		uid: "0c2e2a7d",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:enricher"
+		}]
+	}]
+}

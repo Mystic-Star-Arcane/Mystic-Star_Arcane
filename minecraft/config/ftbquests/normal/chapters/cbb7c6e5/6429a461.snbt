@@ -1,0 +1,26 @@
+{
+	title: "以死悟道",
+	x: 1.0d,
+	y: 6.5d,
+	text: [
+		"十万殒身，终悟大道！",
+		"",
+		"若5s进行一次死亡重生，能持续6天的话……"
+	],
+	dependencies: [
+		"5813441e"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "52173c56",
+		type: "stat",
+		icon: "minecraft:skull",
+		stat: "stat.deaths",
+		value: 100000
+	}],
+	rewards: [{
+		uid: "56305c38",
+		type: "item",
+		item: "avaritiaio:grindingballinfinity"
+	}]
+}

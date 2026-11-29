@@ -1,0 +1,39 @@
+{
+	title: "血灵钢原材料",
+	x: 13.0d,
+	y: -3.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"fbabcb57"
+	],
+	tasks: [{
+		uid: "5d71bfc6",
+		type: "item",
+		items: [{
+			item: "moretcon:ingothallowsite"
+		}]
+	},
+	{
+		uid: "0845fb7f",
+		type: "item",
+		items: [{
+			item: "moretcon:ingotgallium"
+		}]
+	},
+	{
+		uid: "e1e41fbc",
+		type: "item",
+		items: [{
+			item: "minecraft:soul_sand"
+		}]
+	},
+	{
+		uid: "cbca8041",
+		type: "item",
+		items: [{
+			item: "minecraft:rotten_flesh"
+		}]
+	}]
+}

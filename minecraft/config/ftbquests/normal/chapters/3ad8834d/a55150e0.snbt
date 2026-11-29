@@ -1,0 +1,18 @@
+{
+	title: "电解",
+	x: 4.0d,
+	y: 13.0d,
+	text: [
+		"电解机通过电能将化合物分解为对应单质，其处理对象只能是流体。"
+	],
+	dependencies: [
+		"766389da"
+	],
+	tasks: [{
+		uid: "117e9f7f",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:electrolyzer"
+		}]
+	}]
+}

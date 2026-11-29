@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "contenttweaker:items/combined_singularity",
+    "layer1": "contenttweaker:items/combined_singularity_overlay"  }
+}

@@ -1,0 +1,21 @@
+{
+	x: -1.0d,
+	y: 8.0d,
+	dependencies: [
+		"edb47426"
+	],
+	tasks: [{
+		uid: "58046fd2",
+		type: "item",
+		items: [{
+			item: "minecraft:redstone"
+		}],
+		consume_items: 0b
+	}],
+	rewards: [{
+		uid: "797404c7",
+		type: "item",
+		item: "minecraft:redstone_ore",
+		count: 32
+	}]
+}

@@ -1,0 +1,24 @@
+{
+	title: "eco合成子系统",
+	x: 23.0d,
+	y: 4.0d,
+	text: [
+		"eco合成子系统可以视为超级大分子，用于超大量的自动化工作台合成。"
+	],
+	dependencies: [
+		"6ff366ba"
+	],
+	tasks: [{
+		uid: "6539f5fb",
+		type: "item",
+		items: [{
+			item: "ecoaeextension:extendable_fabricator_subsystem_l4"
+		},
+		{
+			item: "ecoaeextension:extendable_fabricator_subsystem_l6"
+		},
+		{
+			item: "ecoaeextension:extendable_fabricator_subsystem_l9"
+		}]
+	}]
+}

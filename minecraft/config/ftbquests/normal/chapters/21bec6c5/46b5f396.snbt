@@ -1,0 +1,33 @@
+{
+	title: "离心",
+	x: -1.0d,
+	y: -6.0d,
+	text: [
+		"热力的离心机可以用来代替林业的离心机和潘马斯的压榨机来执行相应的配方工作，从而大幅优化自动化产线的构建和效率。"
+	],
+	dependencies: [
+		"00b48e0a"
+	],
+	tasks: [{
+		uid: "b991a1c6",
+		type: "item",
+		items: [{
+			id: "thermalexpansion:machine",
+			Damage: 10s,
+			tag: {
+				Facing: 3b,
+				SideCache: [B;
+					3b,
+					1b,
+					2b,
+					2b,
+					2b,
+					2b
+				],
+				RSControl: 0b,
+				Energy: 0,
+				Level: 0b
+			}
+		}]
+	}]
+}

@@ -1,0 +1,21 @@
+{
+	title: "电力喷气背包",
+	x: -15.5d,
+	y: -9.0d,
+	text: [
+		"电力喷气背包是一种装备在护甲栏里便能够让你通过喷气实现短暂飞行的道具，可提供部分护甲值，飞行时会消耗内部储电量，没有电量则无法飞行。"
+	],
+	dependencies: [
+		"bc288baf"
+	],
+	tasks: [{
+		uid: "0ba1cfaa",
+		type: "item",
+		items: [{
+			id: "ic2:jetpack_electric",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

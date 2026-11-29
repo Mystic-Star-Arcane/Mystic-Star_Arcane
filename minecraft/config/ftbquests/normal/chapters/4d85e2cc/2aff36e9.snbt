@@ -1,0 +1,24 @@
+{
+	title: "蛋糕产魔",
+	x: -8.0d,
+	y: -3.5d,
+	text: [
+		"由于热爆花在用实体造成服务器卡顿方面表现得很不错，它被升维了，拖家带口的那种，连粘球草和勿落草都被牵连，，，，，",
+		"",
+		"好在还有星辉和潘马斯，可以让贪食花开开嘴。"
+	],
+	dependencies: [
+		"56918ee0"
+	],
+	tasks: [{
+		uid: "87abbf6b",
+		type: "item",
+		items: [{
+			id: "botania:specialflower",
+			tag: {
+				type: "kekimurus"
+			}
+		}],
+		consume_items: 0b
+	}]
+}

@@ -1,0 +1,27 @@
+{
+	title: "致密无线频道传输",
+	x: 23.0d,
+	y: -7.0d,
+	text: [
+		"这是无线频道总线的致密版，能传输更多频道。",
+		"",
+		"无线频道总线的致密版与普通版是自然是可以相互建立连接关系的，因此，大伙常用致密版作为输出端的那个一，用普通版作为输入端的那个多。"
+	],
+	dependencies: [
+		"ab0a20ed"
+	],
+	tasks: [{
+		uid: "063a0c7a",
+		type: "item",
+		items: [{
+			item: "aewirelesschannel:block_dense_wireless_output_bus"
+		}]
+	},
+	{
+		uid: "2c66b02f",
+		type: "item",
+		items: [{
+			item: "aewirelesschannel:block_dense_wireless_input_bus"
+		}]
+	}]
+}

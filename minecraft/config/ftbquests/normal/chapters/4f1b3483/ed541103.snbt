@@ -1,0 +1,71 @@
+{
+	title: "无尽工具·改",
+	x: 13.5d,
+	y: -1.5d,
+	text: [
+		"利用质变之力，进化无尽工具！"
+	],
+	dependencies: [
+		"4d81e598"
+	],
+	tasks: [{
+		uid: "dab25c65",
+		type: "item",
+		items: [{
+			item: "more_avaritia:infinity_sword"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "ad0cd6de",
+		type: "item",
+		items: [{
+			item: "more_avaritia:infinity_bow"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "1ce6866a",
+		type: "item",
+		items: [{
+			item: "more_avaritia:infinity_axe"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "37db5ac9",
+		type: "item",
+		items: [{
+			id: "more_avaritia:infinity_pickaxe",
+			tag: {
+				ench: [{
+					id: 35,
+					lvl: 10s
+				}]
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "0590a229",
+		type: "item",
+		items: [{
+			item: "more_avaritia:infinity_shovel"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "58d6166e",
+		type: "item",
+		items: [{
+			item: "more_avaritia:infinity_hoe"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

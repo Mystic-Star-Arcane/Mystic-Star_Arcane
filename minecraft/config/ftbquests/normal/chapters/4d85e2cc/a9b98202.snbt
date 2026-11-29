@@ -1,0 +1,17 @@
+{
+	x: 13.0d,
+	y: 5.5d,
+	text: [
+		"自魔匣用于将RF能量转化为vis，将它用于奥术合成台和充能基座，即可实现以能量代替灵气的作用，但是会产生咒波，注意压制。"
+	],
+	dependencies: [
+		"5b42842e"
+	],
+	tasks: [{
+		uid: "be4f3835",
+		type: "item",
+		items: [{
+			item: "packagedthaumic:virial_chamber"
+		}]
+	}]
+}

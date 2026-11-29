@@ -1,0 +1,13 @@
+name = "Electroblob's Wizardry: Twilight Forest Spell Pack"
+filename = "TFSpellPack-1.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2476769a5c14cdc5edb54b788bad0a90baf64c9c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9493389
+project-id = 363993

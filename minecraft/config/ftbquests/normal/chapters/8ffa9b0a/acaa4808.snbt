@@ -1,0 +1,17 @@
+{
+	x: -2.0d,
+	y: -1.0d,
+	text: [
+		"一种重要的金属材料，常用于合成高级的元件。"
+	],
+	dependencies: [
+		"8d6cc935"
+	],
+	tasks: [{
+		uid: "cb20c2c2",
+		type: "item",
+		items: [{
+			item: "contenttweaker:brass_ingot"
+		}]
+	}]
+}

@@ -1,0 +1,17 @@
+{
+	x: 10.0d,
+	y: 1.0d,
+	text: [
+		"有人知道该怎么获得这个嘛<:？"
+	],
+	dependencies: [
+		"a4a4c93b"
+	],
+	tasks: [{
+		uid: "7ae04e18",
+		type: "item",
+		items: [{
+			item: "moretcon:solidlightning"
+		}]
+	}]
+}

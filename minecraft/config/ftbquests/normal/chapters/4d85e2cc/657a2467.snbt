@@ -1,0 +1,17 @@
+{
+	x: -6.0d,
+	y: -1.0d,
+	text: [
+		"炼金催化器，放置于魔力池下面，会使该魔力池地魔力转化功能变为炼金转化。"
+	],
+	dependencies: [
+		"5700e18b"
+	],
+	tasks: [{
+		uid: "6f859ff3",
+		type: "item",
+		items: [{
+			item: "botania:alchemycatalyst"
+		}]
+	}]
+}

@@ -1,0 +1,20 @@
+{
+	title: "致密造石",
+	x: -5.5d,
+	y: 14.0d,
+	text: [
+		"懒说配听，直接上最高形态吧，致密造石机！",
+		"",
+		"致密造石机的产出速率为8个/t，是超级不错的垃圾产生器。"
+	],
+	dependencies: [
+		"f48dbe94"
+	],
+	tasks: [{
+		uid: "12c537ca",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:cobblestone_generator_dense"
+		}]
+	}]
+}

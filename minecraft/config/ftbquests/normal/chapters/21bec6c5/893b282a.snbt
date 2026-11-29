@@ -1,0 +1,24 @@
+{
+	title: "焦炉",
+	x: -1.0d,
+	y: 4.0d,
+	text: [
+		"焦炉是沉浸工程中用于生产木炭、焦煤和杂酚油的多方块结构设备，不耗能。",
+		"",
+		"焦炉能将原木焦化为木炭，将煤炭焦化为焦煤，并产出杂酚油。",
+		"",
+		"建造指南：",
+		"将27个焦炉砖搭建成3*3*3实心立方体，随后用工程师锤右击任意侧面的焦炉砖。"
+	],
+	dependencies: [
+		"b3edcd96"
+	],
+	tasks: [{
+		uid: "639d89d1",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:stone_decoration"
+		}],
+		count: 27L
+	}]
+}

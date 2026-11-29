@@ -1,0 +1,25 @@
+{
+	title: "巫术士",
+	x: 9.0d,
+	y: 9.0d,
+	text: [
+		"缈晶纹绸是专精职业——巫术士的核心魔法材料，只能通过打开战利品箱子小概率获得。",
+		"",
+		"缈晶纹绸主要用于将巫师防具升级为巫术士防具，其次级材料则用于打造其它巫术士装备。",
+		"",
+		"巫术士防具的主要效果：",
+		"更快的移动速度、更高的法术冷却减免。"
+	],
+	dependencies: [
+		"a63db24a"
+	],
+	tasks: [{
+		uid: "baf90b75",
+		type: "item",
+		items: [{
+			item: "ebwizardry:ethereal_crystalweave"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

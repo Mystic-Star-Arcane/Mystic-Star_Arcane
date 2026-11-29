@@ -1,0 +1,39 @@
+{
+	title: "刻印2",
+	x: 5.0d,
+	y: 5.0d,
+	text: [
+		"兼容刻印1，，这意味着可以进行的第二次刻印。"
+	],
+	dependencies: [
+		"d697e173"
+	],
+	tasks: [{
+		uid: "5e901394",
+		type: "item",
+		items: [{
+			item: "tconstruct:materials 1 9"
+		}]
+	},
+	{
+		uid: "c148266d",
+		type: "item",
+		items: [{
+			item: "tconstruct:materials 1 10"
+		}]
+	},
+	{
+		uid: "ee821e49",
+		type: "item",
+		items: [{
+			item: "tconstruct:materials 1 11"
+		}]
+	},
+	{
+		uid: "b702b8bd",
+		type: "item",
+		items: [{
+			item: "moretcon:blocksolarsteel"
+		}]
+	}]
+}

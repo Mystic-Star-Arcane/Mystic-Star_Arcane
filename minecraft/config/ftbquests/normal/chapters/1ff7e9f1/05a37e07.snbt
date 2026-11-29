@@ -1,0 +1,28 @@
+{
+	title: "1 经验：4x荧石粉",
+	icon: "minecraft:glowstone_dust",
+	disable_toast: 1b,
+	x: -4.0d,
+	y: 2.0d,
+	text: [
+		""
+	],
+	can_repeat: 1b,
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"50039431",
+		"41ff9c31"
+	],
+	tasks: [{
+		uid: "21124e20",
+		type: "xp",
+		value: 1L,
+		points: 0b
+	}],
+	rewards: [{
+		uid: "f652f135",
+		type: "item",
+		item: "minecraft:glowstone_dust",
+		count: 4
+	}]
+}

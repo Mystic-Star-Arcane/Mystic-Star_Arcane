@@ -1,0 +1,33 @@
+{
+	title: "魔法植物",
+	x: -4.0d,
+	y: -1.5d,
+	text: [
+		"细语草通过消耗魔力为玩家提供知识点…也有较小的概率为玩家提升扭曲。",
+		"",
+		"星域花通过消耗魔力清除区块中的咒波。"
+	],
+	dependencies: [
+		"5700e18b"
+	],
+	tasks: [{
+		uid: "46afbff4",
+		type: "item",
+		items: [{
+			id: "botania:specialflower",
+			tag: {
+				type: "whisperweed"
+			}
+		}]
+	},
+	{
+		uid: "7eced3f4",
+		type: "item",
+		items: [{
+			id: "botania:specialflower",
+			tag: {
+				type: "astralbloom"
+			}
+		}]
+	}]
+}

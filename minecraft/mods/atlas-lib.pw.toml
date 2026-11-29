@@ -1,0 +1,13 @@
+name = "Atlas Lib"
+filename = "Atlas-Lib-1.12.2-1.1.12.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e917cea4dee93b1790e65ee660a945ff3062d577"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9619241
+project-id = 463826

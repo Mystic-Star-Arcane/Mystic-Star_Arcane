@@ -1,0 +1,13 @@
+name = "Mekanism Advanced Configuration Card"
+filename = "mekanism_advanced_configuration_card-1.12.2-1.0.5.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "adc8c328ac2ad805ddf3ff9195dfcfabd28f65c6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8669253
+project-id = 1531418

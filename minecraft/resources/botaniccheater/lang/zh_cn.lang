@@ -1,0 +1,10 @@
+# Block
+tile.botaniccheater:botanic_cheater.name=植物魔法自动补给器
+
+# Research
+botania.entry.botanic_cheater=植物魔法自动补给器
+botania.tagline.botanic_cheater=自动投喂附近的产能花
+botania.page.botanic_cheater0=&1植物魔法自动补给器&r是一个 用于自动化处理附近产能花 的方块，该方块拥有四个物 品缓存与一个流体储罐，用 于将物品或流体传输至附近 的花朵。 第二个格子用于放置可燃物 ，会为附近的&1火红莲&r供给燃 料。
+botania.page.botanic_cheater1=第三个和第四个格子用于存 放食物，为附近的&1彼方兰&r供 给食物。该供食机制具备‘ 智能’特性，会在条件允许 时优先选择交替供给食物。
+botania.page.botanic_cheater2=最后，该方块的内置流体储 罐用于存放岩浆，为附近的 &1炽玫瑰&r供给岩浆。该供料机 制同样具备‘智能’特性， 不会向处于冷却中的花朵供 给。
+botania.page.botanic_cheater3=&o红石太困难了……&r

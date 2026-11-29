@@ -1,0 +1,25 @@
+{
+	title: "储能",
+	x: 9.0d,
+	y: -3.0d,
+	shape: "heart",
+	text: [
+		"能量立方是mek中的一种储能设备，破坏后其内所储存的能量会被保存。（就是一种可放置的电池）",
+		"",
+		"好吧，你不妨细看一个能量立方的储能容量和最大输出速率，想必这就是献祭输导矩阵所带来的超猛加成，确实，已经给力到超过输导矩阵了！"
+	],
+	dependencies: [
+		"797d24fe"
+	],
+	tasks: [{
+		uid: "8e1dad33",
+		type: "item",
+		items: [{
+			id: "mekanism:energycube",
+			tag: {
+				tier: 0
+			}
+		}],
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,24 @@
+{
+	title: "eco存储子系统",
+	x: 19.0d,
+	y: 4.0d,
+	text: [
+		"eco存储子系统可以视为超级ME驱动器，用于超大量存储。"
+	],
+	dependencies: [
+		"6ff366ba"
+	],
+	tasks: [{
+		uid: "13ee4e9e",
+		type: "item",
+		items: [{
+			item: "ecoaeextension:extendable_digital_storage_subsystem_l4"
+		},
+		{
+			item: "ecoaeextension:extendable_digital_storage_subsystem_l6"
+		},
+		{
+			item: "ecoaeextension:extendable_digital_storage_subsystem_l9"
+		}]
+	}]
+}

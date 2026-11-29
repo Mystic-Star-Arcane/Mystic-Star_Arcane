@@ -1,0 +1,38 @@
+{
+	title: "浇铸与高级模具",
+	x: 4.0d,
+	y: -3.0d,
+	text: [
+		"高级部件铸模的制作需要用匠魂冶炼炉，将熔融金液浇注到相应的部件上来获得，该过程将消耗部件。",
+		"",
+		"获得高级部件铸模后，就可以用匠魂冶炼炉，将熔融金属液浇注到这种铸模上，从而获得相应的、无法手搓获得的金属部件。"
+	],
+	dependencies: [
+		"00a71176",
+		"81f29e01"
+	],
+	tasks: [{
+		uid: "82637870",
+		type: "item",
+		items: [{
+			id: "tconstruct:cast",
+			tag: {
+				PartType: "tconstruct:pick_head"
+			}
+		}]
+	},
+	{
+		uid: "86ff9d65",
+		type: "item",
+		items: [{
+			item: "tconstruct:cast_custom"
+		}]
+	},
+	{
+		uid: "07240a4b",
+		type: "item",
+		items: [{
+			item: "tconstruct:cast"
+		}]
+	}]
+}

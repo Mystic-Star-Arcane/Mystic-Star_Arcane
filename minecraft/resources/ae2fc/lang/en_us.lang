@@ -1,0 +1,3 @@
+tile.ae2fc:fluid_assembler.name=ME Self-Assembly Room
+ae2fc.gui.fluid_assembler=ME Self-Assembly Room
+ae2fc.tooltip.craft_fluid.hint=A special pattern used for crafting fluids. You can use fluids directly in crafting recipes instead of buckets.

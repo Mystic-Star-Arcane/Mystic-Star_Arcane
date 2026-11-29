@@ -1,0 +1,67 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "Nyonio",
+      "uniqueId": "29d92d9b-89f6-39b7-bf5f-9533c240398b"
+    },
+    "time": 1795223024413,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/3PLnc7askU"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Nyonio",
+      "uniqueId": "29d92d9b-89f6-39b7-bf5f-9533c240398b"
+    },
+    "time": 1794297909023,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/5UYrcZDSib"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Nyonio",
+      "uniqueId": "29d92d9b-89f6-39b7-bf5f-9533c240398b"
+    },
+    "time": 1791015942015,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/0QGNq2ue3Z"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Nyonio",
+      "uniqueId": "29d92d9b-89f6-39b7-bf5f-9533c240398b"
+    },
+    "time": 1790775486809,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/AsGRm1PkHv"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Nyonio",
+      "uniqueId": "29d92d9b-89f6-39b7-bf5f-9533c240398b"
+    },
+    "time": 1790735840098,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/0k3LjehVBh"
+    }
+  }
+]

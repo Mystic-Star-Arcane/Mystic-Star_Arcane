@@ -1,0 +1,35 @@
+{
+	title: "感应烧炼",
+	x: 0.0d,
+	y: -6.0d,
+	text: [
+		"感应炉主要用于合金制作、倍矿烧炼和炉渣生产。",
+		"",
+		"倍矿烧炼需要用到沙子、红沙、富炉渣或朱砂。"
+	],
+	dependencies: [
+		"00b48e0a"
+	],
+	tasks: [{
+		uid: "a04b11c9",
+		type: "item",
+		items: [{
+			id: "thermalexpansion:machine",
+			Damage: 3s,
+			tag: {
+				Facing: 3b,
+				SideCache: [B;
+					3b,
+					1b,
+					2b,
+					2b,
+					2b,
+					2b
+				],
+				RSControl: 0b,
+				Energy: 0,
+				Level: 0b
+			}
+		}]
+	}]
+}

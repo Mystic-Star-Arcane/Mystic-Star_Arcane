@@ -1,0 +1,40 @@
+{
+	title: "涡轮机的内部组件",
+	x: 11.5d,
+	y: 7.0d,
+	text: [
+		"涡轮机内部主要由转子轴和转子扇叶构成。",
+		"",
+		"其具体作用如下：",
+		"",
+		"涡轮机转子轴——放置于一对相对的转子轴承之间的所有位置。",
+		"",
+		"涡轮机转子定子/叶片——放置于某单格转子轴四面到所对墙壁间的全部位置，形成一组叶片，每组叶片种类必须相同。"
+	],
+	dependencies: [
+		"672bf4bd"
+	],
+	tasks: [{
+		uid: "56afc01d",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:turbine_rotor_shaft"
+		}]
+	},
+	{
+		uid: "a9730fcd",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:turbine_rotor_stator"
+		},
+		{
+			item: "nuclearcraft:turbine_rotor_blade_steel"
+		},
+		{
+			item: "nuclearcraft:turbine_rotor_blade_extreme"
+		},
+		{
+			item: "nuclearcraft:turbine_rotor_blade_sic_sic_cmc"
+		}]
+	}]
+}

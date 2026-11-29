@@ -1,0 +1,13 @@
+name = "Mystic Star Arcane"
+author = "Local Maintainer"
+version = "0.1.0-dev"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "8fbf8d8a26d083078f5f88b0a1f3d46d0f627c8c6e2d8814e57581f1a6101e38"
+
+[versions]
+forge = "14.23.5.2860"
+minecraft = "1.12.2"

@@ -1,0 +1,21 @@
+{
+	title: "枯竭燃料再处理",
+	x: 6.0d,
+	y: 10.0d,
+	shape: "gear",
+	text: [
+		"燃料再处理机的主要用途是从枯竭的核燃料中提取分离出更令人兴奋（辐射也更强）的同位素。",
+		"",
+		"这些提取出的新元素能够被制作成更强大高效（辐射也更强）的新核燃料！"
+	],
+	dependencies: [
+		"766389da"
+	],
+	tasks: [{
+		uid: "8831b702",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:fuel_reprocessor"
+		}]
+	}]
+}

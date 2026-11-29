@@ -1,0 +1,18 @@
+{
+	title: "水晶粉碎2",
+	x: 12.0d,
+	y: -5.0d,
+	text: [
+		"福鲁伊克斯水晶也有粉末形态，而且有同样有大量需求。"
+	],
+	dependencies: [
+		"2c38b75c"
+	],
+	tasks: [{
+		uid: "a9257ab7",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 8"
+		}]
+	}]
+}

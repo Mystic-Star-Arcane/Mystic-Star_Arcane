@@ -1,0 +1,25 @@
+{
+	title: "无线材料",
+	x: 12.0d,
+	y: -6.0d,
+	text: [
+		"这些福鲁伊克斯和末影珍珠混合制成的物品，将是ae2无线传输设备的基础制作材料。"
+	],
+	dependencies: [
+		"5d72c4ce"
+	],
+	tasks: [{
+		uid: "791cdfc3",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 9"
+		}]
+	},
+	{
+		uid: "765b82bb",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 41"
+		}]
+	}]
+}

@@ -1,0 +1,52 @@
+{
+	title: "强化高炉",
+	x: 0.0d,
+	y: 4.0d,
+	text: [
+		"强化高炉是高炉改良高炉的上位升级，能够更高效地生产钢，本身不耗能。",
+		"",
+		"建造指南：",
+		"将27个强化高炉砖建成3*3*3的实心立方体，在顶部中央放置1个漏斗，随后用工程师锤右击任意侧面的强化高炉砖。",
+		"",
+		"输入输出：",
+		"顶部料斗处输入铁和燃料，正面底部的开口输出钢，背面底部的开口输出矿渣。",
+		"",
+		"辅助装置：",
+		"在强化高炉两侧安装高炉鼓风机可以进一步加快强化高炉的工作速度，但该辅助装置耗能。"
+	],
+	dependencies: [
+		"34afef4e"
+	],
+	tasks: [{
+		uid: "b49a60b0",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:stone_decoration 1 2"
+		}],
+		count: 27L
+	},
+	{
+		uid: "6d4f0e04",
+		type: "item",
+		items: [{
+			item: "minecraft:hopper"
+		}]
+	},
+	{
+		uid: "5649a644",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_device1"
+		}],
+		count: 2L
+	},
+	{
+		uid: "1eeb59ee",
+		type: "observation",
+		title: "放置一个改良高炉控制器",
+		icon: "modularmachinery:improvedblastfurnacehelp_controller",
+		match_type: "block_id",
+		match: "modularmachinery:improvedblastfurnacehelp_controller",
+		timer: 0L
+	}]
+}

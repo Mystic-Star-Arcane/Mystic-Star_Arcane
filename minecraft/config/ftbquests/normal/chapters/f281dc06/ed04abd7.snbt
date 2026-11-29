@@ -1,0 +1,14 @@
+{
+	x: -15.5d,
+	y: 18.0d,
+	dependencies: [
+		"23cf7656"
+	],
+	tasks: [{
+		uid: "e831cb60",
+		type: "item",
+		items: [{
+			item: "forestry:refractory_wax"
+		}]
+	}]
+}

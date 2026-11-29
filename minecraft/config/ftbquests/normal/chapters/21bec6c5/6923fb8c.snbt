@@ -1,0 +1,17 @@
+{
+	x: 19.0d,
+	y: -6.0d,
+	text: [
+		"玩家除能通过大分子控制器为大分子存取样板外，也可通过大分子IO端口为大分子存取样板，且大分子IO端口能与物流设备交互。"
+	],
+	dependencies: [
+		"ca87d909"
+	],
+	tasks: [{
+		uid: "2985b02d",
+		type: "item",
+		items: [{
+			item: "threng:big_assembler 1 5"
+		}]
+	}]
+}

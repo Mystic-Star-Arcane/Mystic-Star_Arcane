@@ -1,0 +1,49 @@
+{
+	title: "中式料理",
+	x: -14.0d,
+	y: 4.0d,
+	text: [
+		"给上天尝尝中华美食的滋味，它会喜欢的。"
+	],
+	dependencies: [
+		"2a312c1e"
+	],
+	tasks: [{
+		uid: "043c81f5",
+		type: "item",
+		items: [{
+			item: "harvestcraft:pekingduckitem"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "74de6b7b",
+		type: "item",
+		items: [{
+			item: "harvestcraft:kungpaochickenitem"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "79cc2f28",
+		type: "item",
+		items: [{
+			item: "harvestcraft:generaltsochickenitem"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "74f97bc0",
+		type: "item",
+		items: [{
+			item: "harvestcraft:dimsumitem"
+		}],
+		consume_items: 1b
+	}],
+	rewards: [{
+		uid: "42aeb822",
+		type: "item",
+		item: "deepmoblearning:glitch_heart",
+		count: 32
+	}]
+}

@@ -1,0 +1,39 @@
+{
+	title: "输入输出总线",
+	x: 16.0d,
+	y: -1.0d,
+	text: [
+		"输入输出总线就像其它科技模组的管道一样，用于将容器中的物质输入进网络或将网络中的物质输出到容器。",
+		"",
+		"不标记的输入总线会主动抽取所有物质，不标记的输出总线不会输出任何物质。"
+	],
+	dependencies: [
+		"ad32c397"
+	],
+	tasks: [{
+		uid: "dcd44847",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:part 1 240"
+		},
+		{
+			item: "appliedenergistics2:part 1 241"
+		},
+		{
+			item: "mekeng:gas_import_bus"
+		}]
+	},
+	{
+		uid: "fe0eff85",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:part 1 260"
+		},
+		{
+			item: "appliedenergistics2:part 1 261"
+		},
+		{
+			item: "mekeng:gas_export_bus"
+		}]
+	}]
+}

@@ -1,0 +1,47 @@
+{
+	title: "便携式出货箱",
+	icon: "minecraft:emerald",
+	disable_toast: 1b,
+	x: -5.0d,
+	y: -4.0d,
+	description: "只支持西瓜",
+	text: [
+		"§c不要使用自动化装置进行长时间挂机！",
+		"§c不要使用自动化装置进行长时间挂机！",
+		"§c不要使用自动化装置进行长时间挂机！",
+		"",
+		"§c不要使用高速的物流管道进行自动化！",
+		"§c不要使用高速的物流管道进行自动化！",
+		"§c不要使用高速的物流管道进行自动化！",
+		"",
+		"§c这么做会导致游戏因大量掉落物而造成严重卡顿！"
+	],
+	can_repeat: 1b,
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"41ff9c31"
+	],
+	tasks: [{
+		uid: "a300d0aa",
+		type: "item",
+		items: [{
+			item: "minecraft:melon"
+		}],
+		count: 32L,
+		consume_items: 1b
+	}],
+	rewards: [{
+		uid: "c655bc3c",
+		type: "item",
+		team_reward: 1b,
+		auto: "enabled",
+		item: "minecraft:emerald"
+	},
+	{
+		uid: "c2a9abd0",
+		type: "xp",
+		team_reward: 1b,
+		auto: "enabled",
+		xp: 10
+	}]
+}

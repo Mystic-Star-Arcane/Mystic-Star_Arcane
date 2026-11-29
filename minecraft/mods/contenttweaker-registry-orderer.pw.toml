@@ -1,0 +1,13 @@
+name = "ContentTweaker Registry Orderer"
+filename = "CoTRO-1.12.2-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a75abbc5493cca23a212b6f9fc96c08bb453ccd1"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5598843
+project-id = 488116

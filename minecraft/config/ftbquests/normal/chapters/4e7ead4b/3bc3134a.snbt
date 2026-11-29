@@ -1,0 +1,24 @@
+{
+	title: "不会停手的！",
+	x: 0.0d,
+	y: 8.5d,
+	text: [
+		"高贵的珍稀资源代表。"
+	],
+	dependencies: [
+		"edb47426"
+	],
+	tasks: [{
+		uid: "d4a06319",
+		type: "item",
+		items: [{
+			item: "minecraft:diamond"
+		}]
+	}],
+	rewards: [{
+		uid: "ebe8f22d",
+		type: "item",
+		item: "minecraft:diamond_ore",
+		count: 32
+	}]
+}

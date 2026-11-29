@@ -1,0 +1,2 @@
+mods.advancedbotany.AdvancedPlate.addRecipe(<ae2_meteorite_addon:mana_quartz>,[<botania:quartz:1>, <appliedenergistics2:material>, <minecraft:quartz>], 100000, 0x0060bc);
+mods.advancedbotany.AdvancedPlate.addRecipe(<contenttweaker:mana_quartz_block>,[<botania:quartztypemana>, <appliedenergistics2:quartz_block>, <minecraft:quartz_block>], 400000, 0x0060bc);

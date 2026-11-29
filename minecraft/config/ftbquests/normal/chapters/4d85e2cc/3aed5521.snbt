@@ -1,0 +1,17 @@
+{
+	x: 3.5d,
+	y: -3.0d,
+	text: [
+		"渗透附魔台是一种新型的附魔台，允许你挑选在物品上附魔玩家指定的附魔属性，当然这会根据附魔消耗特定的东西。"
+	],
+	dependencies: [
+		"93974caf"
+	],
+	tasks: [{
+		uid: "4724c872",
+		type: "item",
+		items: [{
+			item: "thaumictinkerer:osmotic_enchanter"
+		}]
+	}]
+}

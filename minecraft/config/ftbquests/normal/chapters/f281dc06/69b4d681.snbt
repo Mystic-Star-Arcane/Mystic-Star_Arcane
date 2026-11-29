@@ -1,0 +1,57 @@
+{
+	title: "主世界矿物",
+	x: 6.0d,
+	y: 1.0d,
+	text: [
+		"辐照金属——生成于主世界高度坐标在12~32的石头之中；",
+		"",
+		"镓——生成于主世界高度坐标在12~24的石头中，需要镐力：挖掘等级5（杜兰特）；",
+		"",
+		"过载水晶——生成于主世界高度坐标在75~100的石头中，一般在高山生物群系；",
+		"",
+		"雷电石——生成于主世界高度坐标在24~48的石头中，且不会暴露在空气中；",
+		"",
+		"聚变——生成于主世界高度坐标在1~6的基岩中，分布极少，且大部分为基岩基矿石，需要镐力：挖掘等级4（钴）。"
+	],
+	dependencies: [
+		"a4a4c93b"
+	],
+	tasks: [{
+		uid: "6fb883a1",
+		type: "item",
+		items: [{
+			item: "moretcon:oreirradium"
+		}]
+	},
+	{
+		uid: "c384d6eb",
+		type: "item",
+		items: [{
+			item: "moretcon:oregallium"
+		}]
+	},
+	{
+		uid: "3e132811",
+		type: "item",
+		items: [{
+			item: "moretcon:gemgarstone"
+		}]
+	},
+	{
+		uid: "e94b83b9",
+		type: "item",
+		items: [{
+			item: "moretcon:gemelectarite"
+		}]
+	},
+	{
+		uid: "d10d2edf",
+		type: "item",
+		items: [{
+			item: "moretcon:orefusionite"
+		},
+		{
+			item: "moretcon:orebedrockfusionite"
+		}]
+	}]
+}

@@ -1,0 +1,17 @@
+{
+	x: -11.5d,
+	y: 15.0d,
+	text: [
+		"堪称ae2自动化最难受的工作台。"
+	],
+	dependencies: [
+		"fbf1b9ca"
+	],
+	tasks: [{
+		uid: "37049390",
+		type: "item",
+		items: [{
+			item: "forestry:carpenter"
+		}]
+	}]
+}

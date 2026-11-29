@@ -1,0 +1,13 @@
+name = "AE2 Better Magnet Card"
+filename = "BetterMagnetCard-1.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "898f0f999e7ad2246329338fb3f9d65b51332842"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8490176
+project-id = 1475753

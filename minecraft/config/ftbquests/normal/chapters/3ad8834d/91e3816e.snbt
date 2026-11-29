@@ -1,0 +1,20 @@
+{
+	title: "模块化超临界移相器",
+	x: 19.5d,
+	y: 3.5d,
+	text: [
+		"相比于MEK的超临界移相器，这个多方块结构版明显拥有更高的反物质产量和生产速率。",
+		"是MEK的1024倍！"
+	],
+	dependencies: [
+		"cbb345b8"
+	],
+	tasks: [{
+		uid: "3482e487",
+		type: "item",
+		items: [{
+			item: "modularmachinery:supercriticalphaseshifter_controller"
+		}],
+		ignore_nbt: 1b
+	}]
+}

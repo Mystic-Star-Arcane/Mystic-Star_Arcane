@@ -1,0 +1,28 @@
+{
+	x: 0.0d,
+	y: -5.0d,
+	shape: "hexagon",
+	text: [
+		"放入海蓝宝石或水晶石后，聚星缸可从其表面收集星能液，当然，最好露天放置。",
+		"",
+		"聚星缸其实还可以收集水和岩浆。",
+		"",
+		"聚星缸可以用管道进行自动化，其底部可以输入物品并输出流体，xnet或末影接口都是不错的选择。"
+	],
+	dependencies: [
+		"c57829b6"
+	],
+	tasks: [{
+		uid: "77c7b0c3",
+		type: "item",
+		items: [{
+			item: "astralsorcery:blockwell"
+		}]
+	}],
+	rewards: [{
+		uid: "7b4bcd6e",
+		type: "item",
+		item: "astralsorcery:blockwell",
+		count: 5
+	}]
+}

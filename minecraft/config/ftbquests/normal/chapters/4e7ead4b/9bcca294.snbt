@@ -1,0 +1,20 @@
+{
+	x: 1.5d,
+	y: 14.0d,
+	dependencies: [
+		"14228c5f"
+	],
+	tasks: [{
+		uid: "184b9a12",
+		type: "item",
+		items: [{
+			item: "minecraft:quartz"
+		}]
+	}],
+	rewards: [{
+		uid: "577c7e9b",
+		type: "item",
+		item: "minecraft:quartz_ore",
+		count: 32
+	}]
+}

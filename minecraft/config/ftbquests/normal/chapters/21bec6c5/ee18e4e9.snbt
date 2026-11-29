@@ -1,0 +1,18 @@
+{
+	title: "恒星电容",
+	x: -7.0d,
+	y: 0.0d,
+	text: [
+		"恒星电容是5级电容，能为机器提供恒星般（13倍）的性能。"
+	],
+	dependencies: [
+		"b5f05e9c"
+	],
+	tasks: [{
+		uid: "f69a8b90",
+		type: "item",
+		items: [{
+			item: "enderio:item_capacitor_stellar"
+		}]
+	}]
+}

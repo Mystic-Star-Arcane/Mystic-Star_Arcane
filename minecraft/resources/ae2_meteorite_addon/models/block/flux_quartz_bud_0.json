@@ -1,0 +1,6 @@
+{
+  "parent": "block/cross",
+  "textures": {
+    "cross": "ae2_meteorite_addon:blocks/small_flux_quartz_bud"
+  }
+}

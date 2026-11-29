@@ -1,0 +1,17 @@
+{
+	x: -18.0d,
+	y: 13.0d,
+	text: [
+		"百分百获得蜂蜜汁。"
+	],
+	dependencies: [
+		"8f0806b4"
+	],
+	tasks: [{
+		uid: "82120a1e",
+		type: "item",
+		items: [{
+			item: "forestry:bee_combs 1 5"
+		}]
+	}]
+}

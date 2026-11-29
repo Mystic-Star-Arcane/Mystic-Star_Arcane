@@ -1,0 +1,33 @@
+{
+	title: "6级材料",
+	x: 13.0d,
+	y: -5.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"55d5ace5",
+		"4959ab0f"
+	],
+	tasks: [{
+		uid: "1209294d",
+		type: "item",
+		items: [{
+			item: "taiga:nucleum_ingot"
+		}]
+	},
+	{
+		uid: "e93e3a23",
+		type: "item",
+		items: [{
+			item: "taiga:valyrium_ore"
+		}]
+	},
+	{
+		uid: "9a6e823c",
+		type: "item",
+		items: [{
+			item: "taiga:uru_ore"
+		}]
+	}]
+}

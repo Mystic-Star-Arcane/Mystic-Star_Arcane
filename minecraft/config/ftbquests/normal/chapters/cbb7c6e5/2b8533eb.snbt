@@ -1,0 +1,25 @@
+{
+	title: "经久不息",
+	x: -1.0d,
+	y: 5.0d,
+	text: [
+		"生存，乃第一要义！"
+	],
+	dependencies: [
+		"fd0d6f1e"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "9ad454a7",
+		type: "stat",
+		icon: "minecraft:totem_of_undying",
+		stat: "stat.timeSinceDeath",
+		value: 1000000
+	}],
+	rewards: [{
+		uid: "9c4ee285",
+		type: "item",
+		item: "avaritia:block_resource",
+		count: 16
+	}]
+}

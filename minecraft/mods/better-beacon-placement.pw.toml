@@ -1,0 +1,13 @@
+name = "Better Beacon Placement"
+filename = "betterbeaconplacement_1.12.2-1.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5a66abf1330baa83913dfe1e4e8b19ecd64dc694"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 3220764
+project-id = 350018

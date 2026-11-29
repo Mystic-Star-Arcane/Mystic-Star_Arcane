@@ -1,0 +1,13 @@
+name = "Better Sprint Plus"
+filename = "bettersprint-forge-1.12.2-1.5.5-fix.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "091999689792e8771d1cf6227aa0e30c5ed98e8b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9347573
+project-id = 1727947

@@ -1,0 +1,21 @@
+{
+	title: "压缩",
+	x: -21.0d,
+	y: 0.0d,
+	shape: "gear",
+	text: [
+		"压缩机是一种通过压缩来制作高级材料的机器，主要用于压缩碳板、高级合金板等。",
+		"",
+		"其功率为2EU/t，工作一次耗时15s。"
+	],
+	dependencies: [
+		"3e34acc6"
+	],
+	tasks: [{
+		uid: "7f6f76c5",
+		type: "item",
+		items: [{
+			item: "ic2:te 1 43"
+		}]
+	}]
+}

@@ -1,0 +1,19 @@
+{
+	title: "加压反应",
+	x: 3.0d,
+	y: 3.0d,
+	text: [
+		"加压反应室的作用是利用流体、化学品和固体反应，生成另一种固体和化学品的机器，主要用来制作乙烯（化学品）或高密度聚乙烯丸。"
+	],
+	dependencies: [
+		"384842bc"
+	],
+	tasks: [{
+		uid: "c396bee7",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock2 1 10"
+		}],
+		ignore_nbt: 1b
+	}]
+}

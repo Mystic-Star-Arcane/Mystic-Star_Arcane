@@ -1,0 +1,28 @@
+{
+	title: "初始化",
+	icon: "minecraft:grass",
+	disable_toast: 1b,
+	x: -1.5d,
+	y: 0.0d,
+	shape: "square",
+	text: [
+		"初始化领地数量等。"
+	],
+	tasks: [{
+		uid: "df289516",
+		type: "dimension",
+		dim: 0
+	}],
+	rewards: [{
+		uid: "03af6181",
+		type: "command",
+		auto: "enabled",
+		command: "/ranks set_permission player ftbutilities.chunkloader.max_chunks 0"
+	},
+	{
+		uid: "3f30d26f",
+		type: "command",
+		auto: "enabled",
+		command: "/ranks set_permission player ftbutilities.claims.max_chunks 100"
+	}]
+}

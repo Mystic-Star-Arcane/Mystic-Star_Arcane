@@ -1,0 +1,67 @@
+{
+	title: "故障系列",
+	x: 9.0d,
+	y: 17.0d,
+	text: [
+		"用灌注故障锭制作的武器和装备有多强力，看一看它们的数值和加成面板就知道了。",
+		"",
+		"有了它们，你可以更快地提升模型等级、获得更多的原始生物物质，同时掌握飞行能力。"
+	],
+	dependencies: [
+		"42e2cdd8"
+	],
+	tasks: [{
+		uid: "c58ffbca",
+		type: "item",
+		items: [{
+			item: "deepmoblearning:glitch_infused_sword"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "2f5402ec",
+		type: "item",
+		items: [{
+			id: "deepmoblearning:glitch_infused_helmet",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "9d2e6542",
+		type: "item",
+		items: [{
+			id: "deepmoblearning:glitch_infused_chestplate",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "c470a471",
+		type: "item",
+		items: [{
+			id: "deepmoblearning:glitch_infused_leggings",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "5207eaf7",
+		type: "item",
+		items: [{
+			id: "deepmoblearning:glitch_infused_boots",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "935ba103",
+		type: "item",
+		item: "deepmoblearning:extraction_chamber"
+	}]
+}

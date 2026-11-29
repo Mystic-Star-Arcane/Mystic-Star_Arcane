@@ -1,0 +1,41 @@
+{
+	title: "工程师蓝图:制作组件",
+	x: -2.0d,
+	y: 2.0d,
+	text: [
+		"沉浸工程的工业零件制造要从蓝图开始。",
+		"",
+		"如果你想知道钢从哪来，可以去eio、nco、ic2、匠魂2或者沉浸工程本身中寻找方法。"
+	],
+	dependencies: [
+		"b3edcd96"
+	],
+	tasks: [{
+		uid: "fe14080a",
+		type: "item",
+		items: [{
+			id: "immersiveengineering:blueprint",
+			tag: {
+				blueprint: "components"
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "f246476a",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:material 1 8"
+		},
+		{
+			item: "immersiveengineering:material 1 9"
+		},
+		{
+			item: "immersiveengineering:material 1 26"
+		},
+		{
+			item: "immersiveengineering:material 1 27"
+		}]
+	}]
+}

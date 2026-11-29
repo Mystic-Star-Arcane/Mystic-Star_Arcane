@@ -1,0 +1,24 @@
+{
+	title: "模块化UU生产",
+	x: -27.0d,
+	y: -4.0d,
+	text: [
+		"液态UU物质的本质来源是能量，实际上其生产也是由能量直接转变而来。",
+		"",
+		"如果能将光子太阳能的强大产能数值直接应用于生产UU，其效率必可以得到极大地提升！"
+	],
+	dependencies: [
+		"205915e9",
+		"d26fc825"
+	],
+	tasks: [{
+		uid: "aaa8e83d",
+		type: "item",
+		items: [{
+			item: "modularmachinery:giantuumatterreplicator_controller"
+		},
+		{
+			item: "modularmachinery:giantuumatterreplicator_factory_controller"
+		}]
+	}]
+}

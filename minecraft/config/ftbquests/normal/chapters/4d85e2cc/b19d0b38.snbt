@@ -1,0 +1,30 @@
+{
+	title: "神秘能源与封包",
+	x: 11.0d,
+	y: 3.5d,
+	shape: "rsquare",
+	text: [
+		"你已经受够神秘6里这些老玩意的合成与存储方式了，你打算结合ae2亲手打造一套更高效的合成与存储系统。"
+	],
+	dependencies: [
+		"d41846ab"
+	],
+	tasks: [{
+		uid: "2481c1f2",
+		type: "observation",
+		title: "扫描ME控制器",
+		icon: "appliedenergistics2:controller",
+		match_type: "block_id",
+		match: "appliedenergistics2:controller",
+		timer: 20L
+	},
+	{
+		uid: "a459a891",
+		type: "observation",
+		title: "扫描封包机",
+		icon: "packagedauto:packager",
+		match_type: "block_id",
+		match: "packagedauto:packager",
+		timer: 20L
+	}]
+}

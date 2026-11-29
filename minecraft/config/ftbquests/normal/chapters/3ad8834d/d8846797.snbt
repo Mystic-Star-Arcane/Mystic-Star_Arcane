@@ -1,0 +1,28 @@
+{
+	title: "高级材料",
+	x: -1.0d,
+	y: 0.0d,
+	shape: "hexagon",
+	text: [
+		"向钢锭中注入红石可获得富集合金。",
+		"",
+		"当然你也可以直接向铁锭中注入红石，只是这样所得的富集合金产物数量很少，但是前期铁锭还是很缺的。（什么，你说煤炭？那不是烂大街的嘛///）"
+	],
+	dependencies: [
+		"884cd135"
+	],
+	tasks: [{
+		uid: "e8a6d30d",
+		type: "item",
+		items: [{
+			item: "mekanism:enrichedalloy"
+		}]
+	},
+	{
+		uid: "216fcfd8",
+		type: "item",
+		items: [{
+			item: "mekanism:controlcircuit 1 1"
+		}]
+	}]
+}

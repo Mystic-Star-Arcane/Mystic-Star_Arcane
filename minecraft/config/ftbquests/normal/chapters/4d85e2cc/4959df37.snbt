@@ -1,0 +1,23 @@
+{
+	x: -14.0d,
+	y: -1.0d,
+	text: [
+		"融合光、暗与守护者的力量，最终得到来自世界意志的邀战！"
+	],
+	dependencies: [
+		"f76f2c9b",
+		"c86326f6"
+	],
+	tasks: [{
+		uid: "2aa3a8a9",
+		type: "item",
+		items: [{
+			item: "extrabotany:material 1 6"
+		}]
+	}],
+	rewards: [{
+		uid: "c44d4550",
+		type: "item",
+		item: "extrabotany:material 1 6"
+	}]
+}

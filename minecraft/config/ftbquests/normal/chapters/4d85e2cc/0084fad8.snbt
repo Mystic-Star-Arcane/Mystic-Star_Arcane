@@ -1,0 +1,27 @@
+{
+	x: -2.0d,
+	y: -4.0d,
+	text: [
+		"星辉转继器是共鸣祭坛和五彩合成时不可或缺的装置。",
+		"",
+		"根据星芒宝典，星辉转继器还可用于建造小型星能牵引装置——聚能祭坛，如若你觉得合成时所需星能不足，可以搭建几个。",
+		"",
+		"这个小型多方块结构在星芒宝典上有详细说明，可以自行查阅。"
+	],
+	dependencies: [
+		"9519ff67"
+	],
+	tasks: [{
+		uid: "e3c6000c",
+		type: "item",
+		items: [{
+			item: "astralsorcery:blockattunementrelay"
+		}]
+	}],
+	rewards: [{
+		uid: "aacc0fb2",
+		type: "item",
+		item: "astralsorcery:blockattunementrelay",
+		count: 4
+	}]
+}

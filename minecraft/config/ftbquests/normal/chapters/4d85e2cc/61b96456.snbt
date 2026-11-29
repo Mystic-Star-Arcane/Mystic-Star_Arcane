@@ -1,0 +1,15 @@
+{
+	x: -7.0d,
+	y: 9.5d,
+	dependencies: [
+		"ae0b9d0a",
+		"b49ca806"
+	],
+	tasks: [{
+		uid: "b9de9432",
+		type: "item",
+		items: [{
+			item: "thaumadditions:mithminite_fabric"
+		}]
+	}]
+}

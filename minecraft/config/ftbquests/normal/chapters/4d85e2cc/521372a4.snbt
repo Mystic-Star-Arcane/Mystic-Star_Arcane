@@ -1,0 +1,29 @@
+{
+	title: "灵宝工具",
+	x: 5.0d,
+	y: -9.5d,
+	text: [
+		"灵宝工具有没有辜负期待呢？"
+	],
+	dependencies: [
+		"7d80dc1e"
+	],
+	tasks: [{
+		uid: "2e11f55f",
+		type: "item",
+		items: [{
+			item: "thaumictinkerer:ichorium_pick"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "ba65d055",
+		type: "item",
+		items: [{
+			item: "thaumictinkerer:ichorium_pick_adv"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,20 @@
+{
+	title: "征服异界",
+	icon: "thaumicaugmentation:capstone 1 2",
+	x: 11.0d,
+	y: 0.5d,
+	text: [
+		"门的彼岸或许诡异遍布，但是，早已主宰多个维度的力量的你，有的只是兴奋与激动。",
+		"",
+		"风险即是宝藏！"
+	],
+	dependencies: [
+		"1810dbb0"
+	],
+	tasks: [{
+		uid: "d0f89aa1",
+		type: "dimension",
+		title: "访问虚域",
+		dim: 14676
+	}]
+}

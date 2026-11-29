@@ -1,0 +1,21 @@
+{
+	title: "棉花糖",
+	x: 4.0d,
+	y: 8.0d,
+	text: [
+		"熔化明胶+水=水合明胶，",
+		"水合明胶+熔化糖=熔化棉花糖。",
+		"",
+		"简而言之，原料为明胶、水、糖，制作主要用到流体混合机，用匠魂炉也可以。"
+	],
+	dependencies: [
+		"415e0102"
+	],
+	tasks: [{
+		uid: "f67f4a78",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:marshmallow"
+		}]
+	}]
+}

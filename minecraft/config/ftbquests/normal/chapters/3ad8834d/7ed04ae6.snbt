@@ -1,0 +1,18 @@
+{
+	title: "渗透器",
+	x: 7.0d,
+	y: 9.0d,
+	text: [
+		"nco的渗透器能运行的配方很少，主要用于生产碳化硅陶瓷基复合材料，进而合成强力的涡轮转子叶片。"
+	],
+	dependencies: [
+		"419bbfba"
+	],
+	tasks: [{
+		uid: "b419e47b",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:infiltrator_controller"
+		}]
+	}]
+}

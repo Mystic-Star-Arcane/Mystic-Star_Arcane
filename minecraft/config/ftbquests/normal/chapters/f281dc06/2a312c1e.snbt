@@ -1,0 +1,20 @@
+{
+	title: "不需要鸡蛋的简便蛋糕",
+	x: -12.0d,
+	y: 4.0d,
+	text: [
+		"这应该是不需要鸡蛋且制作最简便的蛋糕了吧。",
+		"",
+		"贪食花可能会喜欢的。"
+	],
+	dependencies: [
+		"103ddec2"
+	],
+	tasks: [{
+		uid: "98416b93",
+		type: "item",
+		items: [{
+			item: "harvestcraft:carrotcakeitem"
+		}]
+	}]
+}

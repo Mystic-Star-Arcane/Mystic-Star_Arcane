@@ -1,0 +1,13 @@
+name = "BetterChunkCulling"
+filename = "BetterChunkCulling-1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "74ebae742ffed2a95d1a964a02762d8696413f36"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9379022
+project-id = 1696467

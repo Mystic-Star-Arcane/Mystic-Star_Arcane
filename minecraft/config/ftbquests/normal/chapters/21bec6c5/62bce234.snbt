@@ -1,0 +1,21 @@
+{
+	title: "机器框架",
+	x: -15.0d,
+	y: -5.0d,
+	shape: "hexagon",
+	text: [
+		"机器框架是rftools系列制作机器设备的基础材料。",
+		"",
+		"（到底有多少个机器框架呀恼）"
+	],
+	dependencies: [
+		"2941162c"
+	],
+	tasks: [{
+		uid: "b54e262e",
+		type: "item",
+		items: [{
+			item: "rftools:machine_frame"
+		}]
+	}]
+}

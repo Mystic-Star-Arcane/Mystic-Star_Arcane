@@ -1,0 +1,13 @@
+name = "Actinium -  Vintage Optimization"
+filename = "Actinium-beta-0.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e145b04d81d65920ef0121feaf15319ce0c1e5d6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9871109
+project-id = 1650442

@@ -1,0 +1,34 @@
+{
+	title: "部件制作",
+	x: 4.0d,
+	y: -1.0d,
+	text: [
+		"利用木制模具和可以用于制作工具的低级材料，可以在部件加工台上手搓出相应的部件。",
+		"",
+		"但是，一些高级材料，如金属，手搓部件是搓不动的，需要用到浇注。"
+	],
+	dependencies: [
+		"55e34a64"
+	],
+	tasks: [{
+		uid: "04b858c2",
+		type: "item",
+		items: [{
+			id: "tconstruct:pick_head",
+			tag: {
+				Material: "wood"
+			}
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "1e5aec09",
+		type: "item",
+		item: {
+			id: "tconstruct:pick_head",
+			tag: {
+				Material: "iron"
+			}
+		}
+	}]
+}

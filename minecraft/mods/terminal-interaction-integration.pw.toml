@@ -1,0 +1,13 @@
+name = "Terminal Interaction Integration"
+filename = "terminal_interaction_integration-1.2.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e89d528580fcc478dec4bfb613c5f804fee65798"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9610676
+project-id = 1541790

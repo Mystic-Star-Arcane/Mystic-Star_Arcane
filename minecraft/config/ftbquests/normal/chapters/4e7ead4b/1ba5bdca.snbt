@@ -1,0 +1,23 @@
+{
+	title: "沼泽",
+	x: -2.0d,
+	y: -0.5d,
+	text: [
+		"来自沼泽的幽静。"
+	],
+	dependencies: [
+		"55dbad15"
+	],
+	tasks: [{
+		uid: "4a31c4fe",
+		type: "biome",
+		icon: "minecraft:waterlily",
+		biome: "minecraft:swampland"
+	}],
+	rewards: [{
+		uid: "3a68c2b5",
+		type: "item",
+		item: "minecraft:slime_ball",
+		count: 32
+	}]
+}

@@ -1,0 +1,18 @@
+{
+	title: "聚乙烯",
+	x: 3.0d,
+	y: 4.0d,
+	text: [
+		"聚乙烯，一种高分子塑料？"
+	],
+	dependencies: [
+		"13bae4db"
+	],
+	tasks: [{
+		uid: "4e87e8d9",
+		type: "item",
+		items: [{
+			item: "mekanism:hdpe_pellet"
+		}]
+	}]
+}

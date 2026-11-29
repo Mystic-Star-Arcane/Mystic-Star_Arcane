@@ -1,0 +1,20 @@
+{
+	title: "清洗（五倍矿其二）",
+	x: 5.0d,
+	y: -4.0d,
+	text: [
+		"化学清洗机的作用是用水将矿物浆液（化学品）清洗成纯净的矿物浆液（化学品）。"
+	],
+	dependencies: [
+		"598dd733",
+		"797d24fe"
+	],
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "bead4d83",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock2 1 7"
+		}]
+	}]
+}

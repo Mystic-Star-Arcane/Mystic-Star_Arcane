@@ -1,0 +1,28 @@
+{
+	title: "1 经验：4x铜锭",
+	icon: "thermalfoundation:material 1 128",
+	disable_toast: 1b,
+	x: -3.0d,
+	y: -2.0d,
+	text: [
+		""
+	],
+	can_repeat: 1b,
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"f570a5c9",
+		"41ff9c31"
+	],
+	tasks: [{
+		uid: "c4348ef8",
+		type: "xp",
+		value: 1L,
+		points: 0b
+	}],
+	rewards: [{
+		uid: "03e2e1cc",
+		type: "item",
+		item: "thermalfoundation:material 1 128",
+		count: 4
+	}]
+}

@@ -1,0 +1,18 @@
+{
+	x: 12.5d,
+	y: -1.0d,
+	text: [
+		"某层门的钥匙？"
+	],
+	dependencies: [
+		"eb505d57"
+	],
+	tasks: [{
+		uid: "6b889913",
+		type: "item",
+		items: [{
+			item: "thaumicaugmentation:eldritch_lock_key"
+		}],
+		ignore_nbt: 1b
+	}]
+}

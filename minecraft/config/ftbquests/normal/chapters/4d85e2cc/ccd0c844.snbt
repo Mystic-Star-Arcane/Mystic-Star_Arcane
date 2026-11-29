@@ -1,0 +1,34 @@
+{
+	title: "药水鸡尾酒",
+	x: -9.5d,
+	y: -1.5d,
+	text: [
+		"将由精灵烧瓶酿造的药水和魔力鸡尾酒混合合成，可获得容量更大的药水鸡尾酒！"
+	],
+	dependencies: [
+		"9af23c8a",
+		"1e04634a"
+	],
+	tasks: [{
+		uid: "1abae443",
+		type: "item",
+		items: [{
+			id: "extrabotany:cocktail",
+			tag: {
+				brewKey: "healing"
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "4e5a6011",
+		type: "item",
+		item: {
+			id: "extrabotany:cocktail",
+			tag: {
+				brewKey: "absorption"
+			}
+		}
+	}]
+}

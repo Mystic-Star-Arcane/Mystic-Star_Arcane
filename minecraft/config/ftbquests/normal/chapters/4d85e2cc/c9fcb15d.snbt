@@ -1,0 +1,23 @@
+{
+	title: "秘银",
+	x: -3.0d,
+	y: 8.5d,
+	text: [
+		"由虚空锭注魔，或者由蕴魔秘银锭炼金而得的神性材料。"
+	],
+	dependencies: [
+		"0cb57380"
+	],
+	tasks: [{
+		uid: "760ddd0a",
+		type: "item",
+		items: [{
+			item: "thaumadditions:mithrillium_ingot"
+		}]
+	}],
+	rewards: [{
+		uid: "9a2493d6",
+		type: "item",
+		item: "thaumadditions:mithrillium_ingot"
+	}]
+}

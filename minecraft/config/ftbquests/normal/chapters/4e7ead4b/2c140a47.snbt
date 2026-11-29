@@ -1,0 +1,31 @@
+{
+	title: "原始“畜牧业”",
+	x: -3.5d,
+	y: 3.0d,
+	text: [
+		"还是乱杀来的快。"
+	],
+	dependencies: [
+		"f515a753"
+	],
+	tasks: [{
+		uid: "1cbcb78b",
+		type: "item",
+		items: [{
+			item: "minecraft:wool"
+		},
+		{
+			item: "minecraft:feather"
+		},
+		{
+			item: "minecraft:leather"
+		}],
+		count: 16L
+	}],
+	rewards: [{
+		uid: "b72fc8b2",
+		type: "item",
+		item: "minecraft:cooked_porkchop",
+		count: 32
+	}]
+}

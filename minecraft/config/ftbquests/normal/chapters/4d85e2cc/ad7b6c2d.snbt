@@ -1,0 +1,25 @@
+{
+	x: 1.0d,
+	y: -3.5d,
+	text: [
+		"砂轮是用于打磨的工作台，可将锭磨成粉。",
+		"",
+		"砂轮还可用于提升水晶石抛光度，但会消耗水晶石本身的尺寸，尺寸归零的水晶石会直接消失。"
+	],
+	dependencies: [
+		"c57829b6"
+	],
+	tasks: [{
+		uid: "40cfc903",
+		type: "item",
+		items: [{
+			item: "astralsorcery:blockmachine 1 1"
+		}]
+	}],
+	rewards: [{
+		uid: "f08b0ebd",
+		type: "item",
+		item: "astralsorcery:blockmarble",
+		count: 64
+	}]
+}

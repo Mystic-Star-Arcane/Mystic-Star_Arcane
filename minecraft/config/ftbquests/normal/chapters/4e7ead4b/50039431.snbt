@@ -1,0 +1,20 @@
+{
+	x: 3.0d,
+	y: 14.0d,
+	dependencies: [
+		"14228c5f"
+	],
+	tasks: [{
+		uid: "47be2766",
+		type: "item",
+		items: [{
+			item: "minecraft:glowstone_dust"
+		}]
+	}],
+	rewards: [{
+		uid: "62ea4afb",
+		type: "item",
+		item: "minecraft:glowstone",
+		count: 32
+	}]
+}

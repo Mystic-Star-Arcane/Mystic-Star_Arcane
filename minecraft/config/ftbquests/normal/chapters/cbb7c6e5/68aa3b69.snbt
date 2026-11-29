@@ -1,0 +1,26 @@
+{
+	title: "万古长存",
+	x: -1.0d,
+	y: 8.0d,
+	text: [
+		"无尽岁月，唯你生生不息！",
+		"",
+		"若能18天不死的话……"
+	],
+	dependencies: [
+		"452eab42"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "c654f702",
+		type: "stat",
+		icon: "minecraft:totem_of_undying",
+		stat: "stat.timeSinceDeath",
+		value: 30000000
+	}],
+	rewards: [{
+		uid: "e3230bce",
+		type: "item",
+		item: "avaritia:resource 1 5"
+	}]
+}

@@ -1,0 +1,25 @@
+{
+	title: "硬化强化升级",
+	x: -8.0d,
+	y: -7.0d,
+	text: [
+		"制作较为容易的热力升级套件。"
+	],
+	dependencies: [
+		"9a0dcf25"
+	],
+	tasks: [{
+		uid: "2ae67bd1",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:upgrade"
+		}]
+	},
+	{
+		uid: "8f86db03",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:upgrade 1 1"
+		}]
+	}]
+}

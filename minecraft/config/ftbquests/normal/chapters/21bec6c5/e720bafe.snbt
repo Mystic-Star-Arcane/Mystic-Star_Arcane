@@ -1,0 +1,26 @@
+{
+	title: "速度升级",
+	x: -5.5d,
+	y: -2.5d,
+	text: [
+		"升级：辅助接受线圈是一种通用的机器增强组件，能够很好地加快热力机器的工作速度，但自然要消耗更多能量。",
+		"",
+		"n个线圈升级，能将机器功率提升到原来的（n+1）倍，但是耗能会增加（10*n）%。"
+	],
+	dependencies: [
+		"43188b27"
+	],
+	tasks: [{
+		uid: "e928419a",
+		type: "item",
+		items: [{
+			item: "thermalexpansion:augment 1 128"
+		}]
+	}],
+	rewards: [{
+		uid: "b5f8b06e",
+		type: "item",
+		item: "thermalexpansion:augment 1 128",
+		count: 3
+	}]
+}

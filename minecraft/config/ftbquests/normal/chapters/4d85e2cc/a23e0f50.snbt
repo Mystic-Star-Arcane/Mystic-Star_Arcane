@@ -1,0 +1,26 @@
+{
+	title: "黄铜锭",
+	x: 5.0d,
+	y: 8.5d,
+	text: [
+		"由铜锭炼金而得的基础材料。"
+	],
+	dependencies: [
+		"0b55c7c8"
+	],
+	tasks: [{
+		uid: "e7d24378",
+		type: "item",
+		items: [{
+			item: "thaumcraft:ingot 1 2"
+		}],
+		count: 3L
+	}],
+	rewards: [{
+		uid: "a9624061",
+		type: "item",
+		item: "thaumcraft:plate",
+		count: 3,
+		only_one: 1b
+	}]
+}

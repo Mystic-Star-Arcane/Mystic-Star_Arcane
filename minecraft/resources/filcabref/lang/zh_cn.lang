@@ -1,0 +1,21 @@
+itemGroup.filcabref=文档柜：重生
+
+tile.filcabref:filing_cabinet0.name=文档柜
+tile.filcabref:filing_cabinet1.name=高级文档柜
+
+item.filcabref:material0.name=铁制框架
+item.filcabref:material1.name=金制框架
+item.filcabref:material2.name=容量升级
+
+filcabref.container.filing_cabinet.basic=文档柜
+filcabref.container.filing_cabinet.advanced=高级文档柜
+
+filcabref.misc.tooltip.filing_cabinet.basic=存储同一种物品的不同变种。
+filcabref.misc.tooltip.filing_cabinet.advanced=存储不可堆叠物品。
+filcabref.misc.tooltip.capacity_upgrade=增加文档柜容量。
+filcabref.misc.tooltip.cabinet_info.slot_use=已用槽位：%d/%d（%s）
+filcabref.misc.tooltip.cabinet_info.item_use=物品总数：%d/%d（%s）
+filcabref.misc.tooltip.item_count=（已存储 %d 个）
+
+filcabref.misc.notif.capacity_upgrade.success=已安装容量升级。
+filcabref.misc.notif.capacity_upgrade.maxed=文档柜已升至最高等级！

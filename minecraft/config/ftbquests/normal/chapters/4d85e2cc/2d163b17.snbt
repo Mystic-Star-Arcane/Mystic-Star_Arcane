@@ -1,0 +1,21 @@
+{
+	title: "魔力还原",
+	x: -11.0d,
+	y: 5.5d,
+	text: [
+		"液化的魔力自然也可以被还原。"
+	],
+	dependencies: [
+		"28a27c1e"
+	],
+	tasks: [{
+		uid: "926b8a50",
+		type: "item",
+		items: [{
+			item: "modularmachinery:manareducer_controller"
+		},
+		{
+			item: "modularmachinery:manareducer_factory_controller"
+		}]
+	}]
+}

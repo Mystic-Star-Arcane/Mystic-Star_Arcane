@@ -1,0 +1,23 @@
+{
+	x: 3.0d,
+	y: 21.0d,
+	text: [
+		"聚合粘土是自动化的原料，量产是必要的。"
+	],
+	dependencies: [
+		"063b84a9"
+	],
+	tasks: [{
+		uid: "8d607abb",
+		type: "item",
+		items: [{
+			item: "deepmoblearning:polymer_clay"
+		}]
+	}],
+	rewards: [{
+		uid: "655a65f2",
+		type: "item",
+		item: "deepmoblearning:polymer_clay",
+		count: 64
+	}]
+}

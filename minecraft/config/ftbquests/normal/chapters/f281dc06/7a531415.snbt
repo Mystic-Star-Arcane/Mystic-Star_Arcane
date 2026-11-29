@@ -1,0 +1,17 @@
+{
+	x: 10.0d,
+	y: 3.0d,
+	dependencies: [
+		"efa9adcf"
+	],
+	tasks: [{
+		uid: "ab712b95",
+		type: "item",
+		items: [{
+			id: "tconstruct:bow_limb",
+			tag: {
+				Material: "moretcon.dematerializer"
+			}
+		}]
+	}]
+}

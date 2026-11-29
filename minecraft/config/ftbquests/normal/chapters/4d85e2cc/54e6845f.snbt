@@ -1,0 +1,29 @@
+{
+	title: "众神",
+	x: -11.0d,
+	y: -4.5d,
+	text: [
+		"这是来自寰宇植物学的众神符文，多用于制作寰宇植物学的超级魔力存储和传输设备。"
+	],
+	dependencies: [
+		"56918ee0"
+	],
+	tasks: [{
+		uid: "ae3ec109",
+		type: "item",
+		title: "众神符文",
+		items: [{
+			item: "botaniverse:morerune 1 3"
+		},
+		{
+			item: "botaniverse:morerune"
+		},
+		{
+			item: "botaniverse:morerune 1 1"
+		},
+		{
+			item: "botaniverse:morerune 1 2"
+		}],
+		count: 2L
+	}]
+}

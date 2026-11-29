@@ -1,0 +1,32 @@
+{
+	title: "“三废石”中的精华",
+	x: 10.0d,
+	y: -7.0d,
+	text: [
+		"这三种矿石分别来自安山岩堆、闪长岩堆、花岗岩堆中，它们唯一的用处就是制作地母。"
+	],
+	dependencies: [
+		"a8f35e41"
+	],
+	tasks: [{
+		uid: "cb830add",
+		type: "item",
+		items: [{
+			item: "taiga:karmesine_ore"
+		}]
+	},
+	{
+		uid: "0f0b212b",
+		type: "item",
+		items: [{
+			item: "taiga:ovium_ore"
+		}]
+	},
+	{
+		uid: "61c04ea0",
+		type: "item",
+		items: [{
+			item: "taiga:jauxum_ore"
+		}]
+	}]
+}

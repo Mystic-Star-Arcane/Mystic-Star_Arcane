@@ -1,0 +1,20 @@
+{
+	title: "模块化粉碎机",
+	x: 12.0d,
+	y: -2.0d,
+	text: [
+		"纯锇粉碎机是mek粉碎机的上位进化，具有更快的速度和更多的并列。"
+	],
+	dependencies: [
+		"d96e0ff7",
+		"afdb5ccc"
+	],
+	tasks: [{
+		uid: "9bf1ac21",
+		type: "item",
+		items: [{
+			item: "modularmachinery:pure_osmium_crusher_controller"
+		}],
+		ignore_nbt: 1b
+	}]
+}

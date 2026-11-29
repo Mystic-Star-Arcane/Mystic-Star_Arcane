@@ -1,0 +1,26 @@
+{
+	x: 22.0d,
+	y: 2.0d,
+	text: [
+		"现在，准备登上城堡，欣赏你的后花园吧！"
+	],
+	dependencies: [
+		"21aa34e7"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "86d5422b",
+		type: "item",
+		items: [{
+			item: "twilightforest:lamp_of_cinders"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "75d58dfb",
+		type: "item",
+		item: "twilightforest:trophy_pedestal",
+		count: 4
+	}]
+}

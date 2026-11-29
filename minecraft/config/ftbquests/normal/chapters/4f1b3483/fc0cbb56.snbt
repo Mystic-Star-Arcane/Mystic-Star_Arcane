@@ -1,0 +1,18 @@
+{
+	title: "无限取出源质",
+	x: 5.5d,
+	y: 2.5d,
+	text: [
+		"用无尽之力封存的源质似乎可以被无限取出！"
+	],
+	dependencies: [
+		"314d6963"
+	],
+	tasks: [{
+		uid: "11a8527d",
+		type: "item",
+		items: [{
+			item: "thaumicwonders:creative_essentia_jar"
+		}]
+	}]
+}

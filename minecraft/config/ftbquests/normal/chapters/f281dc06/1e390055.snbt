@@ -1,0 +1,25 @@
+{
+	title: "雨水控制",
+	x: -12.0d,
+	y: 17.0d,
+	text: [
+		"高级玩具。"
+	],
+	dependencies: [
+		"8da57550"
+	],
+	tasks: [{
+		uid: "f3b4f66b",
+		type: "item",
+		items: [{
+			item: "forestry:hardened_machine"
+		}]
+	},
+	{
+		uid: "46dbd08d",
+		type: "item",
+		items: [{
+			item: "forestry:rainmaker"
+		}]
+	}]
+}

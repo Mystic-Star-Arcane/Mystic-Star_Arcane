@@ -1,0 +1,13 @@
+name = "Cell Terminal"
+filename = "cell-terminal-1.6.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "491e2d69e9aafc155828ecb1c23200978fe1978d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9410230
+project-id = 1443615

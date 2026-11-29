@@ -1,0 +1,21 @@
+{
+	title: "邪术顿悟",
+	x: 13.0d,
+	y: -3.5d,
+	text: [
+		"新的知识，是毕生的追求！",
+		"",
+		"虚域，也将成为你的囊中之物。"
+	],
+	dependencies: [
+		"0eca061e"
+	],
+	tasks: [{
+		uid: "129328f9",
+		type: "item",
+		items: [{
+			item: "thaumicaugmentation:research_notes"
+		}],
+		ignore_nbt: 1b
+	}]
+}

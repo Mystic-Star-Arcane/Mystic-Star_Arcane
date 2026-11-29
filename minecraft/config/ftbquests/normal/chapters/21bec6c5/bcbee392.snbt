@@ -1,0 +1,26 @@
+{
+	title: "头颅加工",
+	x: -11.0d,
+	y: 6.0d,
+	text: [
+		"头颅装配机一种消耗能量，以头颅为主要原料，制作合成材料的机器。",
+		"",
+		"需要注意的是，该机器必须要放入斧和剪刀才能运行，每次合成，这些工具都会消耗一定耐久。"
+	],
+	dependencies: [
+		"113fe958"
+	],
+	tasks: [{
+		uid: "5b777906",
+		type: "item",
+		items: [{
+			item: "enderio:block_slice_and_splice"
+		}]
+	}],
+	rewards: [{
+		uid: "77dcfc6b",
+		type: "item",
+		item: "minecraft:skull 1 2",
+		count: 4
+	}]
+}

@@ -1,0 +1,13 @@
+name = "Advanced XRay (Neoforge Edition)"
+filename = "xray-1.12.2-1.6.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f1c65494a98cc2aae274856a7399c43c07da510d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2750239
+project-id = 256256

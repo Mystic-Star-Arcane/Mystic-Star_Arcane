@@ -1,0 +1,18 @@
+{
+	title: "全位强化2",
+	x: 4.0d,
+	y: 5.0d,
+	text: [
+		"绿宝石，可以为工具或盔甲直接增加50%的耐久度，当然，这基于该工具或盔甲本身的基础耐久度。"
+	],
+	dependencies: [
+		"93e403eb"
+	],
+	tasks: [{
+		uid: "af1425e3",
+		type: "item",
+		items: [{
+			item: "minecraft:emerald"
+		}]
+	}]
+}

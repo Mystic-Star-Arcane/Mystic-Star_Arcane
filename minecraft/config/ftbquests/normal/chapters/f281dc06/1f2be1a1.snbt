@@ -1,0 +1,26 @@
+{
+	x: 2.0d,
+	y: 14.0d,
+	text: [
+		"认知宝珠是古代咒法里通过消耗魔力来鉴定物品或法术书的工作台。",
+		"",
+		"在认知宝珠的GUI中：",
+		"左下侧放置魔力水晶，",
+		"中间放入需要鉴定的物品或法术书，",
+		"之后右侧按钮会亮起，按下后鉴定完成。",
+		"",
+		"（这比找什么不可制作的鉴定卷轴强多了不是吗？）"
+	],
+	dependencies: [
+		"8dad316f",
+		"3c70ea1f"
+	],
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "1c52bfc0",
+		type: "item",
+		items: [{
+			item: "ancientspellcraft:sphere_cognizance"
+		}]
+	}]
+}

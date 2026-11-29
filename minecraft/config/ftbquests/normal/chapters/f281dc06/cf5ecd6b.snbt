@@ -1,0 +1,47 @@
+{
+	title: "核心厨具",
+	x: -6.0d,
+	y: 4.0d,
+	text: [
+		"从搭建一间自己的多功能便携厨房开始吧。",
+		"",
+		"懒人厨房的烹饪桌是多方块厨房的核心，也是自动烹饪的关键。",
+		"对烹饪桌右击，可以显示你背包内的物品、附近厨具架所挂的厨具、冰箱内的食物、烤箱的厨具与烧制所可制作的食物，点击即可合成。",
+		"水槽可为合成食物提供水桶/水瓶（合成后不会返还桶/玻璃瓶）。需要烧制的食物需另外打开烤箱拿取。",
+		"烹饪桌只能够合成当前拥有材料一次合成的物品，除了合成食物以外，也能够制作一些合成食物的材料，比如盐，糖等。",
+		"",
+		"厨房地板也是必要的，可以用来连接不相邻的厨房方块。其它厨具只要在同一片厨房地板就可以被烹饪桌识别，从而构成一整个多方块厨房。",
+		"",
+		"你问如何彻底地全自动造美食？那还是去玩ae2吧，不过需要一个一个写配方罢了。"
+	],
+	dependencies: [
+		"baa56761"
+	],
+	tasks: [{
+		uid: "2aa3767a",
+		type: "item",
+		items: [{
+			item: "cookingforblockheads:recipe_book 1 2"
+		}]
+	},
+	{
+		uid: "f994b1cb",
+		type: "item",
+		items: [{
+			item: "cookingforblockheads:cooking_table"
+		}]
+	},
+	{
+		uid: "0465c1b3",
+		type: "item",
+		items: [{
+			item: "cookingforblockheads:kitchen_floor"
+		}]
+	}],
+	rewards: [{
+		uid: "601842da",
+		type: "item",
+		item: "cookingforblockheads:kitchen_floor",
+		count: 32
+	}]
+}

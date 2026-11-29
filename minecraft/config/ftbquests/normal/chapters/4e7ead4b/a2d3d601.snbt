@@ -1,0 +1,23 @@
+{
+	title: "河畔",
+	x: 2.0d,
+	y: -0.5d,
+	text: [
+		"来自河神的赐福。"
+	],
+	dependencies: [
+		"55dbad15"
+	],
+	tasks: [{
+		uid: "bcd9b4a9",
+		type: "biome",
+		icon: "minecraft:fishing_rod",
+		biome: "minecraft:river"
+	}],
+	rewards: [{
+		uid: "f57fd7dd",
+		type: "item",
+		item: "minecraft:reeds",
+		count: 32
+	}]
+}

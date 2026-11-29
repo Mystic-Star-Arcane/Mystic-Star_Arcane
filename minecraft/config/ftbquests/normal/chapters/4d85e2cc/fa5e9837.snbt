@@ -1,0 +1,38 @@
+{
+	title: "燃料产魔",
+	x: -2.0d,
+	y: -0.5d,
+	text: [
+		"产魔一道，向来是产线玩家最有争议之事，初来乍到，只能先试试火红莲了。",
+		"",
+		"",
+		"注：",
+		"产魔花可以直接与普通魔力池，通过森林法杖绑定魔力传输关系，这意味着不再需要那个低效魔力发射器了。"
+	],
+	dependencies: [
+		"c97b3436"
+	],
+	tasks: [{
+		uid: "9e829763",
+		type: "item",
+		items: [{
+			id: "botania:specialflower",
+			tag: {
+				type: "endoflame"
+			}
+		}],
+		count: 8L,
+		consume_items: 1b
+	}],
+	rewards: [{
+		uid: "96146a21",
+		type: "item",
+		item: {
+			id: "botania:floatingspecialflower",
+			tag: {
+				type: "endoflame"
+			}
+		},
+		count: 8
+	}]
+}

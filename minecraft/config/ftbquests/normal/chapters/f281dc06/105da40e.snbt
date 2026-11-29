@@ -1,0 +1,46 @@
+{
+	title: "维拉西恩原材料",
+	x: 13.0d,
+	y: 0.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"fbabcb57"
+	],
+	tasks: [{
+		uid: "1de1eb06",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:material 1 160"
+		}]
+	},
+	{
+		uid: "14d633ab",
+		type: "item",
+		items: [{
+			item: "moretcon:ingotfusionite"
+		}]
+	},
+	{
+		uid: "8d8c244d",
+		type: "item",
+		items: [{
+			item: "moretcon:ingotgallium"
+		}]
+	},
+	{
+		uid: "9c01f03c",
+		type: "item",
+		items: [{
+			item: "moretcon:ingotgravitonium"
+		}]
+	},
+	{
+		uid: "57516b46",
+		type: "item",
+		items: [{
+			item: "tconstruct:ingots"
+		}]
+	}]
+}

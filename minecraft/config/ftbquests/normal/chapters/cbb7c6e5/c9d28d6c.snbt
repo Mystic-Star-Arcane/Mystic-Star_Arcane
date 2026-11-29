@@ -1,0 +1,35 @@
+{
+	title: "收获满满",
+	x: -3.0d,
+	y: 2.0d,
+	shape: "diamond",
+	text: [
+		"好大的容量！"
+	],
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"94965f3c"
+	],
+	tasks: [{
+		uid: "9a254f47",
+		type: "stat",
+		icon: "minecraft:dirt",
+		stat: "stat.ae2.ItemsInserted",
+		value: 1000
+	}],
+	rewards: [{
+		uid: "3c6d644a",
+		type: "item",
+		item: "appliedenergistics2:material 1 35"
+	},
+	{
+		uid: "f92645e7",
+		type: "item",
+		item: "appliedenergistics2:material 1 54"
+	},
+	{
+		uid: "de439180",
+		type: "item",
+		item: "mekeng:gas_core_1k"
+	}]
+}

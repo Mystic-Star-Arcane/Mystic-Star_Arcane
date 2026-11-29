@@ -1,0 +1,34 @@
+{
+	title: "循环压铸",
+	x: 1.0d,
+	y: -1.0d,
+	text: [
+		"对的对的杂鱼~，就是用你的铁齿轮，先放小的，然后放大的，再放颗粒，一步一步慢慢塞进来~~~，不要塞乱了哦！",
+		"",
+		"嗯~，就这样重复~，循环~，一次、两次，好啦好啦，不要再塞啦！笨蛋，你怎么还在塞，太多了啊，五次就够啦！真的不要再塞啦！可恶的杂鱼~哦齁齁齁齁❤~不行了~不行了！❤~"
+	],
+	dependencies: [
+		"e52c681d"
+	],
+	tasks: [{
+		uid: "2fc494bd",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:material 1 24"
+		}]
+	},
+	{
+		uid: "abd9a60a",
+		type: "item",
+		items: [{
+			item: "enderio:item_material 1 11"
+		}]
+	},
+	{
+		uid: "e2b13131",
+		type: "item",
+		items: [{
+			item: "minecraft:iron_nugget"
+		}]
+	}]
+}

@@ -1,0 +1,93 @@
+{
+	title: "多彩合金",
+	x: -7.0d,
+	y: -6.0d,
+	text: [
+		"这些五颜六色的合金是热力系列中很基础的原材料，多用于热力机器升级套件的制作。",
+		"",
+		"这堆合金中，",
+		"某些合金的制作很简单，比如青铜等，金属粉末混合烧炼即可；",
+		"某些合金制作较复杂，比如流明、信素、谐振，推荐使用末影接口的合金炉进行一步的自动化合成。"
+	],
+	dependencies: [
+		"43188b27"
+	],
+	tasks: [{
+		uid: "7c243ec6",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:material 1 163"
+		}]
+	},
+	{
+		uid: "b5c8e86d",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:material 1 162"
+		}]
+	},
+	{
+		uid: "f0326f3f",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:material 1 161"
+		}]
+	},
+	{
+		uid: "ad76aa6f",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:material 1 166"
+		}]
+	},
+	{
+		uid: "d452498c",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:material 1 165"
+		}]
+	},
+	{
+		uid: "265f2172",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:material 1 167"
+		}]
+	}],
+	rewards: [{
+		uid: "adcd5257",
+		type: "item",
+		item: "thermalfoundation:material 1 163",
+		count: 4
+	},
+	{
+		uid: "a7b75ad7",
+		type: "item",
+		item: "thermalfoundation:material 1 162",
+		count: 4
+	},
+	{
+		uid: "089bda1c",
+		type: "item",
+		item: "thermalfoundation:material 1 161",
+		count: 4
+	},
+	{
+		uid: "5f05cc47",
+		type: "item",
+		item: "thermalfoundation:material 1 166",
+		count: 4
+	},
+	{
+		uid: "5087e618",
+		type: "item",
+		item: "thermalfoundation:material 1 165",
+		count: 4
+	},
+	{
+		uid: "7e99c610",
+		type: "item",
+		item: "thermalfoundation:material 1 167",
+		count: 4
+	}]
+}

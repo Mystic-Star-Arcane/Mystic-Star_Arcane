@@ -1,0 +1,24 @@
+{
+	title: "碎金之力",
+	x: 7.5d,
+	y: -7.0d,
+	text: [
+		"碎金自身的挖掘等级很低，但是它的碎裂能力十分强大，不仅能带走振金，甚至还能带走服务器公共用地方块。"
+	],
+	dependencies: [
+		"a8f35e41"
+	],
+	tasks: [{
+		uid: "5373674c",
+		type: "item",
+		items: [{
+			item: "taiga:fractum_ingot"
+		}]
+	}],
+	rewards: [{
+		uid: "20dd8eb7",
+		type: "item",
+		item: "taiga:fractum_ingot",
+		count: 3
+	}]
+}

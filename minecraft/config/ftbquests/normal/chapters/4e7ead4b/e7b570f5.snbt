@@ -1,0 +1,14 @@
+{
+	x: -2.5d,
+	y: 4.5d,
+	dependencies: [
+		"4b2e2978"
+	],
+	tasks: [{
+		uid: "7822c0aa",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:material 1 132"
+		}]
+	}]
+}

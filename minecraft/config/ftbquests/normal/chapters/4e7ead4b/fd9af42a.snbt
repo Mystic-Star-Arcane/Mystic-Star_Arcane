@@ -1,0 +1,34 @@
+{
+	title: "原始“猎人”",
+	x: -3.5d,
+	y: 2.0d,
+	text: [
+		"战斗爽！"
+	],
+	dependencies: [
+		"0f2fa805"
+	],
+	tasks: [{
+		uid: "a0c8f865",
+		type: "item",
+		items: [{
+			item: "minecraft:bone"
+		},
+		{
+			item: "minecraft:rotten_flesh"
+		},
+		{
+			item: "minecraft:gunpowder"
+		},
+		{
+			item: "minecraft:string"
+		}],
+		count: 16L
+	}],
+	rewards: [{
+		uid: "118ecd28",
+		type: "item",
+		item: "minecraft:bone",
+		count: 32
+	}]
+}

@@ -1,0 +1,33 @@
+{
+	title: "灵尘",
+	icon: "ebwizardry:spectral_dust 1 1",
+	loot_size: 1,
+	rewards: [{
+		item: "ebwizardry:spectral_dust 1 1",
+		count: 32
+	},
+	{
+		item: "ebwizardry:spectral_dust 1 3",
+		count: 32
+	},
+	{
+		item: "ebwizardry:spectral_dust 1 6",
+		count: 32
+	},
+	{
+		item: "ebwizardry:spectral_dust 1 2",
+		count: 32
+	},
+	{
+		item: "ebwizardry:spectral_dust 1 4",
+		count: 32
+	},
+	{
+		item: "ebwizardry:spectral_dust 1 5",
+		count: 32
+	},
+	{
+		item: "ebwizardry:spectral_dust 1 7",
+		count: 32
+	}]
+}

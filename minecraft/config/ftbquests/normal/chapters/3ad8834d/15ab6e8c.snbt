@@ -1,0 +1,22 @@
+{
+	title: "无线充能",
+	x: 10.0d,
+	y: -3.5d,
+	text: [
+		"无线充电站用于给范围内玩家所携的储能物品进行直接的充能。"
+	],
+	dependencies: [
+		"6c69ad3d"
+	],
+	tasks: [{
+		uid: "b67161c2",
+		type: "item",
+		items: [{
+			id: "mekceumoremachine:wirelesscharging",
+			tag: {
+				tier: 0
+			}
+		}],
+		ignore_nbt: 1b
+	}]
+}

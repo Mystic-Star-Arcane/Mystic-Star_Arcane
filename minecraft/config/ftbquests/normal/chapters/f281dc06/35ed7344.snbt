@@ -1,0 +1,29 @@
+{
+	x: 5.0d,
+	y: 21.0d,
+	text: [
+		"Basic等级及以上的模型就可放入模拟室刷取相应的原始生物物质了。",
+		"",
+		"模拟室放入模型后，通上能量，再通入原料聚合粘土，就可以等待它概率刷出相应的原始生物物质。",
+		"",
+		"这个过程只消耗能量和聚合粘土，还会缓慢提升模型等级。",
+		"",
+		"模拟室可以用管道进行自动化，其上方用于聚合黏土输入，其它侧可用于成品输出。",
+		"鉴于还要输入能量，xnet是将是个不错的选择。"
+	],
+	dependencies: [
+		"17854226"
+	],
+	tasks: [{
+		uid: "40fe7669",
+		type: "item",
+		items: [{
+			item: "deepmoblearning:simulation_chamber"
+		}]
+	}],
+	rewards: [{
+		uid: "c2857ce1",
+		type: "item",
+		item: "deepmoblearning:simulation_chamber"
+	}]
+}

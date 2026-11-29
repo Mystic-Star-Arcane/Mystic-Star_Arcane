@@ -1,0 +1,13 @@
+name = "Mekanism Extras Legacy"
+filename = "mekanism_extras-1.1.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8fe5fb15b1204995bf4192ae5bcd705ba58077e8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9768903
+project-id = 1755537

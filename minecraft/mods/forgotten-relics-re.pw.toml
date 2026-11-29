@@ -1,0 +1,13 @@
+name = "Forgotten Relics RE"
+filename = "forgotten_relics_re-1.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "90bea4608be341d65c79690d07e5e8bfe7bb20b0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9380560
+project-id = 1586346

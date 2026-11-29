@@ -1,0 +1,21 @@
+{
+	x: 14.0d,
+	y: 1.0d,
+	dependencies: [
+		"eb505d57"
+	],
+	tasks: [{
+		uid: "9274655c",
+		type: "item",
+		items: [{
+			item: "thaumcraft:stone_eldritch_tile"
+		}]
+	},
+	{
+		uid: "6e3a783d",
+		type: "item",
+		items: [{
+			item: "thaumcraft:pedestal_eldritch"
+		}]
+	}]
+}

@@ -1,0 +1,13 @@
+name = "TF-Storage"
+filename = "tfstorage-1.12.2-0.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "08822296dbfb3a1bda444896b9232922649ceffc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7729876
+project-id = 1444954

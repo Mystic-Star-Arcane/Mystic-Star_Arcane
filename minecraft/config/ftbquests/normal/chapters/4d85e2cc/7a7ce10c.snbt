@@ -1,0 +1,20 @@
+{
+	title: "灵气补充",
+	x: 9.0d,
+	y: 6.5d,
+	text: [
+		"将利用灵气（vis）充能的物品放入基座后，充能基座会自动从周围灵气场中抽取vis来补充，鼠标移上去可以看到物品内的vis存量。",
+		"",
+		"充能速度：10vis/秒"
+	],
+	dependencies: [
+		"4d241ce0"
+	],
+	tasks: [{
+		uid: "a99323fd",
+		type: "item",
+		items: [{
+			item: "thaumcraft:recharge_pedestal"
+		}]
+	}]
+}

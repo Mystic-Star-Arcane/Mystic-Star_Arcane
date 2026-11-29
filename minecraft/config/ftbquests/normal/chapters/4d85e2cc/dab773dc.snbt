@@ -1,0 +1,23 @@
+{
+	title: "量产魔力水晶碎片",
+	x: -10.0d,
+	y: -5.5d,
+	text: [
+		"欧氏菊来自“禁忌魔法”，是神秘时代6与植物魔法的联动。",
+		"",
+		"欧氏菊可消耗mana来随机生成一种魔力水晶碎片，其中生成Auram魔力水晶碎片的概率最大。如果足量的话，量产魔力水晶碎片是可行的。"
+	],
+	dependencies: [
+		"56918ee0"
+	],
+	tasks: [{
+		uid: "64f08373",
+		type: "item",
+		items: [{
+			id: "botania:specialflower",
+			tag: {
+				type: "euclidaisy"
+			}
+		}]
+	}]
+}

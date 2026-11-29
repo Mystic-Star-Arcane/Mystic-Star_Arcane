@@ -1,0 +1,32 @@
+{
+	title: "”高端人造禽肉“",
+	x: -14.0d,
+	y: 6.0d,
+	text: [
+		"如果你觉得陷阱太麻烦，而植物食材产量很足的话，不如试试用豆腐制作这些高端肉。"
+	],
+	dependencies: [
+		"d2ff0806"
+	],
+	tasks: [{
+		uid: "4b69a0b5",
+		type: "item",
+		items: [{
+			item: "harvestcraft:rawtofurkeyitem"
+		}]
+	},
+	{
+		uid: "b759c6cf",
+		type: "item",
+		items: [{
+			item: "harvestcraft:rawtofenisonitem"
+		}]
+	},
+	{
+		uid: "cbbb88b6",
+		type: "item",
+		items: [{
+			item: "harvestcraft:rawtofuduckitem"
+		}]
+	}]
+}

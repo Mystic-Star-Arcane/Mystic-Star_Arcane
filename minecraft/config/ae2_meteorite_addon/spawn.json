@@ -1,0 +1,57 @@
+[
+  {
+    "buddingBlock": "ae2_meteorite_addon:budding_certus_quartz",
+    "budStages": [
+      {"bud": "ae2_meteorite_addon:certus_quartz_bud", "meta": 0},
+      {"bud": "ae2_meteorite_addon:certus_quartz_bud", "meta": 1},
+      {"bud": "ae2_meteorite_addon:certus_quartz_bud", "meta": 2},
+      {"bud": "ae2_meteorite_addon:certus_quartz_bud", "meta": 3}
+    ],
+    "growChance": 0.2,
+    "spawnInMeteorite": true
+  },
+  {
+    "buddingBlock": "ae2_meteorite_addon:budding_flux_quartz",
+    "budStages": [
+      {"bud": "ae2_meteorite_addon:flux_quartz_bud", "meta": 0},
+      {"bud": "ae2_meteorite_addon:flux_quartz_bud", "meta": 1},
+      {"bud": "ae2_meteorite_addon:flux_quartz_bud", "meta": 2},
+      {"bud": "ae2_meteorite_addon:flux_quartz_bud", "meta": 3}
+    ],
+    "growChance": 0.2,
+    "spawnInMeteorite": false
+  },
+  {
+    "buddingBlock": "ae2_meteorite_addon:budding_mana_quartz",
+    "budStages": [
+      {"bud": "ae2_meteorite_addon:mana_quartz_bud", "meta": 0},
+      {"bud": "ae2_meteorite_addon:mana_quartz_bud", "meta": 1},
+      {"bud": "ae2_meteorite_addon:mana_quartz_bud", "meta": 2},
+      {"bud": "ae2_meteorite_addon:mana_quartz_bud", "meta": 3}
+    ],
+    "growChance": 0.2,
+    "spawnInMeteorite": false
+  },
+  {
+    "buddingBlock": "ae2_meteorite_addon:budding_chemical_quartz",
+    "budStages": [
+      {"bud": "ae2_meteorite_addon:chemical_quartz_bud", "meta": 0},
+      {"bud": "ae2_meteorite_addon:chemical_quartz_bud", "meta": 1},
+      {"bud": "ae2_meteorite_addon:chemical_quartz_bud", "meta": 2},
+      {"bud": "ae2_meteorite_addon:chemical_quartz_bud", "meta": 3}
+    ],
+    "growChance": 0.2,
+    "spawnInMeteorite": false
+  },
+  {
+    "buddingBlock": "ae2_meteorite_addon:budding_liquid_quartz",
+    "budStages": [
+      {"bud": "ae2_meteorite_addon:liquid_quartz_bud", "meta": 0},
+      {"bud": "ae2_meteorite_addon:liquid_quartz_bud", "meta": 1},
+      {"bud": "ae2_meteorite_addon:liquid_quartz_bud", "meta": 2},
+      {"bud": "ae2_meteorite_addon:liquid_quartz_bud", "meta": 3}
+    ],
+    "growChance": 0.2,
+    "spawnInMeteorite": false
+  }
+]

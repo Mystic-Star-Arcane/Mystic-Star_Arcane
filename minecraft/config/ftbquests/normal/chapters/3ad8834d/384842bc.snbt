@@ -1,0 +1,23 @@
+{
+	title: "富集（二倍矿）",
+	x: 3.0d,
+	y: 1.0d,
+	shape: "gear",
+	text: [
+		"富集仓的作用是使用能量来提取富集部分矿物物品，可以说它是发展mek的首要机器，用途贯穿整个模组。",
+		"",
+		"富集仓本身对原矿的处理为二倍，同时，它也是三、四、五倍矿物处理的最终线。"
+	],
+	dependencies: [
+		"797d24fe",
+		"29c13a92"
+	],
+	tasks: [{
+		uid: "b0561d67",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock"
+		}],
+		ignore_nbt: 1b
+	}]
+}

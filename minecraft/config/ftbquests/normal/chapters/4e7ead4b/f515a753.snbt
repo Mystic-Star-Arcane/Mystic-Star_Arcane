@@ -1,0 +1,42 @@
+{
+	title: "我塔玛吃吃吃",
+	x: -2.0d,
+	y: 3.0d,
+	description: "即使完全不锇，也可以吃",
+	text: [
+		"可爱的食物。"
+	],
+	dependencies: [
+		"82b64903"
+	],
+	tasks: [{
+		uid: "76d1c353",
+		type: "kill",
+		entity: "minecraft:pig",
+		value: 1L
+	},
+	{
+		uid: "22e541cd",
+		type: "kill",
+		entity: "minecraft:chicken",
+		value: 1L
+	},
+	{
+		uid: "77a81893",
+		type: "kill",
+		entity: "minecraft:sheep",
+		value: 1L
+	},
+	{
+		uid: "504928ca",
+		type: "kill",
+		entity: "minecraft:cow",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "a679dc99",
+		type: "item",
+		item: "minecraft:egg",
+		count: 8
+	}]
+}

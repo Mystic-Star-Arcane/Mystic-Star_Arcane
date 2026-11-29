@@ -1,0 +1,22 @@
+{
+	title: "经验棒",
+	x: -9.0d,
+	y: 4.0d,
+	text: [
+		"eio的经验棒和te5的知识宝典相似，是一种将液态经验转移进或转移出流体容器的工具。",
+		"",
+		"操作指南：",
+		"右击流体容器会将液态经验排出给玩家；SHIFT右击流体容器会把玩家的经验输入进流体容器。"
+	],
+	dependencies: [
+		"750db6cd"
+	],
+	tasks: [{
+		uid: "5309fe04",
+		type: "item",
+		items: [{
+			item: "enderio:item_xp_transfer"
+		}],
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,55 @@
+{
+	title: "超大号存储组件",
+	x: 19.5d,
+	y: 5.0d,
+	text: [
+		"这些是比16384k更强大的存储元件，放置于eco存储子系统里的存储矩阵驱动器即可起作用。",
+		"",
+		"你都能做出它了，那么16384k组件也肯定能量产。"
+	],
+	dependencies: [
+		"3967e837"
+	],
+	tasks: [{
+		uid: "77b8301f",
+		type: "item",
+		items: [{
+			id: "ecoaeextension:estorage_cell_item_16m",
+			tag: {}
+		},
+		{
+			id: "ecoaeextension:estorage_cell_item_64m",
+			tag: {}
+		},
+		{
+			id: "ecoaeextension:estorage_cell_item_256m",
+			tag: {}
+		},
+		{
+			id: "ecoaeextension:estorage_cell_fluid_16m",
+			tag: {}
+		},
+		{
+			id: "ecoaeextension:estorage_cell_fluid_64m",
+			tag: {}
+		},
+		{
+			id: "ecoaeextension:estorage_cell_fluid_256m",
+			tag: {}
+		},
+		{
+			id: "ecoaeextension:estorage_cell_gas_16m",
+			tag: {}
+		},
+		{
+			id: "ecoaeextension:estorage_cell_gas_64m",
+			tag: {}
+		},
+		{
+			id: "ecoaeextension:estorage_cell_gas_256m",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

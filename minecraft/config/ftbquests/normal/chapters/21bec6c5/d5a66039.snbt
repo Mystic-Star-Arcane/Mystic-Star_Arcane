@@ -1,0 +1,40 @@
+{
+	title: "芯片模板",
+	x: 5.0d,
+	y: 1.0d,
+	shape: "hexagon",
+	text: [
+		"ae2的芯片模板总共有四个，它们在用于压印器生产芯片时不会被消耗掉，且可用铁块在压印器上进行复制。"
+	],
+	dependencies: [
+		"bdb316c6"
+	],
+	tasks: [{
+		uid: "77804164",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 19"
+		}]
+	},
+	{
+		uid: "59b9d138",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 13"
+		}]
+	},
+	{
+		uid: "0c3fde9c",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 15"
+		}]
+	},
+	{
+		uid: "a549a309",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 14"
+		}]
+	}]
+}

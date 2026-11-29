@@ -1,0 +1,36 @@
+{
+	title: "工程师蓝图:金属冲压模具",
+	x: 2.0d,
+	y: 1.0d,
+	text: [
+		"金属冲压机的使用自然需要用到模具，其中板材模具和线缆模具使用得最多，它们可实现金属板材和线缆的自动化生产，而不再需要人工合成。",
+		"",
+		"这些冲压模具得制作，也是需要相应的蓝图的。"
+	],
+	dependencies: [
+		"cf762949"
+	],
+	tasks: [{
+		uid: "b0be8d06",
+		type: "item",
+		items: [{
+			id: "immersiveengineering:blueprint",
+			tag: {
+				blueprint: "molds"
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "2bd46e1a",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:mold 1 4"
+		},
+		{
+			item: "immersiveengineering:mold"
+		}],
+		ignore_nbt: 1b
+	}]
+}

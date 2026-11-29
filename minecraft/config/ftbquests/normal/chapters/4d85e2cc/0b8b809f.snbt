@@ -1,0 +1,29 @@
+{
+	title: "元动能量电池",
+	x: 7.0d,
+	y: 0.5d,
+	text: [
+		"利用元始珍珠、虚空锭和咒波裂隙，你获得了一种近乎新的能量。"
+	],
+	dependencies: [
+		"03852991",
+		"d41846ab"
+	],
+	tasks: [{
+		uid: "aacf2979",
+		type: "item",
+		items: [{
+			id: "thaumicaugmentation:augment_caster_rift_energy_storage",
+			ForgeCaps: {
+				Parent: {
+					augment: {},
+					energy: {
+						energy: 0L
+					}
+				}
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

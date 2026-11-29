@@ -1,0 +1,46 @@
+{
+	title: "热交换器的外壳组件",
+	x: 10.5d,
+	y: 8.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"01d2f0c3"
+	],
+	tasks: [{
+		uid: "7360956f",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:heat_exchanger_casing"
+		}]
+	},
+	{
+		uid: "b21bbead",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:heat_exchanger_glass"
+		}]
+	},
+	{
+		uid: "bd3bf69c",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:heat_exchanger_redstone_port"
+		}]
+	},
+	{
+		uid: "7fde0807",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:heat_exchanger_inlet"
+		}]
+	},
+	{
+		uid: "36652a65",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:heat_exchanger_outlet"
+		}]
+	}]
+}

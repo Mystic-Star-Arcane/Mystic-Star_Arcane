@@ -1,0 +1,23 @@
+{
+	title: "魔力液化",
+	x: -10.0d,
+	y: 5.0d,
+	text: [
+		"奥利哈钢锭可用于改良植物魔法的自动化产线。",
+		"",
+		"液态魔力的生产是首要考虑的，它将用于模块化植物设备的制作，也可以使得魔力被存储于ME网络中。"
+	],
+	dependencies: [
+		"c73d7f58"
+	],
+	tasks: [{
+		uid: "115a265b",
+		type: "item",
+		items: [{
+			item: "modularmachinery:manaliquefier_controller"
+		},
+		{
+			item: "modularmachinery:manaliquefier_factory_controller"
+		}]
+	}]
+}

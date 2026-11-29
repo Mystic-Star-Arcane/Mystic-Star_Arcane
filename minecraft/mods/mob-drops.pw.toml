@@ -1,0 +1,13 @@
+name = "Mob Drops Your Way"
+filename = "Mob Drops-1.12.2-0.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4878828bc5593a72b7304932651988260106740b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2517086
+project-id = 284805

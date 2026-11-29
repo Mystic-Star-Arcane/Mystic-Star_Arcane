@@ -1,0 +1,30 @@
+{
+	x: -11.0d,
+	y: 17.0d,
+	text: [
+		"制作与拆装加速升级模块的必要工具与材料。"
+	],
+	dependencies: [
+		"8da57550"
+	],
+	tasks: [{
+		uid: "81c21379",
+		type: "item",
+		items: [{
+			item: "forestry:soldering_iron"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "afee4e70",
+		type: "item",
+		items: [{
+			id: "forestry:chipsets",
+			Damage: 3s,
+			tag: {
+				T: 3s
+			}
+		}]
+	}]
+}

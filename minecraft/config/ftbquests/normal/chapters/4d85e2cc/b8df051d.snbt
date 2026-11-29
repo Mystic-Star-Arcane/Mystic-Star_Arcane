@@ -1,0 +1,44 @@
+{
+	title: "源质提取",
+	x: 5.5d,
+	y: 10.5d,
+	text: [
+		"附属粘液泵是神秘时代6中，源质冶炼厂的附属设备之一。",
+		"",
+		"它可放置于冶炼厂的三个侧面，增加冶炼厂向奥术蒸馏器的输出接口，使源质冶炼更快、更高效，即可以更快排空冶炼厂分解好的源质要素。",
+		"",
+		"",
+		"奥术蒸馏器通过分离、纯化源质黏浆使其变成独立的要素源质，最多存储一种源质，源质容量上限为128点。",
+		"",
+		"它可放置于源质冶炼厂或者附属粘浆泵的上方，用于存放源质冶炼厂冶炼出的源质；",
+		"",
+		"然后可以用要素安瓿、源质罐子等右键手动取出其中的源质，或者放置源质析出装置、源质管道将源质自动输送到源质罐子中。"
+	],
+	dependencies: [
+		"629c29ba"
+	],
+	tasks: [{
+		uid: "106a4c02",
+		type: "item",
+		items: [{
+			item: "thaumcraft:alembic"
+		}]
+	},
+	{
+		uid: "af3c2b73",
+		type: "item",
+		items: [{
+			item: "thaumcraft:smelter_aux"
+		}]
+	}],
+	rewards: [{
+		uid: "64b8c657",
+		type: "item",
+		item: "thaumcraft:alembic"
+	},
+	{
+		uid: "21ee2d12",
+		type: "item",
+		item: "thaumcraft:smelter_aux"
+	}]
+}

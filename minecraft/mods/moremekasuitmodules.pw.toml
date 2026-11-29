@@ -1,0 +1,13 @@
+name = "MoreMekaSuitModules"
+filename = "MekanismMoreMekaSuitModules-1.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "73af94fce549c76d8d9de00311200707dbfbe7f0"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8513862
+project-id = 1205682

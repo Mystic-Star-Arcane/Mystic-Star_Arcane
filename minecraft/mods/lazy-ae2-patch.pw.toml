@@ -1,0 +1,13 @@
+name = "Lazy AE2 Patch"
+filename = "lazy-ae2-patch-1.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5072130e961e1cbd2f46d25e5a2a50304c1aecc9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8243712
+project-id = 870503
