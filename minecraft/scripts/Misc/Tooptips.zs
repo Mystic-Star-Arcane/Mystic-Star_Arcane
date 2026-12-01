@@ -210,8 +210,6 @@ for recipeItem in wand{
     <botania:floatingspecialflower>.withTag({type: "solegnoliaChibi"}).addTooltip("§8不想让自动化机器力的掉落物被吸走？试试§b“消磁器”§8吧！");
     <botania:floatingspecialflower>.withTag({type: "solegnolia"}).addTooltip("§8不想让自动化机器力的掉落物被吸走？试试§b“消磁器”§8吧！");
 
-    <clipboard:clipboard>.addTooltip("如果放在世界中，每次重启都会导致文本丢失");
-
     <forbiddenmagicre:purifying_shovel>.addTooltip("§a右键后清理以玩家为中心21边长的立方体内全部腐化方块");
     <forbiddenmagicre:purifying_shovel>.addTooltip("§a并清除相同范围内所有的腐化孢子、腐化孢子巢穴、腐化魔蛛");
     <forbiddenmagicre:purifying_shovel>.addTooltip("§3腐化喷泉->灰烬块");

@@ -22,7 +22,7 @@ hash = "420355a1d0a8a3008fc38ab7cd84e12dc7ec945eb0eaacbecc554d8f808230e5"
 
 [[files]]
 file = "config/AppliedEnergistics2/CustomRecipes.cfg"
-hash = "e285ab252100a60996bc7823d2a2ed856d7b3767130541c1258b9db3bfdeb90e"
+hash = "d0d9bbce4c38668dbb4ef138d8060d2d5b5be37851534a1393e071a7807bf687"
 
 [[files]]
 file = "config/AppliedEnergistics2/Facades.cfg"
@@ -34,7 +34,7 @@ hash = "fbf63412cc1d0bd3eed55511789afe233cf2a222a380e79b174e0c6924091573"
 
 [[files]]
 file = "config/AppliedEnergistics2/items.csv"
-hash = "653b7283e007ca3d10291a0f0a27cb5c19e534a5add07bb5a0f4492a84327ed2"
+hash = "da2702b4aa34f624255b240c24d435974e12b6a6d95b719c7a72558686f7e2b2"
 
 [[files]]
 file = "config/BambooDecor.cfg"
@@ -54,11 +54,11 @@ hash = "4a8d6a3a0012959913c2288df340320e7e8aee245b81a90586cb001be701a4ff"
 
 [[files]]
 file = "config/IC2.ini"
-hash = "0adf7a668bfa0570fc1b2c228307745491197f4f323dc5265ce0c6c65346b0e8"
+hash = "7bd7719cc4ffdd70012f78bf355692fc5ac3e5b5f56859c486e29ebc4722259f"
 
 [[files]]
 file = "config/InvTweaks.cfg"
-hash = "a7500471f0fca7ec424fbe93a803866402880399c4607f0d87bf7d8e49582005"
+hash = "7b0d36b3254b6de126842ec53e1456162f68e7fb066000dd41dd979bd1e7e3b4"
 
 [[files]]
 file = "config/InvTweaksRules.txt"
@@ -5510,7 +5510,7 @@ hash = "be9e0445a15c075d26f3fe2407a25acfc8cce3574946d97b0ce824da8fd0f564"
 
 [[files]]
 file = "config/lookatit.properties"
-hash = "1341dc7b0fddd1f15cf3700a4ebd901ab3d4c3b8cc28bb0d58077767f30e43c7"
+hash = "abb24a9736a6b56e26671fb96e220f4ea7ce8c8dce498bd8411032ceea2aff4d"
 
 [[files]]
 file = "config/lootcapacitortooltips.cfg"
@@ -5954,7 +5954,7 @@ hash = "bcee94944c4c2331387ece2f39afaad322cd0074885b439e7092ff98a0c0b722"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "ea1e6bfdb0a513314df35e9c57cbfc32abf3d6c67f6ecab6d26c18f2e19026e1"
+hash = "6f86b6ac8725020bc7daf925ac5f94ff8fa73605d11ceb5fd353c68fb21c6169"
 
 [[files]]
 file = "config/particleculling.cfg"
@@ -6106,7 +6106,7 @@ hash = "e4d32a6342d005692e8060260559a7f3ca10fb897bb0949c6f18777bbcb1f386"
 
 [[files]]
 file = "config/splash.properties"
-hash = "7715c538e8ed2d7e86ec5543b72fbfa119fd47c4d8a0db38033a70001b6569db"
+hash = "dfd90c32fbc67fbc3e77b9dfc7842cf52e206f04e72261b1c5ec7d783fe11dc2"
 
 [[files]]
 file = "config/stellar_core.cfg"
@@ -11819,7 +11819,7 @@ hash = "e5ef0b9f5d1e28f11cd8660561a636192e7b409560b4b1a1dda7bde7743ca2fd"
 
 [[files]]
 file = "scripts/Misc/Tooptips.zs"
-hash = "eeaff1e947d7b027916f0277b944bd9524a7aad0152d57b4de9c36df658108e0"
+hash = "b28f60ae8aba05722c51604a893f429993fdeeddbf527f93087778b6297e4959"
 
 [[files]]
 file = "scripts/Misc/Tweaker.zs"
