@@ -1,3 +1,4 @@
 /pack/** -text
 /StartServer.sh text eol=lf
 /StartServer.cmd text eol=crlf
+/.github export-ignore

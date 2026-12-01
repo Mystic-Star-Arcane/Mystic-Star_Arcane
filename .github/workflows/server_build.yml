@@ -1,0 +1,36 @@
+name: Package Server
+
+on:
+  push:
+    branches: [Server]
+  workflow_dispatch:
+
+jobs:
+  package:
+    if: github.ref == 'refs/heads/Server'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Check out generated Server pack
+        uses: actions/checkout@v6
+
+      - name: Prepare server download
+        shell: bash
+        run: |
+          bash -n StartServer.sh
+          dev_commit=$(awk '/^dev commit: / { print $3 }' BUILD.txt)
+          [[ "$dev_commit" =~ ^[0-9a-f]{40}$ ]]
+          server_pack="$RUNNER_TEMP/mystic-star-arcane-server"
+          mkdir "$server_pack"
+          git archive HEAD | tar -x -C "$server_pack"
+          printf 'DEV_COMMIT=%s\nSERVER_PACK=%s\n' "$dev_commit" "$server_pack" >> "$GITHUB_ENV"
+
+      - name: Upload installable server pack
+        uses: actions/upload-artifact@v6
+        with:
+          name: Mystic-Star-Arcane-Server-${{ env.DEV_COMMIT }}
+          path: ${{ env.SERVER_PACK }}/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 14

@@ -410,7 +410,7 @@ hash = "c400f3783658d81bebf851487f1b560a5d575f024ee489024ac8f5ea35745b54"
 
 [[files]]
 file = "config/baubles/items_data.json"
-hash = "b53105c97b216c25f1e60d53bcbca17ba06d9c51a5875da63e54376849f8800d"
+hash = "8285f127def302509fbe7f6fe88758be18903daf1ccaef8556d7088f8732c966"
 
 [[files]]
 file = "config/baubles/module_data.json"

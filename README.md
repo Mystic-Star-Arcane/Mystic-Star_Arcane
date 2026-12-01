@@ -14,6 +14,6 @@
 
 如果某个 CurseForge 文件提示需要手动下载，可按 Packwiz 报错给出的链接下载准确版本，保存到服务端目录的 `mods/`，然后再次运行。也可以把 `MYSTIC_CLIENT_MODS` 环境变量设为已有客户端的 `mods` 目录，安装时会复用校验值与 `mods-lock.tsv` 相同的 JAR。
 
-`Server` 由 `dev` 的构建工作流发布。升级前先备份服务端，解压新版到新目录，再按需要迁移存档、服务器设置和权限名单。
+`Server` 从 `BUILD.txt` 所记录的 `dev` 提交生成。升级前先备份服务端，解压新版到新目录，再按需要迁移存档、服务器设置和权限名单。
 
 Shrunkgateway 1.1.1 随服务端分发。项目源代码为 [NNYYOONNIIOO/shrunkgateway](https://github.com/NNYYOONNIIOO/shrunkgateway)，MIT 许可证见 [licenses/Shrunkgateway-MIT.txt](licenses/Shrunkgateway-MIT.txt)。
