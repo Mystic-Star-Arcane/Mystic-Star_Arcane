@@ -1,6 +1,10 @@
+[CmdletBinding(DefaultParameterSetName = 'Sync')]
 param(
-    [Parameter(Mandatory = $true)]
-    [string] $SourceRoot
+    [Parameter(Mandatory = $true, ParameterSetName = 'Sync')]
+    [string] $SourceRoot,
+
+    [Parameter(Mandatory = $true, ParameterSetName = 'Publish')]
+    [switch] $PublishOnly
 )
 
 $ErrorActionPreference = 'Stop'
@@ -12,12 +16,21 @@ $runtimeConfig = @('cleanroom_load_timings.dat', 'customloadingscreen_timings.nb
 if (-not (Test-Path -LiteralPath (Join-Path $packRoot 'pack.toml') -PathType Leaf)) {
     throw "Packwiz project not found: $packRoot"
 }
-foreach ($name in $syncDirs) {
-    $directory = Join-Path $SourceRoot $name
-    if (-not (Test-Path -LiteralPath $directory -PathType Container)) {
-        throw "Expected instance directory not found: $directory"
+if (-not $PublishOnly) {
+    foreach ($name in $syncDirs) {
+        $directory = Join-Path $SourceRoot $name
+        if (-not (Test-Path -LiteralPath $directory -PathType Container)) {
+            throw "Expected instance directory not found: $directory"
+        }
     }
 }
+
+$serverBuilder = Join-Path $PSScriptRoot 'server\build.py'
+if (-not (Test-Path -LiteralPath $serverBuilder -PathType Leaf)) {
+    throw "Local server builder not found: $serverBuilder"
+}
+$python = Get-Command python.exe -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1
+if (-not $python) { throw 'Python 3.11 or newer is required to build the server pack.' }
 
 $packwiz = Get-Command packwiz -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1
 $packwizExe = if ($packwiz) { $packwiz.Source } else {
@@ -58,47 +71,106 @@ try {
     throw 'A Packwiz sync is already running.'
 }
 try {
-    Write-Host '[1/3] Syncing the game instance to Packwiz'
-    Write-Host "Source: $SourceRoot"
-    Write-Host "Target: $packRoot"
-    foreach ($name in $syncDirs) {
-        $from = Join-Path $SourceRoot $name
-        $to = Join-Path $packRoot $name
-        $copyOptions = @('/E', '/COPY:DAT', '/DCOPY:DAT', '/XJ', '/R:1', '/W:1', '/NP', '/NFL', '/NDL', '/NJH', '/NJS')
-        if ($name -eq 'config') { $copyOptions += @('/XF') + $runtimeConfig }
-        Write-Host "  $name"
-        & robocopy.exe $from $to @copyOptions
-        if ($LASTEXITCODE -ge 8) { throw "Copy failed for '$name' (robocopy exit code $LASTEXITCODE)." }
-    }
-    $icon = Join-Path $SourceRoot 'icon.png'
-    if (Test-Path -LiteralPath $icon -PathType Leaf) {
-        Copy-Item -LiteralPath $icon -Destination (Join-Path $packRoot 'icon.png') -Force
+    if (-not $PublishOnly) {
+        Write-Host 'Syncing the game instance to Packwiz'
+        Write-Host "Source: $SourceRoot"
+        Write-Host "Target: $packRoot"
+        foreach ($name in $syncDirs) {
+            $from = Join-Path $SourceRoot $name
+            $to = Join-Path $packRoot $name
+            $copyOptions = @('/E', '/COPY:DAT', '/DCOPY:DAT', '/XJ', '/R:1', '/W:1', '/NP', '/NFL', '/NDL', '/NJH', '/NJS')
+            if ($name -eq 'config') { $copyOptions += @('/XF') + $runtimeConfig }
+            Write-Host "  $name"
+            & robocopy.exe $from $to @copyOptions
+            if ($LASTEXITCODE -ge 8) { throw "Copy failed for '$name' (robocopy exit code $LASTEXITCODE)." }
+        }
+        $icon = Join-Path $SourceRoot 'icon.png'
+        if (Test-Path -LiteralPath $icon -PathType Leaf) {
+            Copy-Item -LiteralPath $icon -Destination (Join-Path $packRoot 'icon.png') -Force
+        }
+
+        Write-Host 'Refreshing the Packwiz index and committing the pack'
+        Push-Location -LiteralPath $packRoot
+        try {
+            & $packwizExe refresh
+            if ($LASTEXITCODE -ne 0) { throw "Packwiz refresh failed (exit code $LASTEXITCODE)." }
+        } finally {
+            Pop-Location
+        }
+        & git -C $repoRoot add -A -- minecraft
+        if ($LASTEXITCODE -ne 0) { throw 'Could not stage the Packwiz files.' }
+        & git -C $repoRoot diff --cached --quiet -- minecraft
+        if ($LASTEXITCODE -eq 1) {
+            & git -C $repoRoot commit --only -m 'Sync Mystic Star Arcane pack from the game instance' -- minecraft
+            if ($LASTEXITCODE -ne 0) { throw 'Could not commit the Packwiz files.' }
+        } elseif ($LASTEXITCODE -ne 0) {
+            throw 'Could not check whether the Packwiz files changed.'
+        } else {
+            Write-Host 'No Packwiz changes to commit.'
+        }
     }
 
-    Write-Host '[2/3] Refreshing the Packwiz index and committing the pack'
-    Push-Location -LiteralPath $packRoot
+    $revision = & git -C $repoRoot rev-parse HEAD
+    if ($LASTEXITCODE -ne 0) { throw 'Could not read the dev commit.' }
+    $trackedTools = & git -C $repoRoot ls-tree --name-only $revision -- tools/server
+    if ($LASTEXITCODE -ne 0 -or $trackedTools) { throw 'The dev commit must exclude the local tools/server directory.' }
+
+    Write-Host "Building Server from dev $revision"
+    $tempRoot = (Resolve-Path -LiteralPath ([IO.Path]::GetTempPath())).ProviderPath
+    $buildRoot = (New-Item -ItemType Directory -Path (Join-Path $tempRoot ('msa-' + [guid]::NewGuid().ToString('N')))).FullName
     try {
-        & $packwizExe refresh
-        if ($LASTEXITCODE -ne 0) { throw "Packwiz refresh failed (exit code $LASTEXITCODE)." }
-    } finally {
-        Pop-Location
-    }
-    & git -C $repoRoot add -A -- minecraft
-    if ($LASTEXITCODE -ne 0) { throw 'Could not stage the Packwiz files.' }
-    & git -C $repoRoot diff --cached --quiet -- minecraft
-    if ($LASTEXITCODE -eq 1) {
-        & git -C $repoRoot commit --only -m 'Sync Mystic Star Arcane pack from the game instance' -- minecraft
-        if ($LASTEXITCODE -ne 0) { throw 'Could not commit the Packwiz files.' }
-    } elseif ($LASTEXITCODE -ne 0) {
-        throw 'Could not check whether the Packwiz files changed.'
-    } else {
-        Write-Host 'No Packwiz changes to commit.'
-    }
+        $archive = Join-Path $buildRoot 'dev.zip'
+        $snapshot = Join-Path $buildRoot 'dev'
+        $serverPack = Join-Path $buildRoot 'server'
+        & git -C $repoRoot archive --format=zip "--output=$archive" $revision minecraft .github/workflows/server_build.yml
+        if ($LASTEXITCODE -ne 0) { throw 'Could not export the committed dev pack.' }
+        & $python.Source -m zipfile -e $archive $snapshot
+        if ($LASTEXITCODE -ne 0) { throw 'Could not extract the committed dev pack.' }
+        & $python.Source $serverBuilder (Join-Path $snapshot 'minecraft') $serverPack --packwiz $packwizExe --revision $revision
+        if ($LASTEXITCODE -ne 0) { throw 'Could not build the Server pack.' }
+        Copy-Item -LiteralPath (Join-Path $snapshot '.github') -Destination (Join-Path $serverPack '.github') -Recurse
 
-    Write-Host '[3/3] Pushing dev to origin'
-    & git -C $repoRoot @pushOptions push origin HEAD:refs/heads/dev
-    if ($LASTEXITCODE -ne 0) { throw 'Push failed. The local commit is saved. Run the sync again after resolving the Git error above.' }
-    Write-Host 'Push complete. GitHub Actions builds the client and publishes Server when pack files change.'
+        & git -C $repoRoot @pushOptions fetch --no-tags --prune origin
+        if ($LASTEXITCODE -ne 0) { throw 'Could not fetch the remote branch tips.' }
+        $serverParent = & git -C $repoRoot rev-parse --verify --quiet refs/remotes/origin/Server
+        if ($LASTEXITCODE -ne 0 -and $LASTEXITCODE -ne 1) { throw 'Could not read the Server branch tip.' }
+        $parents = @()
+        $previousTree = $null
+        if ($serverParent) {
+            & git -C $repoRoot cat-file -e "${serverParent}:BUILD.txt"
+            if ($LASTEXITCODE -ne 0) { throw 'The remote Server branch does not contain a generated pack.' }
+            $previousTree = & git -C $repoRoot rev-parse "${serverParent}^{tree}"
+            if ($LASTEXITCODE -ne 0) { throw 'Could not read the previous Server tree.' }
+            $parents = @('-p', $serverParent)
+        }
+
+        # Use a temporary Git index so generating Server never stages files on dev.
+        $previousIndex = $env:GIT_INDEX_FILE
+        $env:GIT_INDEX_FILE = Join-Path $buildRoot 'server.index'
+        try {
+            & git -C $serverPack "--git-dir=$gitDir" "--work-tree=$serverPack" add --all --force
+            if ($LASTEXITCODE -ne 0) { throw 'Could not stage the generated Server pack.' }
+            $serverTree = & git -C $repoRoot write-tree
+            if ($LASTEXITCODE -ne 0) { throw 'Could not write the generated Server tree.' }
+        } finally {
+            $env:GIT_INDEX_FILE = $previousIndex
+        }
+        $serverCommit = $serverParent
+        if ($serverTree -ne $previousTree) {
+            $serverCommit = & git -C $repoRoot commit-tree $serverTree @parents -m "Generate server pack from dev $($revision.Substring(0, 12))"
+            if ($LASTEXITCODE -ne 0) { throw 'Could not commit the generated Server pack.' }
+        }
+
+        Write-Host 'Pushing dev and Server to origin'
+        & git -C $repoRoot @pushOptions push --atomic origin "${revision}:refs/heads/dev" "${serverCommit}:refs/heads/Server"
+        if ($LASTEXITCODE -ne 0) { throw 'Push failed. The local dev commit is saved. Run the sync again after resolving the Git error above.' }
+        Write-Host 'Push complete.'
+    } finally {
+        $resolvedBuildRoot = (Resolve-Path -LiteralPath $buildRoot).ProviderPath
+        if ($resolvedBuildRoot -eq $buildRoot -and (Split-Path -Parent $resolvedBuildRoot) -eq $tempRoot) {
+            Remove-Item -LiteralPath $resolvedBuildRoot -Recurse -Force
+        }
+    }
 } finally {
     $syncLock.Dispose()
 }

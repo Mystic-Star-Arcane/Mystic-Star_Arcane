@@ -1,86 +1,35 @@
-name: Build and publish Server pack
+name: Package Server
 
 on:
   push:
-    branches: [dev]
-    paths:
-      - "minecraft/**"
-      - "tools/server/**"
-      - ".github/workflows/server_build.yml"
+    branches: [Server]
   workflow_dispatch:
 
-concurrency:
-  group: publish-server-branch
-  cancel-in-progress: false
-
 jobs:
-  server:
-    if: github.ref == 'refs/heads/dev'
+  package:
+    if: github.ref == 'refs/heads/Server'
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      contents: read
     steps:
-      - name: Check out dev
+      - name: Check out generated Server pack
         uses: actions/checkout@v6
 
-      - name: Set up Go
-        uses: actions/setup-go@v6
-        with:
-          go-version: "1.23.3"
-          cache: false
-
-      - name: Build server Packwiz source
-        run: |
-          go install github.com/packwiz/packwiz@dfd8b68a4796c763e25bad50265ea1f1233e24f1
-          server_pack="$RUNNER_TEMP/mystic-star-arcane-server"
-          python3 tools/server/build.py minecraft "$server_pack" --revision "$GITHUB_SHA"
-          bash -n "$server_pack/StartServer.sh"
-          printf 'SERVER_PACK=%s\n' "$server_pack" >> "$GITHUB_ENV"
-
-      - name: Publish to Server
-        id: publish
-        env:
-          GIT_AUTHOR_NAME: github-actions[bot]
-          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
-          GIT_COMMITTER_NAME: github-actions[bot]
-          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+      - name: Prepare server download
         shell: bash
         run: |
-          set -euo pipefail
-          current_dev=$(git ls-remote --refs origin refs/heads/dev | cut -f1)
-          if [[ "$GITHUB_SHA" != "$current_dev" ]]; then
-            echo "Skipping publication because dev has advanced to $current_dev."
-            exit 0
-          fi
-
-          server_ref=refs/heads/Server
-          parent=()
-          current_server=$(git ls-remote --refs origin "$server_ref")
-          if [[ -n "$current_server" ]]; then
-            git fetch --no-tags --depth=1 origin "$server_ref"
-            previous_commit=$(git rev-parse FETCH_HEAD)
-            git cat-file -e "$previous_commit:BUILD.txt"
-            parent=(-p "$previous_commit")
-          fi
-
-          # Build a commit containing only the generated files, without switching dev.
-          export GIT_INDEX_FILE="$RUNNER_TEMP/server-git-index"
-          git -C "$SERVER_PACK" --git-dir="$GITHUB_WORKSPACE/.git" --work-tree="$SERVER_PACK" add --all --force
-          tree=$(git write-tree)
-          if [[ ${#parent[@]} -ne 0 && "$tree" == "$(git rev-parse "$previous_commit^{tree}")" ]]; then
-            commit=$previous_commit
-          else
-            commit=$(git commit-tree "$tree" "${parent[@]}" -m "Generate server pack from dev ${GITHUB_SHA:0:12}")
-            git push origin "$commit:$server_ref"
-          fi
-          printf 'commit=%s\n' "$commit" >> "$GITHUB_OUTPUT"
-          printf 'Published Server at `%s` from dev `%s`.\n' "$commit" "$GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"
+          bash -n StartServer.sh
+          dev_commit=$(awk '/^dev commit: / { print $3 }' BUILD.txt)
+          [[ "$dev_commit" =~ ^[0-9a-f]{40}$ ]]
+          server_pack="$RUNNER_TEMP/mystic-star-arcane-server"
+          mkdir "$server_pack"
+          git archive HEAD | tar -x -C "$server_pack"
+          printf 'DEV_COMMIT=%s\nSERVER_PACK=%s\n' "$dev_commit" "$server_pack" >> "$GITHUB_ENV"
 
       - name: Upload installable server pack
-        if: steps.publish.outputs.commit != ''
         uses: actions/upload-artifact@v6
         with:
-          name: Mystic-Star-Arcane-Server-${{ github.sha }}
+          name: Mystic-Star-Arcane-Server-${{ env.DEV_COMMIT }}
           path: ${{ env.SERVER_PACK }}/
           include-hidden-files: true
           if-no-files-found: error

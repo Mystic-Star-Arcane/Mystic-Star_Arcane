@@ -10,8 +10,6 @@ GitHub Actions 会自动合并本地模组并导出。手动导出时，需要�
 
 minecraft/.packwizignore 与仓库 .gitignore 会排除不参与发布的本地目录和文件。
 
-在游戏实例目录双击 `SyncToPackwiz.cmd`，会复制可发布的配置、脚本和资源，刷新 Packwiz 索引，提交并推送 `dev`。有整合包内容变更时，两条工作流会用同一个提交构建客户端和服务端。
+在游戏实例目录双击 `SyncToPackwiz.cmd`，会复制可发布的配置、脚本和资源，刷新 Packwiz 索引并提交 `dev`。脚本用同一个提交在本机生成服务端，然后一起推送 `dev` 和 `Server`。客户端整合包变更时，GitHub Actions 会导出 CurseForge 包。`Server` 分支更新时，GitHub Actions 会上传服务端 Artifact，保留 14 天。
 
-推送 `dev` 上的整合包或服务端构建脚本时，GitHub Actions 会生成独立服务端并更新 `Server` 分支。服务端保留配方、任务和两端共用的模组，由启动脚本安装 Cleanroom 和 Packwiz 模组。下载和开服步骤见 `Server` 分支的 README。
-
-服务端的模组和配置排除清单位于 `tools/server/exclude.toml`。本地预览可在 `dev` 仓库根目录执行 `python tools/server/build.py minecraft <新的输出目录> --revision <dev 提交>`，需要 Python 3.11 以上和可用的 `packwiz` 命令。
+服务端构建工具保存在本机的 `tools/server/`，其中 `exclude.toml` 管理服务端的模组和配置排除清单。构建需要 Python 3.11 或更高版本和 Packwiz。下载和开服步骤见 `Server` 分支的 README。
