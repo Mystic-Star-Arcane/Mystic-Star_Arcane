@@ -22,7 +22,7 @@ hash = "420355a1d0a8a3008fc38ab7cd84e12dc7ec945eb0eaacbecc554d8f808230e5"
 
 [[files]]
 file = "config/AppliedEnergistics2/CustomRecipes.cfg"
-hash = "b2cec5d635b3869ac68ab2baacb3ea0dfee9ffda399f88bb8828846536012387"
+hash = "e285ab252100a60996bc7823d2a2ed856d7b3767130541c1258b9db3bfdeb90e"
 
 [[files]]
 file = "config/AppliedEnergistics2/Facades.cfg"
@@ -30,11 +30,11 @@ hash = "661cd844fe44c188c95368174e115681b69d63f5b6f62a676bb9331860599ebb"
 
 [[files]]
 file = "config/AppliedEnergistics2/VersionChecker.cfg"
-hash = "03d1ef281d96bbe1aed701ceb09c9e9f68ebb19a12f589c19e86e59bf0a6d052"
+hash = "fbf63412cc1d0bd3eed55511789afe233cf2a222a380e79b174e0c6924091573"
 
 [[files]]
 file = "config/AppliedEnergistics2/items.csv"
-hash = "711c8f738d4b42314f0204bb93237f49de9201e47731bb01e3c7f902fdf18d20"
+hash = "653b7283e007ca3d10291a0f0a27cb5c19e534a5add07bb5a0f4492a84327ed2"
 
 [[files]]
 file = "config/BambooDecor.cfg"
@@ -54,11 +54,11 @@ hash = "4a8d6a3a0012959913c2288df340320e7e8aee245b81a90586cb001be701a4ff"
 
 [[files]]
 file = "config/IC2.ini"
-hash = "7ea968087968734594baa078cbff3bd7de5b40dc39d60b24b66fd305e02062e2"
+hash = "54012eb00d7b30138b5b444b0b2d70f8666e4d7ac3045fe923c8328929774444"
 
 [[files]]
 file = "config/InvTweaks.cfg"
-hash = "59ffc66591501895bdbdda043d5d7aeebf9b501f2a7bbd63ffc9036a66ec594f"
+hash = "9eea4f07bcc99b460c3d62141d01fd13cf6a2be49d85bd80685c140a3e8f55da"
 
 [[files]]
 file = "config/InvTweaksRules.txt"
@@ -166,7 +166,7 @@ hash = "d659e9cd18a7f082ed8d53091dc0d843fef745fec969e93d8857a0c44a686c39"
 
 [[files]]
 file = "config/activity.json"
-hash = "f78a48929185367cc910877fc7c266d5f3f9d2811130583a4cc62f3f5788f246"
+hash = "6713f87b2ff5c9ecd1c05f5ae40287038fdf8533edfb6c0f204e8983d253bf5a"
 
 [[files]]
 file = "config/advanced_botany.cfg"
@@ -683,10 +683,6 @@ hash = "73852f9d26022c0ab2d9aa296af5a0581cb6cec8b11728bab9e3c5e120634879"
 [[files]]
 file = "config/customloadingscreen/example.json"
 hash = "a347a1090de0ccc6373ba2e476938cabb0574edd70f585605da04c74fb74818e"
-
-[[files]]
-file = "config/customloadingscreen_timings.nbt"
-hash = "18cc1e40e9a53c4258a82ee30bad4c5d585fc7ec5fd0ca6ff7c5bb59dd10c82a"
 
 [[files]]
 file = "config/customloadingscreen_tips.txt"
@@ -5386,7 +5382,7 @@ hash = "bc67475a11100901add903f39b4b4e9610d2f3bed5532565548f13f986f4afb1"
 
 [[files]]
 file = "config/gemma/gemma.cfg"
-hash = "c5a5da8306e9039e4905cfeaf0e7ac04b2b7bebeeb5f1a62e8c81dcf6bceb211"
+hash = "7863cb26ca0811cbc5cb9ad0ff9358af8bb3732549bdb830afaedfd517cedcf6"
 
 [[files]]
 file = "config/gemma/server-data.cfg"
@@ -5462,7 +5458,7 @@ hash = "37063325efc43a8396530587822ee5aa1a0f7cba31bbf77f66d6c7042e8cc8ea"
 
 [[files]]
 file = "config/jei/worldSettings.cfg"
-hash = "813893e842c1cd44e73df4ebdfaa269f8eb30d3eb505044a3c265f0139362173"
+hash = "d303f4f0a421d826b5b724d538c7217d654956b4b64c6f3d39d7a7fcf31cd69d"
 
 [[files]]
 file = "config/jeibees.cfg"
@@ -5514,7 +5510,7 @@ hash = "be9e0445a15c075d26f3fe2407a25acfc8cce3574946d97b0ce824da8fd0f564"
 
 [[files]]
 file = "config/lookatit.properties"
-hash = "72c6bf2733e8927911b012a23d4dc7f0398e3b7b6258fb66080a8c18329b7d60"
+hash = "9e5868076884d1439c36ce07223460c403885c6e7138f4c6e03580104fd90070"
 
 [[files]]
 file = "config/lootcapacitortooltips.cfg"
@@ -5534,7 +5530,7 @@ hash = "eb0ced59dec02e172009dadcdaeef61eea751b3e1096e9bd2d6e2e04e212983c"
 
 [[files]]
 file = "config/mekanism/Mekanism.cfg"
-hash = "394fba9bb3a3bd8981c11e8a0c090b8fe4e263f675113af81b5da180fae3ffea"
+hash = "a4882f1a3a0fff180c5bf31465962b8e6fc267fd4640ccfc09fbbd45fb673489"
 
 [[files]]
 file = "config/mekanism/MekanismCE.cfg"
@@ -5958,7 +5954,7 @@ hash = "bcee94944c4c2331387ece2f39afaad322cd0074885b439e7092ff98a0c0b722"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "b2e2a5902f2392bb50bb4b500715f846e934f18ea2ad84157355910e1d2f1523"
+hash = "0225cce74f3f60d27b96c601c2b99c2a97b8b9eb9136521e074a272ee18956dc"
 
 [[files]]
 file = "config/particleculling.cfg"
@@ -6110,19 +6106,11 @@ hash = "e4d32a6342d005692e8060260559a7f3ca10fb897bb0949c6f18777bbcb1f386"
 
 [[files]]
 file = "config/splash.properties"
-hash = "c5c3fbd2725796c67a55bdbedbb399ac663bdef636b96dcd13daf94506fcfbac"
+hash = "f7c0de5e4f692a247876380d36a65c432385cb8e608b562b043e8c7ef14eee8b"
 
 [[files]]
 file = "config/stellar_core.cfg"
 hash = "2ac05db73f6baacf169c93bb23c87d120f5cd42231efcc7dcbc7ff5cbfed586b"
-
-[[files]]
-file = "config/stellarcore_blockstate_cache_103a3ae8154efbc5.dat"
-hash = "a4d0e255c0d1c260dc47f489b25070fff04ecccf34215019d13bc45ba0fc11f6"
-
-[[files]]
-file = "config/stellarcore_vanilla_model_cache_103a3ae8154efbc5.dat"
-hash = "ba04beb7c5945c9dbc564628708494e28cdf1d52a873439291e2ad9fb899f240"
 
 [[files]]
 file = "config/sui_ke/cherry/Cherry.cfg"
@@ -6203,10 +6191,6 @@ hash = "3dea13875b813a5d441939476487acd424b6fac4c4eaf1ea7e0abed756a5f0ae"
 [[files]]
 file = "config/tconstruct.cfg"
 hash = "b25295006846c2e58b8f24b1d6a5bb0ca6c22bf2e926a592ead0911e402a8c83"
-
-[[files]]
-file = "config/tconstruct_oredictcache.dat"
-hash = "955302dc3adb3c6d1ee7e9dcc1a31ef94a520c2bfb236f82dbd7a72e4199c59a"
 
 [[files]]
 file = "config/teamreborn/configData.nbt"

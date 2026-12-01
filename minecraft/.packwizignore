@@ -4,6 +4,9 @@
 /OpenComputersMod-1.8.9a-53-libjnlua53-windows-x86_64.dll
 /OpenComputersMod-1.8.9a-54-libjnlua54-windows-x86_64.dll
 /config/cleanroom_load_timings.dat
+/config/customloadingscreen_timings.nbt
+/config/stellarcore_*_cache_*.dat
+/config/tconstruct_oredictcache.dat
 /mods/1.12.2/
 /mods/memory_repo/
 /mods/*create-1.21.1-6.0.10.jar.meta
