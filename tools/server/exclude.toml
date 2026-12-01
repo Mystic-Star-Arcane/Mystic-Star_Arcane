@@ -1,0 +1,72 @@
+# Packwiz slugs for 1.12.2 mods that lack a reliable side in the client pack.
+# Metafiles marked side = "client" are skipped automatically, too.
+client_mods = [
+  "actinium-1-12-2-optimization",
+  "advanced-xray",
+  "allow-disconnect",
+  "armor-toughness-bar",
+  "astral-sorcery-jei-addon-all-drops",
+  "better-loading-screen",
+  "better-quest-pop-up",
+  "betterchunkculling",
+  "catalogue-vintage",
+  "cleanroom-relauncher",
+  "ctm",
+  "customskinloader",
+  "delete-worlds-to-trash-vintage",
+  "entityculling",
+  "extreme-sound-muffler-legacy",
+  "fancymenu",
+  "forceasciifont",
+  "freecam-by-zergatul",
+  "ftb-button-fix",
+  "ftbuxaerocompat",
+  "had-enough-characters",
+  "jei-bees",
+  "jei-utilities",
+  "jei-villagers",
+  "jetif",
+  "just-enough-characters",
+  "konkrete",
+  "load-my-resources-forge",
+  "minieffects-legacy-extended-life",
+  "more-overlays",
+  "morphoverlay",
+  "mouse-tweaks-unofficial",
+  "overloaded-armor-bar",
+  "pick-up-notifier",
+  "resource-loader",
+  "smooth-font",
+  "sound-reloader",
+  "thaumic-jei",
+  "too-many-tinker",
+  "xaerolib",
+  "xaeros-minimap",
+  "xaeros-world-map",
+]
+
+# Standalone copies of libraries already supplied by Cleanroom or a mod.
+# Immersive Engineering embeds its own core JAR, and Scalar provides Scala.
+redundant_mods = ["annotations-okhttp", "project-982560", "the-indonian-war"]
+
+# The client stores all hand-managed JARs in submods/client, including common mods.
+# These patterns are based on the actual JAR contents, not the folder name.
+client_jars = ["LookAtIt-*.jar", "ModelFix-*.jar", "OmniBinding-*.jar", "rwfj-*.jar", "smoothsneakingmod-*.jar"]
+
+# Paths relative to minecraft/. A pattern ending in /* removes the full subtree.
+client_files = [
+  "config/activity.json",
+  "config/customloadingscreen/*",
+  "config/customloadingscreen_timings.nbt",
+  "config/fancymenu/*",
+  "config/jei/*",
+  "config/jeiutilities/*",
+  "config/lookatit.properties",
+  "config/smoothfont/*",
+  "config/splash.properties",
+  "config/stellarcore_*_cache_*.dat",
+  "config/tconstruct_oredictcache.dat",
+  "config/thaumicjei_itemstack_aspects.json",
+  "groovy/sideOnlyGenerated.json",
+  "scripts/Misc/JEI.zs",
+]

@@ -9,3 +9,7 @@
 GitHub Actions 会自动合并本地模组并导出。手动导出时，需要先把 minecraft/mods/submods/client/ 中的文件临时移到 minecraft/mods/，再在 minecraft/ 目录执行 packwiz curseforge export；导出后将文件移回，并再次运行 packwiz refresh。
 
 minecraft/.packwizignore 与仓库 .gitignore 会排除不参与发布的本地目录和文件。
+
+推送 `dev` 上的整合包或服务端构建脚本时，GitHub Actions 会生成独立服务端并更新 `Server` 分支。服务端保留配方、任务和两端共用的模组，由启动脚本安装 Cleanroom 和 Packwiz 模组。下载和开服步骤见 `Server` 分支的 README。
+
+服务端的模组和配置排除清单位于 `tools/server/exclude.toml`。本地预览可在 `dev` 仓库根目录执行 `python tools/server/build.py minecraft <新的输出目录> --revision <dev 提交>`，需要 Python 3.11 以上和可用的 `packwiz` 命令。

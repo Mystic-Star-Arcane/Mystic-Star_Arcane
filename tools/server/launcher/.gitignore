@@ -1,0 +1,12 @@
+/*
+!/.gitignore
+!/.gitattributes
+!/BUILD.txt
+!/README.md
+!/ServerFixes.java
+!/ServerLauncher.java
+!/StartServer.cmd
+!/StartServer.sh
+!/mods-lock.tsv
+!/pack/
+!/licenses/
