@@ -50,11 +50,11 @@ hash = "4a8d6a3a0012959913c2288df340320e7e8aee245b81a90586cb001be701a4ff"
 
 [[files]]
 file = "config/IC2.ini"
-hash = "54012eb00d7b30138b5b444b0b2d70f8666e4d7ac3045fe923c8328929774444"
+hash = "0adf7a668bfa0570fc1b2c228307745491197f4f323dc5265ce0c6c65346b0e8"
 
 [[files]]
 file = "config/InvTweaks.cfg"
-hash = "9eea4f07bcc99b460c3d62141d01fd13cf6a2be49d85bd80685c140a3e8f55da"
+hash = "a7500471f0fca7ec424fbe93a803866402880399c4607f0d87bf7d8e49582005"
 
 [[files]]
 file = "config/InvTweaksRules.txt"
@@ -5842,7 +5842,7 @@ hash = "bcee94944c4c2331387ece2f39afaad322cd0074885b439e7092ff98a0c0b722"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "0225cce74f3f60d27b96c601c2b99c2a97b8b9eb9136521e074a272ee18956dc"
+hash = "ea1e6bfdb0a513314df35e9c57cbfc32abf3d6c67f6ecab6d26c18f2e19026e1"
 
 [[files]]
 file = "config/particleculling.cfg"
@@ -6070,7 +6070,7 @@ hash = "b25295006846c2e58b8f24b1d6a5bb0ca6c22bf2e926a592ead0911e402a8c83"
 
 [[files]]
 file = "config/teamreborn/configData.nbt"
-hash = "f891e462d3891ee9f7a71415207df5e5c9d6fca9351aabae40fc279d87a781ec"
+hash = "4a401e424d122b6ef71bd89cf48b8440f079fbdb90c21576f9d7507bd0016bac"
 
 [[files]]
 file = "config/teamreborn/reborncore/client.cfg"
