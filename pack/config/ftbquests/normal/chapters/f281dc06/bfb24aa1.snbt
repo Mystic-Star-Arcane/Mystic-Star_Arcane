@@ -1,0 +1,28 @@
+{
+	title: "盔甲韧性强化",
+	x: 3.0d,
+	y: 5.0d,
+	text: [
+		"抛光工具和沙子，可以在不替换盔甲部件的情况下，使盔甲韧性直接升级为抛光工具材料对应的韧性数值，该强化不消耗强化槽。"
+	],
+	dependencies: [
+		"dcbf6ee8"
+	],
+	tasks: [{
+		uid: "b0eaa8d3",
+		type: "item",
+		items: [{
+			id: "tconstruct:cast",
+			tag: {
+				PartType: "conarm:polishing_kit"
+			}
+		}]
+	},
+	{
+		uid: "206ed5be",
+		type: "item",
+		items: [{
+			item: "minecraft:sand"
+		}]
+	}]
+}

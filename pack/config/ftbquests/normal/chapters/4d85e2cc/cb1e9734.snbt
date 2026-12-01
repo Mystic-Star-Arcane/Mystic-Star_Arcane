@@ -1,0 +1,17 @@
+{
+	x: 4.5d,
+	y: -4.0d,
+	text: [
+		"来自末地末影人？"
+	],
+	dependencies: [
+		"93974caf"
+	],
+	tasks: [{
+		uid: "57e61914",
+		type: "item",
+		items: [{
+			item: "thaumictinkerer:kamiresource"
+		}]
+	}]
+}

@@ -1,0 +1,17 @@
+{
+	x: 0.0d,
+	y: 0.0d,
+	text: [
+		"玩家手持铜锭对放置的去皮原木右击获得。"
+	],
+	dependencies: [
+		"94965f3c"
+	],
+	tasks: [{
+		uid: "f8bbb3ac",
+		type: "item",
+		items: [{
+			item: "contenttweaker:copper_casing"
+		}]
+	}]
+}

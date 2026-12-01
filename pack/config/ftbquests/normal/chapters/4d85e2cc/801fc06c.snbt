@@ -1,0 +1,21 @@
+{
+	x: 5.0d,
+	y: -11.0d,
+	text: [
+		"这就是存在于基岩内部的世界吗？"
+	],
+	dependencies: [
+		"521372a4"
+	],
+	tasks: [{
+		uid: "486ec1ff",
+		type: "dimension",
+		title: "访问基岩世界",
+		dim: 19
+	}],
+	rewards: [{
+		uid: "92b3879a",
+		type: "item",
+		item: "thaumictinkerer:ichor_block"
+	}]
+}

@@ -1,0 +1,13 @@
+name = "Ancient Spellcraft"
+filename = "AncientSpellcraft-1.12.2-1.8.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cfc4cf0cfa543831a4c7b3f5d2c4aadfa8235248"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8555709
+project-id = 358124

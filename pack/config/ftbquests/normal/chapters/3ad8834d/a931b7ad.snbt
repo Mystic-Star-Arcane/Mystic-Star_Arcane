@@ -1,0 +1,18 @@
+{
+	title: "抗辐",
+	x: 4.0d,
+	y: 17.0d,
+	text: [
+		"抗辐宁用于减少玩家自身所受辐射，服用后能以5Rads/t的速率移除300Rads（30%）的辐射量。"
+	],
+	dependencies: [
+		"3cfcc0c2"
+	],
+	tasks: [{
+		uid: "50fb66d8",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:radaway"
+		}]
+	}]
+}

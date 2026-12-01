@@ -1,0 +1,34 @@
+{
+	title: "氘氚燃料",
+	x: 9.0d,
+	y: 4.0d,
+	text: [
+		"将所得氘、氚，用化学灌注器混合，再用回旋机液化，即可获得液态氘氚燃料。",
+		"",
+		"氚氘燃料是聚变的主要燃料，但是你首先需要的科技是裂变。"
+	],
+	dependencies: [
+		"8ce61672",
+		"2932cf4b"
+	],
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "86998ab8",
+		type: "advancement",
+		title: "点燃反应",
+		icon: {
+			id: "mekanismgenerators:hohlraum",
+			tag: {
+				mekData: {
+					stored: {
+						gasName: "fusionfuel",
+						amount: 10
+					}
+				}
+			}
+		},
+		disable_toast: 1b,
+		advancement: "",
+		criterion: ""
+	}]
+}

@@ -1,0 +1,28 @@
+{
+	title: "金属线",
+	x: 2.0d,
+	y: 2.0d,
+	text: [
+		"工程师剪线钳用于制作各种线缆和金属冲压模具，也可用于右击移除已经被安装好的线缆，当然这也可以被原版的剪刀代替。",
+		"",
+		"铜线是沉浸工程中最基础的金属线材料，主要用于制作低压线圈。"
+	],
+	dependencies: [
+		"b3edcd96"
+	],
+	tasks: [{
+		uid: "f32e2a1a",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:tool 1 1"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "83f311eb",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:material 1 20"
+		}]
+	}]
+}

@@ -1,0 +1,32 @@
+{
+	x: 5.0d,
+	y: 0.0d,
+	text: [
+		"苦力怕爆炸造成的破坏真是令人烦恼，如果能不破坏方块就好了…",
+		"",
+		"当然，你也可以使用FTB的领地功能保护自己的领地不被生物破坏！"
+	],
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"94965f3c"
+	],
+	tasks: [{
+		uid: "bd6ad5f4",
+		type: "checkmark",
+		title: "关闭生物破坏"
+	}],
+	rewards: [{
+		uid: "b3ea5119",
+		type: "command",
+		title: "关闭生物破坏",
+		icon: {
+			id: "minecraft:spawn_egg",
+			tag: {
+				EntityTag: {
+					id: "minecraft:creeper"
+				}
+			}
+		},
+		command: "/tell @p 苦力怕爆炸不会破坏方块！"
+	}]
+}

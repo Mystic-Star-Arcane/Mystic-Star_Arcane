@@ -1,0 +1,23 @@
+{
+	title: "海洋",
+	x: 2.0d,
+	y: -1.5d,
+	text: [
+		"来自大海的馈赠。"
+	],
+	dependencies: [
+		"55dbad15"
+	],
+	tasks: [{
+		uid: "d81f0edf",
+		type: "biome",
+		icon: "minecraft:fish 1 2",
+		biome: "minecraft:ocean"
+	}],
+	rewards: [{
+		uid: "dfd565b0",
+		type: "item",
+		item: "minecraft:dye",
+		count: 32
+	}]
+}

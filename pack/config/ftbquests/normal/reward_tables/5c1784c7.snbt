@@ -1,0 +1,15 @@
+{
+	title: "钓鱼大师",
+	icon: "minecraft:fish 1 2",
+	loot_size: 1,
+	rewards: [{
+		icon: "minecraft:dragon_egg",
+		item: "minecraft:dragon_egg",
+		count: 8
+	},
+	{
+		icon: "minecraft:nether_star",
+		item: "minecraft:nether_star",
+		count: 8
+	}]
+}

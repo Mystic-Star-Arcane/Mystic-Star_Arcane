@@ -1,0 +1,30 @@
+{
+	title: "基础材料",
+	x: -3.0d,
+	y: 0.0d,
+	shape: "hexagon",
+	text: [
+		"向铁锭中持续注入碳元素即可获得钢粉，进而烧出钢锭。",
+		"",
+		"向PBC板中注入红石即可获得基础控制电路。",
+		"",
+		"可以确切的说，这两者是mek的根基哦。"
+	],
+	dependencies: [
+		"1d96242a"
+	],
+	tasks: [{
+		uid: "323856ce",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:material 1 96"
+		}]
+	},
+	{
+		uid: "57fce5f7",
+		type: "item",
+		items: [{
+			item: "mekanism:controlcircuit"
+		}]
+	}]
+}

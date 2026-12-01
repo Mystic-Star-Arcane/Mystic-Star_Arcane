@@ -1,0 +1,22 @@
+{
+	title: "巅峰纪念品",
+	x: 1.5d,
+	y: -8.0d,
+	text: [
+		"不能驯服则斩其首级。"
+	],
+	dependencies: [
+		"e430bc83"
+	],
+	tasks: [{
+		uid: "e4897a60",
+		type: "kill",
+		entity: "minecraft:ender_dragon",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "7eb7817c",
+		type: "item",
+		item: "minecraft:skull 1 5"
+	}]
+}

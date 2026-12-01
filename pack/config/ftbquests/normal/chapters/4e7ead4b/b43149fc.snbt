@@ -1,0 +1,39 @@
+{
+	title: "成交！",
+	x: -2.0d,
+	y: 1.0d,
+	text: [
+		"是村庄！掠夺一下~"
+	],
+	dependencies: [
+		"82b64903"
+	],
+	tasks: [{
+		uid: "877e4412",
+		type: "interaction",
+		title: "与村民互动",
+		icon: {
+			id: "minecraft:spawn_egg",
+			tag: {
+				EntityTag: {
+					id: "minecraft:villager"
+				}
+			}
+		},
+		match_type: "entity_id",
+		match: "minecraft:villager"
+	},
+	{
+		uid: "978743d3",
+		type: "item",
+		items: [{
+			item: "minecraft:emerald"
+		}]
+	}],
+	rewards: [{
+		uid: "59394874",
+		type: "item",
+		item: "minecraft:bookshelf",
+		count: 8
+	}]
+}

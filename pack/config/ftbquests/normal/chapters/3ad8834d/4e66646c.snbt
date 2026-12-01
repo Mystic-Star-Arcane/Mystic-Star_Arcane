@@ -1,0 +1,18 @@
+{
+	title: "六级虚空资源机",
+	x: -22.0d,
+	y: 9.0d,
+	text: [
+		"1台6级满配虚空采掘机大致相当于25台4级机，也相当于2123多台1级机，有了它，你在前中期不必再有恼火的基础资源需求。"
+	],
+	dependencies: [
+		"5fa020e6"
+	],
+	tasks: [{
+		uid: "75cb4f68",
+		type: "item",
+		items: [{
+			item: "environmentaltech:void_res_miner_cont_6"
+		}]
+	}]
+}

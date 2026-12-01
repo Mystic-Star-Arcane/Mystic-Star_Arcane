@@ -1,0 +1,18 @@
+{
+	title: "无中生有",
+	x: 0.5d,
+	y: 2.5d,
+	text: [
+		"虽然你已经有中子素的快速产线，但“无中生有”怎么样都比“借尸还魂”好太多了吧？"
+	],
+	dependencies: [
+		"fd49c4e3"
+	],
+	tasks: [{
+		uid: "8d6cc935",
+		type: "item",
+		items: [{
+			item: "avaritia:neutron_collector"
+		}]
+	}]
+}

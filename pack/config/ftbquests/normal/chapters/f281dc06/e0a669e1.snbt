@@ -1,0 +1,19 @@
+{
+	x: 0.0d,
+	y: 19.0d,
+	text: [
+		"数据模型是深度怪物学习的核心物品之一。",
+		"",
+		"空白数据模型可以用于合成其它的生物数据模型，这些模型将是你刷取对应生物掉落物的基础。"
+	],
+	dependencies: [
+		"a0b38b6b"
+	],
+	tasks: [{
+		uid: "b9d8668d",
+		type: "item",
+		items: [{
+			item: "deepmoblearning:data_model_blank"
+		}]
+	}]
+}

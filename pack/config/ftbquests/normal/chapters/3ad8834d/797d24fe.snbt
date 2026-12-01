@@ -1,0 +1,19 @@
+{
+	title: "工业基础",
+	x: 6.0d,
+	y: 0.0d,
+	shape: "gear",
+	text: [
+		"钢质机壳是几乎所有mek机器的基础合成原料，它的量产产线是你正式开始发展mek的标志。"
+	],
+	dependencies: [
+		"3352351a"
+	],
+	tasks: [{
+		uid: "3b31981b",
+		type: "item",
+		items: [{
+			item: "mekanism:basicblock 1 8"
+		}]
+	}]
+}

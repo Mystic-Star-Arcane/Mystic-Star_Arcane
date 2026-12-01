@@ -1,0 +1,25 @@
+{
+	title: "还行的强度",
+	x: 16.0d,
+	y: 0.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"105da40e"
+	],
+	tasks: [{
+		uid: "7ea80617",
+		type: "item",
+		items: [{
+			item: "moretcon:itemvalasiumsponge"
+		}]
+	},
+	{
+		uid: "358212fb",
+		type: "item",
+		items: [{
+			item: "moretcon:ingotvalasium"
+		}]
+	}]
+}

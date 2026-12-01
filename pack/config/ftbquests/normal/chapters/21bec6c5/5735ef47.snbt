@@ -1,0 +1,26 @@
+{
+	title: "超大号计算存储组件",
+	x: 20.5d,
+	y: 5.0d,
+	text: [
+		"这些闪存晶阵给合成CPU提供的缓存容量是16384k合成存储器的数倍，将其放置于eco计算子系统里的CD晶阵驱动器即可起作用。"
+	],
+	dependencies: [
+		"83ba3d3d"
+	],
+	tasks: [{
+		uid: "9d0c49da",
+		type: "item",
+		items: [{
+			item: "ecoaeextension:ecalculator_cell_64m"
+		},
+		{
+			item: "ecoaeextension:ecalculator_cell_1024m"
+		},
+		{
+			item: "ecoaeextension:ecalculator_cell_16384m"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

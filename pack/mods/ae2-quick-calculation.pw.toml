@@ -1,0 +1,13 @@
+name = "AE2 Quick Calculation"
+filename = "ae2-quick-calculation-1.12.2-1.0.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "cbcc384d4dcbb99a3c442468289ed1628939a412"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9114308
+project-id = 1643136

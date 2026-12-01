@@ -1,0 +1,46 @@
+{
+	title: "锎",
+	x: 23.0d,
+	y: 13.0d,
+	text: [
+		"你觉得再强的辐射也不过是卑微的数字，毕竟你已经铸成元素界最高的山！"
+	],
+	dependencies: [
+		"74b2c336"
+	],
+	tasks: [{
+		uid: "9090a6c9",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:californium"
+		}]
+	},
+	{
+		uid: "75e1a9b8",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:californium 1 5"
+		}]
+	},
+	{
+		uid: "d8f52677",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:californium 1 10"
+		}]
+	},
+	{
+		uid: "f35fb69f",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:californium 1 15"
+		}]
+	}],
+	rewards: [{
+		uid: "a7d08c5d",
+		type: "item",
+		item: "mekanism:antimatterpellet",
+		count: 4,
+		only_one: 1b
+	}]
+}

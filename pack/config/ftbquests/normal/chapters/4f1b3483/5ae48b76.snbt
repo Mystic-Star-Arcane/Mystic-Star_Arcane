@@ -1,0 +1,18 @@
+{
+	title: "量子发电机",
+	x: 6.5d,
+	y: -1.5d,
+	text: [
+		"可自由调节输出功率的量子发电机，但感觉不如光子……"
+	],
+	dependencies: [
+		"314d6963"
+	],
+	tasks: [{
+		uid: "826187c9",
+		type: "item",
+		items: [{
+			item: "advanced_solar_panels:machines 1 1"
+		}]
+	}]
+}

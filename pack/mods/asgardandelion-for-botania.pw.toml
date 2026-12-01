@@ -1,0 +1,13 @@
+name = "Avaritia Asgardandelions For Botania"
+filename = "Asgardandelions-For-Botania-1.12.2-v0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ded6b32e3f32ce79839d3870e3858628cba32504"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7014634
+project-id = 1300008

@@ -1,0 +1,21 @@
+{
+	title: "炼狱熔炉",
+	x: -18.0d,
+	y: 13.0d,
+	text: [
+		"炼狱熔炉收录了几乎所有熔炉的配方，以32为一次合成基数，每次合成工作时间为1t。",
+		"",
+		"它能比得过超频电炉吗？有很大可能！"
+	],
+	dependencies: [
+		"681c53cc"
+	],
+	tasks: [{
+		uid: "a72c300b",
+		type: "item",
+		items: [{
+			item: "modularmachinery:purgatory_smelter_factory_controller"
+		}],
+		ignore_nbt: 1b
+	}]
+}

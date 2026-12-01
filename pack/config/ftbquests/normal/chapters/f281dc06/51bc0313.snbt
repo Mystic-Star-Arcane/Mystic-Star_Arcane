@@ -1,0 +1,38 @@
+{
+	title: "生产种子油",
+	x: -9.0d,
+	y: 13.0d,
+	text: [
+		"林业的榨汁机主要是用来生产种子油的，但效率太低自动化差。",
+		"",
+		"潘马斯的出油果实配合热力膨胀5的流体转置机，能更快更多更自动化地生产种子油。"
+	],
+	dependencies: [
+		"fbf1b9ca"
+	],
+	tasks: [{
+		uid: "97756fbb",
+		type: "item",
+		items: [{
+			item: "forestry:squeezer"
+		},
+		{
+			id: "thermalexpansion:machine",
+			Damage: 8s,
+			tag: {
+				Facing: 3b,
+				SideCache: [B;
+					3b,
+					1b,
+					2b,
+					2b,
+					2b,
+					2b
+				],
+				RSControl: 0b,
+				Energy: 0,
+				Level: 0b
+			}
+		}]
+	}]
+}

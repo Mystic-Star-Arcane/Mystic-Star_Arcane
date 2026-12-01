@@ -1,0 +1,18 @@
+{
+	title: "无限AE能量",
+	x: -1.5d,
+	y: -1.5d,
+	text: [
+		"无尽催化剂蕴含无限能量，众能中AE能最为适配，这将是你着手无限能源的先机。"
+	],
+	dependencies: [
+		"7a1dd675"
+	],
+	tasks: [{
+		uid: "b70f9b1d",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:creative_energy_cell"
+		}]
+	}]
+}

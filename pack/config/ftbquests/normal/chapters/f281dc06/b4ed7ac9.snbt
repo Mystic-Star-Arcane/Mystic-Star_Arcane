@@ -1,0 +1,40 @@
+{
+	title: "强化加工台",
+	x: 0.0d,
+	y: -3.0d,
+	text: [
+		"木制的工具装配台和盔甲组装台承受能力太弱了，利用金属和焦黑砖，可以将它们升级成更高级的、能打造更多工具的加工台。"
+	],
+	dependencies: [
+		"adb7b71a",
+		"66d93b00"
+	],
+	tasks: [{
+		uid: "fc34dd9a",
+		type: "item",
+		items: [{
+			id: "tconstruct:toolforge",
+			tag: {
+				textureBlock: {
+					id: "minecraft:iron_block",
+					Count: 1,
+					Damage: 0s
+				}
+			}
+		}]
+	},
+	{
+		uid: "f2089eb8",
+		type: "item",
+		items: [{
+			id: "conarm:armorforge",
+			tag: {
+				textureBlock: {
+					id: "minecraft:iron_block",
+					Count: 1,
+					Damage: 0s
+				}
+			}
+		}]
+	}]
+}

@@ -1,0 +1,21 @@
+{
+	title: "清理辐射",
+	x: 23.0d,
+	y: 6.5d,
+	text: [
+		"右键清理附近区块的核电辐射。"
+	],
+	dependencies: [
+		"4055dc77",
+		"2f341313"
+	],
+	tasks: [{
+		uid: "64014a88",
+		type: "item",
+		items: [{
+			item: "modularmachineryaddons:radiationsponge"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

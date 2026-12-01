@@ -1,0 +1,37 @@
+{
+	title: "弹射起步",
+	x: -8.0d,
+	y: -3.0d,
+	text: [
+		"虽然有点费力，但好在有时比飞还快哦"
+	],
+	dependencies: [
+		"2698fd29"
+	],
+	tasks: [{
+		uid: "a26891b2",
+		type: "item",
+		items: [{
+			item: "tconstruct:slimesling"
+		},
+		{
+			item: "tconstruct:slimesling 1 1"
+		},
+		{
+			item: "tconstruct:slimesling 1 2"
+		},
+		{
+			item: "tconstruct:slimesling 1 4"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "ab31d401",
+		type: "choice",
+		icon: {
+			id: "tconstruct:slime_boots",
+			tag: {}
+		},
+		table: 1
+	}]
+}

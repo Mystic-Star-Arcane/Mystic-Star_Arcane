@@ -1,0 +1,13 @@
+name = "Modular Machinery Community Edition: Addons"
+filename = "ModularMachinery-Addons-1.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "49332b3af8502937eaef920c221694ddf820eb2d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6806329
+project-id = 1236022

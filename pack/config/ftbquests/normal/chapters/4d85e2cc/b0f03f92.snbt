@@ -1,0 +1,22 @@
+{
+	x: -2.0d,
+	y: -3.0d,
+	text: [
+		"六分仪适用于查找你在摆放多方块结构时怎么也找不出来的错误点。"
+	],
+	dependencies: [
+		"9519ff67"
+	],
+	tasks: [{
+		uid: "38dcc8dd",
+		type: "item",
+		items: [{
+			id: "astralsorcery:itemsextant",
+			tag: {
+				astralsorcery: {}
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

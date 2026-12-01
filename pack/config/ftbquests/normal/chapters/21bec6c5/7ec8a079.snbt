@@ -1,0 +1,37 @@
+{
+	title: "4k",
+	x: 11.0d,
+	y: 3.0d,
+	text: [
+		"4k存储元件：",
+		"存储单种时最大容量为32512（32k），",
+		"存储5种时最大容量为31488，",
+		"存储15种时最大容量为28928，",
+		"存储63种时最大容量为16640。",
+		"",
+		"显然，4k最大容量为1k的4倍。",
+		"",
+		"消耗：",
+		"3逻辑，",
+		"12高纯，",
+		"16红/16青/16金，",
+		"1运算，",
+		"1玻璃 。"
+	],
+	dependencies: [
+		"6335404e"
+	],
+	tasks: [{
+		uid: "b9306e62",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 36"
+		},
+		{
+			item: "appliedenergistics2:material 1 55"
+		},
+		{
+			item: "mekeng:gas_core_4k"
+		}]
+	}]
+}

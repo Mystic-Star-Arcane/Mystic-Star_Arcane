@@ -1,0 +1,34 @@
+{
+	title: "4级材料",
+	x: 10.0d,
+	y: -5.5d,
+	text: [
+		"这些矿物在哪，匠魂宝典上有说。",
+		"",
+		"可以肯定的是，它们稀少，所处位置也恶心。"
+	],
+	dependencies: [
+		"a8f35e41"
+	],
+	tasks: [{
+		uid: "1e497c8b",
+		type: "item",
+		items: [{
+			item: "taiga:eezo_ore"
+		}]
+	},
+	{
+		uid: "c62e7b3c",
+		type: "item",
+		items: [{
+			item: "taiga:osram_ore"
+		}]
+	},
+	{
+		uid: "a06bdf01",
+		type: "item",
+		items: [{
+			item: "taiga:abyssum_ore"
+		}]
+	}]
+}

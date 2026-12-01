@@ -1,0 +1,36 @@
+{
+	title: "地狱矿物",
+	x: 7.0d,
+	y: 1.0d,
+	text: [
+		"神圣石——生成于地狱高度坐标在45~90的地狱岩中；",
+		"",
+		"烁岩碎片——生成于地狱的熔岩湖中，掉落物不会被熔岩销毁；",
+		"",
+		"永恒石——生成于地狱顶层基岩之上，高度坐标在160~224的浮空岛中。"
+	],
+	dependencies: [
+		"a4a4c93b"
+	],
+	tasks: [{
+		uid: "38e99612",
+		type: "item",
+		items: [{
+			item: "moretcon:orehallowsite"
+		}]
+	},
+	{
+		uid: "152d7093",
+		type: "item",
+		items: [{
+			item: "moretcon:gemigniglomerate"
+		}]
+	},
+	{
+		uid: "9fc6a447",
+		type: "item",
+		items: [{
+			item: "moretcon:gemerythynite"
+		}]
+	}]
+}

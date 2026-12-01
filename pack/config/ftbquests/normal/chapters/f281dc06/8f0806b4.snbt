@@ -1,0 +1,22 @@
+{
+	title: "帝王蜂的培育",
+	x: -18.5d,
+	y: 14.5d,
+	text: [
+		"寻常+田野=高尚——10%；",
+		"",
+		"高尚+田野=庄严——8%；",
+		"",
+		"高尚+庄严=帝皇——8%。"
+	],
+	dependencies: [
+		"d775405a"
+	],
+	tasks: [{
+		uid: "93c5d036",
+		type: "item",
+		items: [{
+			item: "forestry:royal_jelly"
+		}]
+	}]
+}

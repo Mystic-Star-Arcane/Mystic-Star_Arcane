@@ -1,0 +1,38 @@
+{
+	x: 4.0d,
+	y: 11.0d,
+	text: [
+		"方尖碑是自然生成在所有生物群系地表的一种结构，是完全用符石搭建出来的建筑。",
+		"",
+		"方尖碑底部有一个开放的区域，里面有一个遗灵刷怪笼，而刷怪笼下面则有一个宝箱。",
+		"",
+		"击杀遗灵有概率获得对应元素的灵尘，这也是获得灵尘的唯一方式。"
+	],
+	dependencies: [
+		"43894b50"
+	],
+	tasks: [{
+		uid: "ffddd53f",
+		type: "kill",
+		entity: "ebwizardry:remnant",
+		value: 8L
+	}],
+	rewards: [{
+		uid: "ea17307b",
+		type: "random",
+		icon: "ebwizardry:spectral_dust 1 4",
+		table: 2
+	},
+	{
+		uid: "6d7a7828",
+		type: "random",
+		icon: "ebwizardry:spectral_dust 1 5",
+		table: 2
+	},
+	{
+		uid: "e8f0dad3",
+		type: "random",
+		icon: "ebwizardry:spectral_dust 1 7",
+		table: 2
+	}]
+}

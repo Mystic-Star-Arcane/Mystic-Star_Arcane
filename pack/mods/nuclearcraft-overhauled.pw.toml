@@ -1,0 +1,13 @@
+name = "NuclearCraft: Overhauled"
+filename = "nuclearcraft-1.12.2-2o.9.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b0f9d31ba566626f284ec987b80bb2b76104dd9c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8197222
+project-id = 336895

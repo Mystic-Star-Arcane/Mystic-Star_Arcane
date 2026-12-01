@@ -1,0 +1,38 @@
+{
+	title: "生产蜂蜜滴",
+	x: -8.0d,
+	y: 13.0d,
+	text: [
+		"林业的离心机是分解蜂巢获取蜂蜜滴及对应产物的关键设备，但速度很慢自动化差，可用热力膨胀5的离心机代替。",
+		"",
+		"由于林业的离心机还能分解神秘结晶，因此可用于神秘水晶碎片和世界盐的自动化量产。"
+	],
+	dependencies: [
+		"fbf1b9ca"
+	],
+	tasks: [{
+		uid: "71fc9dc6",
+		type: "item",
+		items: [{
+			item: "forestry:centrifuge"
+		},
+		{
+			id: "thermalexpansion:machine",
+			Damage: 10s,
+			tag: {
+				Facing: 3b,
+				SideCache: [B;
+					3b,
+					1b,
+					2b,
+					2b,
+					2b,
+					2b
+				],
+				RSControl: 0b,
+				Energy: 0,
+				Level: 0b
+			}
+		}]
+	}]
+}

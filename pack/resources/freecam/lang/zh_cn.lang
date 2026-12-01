@@ -1,0 +1,5 @@
+category.zergatul.freecam=自由视角
+key.zergatul.freecam.toggle=开启/关闭自由视角
+key.zergatul.freecam.cameralock.toggle=开启/关闭视角锁定
+key.zergatul.freecam.eyelock.toggle=开启/关闭视线锁定
+key.zergatul.freecam.start.path=开始路径录制

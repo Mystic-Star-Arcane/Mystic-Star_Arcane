@@ -1,0 +1,53 @@
+{
+	title: "COSPLAY",
+	x: -12.5d,
+	y: 3.5d,
+	shape: "heart",
+	text: [
+		"才不是可爱的萝莉呢！"
+	],
+	dependencies: [
+		"3fd55851"
+	],
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "19012512",
+		type: "item",
+		items: [{
+			id: "extrabotany:combatmaidchestdarkened",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "3eb0282a",
+		type: "item",
+		items: [{
+			id: "extrabotany:combatmaidlegs",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "aca06966",
+		type: "item",
+		items: [{
+			id: "extrabotany:combatmaidboots",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "37eb118f",
+		type: "item",
+		items: [{
+			id: "extrabotany:combatmaidhelm",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

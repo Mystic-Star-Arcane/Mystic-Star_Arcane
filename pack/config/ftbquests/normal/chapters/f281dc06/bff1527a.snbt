@@ -1,0 +1,24 @@
+{
+	title: "混合材料",
+	x: -2.0d,
+	y: -5.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"f1f27840"
+	],
+	tasks: [{
+		uid: "7d12012c",
+		type: "item",
+		items: [{
+			item: "tconstruct:soil"
+		}]
+	}],
+	rewards: [{
+		uid: "bba07b4f",
+		type: "item",
+		item: "tconstruct:soil",
+		count: 192
+	}]
+}

@@ -1,0 +1,50 @@
+{
+	title: "聚变",
+	x: 19.5d,
+	y: 0.5d,
+	text: [
+		"裂变反应堆固然强大，但现实中是非常不稳定的，利用独特的放射性元素材料，或许可以建造出更稳定的聚变反应堆。",
+		"",
+		"聚变反应堆的启动需要一瞬间的巨大能量，激光和激光增幅器是个很好的选择。",
+		"",
+		"不同于裂变，聚变反应堆的燃料主要是氘和氚，你也可以直接持续地供应二者的混合物——氘氚燃料（D-T燃料），使其爆发出超强的产能。"
+	],
+	dependencies: [
+		"ac14ab9b"
+	],
+	tasks: [{
+		uid: "128a0b71",
+		type: "item",
+		items: [{
+			item: "mekanismgenerators:reactor 1 1"
+		}]
+	},
+	{
+		uid: "b0220d3d",
+		type: "item",
+		items: [{
+			item: "mekanismgenerators:reactor"
+		}]
+	},
+	{
+		uid: "fcd494f8",
+		type: "item",
+		items: [{
+			item: "mekanismgenerators:reactor 1 2"
+		}]
+	},
+	{
+		uid: "29913472",
+		type: "item",
+		items: [{
+			item: "mekanismgenerators:reactorglass"
+		}]
+	},
+	{
+		uid: "c7132c3f",
+		type: "item",
+		items: [{
+			item: "mekanismgenerators:reactorglass 1 1"
+		}]
+	}]
+}

@@ -1,0 +1,24 @@
+{
+	title: "源质数据化转存",
+	x: 14.0d,
+	y: 4.5d,
+	text: [
+		"继物品、流体、气体之后，源质也可利用ae2转存了。"
+	],
+	dependencies: [
+		"55c2eb2e"
+	],
+	tasks: [{
+		uid: "3abdd32d",
+		type: "item",
+		items: [{
+			item: "thaumicenergistics:essentia_storage"
+		},
+		{
+			item: "thaumicenergistics:essentia_import"
+		},
+		{
+			item: "thaumicenergistics:essentia_export"
+		}]
+	}]
+}

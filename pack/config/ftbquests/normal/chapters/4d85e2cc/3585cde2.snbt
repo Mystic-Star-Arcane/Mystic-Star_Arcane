@@ -1,0 +1,23 @@
+{
+	title: "精金",
+	x: -5.0d,
+	y: 8.5d,
+	text: [
+		"利用下界之星和元始珍珠，进一步强化秘银所得的高级神性材料。"
+	],
+	dependencies: [
+		"c9fcb15d"
+	],
+	tasks: [{
+		uid: "d76f4a9c",
+		type: "item",
+		items: [{
+			item: "thaumadditions:adaminite_ingot"
+		}]
+	}],
+	rewards: [{
+		uid: "c12d61e5",
+		type: "item",
+		item: "thaumadditions:adaminite_ingot"
+	}]
+}

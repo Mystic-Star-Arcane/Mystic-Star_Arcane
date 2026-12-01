@@ -1,0 +1,25 @@
+{
+	x: -1.0d,
+	y: -4.5d,
+	text: [
+		"单纯的拥有星图是不足以了解星座的，你需要利用星图进行更细致的实际观测与研究。",
+		"",
+		"望远镜是用于夜晚观测星空星座并进行勾勒（连线游戏）的工具。",
+		"",
+		"右键开启观测，发现异常后，按住SHIFT即可固定视野并开始勾勒星座，松开SHIFT则解固再度进入观测状态。",
+		"",
+		"不过，它最多只能观测到五大基础星座。"
+	],
+	dependencies: [
+		"9519ff67"
+	],
+	tasks: [{
+		uid: "918dbf8b",
+		type: "item",
+		items: [{
+			item: "astralsorcery:itemhandtelescope"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

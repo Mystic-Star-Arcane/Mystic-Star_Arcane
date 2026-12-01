@@ -1,0 +1,13 @@
+name = "EnerGizeXP"
+filename = "EnerGizeXP-v1.12.2-0.1.1Beta.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ebde9cf24be132c16cd17f967390aca5592ee076"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6793707
+project-id = 1310213

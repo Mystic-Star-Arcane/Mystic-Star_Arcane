@@ -1,0 +1,21 @@
+{
+	title: "超临界移相器",
+	x: 19.5d,
+	y: 2.0d,
+	text: [
+		"超临界移相器是一种通过消耗大量能量和钋以生产反物质的机器，转化比例为1000：1。",
+		"",
+		"想要全速运行这台机器，你可能需要聚变堆或者更厉害的产能设备。"
+	],
+	dependencies: [
+		"ac14ab9b"
+	],
+	tasks: [{
+		uid: "9b01e874",
+		type: "item",
+		items: [{
+			item: "mekanism:basicblock3"
+		}],
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,23 @@
+{
+	title: "击杀腐化化身",
+	x: 0.0d,
+	y: 13.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"6cca1dff"
+	],
+	tasks: [{
+		uid: "684376c8",
+		type: "kill",
+		icon: "minecraft:diamond_sword",
+		entity: "thaumicwonders:corruption_avatar",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "1d9dcb12",
+		type: "item",
+		item: "thaumcraft:primordial_pearl"
+	}]
+}

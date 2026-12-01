@@ -1,0 +1,28 @@
+{
+	title: "交互核心",
+	x: 17.0d,
+	y: 0.0d,
+	shape: "hexagon",
+	text: [
+		"成型，意味着将“数字化”的物质重新呈现，即从网络中输出；破坏，意味着将物质变为“数字化”的，即从输入到网络。",
+		"",
+		"如果说处理芯片是ae2中数据之间存储与传输的基础，那么成型破坏核心就是物质与数据之间相互转化的基础。"
+	],
+	dependencies: [
+		"f29f5a84"
+	],
+	tasks: [{
+		uid: "8a8692ca",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 43"
+		}]
+	},
+	{
+		uid: "f4a53ca4",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 44"
+		}]
+	}]
+}

@@ -1,0 +1,29 @@
+{
+	title: "黑夜彩虹",
+	x: 0.0d,
+	y: -12.5d,
+	shape: "gear",
+	text: [
+		"五彩祭坛是星辉魔法最高级的合成祭坛，能兼容天辉、星辉祭坛和星辉合成台的配方。",
+		"",
+		"同样，五彩祭坛需要多方块结构才能使用。"
+	],
+	dependencies: [
+		"88f93cc9",
+		"f08ddfee"
+	],
+	tasks: [{
+		uid: "6064f018",
+		type: "item",
+		items: [{
+			item: "astralsorcery:blockaltar 1 3"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "38aeda67",
+		type: "item",
+		item: "astralsorcery:blockmarble",
+		count: 64
+	}]
+}

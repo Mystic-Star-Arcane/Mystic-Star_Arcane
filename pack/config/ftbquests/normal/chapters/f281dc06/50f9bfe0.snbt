@@ -1,0 +1,25 @@
+{
+	title: "7级材料",
+	x: 16.0d,
+	y: -5.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"61fa1c15"
+	],
+	tasks: [{
+		uid: "8e3b55ac",
+		type: "item",
+		items: [{
+			item: "taiga:solarium_ingot"
+		}]
+	},
+	{
+		uid: "3ca3bdd6",
+		type: "item",
+		items: [{
+			item: "taiga:vibranium_ore"
+		}]
+	}]
+}

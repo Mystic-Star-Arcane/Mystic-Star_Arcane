@@ -1,0 +1,18 @@
+{
+	title: "揭示之八方",
+	x: 7.0d,
+	y: -4.5d,
+	text: [
+		"预见之六方的合成方式还是太废手了！忍不了的你决定动用超级大脑，模块化启动！"
+	],
+	dependencies: [
+		"85a97b4a"
+	],
+	tasks: [{
+		uid: "6bd1b4e1",
+		type: "item",
+		items: [{
+			item: "modularmachinery:octa_of_revelation_controller"
+		}]
+	}]
+}

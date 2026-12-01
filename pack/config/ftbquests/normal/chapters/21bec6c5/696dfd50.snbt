@@ -1,0 +1,21 @@
+{
+	title: "模块化芯片机",
+	x: 16.5d,
+	y: -5.0d,
+	text: [
+		"当你的稀有物资极大丰富的时候，ME电路板刻蚀器的效率或许也赶不上时代了，不过，模块化芯片刻蚀机的出现，会将处理芯片的合成效率再提升一个大台阶！"
+	],
+	dependencies: [
+		"d5d34b45"
+	],
+	tasks: [{
+		uid: "698435bb",
+		type: "item",
+		items: [{
+			item: "modularmachinery:photolithographymachine_controller"
+		},
+		{
+			item: "modularmachinery:photolithographymachine_factory_controller"
+		}]
+	}]
+}

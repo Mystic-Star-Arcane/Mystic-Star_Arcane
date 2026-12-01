@@ -1,0 +1,19 @@
+{
+	title: "次元回响",
+	x: -14.0d,
+	y: 3.0d,
+	text: [
+		"有敌自虚空来，不畏而勇往直前乎！"
+	],
+	dependencies: [
+		"67b92e33"
+	],
+	tasks: [{
+		uid: "18b08bd3",
+		type: "item",
+		items: [{
+			item: "extrabotany:material 1 9"
+		}],
+		count: 3L
+	}]
+}

@@ -1,0 +1,21 @@
+{
+	title: "热汽发电机",
+	x: 15.5d,
+	y: -2.0d,
+	text: [
+		"借助裂变产出的热量，你可以轻易获得大量的蒸汽，而这些蒸汽所蕴含的能量，理应得到再利用。",
+		"",
+		"你效仿涡轮机而设计出这种热汽发电机，它除了能利用热汽动能发电外，还可以生产某种独特的物质——中子素。"
+	],
+	dependencies: [
+		"9d65eb91"
+	],
+	tasks: [{
+		uid: "2b13d771",
+		type: "item",
+		items: [{
+			item: "modularmachinery:hightemperaturethermalcoolantcirculationgenerator_factory_controller"
+		}],
+		ignore_nbt: 1b
+	}]
+}

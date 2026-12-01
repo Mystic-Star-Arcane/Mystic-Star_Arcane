@@ -1,0 +1,21 @@
+{
+	title: "速度强化",
+	x: 1.0d,
+	y: 3.0d,
+	text: [
+		"对于工具是效率，对于武器是攻击速度，对于盔甲则是运动速度，三者没有本质区别。"
+	],
+	dependencies: [
+		"e1cc336e"
+	],
+	tasks: [{
+		uid: "775ad9ba",
+		type: "item",
+		items: [{
+			item: "minecraft:redstone_block"
+		},
+		{
+			item: "minecraft:redstone"
+		}]
+	}]
+}

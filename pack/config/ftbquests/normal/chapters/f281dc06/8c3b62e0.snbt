@@ -1,0 +1,25 @@
+{
+	title: "经验修复强化",
+	x: 2.0d,
+	y: 5.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"cfb5ed25"
+	],
+	tasks: [{
+		uid: "596c957d",
+		type: "item",
+		items: [{
+			item: "tconstruct:materials 1 18"
+		}]
+	},
+	{
+		uid: "d20d24d5",
+		type: "item",
+		items: [{
+			item: "tconstruct:materials 1 19"
+		}]
+	}]
+}

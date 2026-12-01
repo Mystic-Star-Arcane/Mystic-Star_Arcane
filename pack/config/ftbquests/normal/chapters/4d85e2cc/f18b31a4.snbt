@@ -1,0 +1,21 @@
+{
+	x: 14.0d,
+	y: 0.0d,
+	dependencies: [
+		"eb505d57"
+	],
+	tasks: [{
+		uid: "55554d30",
+		type: "item",
+		items: [{
+			item: "thaumcraft:stone_ancient"
+		}]
+	},
+	{
+		uid: "ce5caf08",
+		type: "item",
+		items: [{
+			item: "thaumcraft:pedestal_ancient"
+		}]
+	}]
+}

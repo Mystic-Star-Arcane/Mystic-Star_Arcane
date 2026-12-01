@@ -1,0 +1,13 @@
+name = "More Avaritia"
+filename = "moreavaritia-mc1.12.2-v1.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e999ad3bddde75a857f35e0f76cb7282d41d6395"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4058469
+project-id = 271236

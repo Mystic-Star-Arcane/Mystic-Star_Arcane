@@ -1,0 +1,28 @@
+{
+	title: "1 经验：6x煤炭",
+	icon: "minecraft:coal",
+	disable_toast: 1b,
+	x: -4.0d,
+	y: 4.0d,
+	text: [
+		""
+	],
+	can_repeat: 1b,
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"41ff9c31",
+		"3fccc912"
+	],
+	tasks: [{
+		uid: "3b92a629",
+		type: "xp",
+		value: 1L,
+		points: 0b
+	}],
+	rewards: [{
+		uid: "038bfb42",
+		type: "item",
+		item: "minecraft:coal",
+		count: 6
+	}]
+}

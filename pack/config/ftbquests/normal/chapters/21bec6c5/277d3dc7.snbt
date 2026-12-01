@@ -1,0 +1,33 @@
+{
+	x: -5.0d,
+	y: -6.0d,
+	text: [
+		"磨粉机是一台消耗能量将物品转换成粉的机器。",
+		"当处理矿石时有概率额外产出，对于前期来说性价比还是非常高的。"
+	],
+	dependencies: [
+		"00b48e0a"
+	],
+	tasks: [{
+		uid: "4aaa587e",
+		type: "item",
+		items: [{
+			id: "thermalexpansion:machine",
+			Damage: 1s,
+			tag: {
+				Facing: 3b,
+				SideCache: [B;
+					3b,
+					1b,
+					2b,
+					2b,
+					2b,
+					2b
+				],
+				RSControl: 0b,
+				Energy: 0,
+				Level: 0b
+			}
+		}]
+	}]
+}

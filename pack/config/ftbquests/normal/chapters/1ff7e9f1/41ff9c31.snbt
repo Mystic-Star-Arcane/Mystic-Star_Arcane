@@ -1,0 +1,29 @@
+{
+	icon: "appliedenergistics2:chest",
+	x: -3.0d,
+	y: -4.0d,
+	dependencies: [
+		"94965f3c"
+	],
+	tasks: [{
+		uid: "a2c8b74d",
+		type: "checkmark",
+		title: "启用商店"
+	},
+	{
+		uid: "d447dda3",
+		type: "item",
+		items: [{
+			item: "harvestcraft:market"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "da89f8ec",
+		type: "item",
+		items: [{
+			item: "harvestcraft:shippingbin"
+		}],
+		consume_items: 1b
+	}]
+}

@@ -1,0 +1,29 @@
+{
+	title: "AE与红石",
+	x: 12.0d,
+	y: -2.0d,
+	text: [
+		"发信器是一种ae2红石元件，能进一步拓宽ae2网络与红石装置的交互性，它占用1个频道，可与细线缆相连，可用模糊卡、合成卡升级。",
+		"",
+		"发信器有三种，分别对应ae2网络种存储的物品、流体、mek化学品。",
+		"",
+		"功能：",
+		"发信器能根据ae2网络中的能量储量、物质总量（不标记）、标记物质数量（可模糊卡）、是否有正在合成的标记物质（需要合成卡），发出红石信号，对其指向的方块红石强充能。"
+	],
+	dependencies: [
+		"f29f5a84"
+	],
+	tasks: [{
+		uid: "abb68181",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:part 1 280"
+		},
+		{
+			item: "appliedenergistics2:part 1 281"
+		},
+		{
+			item: "mekeng:gas_level_emitter"
+		}]
+	}]
+}

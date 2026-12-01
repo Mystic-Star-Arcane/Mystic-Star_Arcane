@@ -1,0 +1,32 @@
+{
+	title: "光与影的交织",
+	icon: "extrabotany:material 1 8",
+	x: -13.0d,
+	y: -2.5d,
+	text: [
+		"光影与风和谐交融。"
+	],
+	dependencies: [
+		"ac0ce1d7"
+	],
+	tasks: [{
+		uid: "83238485",
+		type: "item",
+		items: [{
+			item: "extrabotany:material 1 8"
+		}]
+	},
+	{
+		uid: "97206d76",
+		type: "item",
+		items: [{
+			item: "extrabotany:material 1 5"
+		}]
+	},
+	{
+		uid: "6e626760",
+		type: "checkmark",
+		title: "天空锭",
+		icon: "contenttweaker:aerialite_ingot "
+	}]
+}

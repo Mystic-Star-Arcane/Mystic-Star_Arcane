@@ -1,0 +1,54 @@
+{
+	title: "元素",
+	x: -5.0d,
+	y: -3.5d,
+	text: [
+		"这些是植物魔法最基础的元素符文。",
+		"",
+		"用符文通过符文祭坛合成更高级的符文时，是不会消耗掉的；",
+		"",
+		"但用符文合成其它的物品，则要消耗掉。"
+	],
+	dependencies: [
+		"86076030"
+	],
+	tasks: [{
+		uid: "4cd6ff87",
+		type: "item",
+		items: [{
+			item: "botania:rune"
+		}],
+		count: 2L
+	},
+	{
+		uid: "d80261c5",
+		type: "item",
+		items: [{
+			item: "botania:rune 1 1"
+		}],
+		count: 2L
+	},
+	{
+		uid: "156cf5e2",
+		type: "item",
+		items: [{
+			item: "botania:rune 1 2"
+		}],
+		count: 2L
+	},
+	{
+		uid: "5d634fa2",
+		type: "item",
+		items: [{
+			item: "botania:rune 1 3"
+		}],
+		count: 2L
+	},
+	{
+		uid: "18e07cab",
+		type: "item",
+		items: [{
+			item: "botania:rune 1 8"
+		}]
+	}]
+}

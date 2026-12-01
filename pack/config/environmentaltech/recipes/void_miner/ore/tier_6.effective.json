@@ -1,0 +1,520 @@
+{
+  "_readme": "The recipes environmentaltech:void_miner/ore/tier_6 loaded with. Rewritten every launch: change them in tier_6.json.",
+  "recipes": [
+    {
+      "id": "environmentaltech:litherite_crystal",
+      "target": "crystal",
+      "weight": 200
+    },
+    {
+      "id": "environmentaltech:erodium_crystal",
+      "target": "crystal",
+      "weight": 150
+    },
+    {
+      "id": "environmentaltech:kyronite_crystal",
+      "target": "crystal",
+      "weight": 120
+    },
+    {
+      "id": "environmentaltech:pladium_crystal",
+      "target": "crystal",
+      "weight": 90
+    },
+    {
+      "id": "environmentaltech:ionite_crystal",
+      "target": "crystal",
+      "weight": 60
+    },
+    {
+      "id": "environmentaltech:aethium_crystal",
+      "target": "crystal",
+      "weight": 30
+    },
+    {
+      "id": "environmentaltech:lonsdaleite_crystal",
+      "target": "black",
+      "weight": 24
+    },
+    {
+      "id": "OD:oreCoal",
+      "target": "black",
+      "weight": 1000
+    },
+    {
+      "id": "OD:oreIron",
+      "target": "white",
+      "weight": 750
+    },
+    {
+      "id": "OD:oreQuartz",
+      "target": "white",
+      "weight": 560
+    },
+    {
+      "id": "OD:oreRedstone",
+      "target": "red",
+      "weight": 515
+    },
+    {
+      "id": "OD:oreLapis",
+      "target": "blue",
+      "weight": 343
+    },
+    {
+      "id": "OD:oreGold",
+      "target": "yellow",
+      "weight": 311
+    },
+    {
+      "id": "OD:oreDiamond",
+      "target": "cyan",
+      "weight": 218
+    },
+    {
+      "id": "OD:oreEmerald",
+      "target": "lime",
+      "weight": 156
+    },
+    {
+      "id": "OD:glowstone",
+      "target": "yellow",
+      "weight": 234
+    },
+    {
+      "id": "OD:oreCopper",
+      "target": "orange",
+      "weight": 584
+    },
+    {
+      "id": "OD:oreTin",
+      "target": "gray",
+      "weight": 602
+    },
+    {
+      "id": "OD:oreSilver",
+      "target": "silver",
+      "weight": 381
+    },
+    {
+      "id": "OD:oreLead",
+      "target": "purple",
+      "weight": 500
+    },
+    {
+      "id": "OD:oreAluminum",
+      "target": "white",
+      "weight": 422
+    },
+    {
+      "id": "OD:oreUranium",
+      "target": "green",
+      "weight": 140
+    },
+    {
+      "id": "OD:oreYellorite",
+      "target": "yellow",
+      "weight": 156
+    },
+    {
+      "id": "OD:oreCertusQuartz",
+      "target": "light_blue",
+      "weight": 187
+    },
+    {
+      "id": "OD:oreChargedCertusQuartz",
+      "target": "light_blue",
+      "weight": 109
+    },
+    {
+      "id": "OD:oreCinnabar",
+      "target": "brown",
+      "weight": 190
+    },
+    {
+      "id": "OD:oreAmber",
+      "target": "orange",
+      "weight": 184
+    },
+    {
+      "id": "OD:oreNickel",
+      "target": "gray",
+      "weight": 232
+    },
+    {
+      "id": "OD:orePlatinum",
+      "target": "light_blue",
+      "weight": 150
+    },
+    {
+      "id": "OD:oreMithril",
+      "target": "light_blue",
+      "weight": 169
+    },
+    {
+      "id": "OD:oreClathrateOilSand",
+      "target": "black",
+      "weight": 128
+    },
+    {
+      "id": "OD:oreClathrateOilShale",
+      "target": "black",
+      "weight": 120
+    },
+    {
+      "id": "OD:oreClathrateEnder",
+      "target": "green",
+      "weight": 118
+    },
+    {
+      "id": "OD:oreClathrateGlowstone",
+      "target": "yellow",
+      "weight": 145
+    },
+    {
+      "id": "OD:oreClathrateRedstone",
+      "target": "red",
+      "weight": 137
+    },
+    {
+      "id": "OD:oreSulfur",
+      "target": "yellow",
+      "weight": 222
+    },
+    {
+      "id": "OD:oreNiter",
+      "target": "white",
+      "weight": 244
+    },
+    {
+      "id": "OD:oreFirestone",
+      "target": "red",
+      "weight": 113
+    },
+    {
+      "id": "OD:oreCobalt",
+      "target": "blue",
+      "weight": 163
+    },
+    {
+      "id": "OD:oreArdite",
+      "target": "orange",
+      "weight": 159
+    },
+    {
+      "id": "OD:oreApatite",
+      "target": "light_blue",
+      "weight": 200
+    },
+    {
+      "id": "draconicevolution:draconium_ore",
+      "target": "purple",
+      "weight": 142
+    },
+    {
+      "id": "OD:oreGraphite",
+      "target": "black",
+      "weight": 190
+    },
+    {
+      "id": "OD:oreQuartzBlack",
+      "target": "black",
+      "weight": 290
+    },
+    {
+      "id": "OD:oreMagnesium",
+      "target": "white",
+      "weight": 233
+    },
+    {
+      "id": "OD:oreLithium",
+      "target": "white",
+      "weight": 201
+    },
+    {
+      "id": "OD:oreThorium",
+      "target": "black",
+      "weight": 222
+    },
+    {
+      "id": "OD:oreBoron",
+      "target": "silver",
+      "weight": 199
+    },
+    {
+      "id": "deepresonance:resonating_ore",
+      "target": "brown",
+      "weight": 177
+    },
+    {
+      "id": "OD:oreZinc",
+      "target": "pink",
+      "weight": 186
+    },
+    {
+      "id": "OD:oreIridium",
+      "target": "white",
+      "weight": 157
+    },
+    {
+      "id": "OD:oreTungsten",
+      "target": "black",
+      "weight": 192
+    },
+    {
+      "id": "OD:oreOsmium",
+      "target": "light_blue",
+      "weight": 251
+    },
+    {
+      "id": "OD:oreSalt",
+      "target": "white",
+      "weight": 160
+    },
+    {
+      "id": "rftools:dimensional_shard_ore",
+      "target": "white",
+      "weight": 127
+    },
+    {
+      "id": "OD:oreInferium",
+      "target": "green",
+      "weight": 190
+    },
+    {
+      "id": "OD:oreProsperity",
+      "target": "silver",
+      "weight": 155
+    },
+    {
+      "id": "OD:oreElectrotine",
+      "target": "blue",
+      "weight": 414
+    },
+    {
+      "id": "OD:oreBrainstone",
+      "target": "lime",
+      "weight": 223
+    },
+    {
+      "id": "thaumcraft:crystal_ordo",
+      "target": "white",
+      "weight": 111
+    },
+    {
+      "id": "thaumcraft:crystal_air",
+      "target": "yellow",
+      "weight": 111
+    },
+    {
+      "id": "thaumcraft:crystal_fire",
+      "target": "orange",
+      "weight": 111
+    },
+    {
+      "id": "thaumcraft:crystal_perditio",
+      "target": "black",
+      "weight": 111
+    },
+    {
+      "id": "thaumcraft:crystal_vitium",
+      "target": "purple",
+      "weight": 111
+    },
+    {
+      "id": "thaumcraft:crystal_aqua",
+      "target": "blue",
+      "weight": 111
+    },
+    {
+      "id": "thaumcraft:crystal_terra",
+      "target": "green",
+      "weight": 111
+    },
+    {
+      "id": "OD:oreTitaniumIron",
+      "target": "white",
+      "weight": 223
+    },
+    {
+      "id": "OD:oreSilicon",
+      "target": "purple",
+      "weight": 333
+    },
+    {
+      "id": "astralsorcery:blockcustomore",
+      "target": "white",
+      "weight": 95
+    },
+    {
+      "id": "OD:oreRuby",
+      "target": "red",
+      "weight": 200
+    },
+    {
+      "id": "OD:orePeridot",
+      "target": "green",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreTopaz",
+      "target": "orange",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreTanzanite",
+      "target": "purple",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreMalachite",
+      "target": "cyan",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreSapphire",
+      "target": "blue",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreGarnet",
+      "target": "orange",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreHeliodore",
+      "target": "yellow",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreBeryl",
+      "target": "green",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreIndicolite",
+      "target": "green",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreAquamarine",
+      "target": "blue",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreIolite",
+      "target": "purple",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreAmethyst",
+      "target": "purple",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreAgate",
+      "target": "pink",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreMorganite",
+      "target": "pink",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreOnyx",
+      "target": "black",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreOpal",
+      "target": "white",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreCarnelian",
+      "target": "red",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreSpinel",
+      "target": "brown",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreCitrine",
+      "target": "brown",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreJasper",
+      "target": "yellow",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreGoldenBeryl",
+      "target": "yellow",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreMoldavite",
+      "target": "green",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreTurquoise",
+      "target": "cyan",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreMoonstone",
+      "target": "cyan",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreBlueTopaz",
+      "target": "blue",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreVioletSapphire",
+      "target": "purple",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreLepidolite",
+      "target": "purple",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreAmetrine",
+      "target": "purple",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreBlackDiamond",
+      "target": "black",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreAlexandrite",
+      "target": "white",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreChaos",
+      "target": "white",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreEnderEssence",
+      "target": "green",
+      "weight": 200
+    },
+    {
+      "id": "OD:oreNaquadah",
+      "target": "black",
+      "weight": 150
+    }
+  ]
+}

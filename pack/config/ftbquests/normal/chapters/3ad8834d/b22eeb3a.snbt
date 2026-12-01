@@ -1,0 +1,20 @@
+{
+	title: "切线刀",
+	x: -13.0d,
+	y: 2.0d,
+	text: [
+		"板材切割剪刀可以在工作台里对金属板进行切割，从而制作相应的导线，使用方法和锻造锤一样，有次数限制。"
+	],
+	dependencies: [
+		"173c0ff1"
+	],
+	tasks: [{
+		uid: "dfe764b6",
+		type: "item",
+		items: [{
+			item: "ic2:cutter"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

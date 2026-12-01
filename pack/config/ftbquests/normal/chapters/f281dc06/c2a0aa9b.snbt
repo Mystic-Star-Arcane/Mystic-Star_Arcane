@@ -1,0 +1,37 @@
+{
+	title: "合金制作",
+	x: 4.0d,
+	y: -7.0d,
+	text: [
+		"匠魂合金的制作方式很简单，将合金原料丢入炉内，待它们全部熔融为液体，它们会自发融合直至某方消耗完毕，然后浇注输出就行了。"
+	],
+	dependencies: [
+		"00a71176"
+	],
+	tasks: [{
+		uid: "e2d77f11",
+		type: "item",
+		items: [{
+			item: "tconstruct:ore"
+		}]
+	},
+	{
+		uid: "b44c7da8",
+		type: "item",
+		items: [{
+			item: "tconstruct:ore 1 1"
+		}]
+	}],
+	rewards: [{
+		uid: "8059e103",
+		type: "item",
+		item: "tconstruct:ore",
+		count: 8
+	},
+	{
+		uid: "d2e0b5a6",
+		type: "item",
+		item: "tconstruct:ore 1 1",
+		count: 8
+	}]
+}

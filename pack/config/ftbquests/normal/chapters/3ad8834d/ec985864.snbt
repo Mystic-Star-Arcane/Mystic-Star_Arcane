@@ -1,0 +1,20 @@
+{
+	title: "无限水",
+	x: -6.5d,
+	y: 13.0d,
+	text: [
+		"无限水源是一种无限产生水的机器，它可自动向邻近的有效容器或管道输出产物，且本身具有一定的缓存容量。",
+		"",
+		"不过这是最初形态，其缓存量为1200mB，产出速率为10mB/t，极慢……"
+	],
+	dependencies: [
+		"c46bfc1a"
+	],
+	tasks: [{
+		uid: "fdcd5a7e",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:water_source"
+		}]
+	}]
+}

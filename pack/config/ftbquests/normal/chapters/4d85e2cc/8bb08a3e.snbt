@@ -1,0 +1,18 @@
+{
+	x: -1.0d,
+	y: -5.5d,
+	text: [
+		"望远镜的升级版，能观测更多星座，当然朦胧星座除外。"
+	],
+	dependencies: [
+		"23deda8e",
+		"aaa15599"
+	],
+	tasks: [{
+		uid: "e3b9e8eb",
+		type: "item",
+		items: [{
+			item: "astralsorcery:blockmachine"
+		}]
+	}]
+}

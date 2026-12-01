@@ -1,0 +1,18 @@
+{
+	title: "蒸馏塔",
+	x: 8.0d,
+	y: 9.0d,
+	text: [
+		"nco的蒸馏塔主要用来生产重水。"
+	],
+	dependencies: [
+		"419bbfba"
+	],
+	tasks: [{
+		uid: "0f30304a",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:distiller_controller"
+		}]
+	}]
+}

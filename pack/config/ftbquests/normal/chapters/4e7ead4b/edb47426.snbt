@@ -1,0 +1,24 @@
+{
+	title: "可以喘口气了？",
+	x: 0.0d,
+	y: 6.0d,
+	text: [
+		"工业基础原料。"
+	],
+	dependencies: [
+		"4b2e2978"
+	],
+	tasks: [{
+		uid: "af5c9311",
+		type: "item",
+		items: [{
+			item: "minecraft:iron_ingot"
+		}]
+	}],
+	rewards: [{
+		uid: "e1bca87e",
+		type: "item",
+		item: "minecraft:iron_ore",
+		count: 32
+	}]
+}

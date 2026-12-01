@@ -1,0 +1,26 @@
+{
+	title: "长时屹立",
+	x: -1.0d,
+	y: 3.5d,
+	text: [
+		"历经风雨，稳立不倒！"
+	],
+	dependencies: [
+		"04d80399"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "a781d6b7",
+		type: "stat",
+		icon: "minecraft:totem_of_undying",
+		stat: "stat.timeSinceDeath",
+		value: 100000
+	}],
+	rewards: [{
+		uid: "f7c1bfd8",
+		type: "item",
+		item: "nb:netherite_block",
+		count: 32,
+		only_one: 1b
+	}]
+}

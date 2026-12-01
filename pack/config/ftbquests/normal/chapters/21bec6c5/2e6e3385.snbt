@@ -1,0 +1,18 @@
+{
+	title: "64x并行",
+	x: 13.0d,
+	y: 5.0d,
+	text: [
+		"为了加快大批量合成时的速度，纯堆普通的并行处理单元是难以接受的。这种64x就很不错，1个即为64个，大力推荐！"
+	],
+	dependencies: [
+		"34c2d87e"
+	],
+	tasks: [{
+		uid: "32b04479",
+		type: "item",
+		items: [{
+			item: "nae2:coprocessor_64x"
+		}]
+	}]
+}

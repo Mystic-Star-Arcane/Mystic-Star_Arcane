@@ -1,0 +1,40 @@
+{
+	title: "沉浸工程",
+	x: 0.0d,
+	y: 2.0d,
+	shape: "square",
+	description: "朴实无华",
+	text: [
+		"沉浸工程(IE)是一款启发于现实的科技模组，拥有许多多方块结构机器和悬挂的线缆，具有独特的复古未来主义风格。",
+		"",
+		"如果你想休闲一下，可以一步一步深入体会；",
+		"如果你急着爆产能，快速通过必要的路线即可。",
+		"",
+		"沉浸工程的材料需要用到工业大麻和铝，自然中存在的铝都是以铝土矿石呈现的，你可以通过目视物品来添加矿透对象，从而更好地采掘材料。",
+		"",
+		"（其实沉浸工程还挺好玩的，只要你不考虑进度的话……）",
+		"",
+		"§4由于模组的不兼容，可能不会显示耐久百分比，如果你的工具在全能魔杖里，请谨慎用于合成。"
+	],
+	dependencies: [
+		"94965f3c"
+	],
+	tasks: [{
+		uid: "053bfe31",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:tool"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "a78ccd9a",
+		type: "item",
+		item: "immersiveengineering:seed"
+	},
+	{
+		uid: "c5cace93",
+		type: "item",
+		item: "immersiveengineering:ore 1 1"
+	}]
+}

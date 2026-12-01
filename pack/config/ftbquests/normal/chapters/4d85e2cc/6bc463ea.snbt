@@ -1,0 +1,18 @@
+{
+	title: "亘古之物",
+	x: -9.0d,
+	y: 8.5d,
+	text: [
+		"锻造失落的物品。通过JEI查询配方。"
+	],
+	dependencies: [
+		"ae0b9d0a"
+	],
+	tasks: [{
+		uid: "dddb4ec6",
+		type: "item",
+		items: [{
+			item: "contenttweaker:mithril_anvil"
+		}]
+	}]
+}

@@ -1,0 +1,57 @@
+{
+	title: "秘金神秘使",
+	x: -7.0d,
+	y: 10.5d,
+	text: [
+		"由极其昂贵的顶级神性材料——秘金，升级精金套而铸成的不毁多功能神秘使套装，强大而全面！"
+	],
+	dependencies: [
+		"0b035b73",
+		"61b96456"
+	],
+	tasks: [{
+		uid: "82d1f0d4",
+		type: "item",
+		items: [{
+			id: "thaumadditions:mithminite_hood",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "835392bb",
+		type: "item",
+		items: [{
+			id: "thaumadditions:mithminite_robe",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "b699cbb8",
+		type: "item",
+		items: [{
+			id: "thaumadditions:mithminite_belt",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "43dfdafd",
+		type: "item",
+		items: [{
+			id: "thaumadditions:mithminite_boots",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "6c09ed0a",
+		type: "item",
+		item: "thaumcraft:primordial_pearl"
+	}]
+}

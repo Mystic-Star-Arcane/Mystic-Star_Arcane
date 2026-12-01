@@ -1,0 +1,17 @@
+{
+	x: -2.0d,
+	y: 0.0d,
+	text: [
+		"玩家手持黄铜锭对放置的去皮原木右击获得。"
+	],
+	dependencies: [
+		"acaa4808"
+	],
+	tasks: [{
+		uid: "3d36fc83",
+		type: "item",
+		items: [{
+			item: "contenttweaker:brass_casing"
+		}]
+	}]
+}

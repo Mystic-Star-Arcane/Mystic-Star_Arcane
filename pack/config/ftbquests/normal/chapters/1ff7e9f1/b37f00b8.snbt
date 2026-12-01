@@ -1,0 +1,28 @@
+{
+	title: "1 经验：4x石英",
+	icon: "minecraft:quartz",
+	disable_toast: 1b,
+	x: -4.0d,
+	y: 1.0d,
+	text: [
+		""
+	],
+	can_repeat: 1b,
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"9bcca294",
+		"41ff9c31"
+	],
+	tasks: [{
+		uid: "8fdfe51d",
+		type: "xp",
+		value: 1L,
+		points: 0b
+	}],
+	rewards: [{
+		uid: "4a6751d1",
+		type: "item",
+		item: "minecraft:quartz",
+		count: 4
+	}]
+}

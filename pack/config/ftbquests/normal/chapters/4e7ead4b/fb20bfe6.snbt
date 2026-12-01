@@ -1,0 +1,26 @@
+{
+	title: "结构指南针",
+	x: -1.0d,
+	y: 9.5d,
+	text: [
+		"右键打开Gui，右侧会显示当前世界可能生成的所有结构。",
+		"",
+		"选择后，点击左侧的搜索。",
+		"坐标和距离会显示在屏幕左上角。",
+		"当前汉化不完善…",
+		"",
+		"最重要的功能是找要塞和地狱堡垒等重要结构……"
+	],
+	dependencies: [
+		"155ff7bb"
+	],
+	tasks: [{
+		uid: "f153ec52",
+		type: "item",
+		items: [{
+			item: "wheresthatstructure:wheresthatstructure"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

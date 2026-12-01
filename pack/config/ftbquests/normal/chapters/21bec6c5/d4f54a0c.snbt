@@ -1,0 +1,27 @@
+{
+	title: "智能线缆",
+	x: 8.5d,
+	y: -7.0d,
+	text: [
+		"智能线缆是包层线缆的升级版，它会显示该线缆目前已被占用了多少频道。用鼠标指着它，物品信息框里就能显示该线缆目前的频道数占用信息。",
+		"",
+		"当然，它的频道占用信息还会以材质的变化展现出来，因此有一定的渲染压力，此外，它的制作配方也比较贵，所以不推荐大量使用，在线缆的关键交汇节点处使用即可。"
+	],
+	dependencies: [
+		"434d2efc"
+	],
+	tasks: [{
+		uid: "8c84fe7b",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:part 1 56"
+		}]
+	},
+	{
+		uid: "3f7fded0",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:part 1 76"
+		}]
+	}]
+}

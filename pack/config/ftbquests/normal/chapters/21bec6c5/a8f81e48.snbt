@@ -1,0 +1,22 @@
+{
+	x: 20.0d,
+	y: -3.0d,
+	text: [
+		"代替传统的纸，这是新的假合成方案。",
+		"",
+		"手持物品右键打开，点击背包的任意一个物品，订单将自动标记。",
+		"同样的，JEI也可以拖拽到上面。"
+	],
+	dependencies: [
+		"10b6a26e"
+	],
+	tasks: [{
+		uid: "13026a29",
+		type: "item",
+		items: [{
+			item: "whimcraft:order"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,22 @@
+{
+	title: "动能发电",
+	x: 2.0d,
+	y: 6.0d,
+	text: [
+		"动能发电机是IE发展中的第一台发电机，能够产出RF能量，但其本身没有能量缓存。",
+		"",
+		"风车、水车或者改良风车与其相连接能够使它们的动能转化为能量，其中发电量取决于转速。"
+	],
+	dependencies: [
+		"0b4e773b",
+		"b4a44291",
+		"68d1e4fa"
+	],
+	tasks: [{
+		uid: "39e86437",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_device1 1 2"
+		}]
+	}]
+}

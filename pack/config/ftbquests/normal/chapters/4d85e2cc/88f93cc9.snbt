@@ -1,0 +1,112 @@
+{
+	title: "星座符文",
+	x: -3.0d,
+	y: -12.5d,
+	text: [
+		"以符文为载体，将星座的力量雕刻在上面，留下永恒的印记。"
+	],
+	dependencies: [
+		"8f6b9ad8"
+	],
+	tasks: [{
+		uid: "82073133",
+		type: "item",
+		title: "星座符文",
+		items: [{
+			item: "contenttweaker:rune_octans"
+		},
+		{
+			item: "contenttweaker:rune_fornax"
+		},
+		{
+			item: "contenttweaker:rune_vorux"
+		},
+		{
+			item: "contenttweaker:rune_bootes"
+		},
+		{
+			item: "contenttweaker:rune_mineralis"
+		},
+		{
+			item: "contenttweaker:rune_pelotrio"
+		},
+		{
+			item: "contenttweaker:rune_gelu"
+		},
+		{
+			item: "contenttweaker:rune_ulteria"
+		},
+		{
+			item: "contenttweaker:rune_discidia"
+		},
+		{
+			item: "contenttweaker:rune_vicio"
+		},
+		{
+			item: "contenttweaker:rune_aevitas"
+		},
+		{
+			item: "contenttweaker:rune_lucerna"
+		},
+		{
+			item: "contenttweaker:rune_armara"
+		},
+		{
+			item: "contenttweaker:rune_horologium"
+		},
+		{
+			item: "contenttweaker:rune_alcara"
+		},
+		{
+			item: "contenttweaker:rune_evorsio"
+		}]
+	}],
+	rewards: [{
+		uid: "a8e3fe70",
+		type: "item",
+		item: {
+			id: "astralsorcery:itemconstellationpaper",
+			tag: {
+				astralsorcery: {
+					constellationName: "astralsorcery.constellation.vorux"
+				}
+			}
+		}
+	},
+	{
+		uid: "0509c393",
+		type: "item",
+		item: {
+			id: "astralsorcery:itemconstellationpaper",
+			tag: {
+				astralsorcery: {
+					constellationName: "astralsorcery.constellation.gelu"
+				}
+			}
+		}
+	},
+	{
+		uid: "d82b3fb3",
+		type: "item",
+		item: {
+			id: "astralsorcery:itemconstellationpaper",
+			tag: {
+				astralsorcery: {
+					constellationName: "astralsorcery.constellation.ulteria"
+				}
+			}
+		}
+	},
+	{
+		uid: "8d115ff7",
+		type: "item",
+		item: {
+			id: "astralsorcery:itemconstellationpaper",
+			tag: {
+				astralsorcery: {
+					constellationName: "astralsorcery.constellation.alcara"
+				}
+			}
+		}
+	}]
+}

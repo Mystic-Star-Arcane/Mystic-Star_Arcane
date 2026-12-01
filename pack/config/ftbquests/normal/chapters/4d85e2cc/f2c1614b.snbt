@@ -1,0 +1,20 @@
+{
+	x: -3.0d,
+	y: 9.5d,
+	shape: "heart",
+	text: [
+		"利用具有神性的秘银锭，可以升级虚空源质冶炼厂。",
+		"",
+		"秘银源质冶炼厂的提取效率为100%，不会产生咒波，是最理想的源质冶炼厂。"
+	],
+	dependencies: [
+		"c9fcb15d"
+	],
+	tasks: [{
+		uid: "869dd322",
+		type: "item",
+		items: [{
+			item: "thaumadditions:mithrillium_smelter"
+		}]
+	}]
+}

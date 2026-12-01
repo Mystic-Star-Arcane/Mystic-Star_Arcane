@@ -1,0 +1,55 @@
+{
+	title: "金属冲压机",
+	x: 2.0d,
+	y: 0.0d,
+	text: [
+		"金属冲压机是沉浸工程中将金属加工成板材、杆、线缆、弹壳等材料的基础设备。",
+		"",
+		"同时，最原始的数据芯片也由它来制作。"
+	],
+	dependencies: [
+		"4e3ca02c",
+		"579b0786"
+	],
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "413958b7",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration0 1 5"
+		}]
+	},
+	{
+		uid: "6639c8ec",
+		type: "item",
+		items: [{
+			item: "minecraft:piston"
+		}]
+	},
+	{
+		uid: "2d1819e8",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration0 1 3"
+		}]
+	},
+	{
+		uid: "3503b9fd",
+		type: "item",
+		items: [{
+			id: "immersiveengineering:conveyor",
+			tag: {
+				conveyorType: "immersiveengineering:conveyor"
+			}
+		}],
+		count: 2L
+	},
+	{
+		uid: "e6e907c8",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration1 1 1"
+		}],
+		count: 2L
+	}]
+}

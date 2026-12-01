@@ -1,0 +1,13 @@
+name = "Fishing Tick Fix"
+filename = "fishtickfix-1.2.0+mc1-12-2-forge-14-23-5-2860.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6349700d04bf24633bd3d1f9b4c4592a8da2526e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6819246
+project-id = 1310872

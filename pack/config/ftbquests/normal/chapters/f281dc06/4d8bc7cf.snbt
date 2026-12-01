@@ -1,0 +1,17 @@
+{
+	x: -13.5d,
+	y: 15.0d,
+	text: [
+		"专用于养蜂设备的合成。"
+	],
+	dependencies: [
+		"8da57550"
+	],
+	tasks: [{
+		uid: "95c49272",
+		type: "item",
+		items: [{
+			item: "forestry:impregnated_casing"
+		}]
+	}]
+}

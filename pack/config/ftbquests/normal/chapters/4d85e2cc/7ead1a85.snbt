@@ -1,0 +1,58 @@
+{
+	title: "神秘植被",
+	x: 4.0d,
+	y: 4.5d,
+	text: [
+		"这些是来自神秘时代6的植被，是某些神秘物品的合成材料，收集的同时别忘记扫描。"
+	],
+	dependencies: [
+		"d06ad143"
+	],
+	tasks: [{
+		uid: "83f7acdd",
+		type: "item",
+		items: [{
+			item: "thaumcraft:log_greatwood"
+		}]
+	},
+	{
+		uid: "5b7728c8",
+		type: "item",
+		items: [{
+			item: "thaumcraft:log_silverwood"
+		}]
+	},
+	{
+		uid: "e236331c",
+		type: "item",
+		items: [{
+			item: "thaumcraft:shimmerleaf"
+		}]
+	},
+	{
+		uid: "caa34aeb",
+		type: "item",
+		items: [{
+			item: "thaumcraft:vishroom"
+		}]
+	},
+	{
+		uid: "a62b1ae3",
+		type: "item",
+		items: [{
+			item: "thaumcraft:cinderpearl"
+		}]
+	}],
+	rewards: [{
+		uid: "3afe471b",
+		type: "item",
+		item: "thaumcraft:log_greatwood",
+		count: 32
+	},
+	{
+		uid: "04ebe7e0",
+		type: "item",
+		item: "thaumcraft:log_silverwood",
+		count: 32
+	}]
+}

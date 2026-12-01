@@ -1,0 +1,24 @@
+{
+	title: "黄昏日记",
+	x: 8.0d,
+	y: 2.0d,
+	shape: "circle",
+	text: [
+		"暮色森林是一个永远处于黄昏时刻的的世界，怪物不会在毫无遮蔽的地表自然生成。"
+	],
+	dependencies: [
+		"94965f3c"
+	],
+	tasks: [{
+		uid: "1bef3def",
+		type: "item",
+		items: [{
+			id: "patchouli:guide_book",
+			tag: {
+				"patchouli:book": "twilightforest:guide"
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 2b
+	}]
+}

@@ -1,0 +1,13 @@
+name = "Nether API"
+filename = "Nether-API-v1.5.4-mc1.12.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3dabba4c48d44e1f6ddcaa953d07a10c942c7b8f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9271331
+project-id = 1306115

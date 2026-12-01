@@ -1,0 +1,18 @@
+{
+	title: "盔甲保护强化",
+	x: 3.0d,
+	y: 3.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"e1cc336e"
+	],
+	tasks: [{
+		uid: "5394c1f5",
+		type: "item",
+		items: [{
+			item: "conarm:resist_mat"
+		}]
+	}]
+}

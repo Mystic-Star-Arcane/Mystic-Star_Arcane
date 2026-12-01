@@ -1,0 +1,18 @@
+{
+	title: "精准采集强化",
+	x: 0.0d,
+	y: 5.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"48394fec"
+	],
+	tasks: [{
+		uid: "52fe1ace",
+		type: "item",
+		items: [{
+			item: "tconstruct:materials 1 16"
+		}]
+	}]
+}

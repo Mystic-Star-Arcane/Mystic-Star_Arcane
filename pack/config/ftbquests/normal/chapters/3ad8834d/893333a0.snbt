@@ -1,0 +1,21 @@
+{
+	title: "终极材料",
+	x: -1.0d,
+	y: 3.0d,
+	shape: "hexagon",
+	text: [
+		"向强化合金中注入强化黑曜石粉即可获得原子合金。",
+		"",
+		"想不到现在的强化黑曜石竟然这么难做，向黑曜石粉中注入下届合金粉，那该上哪搞这么多的下界合金呢！"
+	],
+	dependencies: [
+		"5f786467"
+	],
+	tasks: [{
+		uid: "7c007359",
+		type: "item",
+		items: [{
+			item: "mekanism:atomicalloy"
+		}]
+	}]
+}

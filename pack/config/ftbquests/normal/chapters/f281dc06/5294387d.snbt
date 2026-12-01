@@ -1,0 +1,21 @@
+{
+	title: "锋利强化",
+	x: -1.0d,
+	y: 3.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"e1cc336e"
+	],
+	tasks: [{
+		uid: "b64c8b86",
+		type: "item",
+		items: [{
+			item: "minecraft:quartz_block"
+		},
+		{
+			item: "minecraft:quartz"
+		}]
+	}]
+}

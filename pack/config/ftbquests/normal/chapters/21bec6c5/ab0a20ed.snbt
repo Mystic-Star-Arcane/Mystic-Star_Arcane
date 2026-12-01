@@ -1,0 +1,30 @@
+{
+	title: "无线频道传输",
+	x: 23.0d,
+	y: -6.0d,
+	text: [
+		"无线频道总线也分为输出端和输入端，你可以将输出端理解为“主网”传出频道的节点，将输入端理解为“子网”接受频道的节点，当然这并非真正的主网子网关系，只是主动端和被动端的关系罢了。",
+		"",
+		"因此，像P2P一样，连接卡要先绑定输出端（主动端），然后粘贴至输入端（被动端），由此可以建立一对多的无线关系。",
+		"",
+		"注：",
+		"无线频道总线被ae2网络视为线缆而非设备，所以不占用频道。"
+	],
+	dependencies: [
+		"d0bb391b"
+	],
+	tasks: [{
+		uid: "8d00e7c1",
+		type: "item",
+		items: [{
+			item: "aewirelesschannel:block_wireless_output_bus"
+		}]
+	},
+	{
+		uid: "efc1b27b",
+		type: "item",
+		items: [{
+			item: "aewirelesschannel:block_wireless_input_bus"
+		}]
+	}]
+}

@@ -1,0 +1,19 @@
+{
+	title: "极限封包",
+	x: 0.5d,
+	y: -1.5d,
+	text: [
+		"啊~啊哈嗨嗨，封包来咯~"
+	],
+	dependencies: [
+		"b315452c",
+		"fd49c4e3"
+	],
+	tasks: [{
+		uid: "73b40829",
+		type: "item",
+		items: [{
+			item: "packagedavaritia:extreme_crafter"
+		}]
+	}]
+}

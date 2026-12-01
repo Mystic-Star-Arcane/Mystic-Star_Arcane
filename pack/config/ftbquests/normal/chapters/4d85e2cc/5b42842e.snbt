@@ -1,0 +1,25 @@
+{
+	title: "腐化遗留",
+	x: 12.0d,
+	y: 5.5d,
+	text: [
+		"透水石是腐化石头褪去腐化后形成的，没想到竟然是神秘封包设备的主要材料，这意味着你有必要培养一定的腐化了。"
+	],
+	dependencies: [
+		"b19d0b38"
+	],
+	tasks: [{
+		uid: "e7b53fa2",
+		type: "item",
+		items: [{
+			item: "packagedthaumic:porous_stone_plate"
+		}],
+		count: 8L
+	}],
+	rewards: [{
+		uid: "41acab3a",
+		type: "item",
+		item: "thaumcraft:stone_porous",
+		count: 16
+	}]
+}

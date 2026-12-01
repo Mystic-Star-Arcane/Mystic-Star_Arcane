@@ -1,0 +1,28 @@
+{
+	title: "星座共振",
+	x: -3.0d,
+	y: -5.5d,
+	shape: "diamond",
+	text: [
+		"只有一个共鸣祭坛的话，可能会被多个星座共鸣调整地死去活来。",
+		"",
+		"每个星座摆一个共鸣祭坛是个大胆的想法，想要这么做的话，你应该很缺这个。"
+	],
+	dependencies: [
+		"8f6b9ad8"
+	],
+	tasks: [{
+		uid: "78d63d2e",
+		type: "item",
+		items: [{
+			item: "astralsorcery:blockattunementrelay"
+		}],
+		count: 64L
+	}],
+	rewards: [{
+		uid: "5996fe80",
+		type: "item",
+		item: "astralsorcery:blockattunementrelay",
+		count: 64
+	}]
+}

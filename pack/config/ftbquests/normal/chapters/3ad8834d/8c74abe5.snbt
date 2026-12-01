@@ -1,0 +1,21 @@
+{
+	title: "反质子核合成器",
+	x: 23.0d,
+	y: 3.5d,
+	text: [
+		"反质子核合成器的作用主要是消耗反物质和大量能量来将低价物品变为高价物品。",
+		"",
+		"（但是这真的值嘛？）"
+	],
+	dependencies: [
+		"4055dc77"
+	],
+	tasks: [{
+		uid: "c984ccdb",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock3 1 13"
+		}],
+		ignore_nbt: 1b
+	}]
+}

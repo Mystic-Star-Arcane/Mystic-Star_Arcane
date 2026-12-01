@@ -1,0 +1,25 @@
+{
+	title: "创神",
+	x: 17.5d,
+	y: 0.5d,
+	description: "全知全能",
+	text: [
+		"还有什么能阻挡你的意志了呢？",
+		"",
+		"抵此境者，真乃勇士也！"
+	],
+	dependencies: [
+		"83f57167"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "e2770962",
+		type: "item",
+		items: [{
+			id: "appliedenergistics2:creative_storage_cell",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

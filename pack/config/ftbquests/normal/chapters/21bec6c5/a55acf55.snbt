@@ -1,0 +1,29 @@
+{
+	title: "坐标记录",
+	x: -7.5d,
+	y: 7.0d,
+	text: [
+		"在背包中有纸的情况下，右键点击任意方块即可消耗纸记录该方块的坐标和所在维度，在弹出的窗口中输入名称，点击OK后将生成相应坐标记录，用于指定传送台的传送地点。",
+		"",
+		"坐标记录仪可以通过坐标记录存储多个传送目标，将其放在传送台邻近，在列表中选择一个目标再点击传送键即可让绑定的传送台传送其上的实体至目标地点，无需打开传送台GUI。"
+	],
+	dependencies: [
+		"c19cbffd"
+	],
+	tasks: [{
+		uid: "a777ffd2",
+		type: "item",
+		items: [{
+			item: "enderio:item_coord_selector"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "d5ccd9c3",
+		type: "item",
+		items: [{
+			item: "enderio:block_dialing_device"
+		}]
+	}]
+}

@@ -1,0 +1,20 @@
+{
+	x: -1.5d,
+	y: 14.0d,
+	dependencies: [
+		"14228c5f"
+	],
+	tasks: [{
+		uid: "e982abf5",
+		type: "item",
+		items: [{
+			item: "minecraft:ghast_tear"
+		}]
+	}],
+	rewards: [{
+		uid: "8eb4c5dd",
+		type: "item",
+		item: "minecraft:ghast_tear",
+		count: 4
+	}]
+}

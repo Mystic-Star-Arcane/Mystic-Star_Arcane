@@ -1,0 +1,23 @@
+{
+	title: "至高材料",
+	x: -1.0d,
+	y: 4.5d,
+	shape: "hexagon",
+	text: [
+		"向原子合金中注入下界之星可获得宇宙合金。",
+		"",
+		"创造控制电路其实并不创造，还很套娃。",
+		"",
+		"很明显，你需要有量产下界之星的产线才能做得起这些，这些也是制作高级设施的必要材料。"
+	],
+	dependencies: [
+		"893333a0"
+	],
+	tasks: [{
+		uid: "9afa6eef",
+		type: "item",
+		items: [{
+			item: "mekanism:cosmicalloy"
+		}]
+	}]
+}

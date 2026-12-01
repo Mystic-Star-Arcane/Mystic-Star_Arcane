@@ -1,0 +1,23 @@
+{
+	title: "大型模拟室",
+	x: 5.0d,
+	y: 19.0d,
+	text: [
+		"大型模块化机器，为高效而存在。",
+		"",
+		"模块化机器确实有着更高的效率和自动化能力，但这是后期的设备了。"
+	],
+	dependencies: [
+		"35ed7344"
+	],
+	tasks: [{
+		uid: "f49741c2",
+		type: "item",
+		items: [{
+			item: "modularmachinery:largesimulationroom_controller"
+		},
+		{
+			item: "modularmachinery:largesimulationroom_factory_controller"
+		}]
+	}]
+}

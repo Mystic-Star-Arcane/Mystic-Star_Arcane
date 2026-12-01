@@ -1,0 +1,20 @@
+{
+	title: "机械符文祭坛",
+	x: -10.0d,
+	y: 6.0d,
+	text: [
+		"机械符文祭坛兼容了符文祭坛大部分的合成配方，还囊括了泰拉钢的合成，解放双手近在咫尺！",
+		"",
+		"§c工作逻辑还处于试验阶段，所以和机械梦之魔力池有差别。"
+	],
+	dependencies: [
+		"28a27c1e"
+	],
+	tasks: [{
+		uid: "6cf5d24f",
+		type: "item",
+		items: [{
+			item: "modularmachinery:mechanicalrunealtar_factory_controller"
+		}]
+	}]
+}

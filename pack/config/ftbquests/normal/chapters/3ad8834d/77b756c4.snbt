@@ -1,0 +1,20 @@
+{
+	title: "约束反应",
+	x: 21.5d,
+	y: 1.5d,
+	description: "你也想要变成球吗？",
+	text: [
+		"聚变也有模块化哟，它能消耗大量D-T燃料来产生大量能量，并能接受模块化反应堆升级组件的效果。"
+	],
+	dependencies: [
+		"6bb29c58"
+	],
+	tasks: [{
+		uid: "cd6b18ee",
+		type: "item",
+		items: [{
+			item: "modularmachinery:module_reactor_factory_controller"
+		}],
+		ignore_nbt: 1b
+	}]
+}

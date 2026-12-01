@@ -1,0 +1,29 @@
+{
+	title: "天外来物",
+	x: 5.0d,
+	y: 2.0d,
+	shape: "square",
+	text: [
+		"陨石会在世界构造时随机生成于地表或地下，需要钻石镐等级才能挖动。",
+		"",
+		"陨石中心会有陨石箱子，里面会随机存放芯片模板，这一般也是芯片模板最初的获取方式，而芯片模板是用于生产ae2处理芯片的关键。",
+		"",
+		"（看起来，你意识到了，ae2是外星科技）"
+	],
+	dependencies: [
+		"94965f3c"
+	],
+	tasks: [{
+		uid: "32885eca",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:sky_stone_block"
+		}]
+	}],
+	rewards: [{
+		uid: "72ee66f5",
+		type: "item",
+		item: "appliedenergistics2:sky_stone_block",
+		count: 64
+	}]
+}

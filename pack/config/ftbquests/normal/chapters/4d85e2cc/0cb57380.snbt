@@ -1,0 +1,26 @@
+{
+	title: "虚空锭",
+	x: 0.0d,
+	y: 8.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"3a0cc6b0",
+		"4f21037f"
+	],
+	tasks: [{
+		uid: "6c395614",
+		type: "item",
+		items: [{
+			item: "thaumcraft:ingot 1 1"
+		}],
+		count: 3L
+	}],
+	rewards: [{
+		uid: "57116061",
+		type: "item",
+		item: "thaumcraft:plate 1 3",
+		count: 3
+	}]
+}

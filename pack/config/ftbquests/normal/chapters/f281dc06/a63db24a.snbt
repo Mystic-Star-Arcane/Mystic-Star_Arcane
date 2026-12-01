@@ -1,0 +1,34 @@
+{
+	title: "注灵祭坛",
+	x: 6.0d,
+	y: 11.0d,
+	text: [
+		"一般来讲，你的第一个注灵祭坛只能来自野外找到图书馆遗迹，并且它一般无法被破坏和移动（没试过碎金）。",
+		"",
+		"自然生成的祭坛缺失了一些容杯，只需补全容杯，使祭坛周围四面均有容杯依附，即可激活祭坛。",
+		"",
+		"手持物品右击注灵祭坛即可将物品摆放在其上方，随后在祭坛四面的容杯中放入灵尘，只要祭坛上的物品可以注灵，注灵仪式就会自动开始。",
+		"",
+		"注灵仪式可以修复破损的法术书（需要任意灵尘）；",
+		"注灵仪式还可以将魔力水晶或普通的巫术盔甲转化为对应的元素水晶或元素盔甲（需要对应灵尘），不过并不能对魔杖进行元素注入。"
+	],
+	dependencies: [
+		"cce90d5d"
+	],
+	tasks: [{
+		uid: "a47b3585",
+		type: "observation",
+		title: "观测注灵祭坛",
+		icon: "ebwizardry:imbuement_altar",
+		match_type: "block_id",
+		match: "ebwizardry:imbuement_altar",
+		timer: 20L
+	},
+	{
+		uid: "6278b368",
+		type: "item",
+		items: [{
+			item: "ebwizardry:receptacle"
+		}]
+	}]
+}

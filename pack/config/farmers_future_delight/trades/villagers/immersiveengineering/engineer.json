@@ -1,0 +1,39 @@
+{
+  "careers": {
+    "immersiveengineering.engineer": {
+      "enabled": true,
+      "replaceDefaults": false,
+      "remove": [],
+      "replace": [],
+      "add": []
+    },
+    "immersiveengineering.machinist": {
+      "enabled": true,
+      "replaceDefaults": false,
+      "remove": [],
+      "replace": [],
+      "add": []
+    },
+    "immersiveengineering.electrician": {
+      "enabled": true,
+      "replaceDefaults": false,
+      "remove": [],
+      "replace": [],
+      "add": []
+    },
+    "immersiveengineering.outfitter": {
+      "enabled": true,
+      "replaceDefaults": false,
+      "remove": [],
+      "replace": [],
+      "add": []
+    },
+    "immersiveengineering.gunsmith": {
+      "enabled": true,
+      "replaceDefaults": false,
+      "remove": [],
+      "replace": [],
+      "add": []
+    }
+  }
+}

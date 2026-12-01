@@ -1,0 +1,18 @@
+{
+	title: "配方样板",
+	x: 19.5d,
+	y: -2.0d,
+	text: [
+		"空白样板用于放入ME样板终端进行编码，编码后变成编码样板，手持编码样板SHIFT右键可将编码样板重新转换为空白样板。"
+	],
+	dependencies: [
+		"fa586fdc"
+	],
+	tasks: [{
+		uid: "4fcce5a1",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 52"
+		}]
+	}]
+}

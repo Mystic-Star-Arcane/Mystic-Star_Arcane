@@ -1,0 +1,23 @@
+{
+	title: "大型燃气",
+	x: 5.0d,
+	y: 3.0d,
+	text: [
+		"显而易见，更大、更快、更强！",
+		"",
+		"可以详细说明的是，大型燃气发电功率是普通燃气初始等级的1024倍，乙烯消耗速率也是1024倍。",
+		"",
+		"（只要你乙烯产速跟得上的话）"
+	],
+	dependencies: [
+		"50c57dc2"
+	],
+	tasks: [{
+		uid: "e2ae9fe1",
+		type: "item",
+		items: [{
+			item: "mekanismmultiblockmachine:largegasgenerator"
+		}],
+		ignore_nbt: 1b
+	}]
+}

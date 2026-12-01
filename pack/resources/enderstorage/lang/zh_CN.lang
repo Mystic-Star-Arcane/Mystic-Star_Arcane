@@ -1,0 +1,19 @@
+tile.ender_chest.name=末影箱子
+tile.ender_tank.name=末影储罐
+item.ender_pouch.name=末影袋子
+enderstorage.serverop=管理员
+
+fluid.botania_mana=魔力
+
+enderstorage.command.usage=enderstorage <频率>|(<颜色> <颜色> <颜色>) [所有者]
+enderstorage.command.no_arguments=参数数量无效
+enderstorage.command.no_freq=无效频率
+enderstorage.command.no_colour=无效颜色：%s
+
+enderstorage.tile.mode.push=已启用输出模式
+enderstorage.tile.mode.default=已禁用输出模式
+enderstorage.tooltip.dimension_id=维度ID：%s
+enderstorage.tooltip.frequency=频率：%s
+enderstorage.tooltip.autopickup_enabled=自动拾取：已启用
+enderstorage.tooltip.autopickup_disabled=自动拾取：已禁用
+enderstorage.tooltip.craft_with_to_make_autopickup=与 %s 合成以启用自动拾取

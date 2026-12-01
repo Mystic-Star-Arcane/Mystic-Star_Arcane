@@ -1,0 +1,23 @@
+{
+	title: "电动型气体收集",
+	x: 10.0d,
+	y: 1.5d,
+	text: [
+		"环境气体收集器（电动型）会消耗能量，以1mb/s的速率收集不稳定维度气体，且工作时机器上方不能有方块阻挡，同时可插入升级卡。",
+		"",
+		"",
+		"注：",
+		"环境气体收集器（电动型）也有四大等级。"
+	],
+	dependencies: [
+		"72d474d9"
+	],
+	tasks: [{
+		uid: "12e9eecc",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock3 1 14"
+		}],
+		ignore_nbt: 1b
+	}]
+}

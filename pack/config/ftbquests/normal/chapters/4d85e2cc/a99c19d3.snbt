@@ -1,0 +1,19 @@
+{
+	x: 4.0d,
+	y: 6.5d,
+	text: [
+		"无尽之瓮，神秘6的无限水源，放置于坩埚旁可以自动向坩埚加水。",
+		"",
+		"其自动供水速度为100mb/s，且每消耗1vis生成1桶水。"
+	],
+	dependencies: [
+		"0b55c7c8"
+	],
+	tasks: [{
+		uid: "13d60c45",
+		type: "item",
+		items: [{
+			item: "thaumcraft:everfull_urn"
+		}]
+	}]
+}

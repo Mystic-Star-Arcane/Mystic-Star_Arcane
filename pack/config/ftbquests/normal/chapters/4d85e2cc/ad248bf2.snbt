@@ -1,0 +1,24 @@
+{
+	title: "天顶",
+	x: -14.0d,
+	y: 6.0d,
+	shape: "heart",
+	description: "及百家之所长",
+	text: [
+		"如若有人能集齐来自四面八方的荣耀之剑......",
+		"",
+		"（该剑取消了攻击间隔，持续对地面左键可以触发剑雨。）"
+	],
+	dependencies: [
+		"650ee99a"
+	],
+	tasks: [{
+		uid: "7b949122",
+		type: "item",
+		items: [{
+			item: "extrabotany:firstfractal"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

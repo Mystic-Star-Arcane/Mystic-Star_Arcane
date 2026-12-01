@@ -1,0 +1,29 @@
+{
+	title: "神秘进阶",
+	x: 7.0d,
+	y: 3.5d,
+	shape: "rsquare",
+	text: [
+		"神秘法师护手是法师护手的升级版，来自附属“神秘进阶”。"
+	],
+	dependencies: [
+		"10d1bc31"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "d5f994a1",
+		type: "item",
+		items: [{
+			id: "thaumicaugmentation:gauntlet",
+			tag: {
+				color: 8022208
+			},
+			ForgeCaps: {
+				Parent: {
+					slots: 3
+				}
+			}
+		}],
+		ignore_nbt: 1b
+	}]
+}

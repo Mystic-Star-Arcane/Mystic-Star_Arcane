@@ -1,0 +1,29 @@
+{
+	title: "精密加工",
+	x: -14.0d,
+	y: 13.0d,
+	text: [
+		"什么叫做高效？精密加工机能一次性合成许多复杂的组件，同时具有超高的并列合成潜力，可以实现大规模大批量的合成。",
+		"",
+		"至此，ae2处理器、福鲁伊克斯水晶、mek合金等物品的产线都将改头换面。",
+		"",
+		"准确地说，它允许同时运行所有配方，可通过装配并行插件进行增强，最多支持131072并行，每个工作配方都可以享受到完整的并行收益。"
+	],
+	dependencies: [
+		"1ab16185"
+	],
+	tasks: [{
+		uid: "d5069d96",
+		type: "item",
+		items: [{
+			item: "modularmachinery:alloyprocessingmachine_factory_controller"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "fe73e65b",
+		type: "item",
+		item: "modularmachinery:blockparallelcontroller",
+		count: 4
+	}]
+}

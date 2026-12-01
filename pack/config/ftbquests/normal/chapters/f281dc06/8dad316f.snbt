@@ -1,0 +1,37 @@
+{
+	title: "古代法术",
+	x: 0.0d,
+	y: 14.0d,
+	text: [
+		"石板是古代咒法中用以获得古代法术的重要物品，一般通过开箱获得。",
+		"",
+		"石板需要在认知宝珠中鉴定后使用，共有四类效果：",
+		"力量（随机获得药水buff）、",
+		"咒术（随机获得魔法buff）、",
+		"附魔（长按右键给副手工具附魔）、",
+		"法术（用于法术抄写台制作法术书）。",
+		"",
+		"其中，对于法术，小、中、大、宏大这四种类型的石板只能对应获得新手、学徒、进阶、大师这四种等级的法术。"
+	],
+	dependencies: [
+		"62e8ec9a"
+	],
+	tasks: [{
+		uid: "484d4931",
+		type: "item",
+		items: [{
+			item: "ancientspellcraft:stone_tablet_small"
+		},
+		{
+			item: "ancientspellcraft:stone_tablet"
+		},
+		{
+			item: "ancientspellcraft:stone_tablet_large"
+		},
+		{
+			item: "ancientspellcraft:stone_tablet_grand"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

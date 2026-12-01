@@ -1,0 +1,14 @@
+{
+	x: -5.0d,
+	y: 9.5d,
+	dependencies: [
+		"3585cde2"
+	],
+	tasks: [{
+		uid: "bc232e09",
+		type: "item",
+		items: [{
+			item: "thaumadditions:adaminite_fabric"
+		}]
+	}]
+}

@@ -1,0 +1,18 @@
+{
+	title: "聚合矩阵",
+	x: 0.0d,
+	y: 12.5d,
+	text: [
+		"看起来只是个BOSS召唤器。"
+	],
+	dependencies: [
+		"715330ae"
+	],
+	tasks: [{
+		uid: "32c85926",
+		type: "item",
+		items: [{
+			item: "thaumicwonders:coalescence_matrix_precursor"
+		}]
+	}]
+}

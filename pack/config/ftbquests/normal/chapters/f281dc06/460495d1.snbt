@@ -1,0 +1,36 @@
+{
+	title: "魔晶银锭",
+	x: 11.0d,
+	y: 13.0d,
+	text: [
+		"除防具外，战斗法师有着自己独特的额外魔杖——魔法剑。",
+		"",
+		"它的升级需要奥术砧和魔晶银锭。"
+	],
+	dependencies: [
+		"cc9b1ed8"
+	],
+	tasks: [{
+		uid: "1aa5baa8",
+		type: "item",
+		items: [{
+			item: "ancientspellcraft:crystal_silver_ingot"
+		}]
+	},
+	{
+		uid: "3afe82da",
+		type: "item",
+		items: [{
+			item: "ancientspellcraft:arcane_anvil"
+		}]
+	},
+	{
+		uid: "01a32729",
+		type: "item",
+		items: [{
+			item: "ancientspellcraft:battlemage_sword_novice"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

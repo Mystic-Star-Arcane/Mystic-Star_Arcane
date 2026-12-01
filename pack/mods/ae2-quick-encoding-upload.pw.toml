@@ -1,0 +1,13 @@
+name = "AE2 Quick Encoding Upload"
+filename = "ae2_quick_encoding_upload-1.0.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "49af4bedd17a11f280fdcd23ec59cf0cb52a182c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8836976
+project-id = 1646540

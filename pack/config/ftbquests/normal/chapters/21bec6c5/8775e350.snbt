@@ -1,0 +1,18 @@
+{
+	title: "谐振一步升级",
+	x: -8.0d,
+	y: -9.0d,
+	text: [
+		"将四种升级套件融合后，形成的用于一步升顶的谐振转换套件。"
+	],
+	dependencies: [
+		"bca3eed9"
+	],
+	tasks: [{
+		uid: "d2f56bfd",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:upgrade 1 35"
+		}]
+	}]
+}

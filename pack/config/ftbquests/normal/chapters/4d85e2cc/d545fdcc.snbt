@@ -1,0 +1,52 @@
+{
+	title: "疯狂神秘使的秘密",
+	x: 8.0d,
+	y: -1.5d,
+	text: [
+		"你可以杀掉疯狂神秘使，从它身上爆出四种笔记：",
+		"",
+		"研究笔记：符文缠绕、",
+		"研究笔记：稠腐瓶、",
+		"研究笔记：不稳定晶簇、",
+		"研究笔记：核心效果：反思。",
+		"",
+		"（只要你爆率高的话）",
+		"",
+		"“不稳定晶簇”的研究也是必要的，你需要它来进行晶簇注魔和预见六方的源质注入。"
+	],
+	dependencies: [
+		"9acbd53e"
+	],
+	tasks: [{
+		uid: "d6a51709",
+		type: "item",
+		items: [{
+			item: "thaumicconcilium:research_page"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "381859fb",
+		type: "item",
+		items: [{
+			item: "thaumicconcilium:research_page 1 4"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "909e940f",
+		type: "item",
+		items: [{
+			item: "thaumicconcilium:research_page 1 6"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "bb2832e1",
+		type: "item",
+		items: [{
+			item: "thaumicconcilium:research_page 1 3"
+		}],
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,44 @@
+{
+	title: "预见之六方",
+	icon: "thaumicconcilium:hex_of_predictability",
+	x: 9.0d,
+	y: -3.5d,
+	text: [
+		"既已能够捕捉咒波裂隙，为什么不使其得到进一步的利用呢？为了炼化裂隙，你日以继夜，终于发明出了一种独特的装置。",
+		"",
+		"在一个平面内用8个荒古石围住1个基岩，再用世界盐右键中心的基岩就可以使该装置成型。",
+		"",
+		"将缸中裂隙放置于中心，然后法师护手右键即可将这条裂隙为你所用！"
+	],
+	dependencies: [
+		"97dcd9d0",
+		"93cf9720"
+	],
+	tasks: [{
+		uid: "42dcae61",
+		type: "item",
+		items: [{
+			item: "minecraft:bedrock"
+		}]
+	},
+	{
+		uid: "6d2ada03",
+		type: "item",
+		items: [{
+			item: "thaumcraft:stone_ancient"
+		}],
+		count: 8L
+	},
+	{
+		uid: "e7c2d13f",
+		type: "item",
+		items: [{
+			id: "thaumicaugmentation:rift_jar",
+			tag: {
+				seed: 1337,
+				size: 100
+			}
+		}],
+		ignore_nbt: 1b
+	}]
+}

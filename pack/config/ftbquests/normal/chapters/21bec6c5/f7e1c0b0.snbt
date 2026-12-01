@@ -1,0 +1,20 @@
+{
+	title: "合成缓存",
+	x: 12.0d,
+	y: 4.0d,
+	text: [
+		"合成存储器既是构成一个合成CPU的必要方块，也是用于增加合成CPU临时存储容量（即缓存容量）的功能方块。",
+		"",
+		"对于大批量的合成来说，那些1k、4k、16k都有点逊色了，它们的缓存容量都太小了，而64k的缓存容量在前期就很不错，做起来还有点简单，做一个吧？"
+	],
+	dependencies: [
+		"36a52921"
+	],
+	tasks: [{
+		uid: "fb360fc8",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:crafting_storage_64k"
+		}]
+	}]
+}

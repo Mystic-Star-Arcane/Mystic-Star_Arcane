@@ -1,0 +1,24 @@
+{
+	title: "元始珍珠",
+	x: 1.0d,
+	y: 7.0d,
+	text: [
+		"你的第一个完整元始珍珠是怎么获得的呢？"
+	],
+	dependencies: [
+		"4f21037f"
+	],
+	tasks: [{
+		uid: "851f626a",
+		type: "item",
+		items: [{
+			item: "thaumcraft:primordial_pearl"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "1198e817",
+		type: "item",
+		item: "thaumcraft:primordial_pearl"
+	}]
+}

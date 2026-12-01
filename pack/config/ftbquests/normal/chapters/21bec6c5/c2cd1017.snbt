@@ -1,0 +1,35 @@
+{
+	title: "流体转置",
+	x: -4.0d,
+	y: -6.0d,
+	text: [
+		"流体转置机是一种通过消耗能量来处理流体的机器，主要用于将流体装入桶或将桶装流体装入机器，同时也作用于一些注入或压榨配方。",
+		"",
+		"其GUI右侧的桶状按钮用于转换灌注模式与提取模式。"
+	],
+	dependencies: [
+		"00b48e0a"
+	],
+	tasks: [{
+		uid: "50ff57ce",
+		type: "item",
+		items: [{
+			id: "thermalexpansion:machine",
+			Damage: 8s,
+			tag: {
+				Facing: 3b,
+				SideCache: [B;
+					3b,
+					1b,
+					2b,
+					2b,
+					2b,
+					2b
+				],
+				RSControl: 0b,
+				Energy: 0,
+				Level: 0b
+			}
+		}]
+	}]
+}

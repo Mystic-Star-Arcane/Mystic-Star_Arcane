@@ -1,0 +1,34 @@
+{
+	title: "超导导线",
+	x: -13.0d,
+	y: 3.0d,
+	text: [
+		"锡铜导线是ic2中一种损耗较小的基础能量运输线缆，分别能承受32EU/t和128EU/t的电压，每格损耗0.2EU/t，通入超过电压的电会烧毁，通电的导线由于未绝缘会对触碰的实体造成每秒2点伤害。",
+		"",
+		"",
+		"注：",
+		"ic2的导线实际上经过了整合包调整，首先是过载电压烧毁的取消，然后是传电速率的大幅提升，现在速率大概2kEU/t左右吧？不过这在前期来说已十分地不错。"
+	],
+	dependencies: [
+		"b22eeb3a"
+	],
+	tasks: [{
+		uid: "fcdc8182",
+		type: "item",
+		items: [{
+			id: "ic2:cable",
+			Damage: 4s,
+			tag: {
+				type: 4b,
+				insulation: 0b
+			}
+		},
+		{
+			id: "ic2:cable",
+			tag: {
+				type: 0b,
+				insulation: 0b
+			}
+		}]
+	}]
+}

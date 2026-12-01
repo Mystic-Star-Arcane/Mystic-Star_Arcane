@@ -1,0 +1,25 @@
+{
+	title: "序列装配",
+	x: 0.0d,
+	y: -1.0d,
+	text: [
+		"想要合成钢制机壳对吧？~~杂鱼~~，没想到你的金箔已经按耐不住成这样了？先来给你好好寸止寸止，真是杂鱼呢~~"
+	],
+	dependencies: [
+		"d8846797"
+	],
+	tasks: [{
+		uid: "9c90b6ba",
+		type: "item",
+		items: [{
+			item: "contenttweaker:assembly"
+		}]
+	},
+	{
+		uid: "4e98f236",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:material 1 33"
+		}]
+	}]
+}

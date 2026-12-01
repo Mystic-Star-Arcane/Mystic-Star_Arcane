@@ -1,0 +1,76 @@
+{
+	title: "裂变堆的外壳组件",
+	x: 11.0d,
+	y: 14.0d,
+	text: [
+		"裂变堆的原理比较复杂，相比于其它nco多方块机器，它有着更多的外壳组件。",
+		"",
+		"其具体作用如下：",
+		"",
+		"裂变堆外壳——用作棱和面，且棱上只能放置它。",
+		"",
+		"裂变堆观察窗——用作面。",
+		"",
+		"裂变燃料单元端口——放置于面，会与裂变堆内部所有的裂变燃料单元自动连通，用于输入核燃料/输出枯竭核燃料，多功能工具右键切换状态。",
+		"",
+		"裂变中子源——放置于面，且其背面发射口需正对裂变堆内部需要被启动的裂变燃料单元，然后可通入红石信号激活来启动核裂变反应。",
+		"",
+		"裂变中子源管理器——放置于面，能管理所有与之连接的中子源，多功能工具右击它显示连接情况，潜行右击它再右击中子源即可建立连接。通入红石信号会将连接的中子源打开，取消红石信号会恢复为关闭。",
+		"",
+		"裂变中子防护屏管理器——放置于面，能管理所有与之连接的中子防护屏，多功能工具右击可连接裂变堆中的中子防护屏。通入红石信号会将连接的中子防护屏关闭，取消红石信号会恢复为打开。",
+		"",
+		"裂变堆出入口——放置于面，用于输入/输出裂变堆加热配方的原料/产物。"
+	],
+	dependencies: [
+		"70ed79b3",
+		"95c7c988"
+	],
+	tasks: [{
+		uid: "32dfd6f2",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:fission_casing"
+		}]
+	},
+	{
+		uid: "b513952a",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:fission_glass"
+		}]
+	},
+	{
+		uid: "3afa0424",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:fission_cell_port"
+		}]
+	},
+	{
+		uid: "8d37b52d",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:fission_source"
+		},
+		{
+			item: "nuclearcraft:fission_source 1 1"
+		},
+		{
+			item: "nuclearcraft:fission_source 1 2"
+		}]
+	},
+	{
+		uid: "9e518d3b",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:fission_source_manager"
+		}]
+	},
+	{
+		uid: "6f79bd65",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:fission_shield_manager"
+		}]
+	}]
+}

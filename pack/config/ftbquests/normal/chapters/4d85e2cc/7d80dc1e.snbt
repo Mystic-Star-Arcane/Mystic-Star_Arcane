@@ -1,0 +1,14 @@
+{
+	x: 5.0d,
+	y: -8.0d,
+	dependencies: [
+		"f9d47bd6"
+	],
+	tasks: [{
+		uid: "c9001947",
+		type: "item",
+		items: [{
+			item: "thaumictinkerer:kamiresource 1 3"
+		}]
+	}]
+}

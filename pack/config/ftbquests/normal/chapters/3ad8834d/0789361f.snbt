@@ -1,0 +1,20 @@
+{
+	title: "冷却",
+	x: 3.0d,
+	y: 17.0d,
+	text: [
+		"冷却机主要用于熔融态物质的凝固，是熔化的逆向过程，似乎还不需要能量？",
+		"",
+		"（明白了，是空冷。）"
+	],
+	dependencies: [
+		"3cfcc0c2"
+	],
+	tasks: [{
+		uid: "9c4428f8",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:ingot_former"
+		}]
+	}]
+}

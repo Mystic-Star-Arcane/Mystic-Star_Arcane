@@ -1,0 +1,28 @@
+{
+	title: "1 经验：4x青金石",
+	icon: "minecraft:dye 1 4",
+	disable_toast: 1b,
+	x: -4.0d,
+	y: 0.0d,
+	text: [
+		""
+	],
+	can_repeat: 1b,
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"f0c2e37b",
+		"41ff9c31"
+	],
+	tasks: [{
+		uid: "3fe15ae7",
+		type: "xp",
+		value: 1L,
+		points: 0b
+	}],
+	rewards: [{
+		uid: "ad97b213",
+		type: "item",
+		item: "minecraft:dye 1 4",
+		count: 4
+	}]
+}

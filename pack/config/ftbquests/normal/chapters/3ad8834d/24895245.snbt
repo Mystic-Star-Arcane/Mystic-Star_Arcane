@@ -1,0 +1,18 @@
+{
+	title: "衰变",
+	x: 9.0d,
+	y: 15.0d,
+	text: [
+		"衰变加速器可以消耗能量让放射性物质快速衰变，但同时也会在衰变的过程中根据配方增加所在区块的辐射值。"
+	],
+	dependencies: [
+		"f79c596c"
+	],
+	tasks: [{
+		uid: "1205df10",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:decay_hastener"
+		}]
+	}]
+}

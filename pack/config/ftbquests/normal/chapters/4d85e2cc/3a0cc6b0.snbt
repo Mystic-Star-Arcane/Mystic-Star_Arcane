@@ -1,0 +1,25 @@
+{
+	title: "神秘锭",
+	x: 3.0d,
+	y: 8.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"a23e0f50"
+	],
+	tasks: [{
+		uid: "d298da6b",
+		type: "item",
+		items: [{
+			item: "thaumcraft:ingot"
+		}],
+		count: 3L
+	}],
+	rewards: [{
+		uid: "b48306d6",
+		type: "item",
+		item: "thaumcraft:plate 1 2",
+		count: 3
+	}]
+}

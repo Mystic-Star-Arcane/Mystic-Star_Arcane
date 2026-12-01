@@ -1,0 +1,30 @@
+{
+	title: "导管提速",
+	x: -6.0d,
+	y: 4.0d,
+	text: [
+		"导管提取速率升级，用于放置于导管接口里，从而提升该导管接口的提取速度。",
+		"",
+		"一般一个导管接口最多可放入15个导管提取速率升级。",
+		"",
+		"",
+		"注：",
+		"实际上还有导管提取速率降级，你可能会在某些特殊情况下用到。"
+	],
+	dependencies: [
+		"2e89ace5"
+	],
+	tasks: [{
+		uid: "94865af7",
+		type: "item",
+		items: [{
+			item: "enderio:item_extract_speed_upgrade"
+		}]
+	}],
+	rewards: [{
+		uid: "35df9307",
+		type: "item",
+		item: "enderio:item_extract_speed_upgrade",
+		count: 8
+	}]
+}

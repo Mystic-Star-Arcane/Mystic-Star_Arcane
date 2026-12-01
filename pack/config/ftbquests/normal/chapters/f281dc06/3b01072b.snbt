@@ -1,0 +1,44 @@
+{
+	title: "冷热升级",
+	x: -10.0d,
+	y: 3.0d,
+	text: [
+		"这是烤箱和冰箱的升级模块，有用。",
+		"",
+		"加热升级让烤箱可以使用其他模组中的能量烹饪食品。",
+		"",
+		"冰雪升级可以让冰箱为烹饪桌的食物合成提供无限的冰雪材料，不过冰箱里必须要有满足至少合成一次所需的材料才能无限提供。",
+		"",
+		"保鲜升级可以让冰箱每格最后一个物品不被使用，用于大量合成时留位。"
+	],
+	dependencies: [
+		"06ac5cf7"
+	],
+	tasks: [{
+		uid: "6d60a77c",
+		type: "item",
+		items: [{
+			item: "cookingforblockheads:heating_unit"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "ea2b08f2",
+		type: "item",
+		items: [{
+			item: "cookingforblockheads:ice_unit"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "3d34ee74",
+		type: "item",
+		items: [{
+			item: "cookingforblockheads:preservation_chamber"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

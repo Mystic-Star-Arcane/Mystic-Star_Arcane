@@ -1,0 +1,19 @@
+{
+	title: "净化（三倍矿）",
+	x: 3.0d,
+	y: -1.0d,
+	text: [
+		"净化仓的主要作用是使用能量和氧（化学品）来处理矿物物品，其本身对原矿的处理为三倍，也是四、五倍矿物处理的倒二线。"
+	],
+	dependencies: [
+		"384842bc"
+	],
+	tasks: [{
+		uid: "bddf4e8e",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock 1 9"
+		}],
+		ignore_nbt: 1b
+	}]
+}

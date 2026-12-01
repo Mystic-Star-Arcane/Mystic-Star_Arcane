@@ -1,0 +1,18 @@
+{
+	title: "全位强化1",
+	x: 4.0d,
+	y: 3.0d,
+	text: [
+		"钻石可以为工具或盔甲提供一次全方位的数值增加，增加度取决于工具或盔甲本身的基础数值（越高越多）。"
+	],
+	dependencies: [
+		"e1cc336e"
+	],
+	tasks: [{
+		uid: "1fde358f",
+		type: "item",
+		items: [{
+			item: "minecraft:diamond"
+		}]
+	}]
+}

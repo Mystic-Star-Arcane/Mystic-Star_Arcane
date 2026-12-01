@@ -1,0 +1,18 @@
+{
+	title: "磨粉机",
+	x: -12.0d,
+	y: 1.0d,
+	text: [
+		"简易磨粉机升级版！它比简易好用，且需要电容了，但除了顶面可配置这个优点外，不如强化磨粉机。"
+	],
+	dependencies: [
+		"56915b0d"
+	],
+	tasks: [{
+		uid: "9f3171cd",
+		type: "item",
+		items: [{
+			item: "enderio:block_sag_mill"
+		}]
+	}]
+}

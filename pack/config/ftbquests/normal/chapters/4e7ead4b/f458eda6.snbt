@@ -1,0 +1,21 @@
+{
+	title: "权力交接",
+	x: 14.0d,
+	y: 2.0d,
+	text: [
+		"巫妖高居住石塔之中，掌握着沼泽林、积雪林和黑暗林的通行权。",
+		"",
+		"花园主人已经到来，给这位夺权骷髅重新按回棺材中吧。"
+	],
+	dependencies: [
+		"dc7f3ebe"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "25f381a5",
+		type: "kill",
+		icon: "twilightforest:trophy 1 1",
+		entity: "twilightforest:lich",
+		value: 1L
+	}]
+}

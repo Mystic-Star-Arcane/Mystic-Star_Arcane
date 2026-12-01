@@ -1,0 +1,27 @@
+{
+	title: "封装裂隙",
+	x: 11.0d,
+	y: -4.5d,
+	text: [
+		"利用元动技术，或许可以成功捕捉咒波裂隙。"
+	],
+	dependencies: [
+		"7f119882"
+	],
+	tasks: [{
+		uid: "950caaaf",
+		type: "item",
+		items: [{
+			item: "thaumicaugmentation:rift_mover_input"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "3db141df",
+		type: "item",
+		items: [{
+			item: "thaumicaugmentation:rift_jar"
+		}],
+		ignore_nbt: 1b
+	}]
+}

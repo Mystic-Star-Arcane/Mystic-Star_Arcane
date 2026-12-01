@@ -1,0 +1,23 @@
+{
+	title: "压射（四倍矿）",
+	x: 3.0d,
+	y: -2.5d,
+	text: [
+		"化学压射室的主要作用是使用能量和氯化氢（化学品）对原矿进行四倍处理，然而氯化氢的大量获取是一个复杂系统的工程。",
+		"",
+		"当然，五倍矿物处理也需要它作为中间线。"
+	],
+	dependencies: [
+		"e8c919d0",
+		"e274025d"
+	],
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "c8c676a0",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock2 1 3"
+		}],
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,13 @@
+name = "Advanced Botany: Rebloom"
+filename = "advanced_botany_rebloom-1.2.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "00b56b4401d9c8565a8081ddcd0d182c6408ba44"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9838951
+project-id = 1598374

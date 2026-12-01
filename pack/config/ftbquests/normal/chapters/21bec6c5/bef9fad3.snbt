@@ -1,0 +1,21 @@
+{
+	x: 7.5d,
+	y: -7.0d,
+	text: [
+		"右键打开GUI，点击背包里的线缆类，布线工具将会使用该类型的线缆布置走线。",
+		"",
+		"选择A和B点，布线工具可以自动放置线缆。"
+	],
+	dependencies: [
+		"d4f54a0c"
+	],
+	tasks: [{
+		uid: "67273298",
+		type: "item",
+		items: [{
+			item: "whimcraft:cable_placer"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

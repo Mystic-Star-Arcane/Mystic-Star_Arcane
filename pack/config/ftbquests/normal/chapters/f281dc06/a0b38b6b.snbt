@@ -1,0 +1,31 @@
+{
+	x: -2.0d,
+	y: 19.0d,
+	text: [
+		"炭灰红石是所有深度怪物学习设备的基础材料。"
+	],
+	dependencies: [
+		"f80c98bd"
+	],
+	tasks: [{
+		uid: "72ebe440",
+		type: "item",
+		items: [{
+			item: "deepmoblearning:soot_covered_redstone"
+		}]
+	},
+	{
+		uid: "71329ad8",
+		type: "item",
+		items: [{
+			item: "deepmoblearning:soot_covered_plate"
+		}]
+	},
+	{
+		uid: "52f6b1ca",
+		type: "item",
+		items: [{
+			item: "deepmoblearning:machine_casing"
+		}]
+	}]
+}

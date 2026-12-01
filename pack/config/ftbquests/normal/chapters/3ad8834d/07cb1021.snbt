@@ -1,0 +1,18 @@
+{
+	title: "钢框架",
+	x: 11.0d,
+	y: 11.0d,
+	text: [
+		"钢框架是nco中裂变堆、涡轮机、热交换机等多方块机器的基础合成原料。"
+	],
+	dependencies: [
+		"766389da"
+	],
+	tasks: [{
+		uid: "3b2343d9",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:part 1 12"
+		}]
+	}]
+}

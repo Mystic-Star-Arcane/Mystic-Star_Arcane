@@ -1,0 +1,54 @@
+{
+	title: "魔法书页",
+	x: 11.0d,
+	y: 11.0d,
+	text: [
+		"除防具外，贤者有着自己独特的额外魔杖——贤者圣典。",
+		"",
+		"它的升级需要神秘祭坛和魔法书页。"
+	],
+	dependencies: [
+		"ffe56e38"
+	],
+	tasks: [{
+		uid: "874f1cd3",
+		type: "item",
+		items: [{
+			item: "ancientspellcraft:enchanted_page"
+		}]
+	},
+	{
+		uid: "6c561f1b",
+		type: "item",
+		items: [{
+			item: "ancientspellcraft:sage_lectern"
+		}]
+	},
+	{
+		uid: "dc1b7dcb",
+		type: "item",
+		items: [{
+			item: "ancientspellcraft:sage_tome_novice_fire"
+		},
+		{
+			item: "ancientspellcraft:sage_tome_novice_ice"
+		},
+		{
+			item: "ancientspellcraft:sage_tome_novice_lightning"
+		},
+		{
+			item: "ancientspellcraft:sage_tome_novice_necromancy"
+		},
+		{
+			item: "ancientspellcraft:sage_tome_novice_earth"
+		},
+		{
+			item: "ancientspellcraft:sage_tome_novice_healing"
+		},
+		{
+			item: "ancientspellcraft:sage_tome_novice_sorcery"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,28 @@
+{
+	title: "虚空种子",
+	x: 0.0d,
+	y: 7.0d,
+	text: [
+		"咒波裂隙有些时候会突然自己暴毙。",
+		"",
+		"当然，无论是自己暴毙的，还是用悖论物质关闭的咒波裂隙，都会掉落一定数量的虚空种子。"
+	],
+	dependencies: [
+		"911b7c7b",
+		"d3257084"
+	],
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "5829bad3",
+		type: "item",
+		items: [{
+			item: "thaumcraft:void_seed"
+		}]
+	}],
+	rewards: [{
+		uid: "e9ccc864",
+		type: "item",
+		item: "thaumcraft:void_seed",
+		count: 3
+	}]
+}

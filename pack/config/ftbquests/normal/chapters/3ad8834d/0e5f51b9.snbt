@@ -1,0 +1,19 @@
+{
+	title: "碳纳米",
+	x: -23.0d,
+	y: 0.5d,
+	shape: "hexagon",
+	text: [
+		"谁能想到在ic2中，煤炭只需要经过简单的处理，就可以形成先进的碳纳米材料呢？"
+	],
+	dependencies: [
+		"1ff8ea22"
+	],
+	tasks: [{
+		uid: "34a86fc2",
+		type: "item",
+		items: [{
+			item: "ic2:crafting 1 15"
+		}]
+	}]
+}

@@ -1,0 +1,13 @@
+name = "MekanismCeU-MoreMachine"
+filename = "MekanismCeU-MoreMachine-1.10.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0e1770d5753d7fc752b6571671e182fb868650bc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9339589
+project-id = 1606952

@@ -1,0 +1,24 @@
+{
+	title: "eco计算子系统",
+	x: 21.0d,
+	y: 4.0d,
+	text: [
+		"eco计算子系统可以视为超级合成CPU，用于超大量自动合成的计算、缓存和发配。"
+	],
+	dependencies: [
+		"6ff366ba"
+	],
+	tasks: [{
+		uid: "36828260",
+		type: "item",
+		items: [{
+			item: "ecoaeextension:extendable_calculator_subsystem_l4"
+		},
+		{
+			item: "ecoaeextension:extendable_calculator_subsystem_l6"
+		},
+		{
+			item: "ecoaeextension:extendable_calculator_subsystem_l9"
+		}]
+	}]
+}

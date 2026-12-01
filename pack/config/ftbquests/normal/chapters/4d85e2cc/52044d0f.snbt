@@ -1,0 +1,32 @@
+{
+	title: "神秘花花瓣",
+	x: -3.0d,
+	y: 1.5d,
+	shape: "hexagon",
+	text: [
+		"植物魔法的第一步，从采摘十六色神秘花开始。",
+		"",
+		"优先采摘白色神秘花，它们的花瓣是制作白雏菊的关键。",
+		"",
+		"",
+		"提示：",
+		"高神秘花用剪刀即可成功采摘；",
+		"每种颜色的神秘花都可以采摘存储下来，越多越好，它们都将是未来的材料。"
+	],
+	dependencies: [
+		"719374ba"
+	],
+	tasks: [{
+		uid: "93303448",
+		type: "item",
+		items: [{
+			item: "botania:petal"
+		}]
+	}],
+	rewards: [{
+		uid: "905609bc",
+		type: "item",
+		item: "botania:flower",
+		count: 4
+	}]
+}

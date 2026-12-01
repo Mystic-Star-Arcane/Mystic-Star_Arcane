@@ -1,0 +1,35 @@
+{
+	title: "模块化矿机",
+	x: 0.0d,
+	y: -15.0d,
+	text: [
+		"借助晶金座的力量，效仿环境科技的虚空采矿机，模块化矿机诞生了。",
+		"",
+		"虽然速率很慢，但是，只是质变的那一天还未到来。"
+	],
+	dependencies: [
+		"23d00f85"
+	],
+	tasks: [{
+		uid: "54478935",
+		type: "item",
+		items: [{
+			item: "contenttweaker:mineralis_tuten"
+		}]
+	},
+	{
+		uid: "acd329f0",
+		type: "item",
+		items: [{
+			item: "modularmachinery:mineralis_mineral_collector_controller"
+		},
+		{
+			item: "modularmachinery:mineralis_mineral_collector_factory_controller"
+		}]
+	}],
+	rewards: [{
+		uid: "24085c60",
+		type: "item",
+		item: "mekanism:threadupgrade"
+	}]
+}

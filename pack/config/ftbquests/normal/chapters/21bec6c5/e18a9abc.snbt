@@ -1,0 +1,30 @@
+{
+	title: "芯片基底",
+	x: 5.0d,
+	y: 0.0d,
+	text: [
+		"为了发展ae2而不得不从沉浸工程中取得最开始的处理芯片吗？",
+		"",
+		"马上，马上就可以摆脱了……"
+	],
+	dependencies: [
+		"31c0e490",
+		"d5a66039"
+	],
+	tasks: [{
+		uid: "f648c965",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 20"
+		},
+		{
+			item: "appliedenergistics2:material 1 16"
+		},
+		{
+			item: "appliedenergistics2:material 1 18"
+		},
+		{
+			item: "appliedenergistics2:material 1 17"
+		}]
+	}]
+}

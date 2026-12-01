@@ -1,0 +1,18 @@
+{
+	title: "元动技术",
+	x: 13.0d,
+	y: -4.5d,
+	text: [
+		"这种新的能量技术，一定有着强大的作用。"
+	],
+	dependencies: [
+		"fb328508"
+	],
+	tasks: [{
+		uid: "628d2c55",
+		type: "item",
+		items: [{
+			item: "thaumicaugmentation:material 1 5"
+		}]
+	}]
+}

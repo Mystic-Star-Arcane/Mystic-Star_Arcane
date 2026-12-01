@@ -1,0 +1,20 @@
+{
+	title: "进阶",
+	x: -25.0d,
+	y: 0.0d,
+	shape: "hexagon",
+	text: [
+		"高级机械外壳是制作ic2高级工业机器的元件之一，做好迎接大消耗时代的工作了吗？"
+	],
+	dependencies: [
+		"a0627e23",
+		"0e5f51b9"
+	],
+	tasks: [{
+		uid: "d6718f4f",
+		type: "item",
+		items: [{
+			item: "ic2:resource 1 13"
+		}]
+	}]
+}

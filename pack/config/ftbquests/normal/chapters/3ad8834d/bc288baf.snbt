@@ -1,0 +1,22 @@
+{
+	title: "充电电池",
+	x: -15.0d,
+	y: -7.0d,
+	text: [
+		"充电电池是ic2中最基础的储电物品，可循环使用，最大充/放电速度为32EU/t。",
+		"",
+		"在有电的情况下拿着它右键，就可以为身上用电的工具充电，电容量为10kEU。"
+	],
+	dependencies: [
+		"66d343ff"
+	],
+	tasks: [{
+		uid: "d04a6f1f",
+		type: "item",
+		items: [{
+			id: "ic2:re_battery",
+			Damage: 26s,
+			tag: {}
+		}]
+	}]
+}

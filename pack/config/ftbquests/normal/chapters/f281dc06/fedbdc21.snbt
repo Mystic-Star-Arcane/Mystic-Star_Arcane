@@ -1,0 +1,23 @@
+{
+	x: 19.0d,
+	y: -5.0d,
+	text: [
+		"虚金的词条，原则上令武器的伤害值无限成长。"
+	],
+	dependencies: [
+		"50f9bfe0"
+	],
+	tasks: [{
+		uid: "8d004ac0",
+		type: "item",
+		items: [{
+			item: "taiga:nihilite_ingot"
+		}]
+	}],
+	rewards: [{
+		uid: "33f47a8d",
+		type: "item",
+		item: "taiga:nihilite_ingot",
+		count: 3
+	}]
+}

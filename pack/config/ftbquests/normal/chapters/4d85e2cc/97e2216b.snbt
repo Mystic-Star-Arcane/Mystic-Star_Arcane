@@ -1,0 +1,23 @@
+{
+	x: 3.0d,
+	y: 10.5d,
+	text: [
+		"容量350。"
+	],
+	dependencies: [
+		"2660f334"
+	],
+	tasks: [{
+		uid: "1686653f",
+		type: "item",
+		items: [{
+			item: "thaumadditions:jar_thaumium"
+		}]
+	}],
+	rewards: [{
+		uid: "684fae7c",
+		type: "item",
+		item: "thaumcraft:ingot",
+		count: 3
+	}]
+}

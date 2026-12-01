@@ -1,0 +1,18 @@
+{
+	title: "酿液",
+	x: -17.0d,
+	y: 2.0d,
+	text: [
+		"酿液桶是一种消耗能量，将流体和物品混合，酿造为另一种流体的机器，许多eio独特流体的合成都需要用到它。"
+	],
+	dependencies: [
+		"9e53bfa9"
+	],
+	tasks: [{
+		uid: "99c36326",
+		type: "item",
+		items: [{
+			item: "enderio:block_enhanced_vat"
+		}]
+	}]
+}

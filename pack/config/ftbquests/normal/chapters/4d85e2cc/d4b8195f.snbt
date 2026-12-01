@@ -1,0 +1,29 @@
+{
+	title: "源质存储",
+	x: 4.5d,
+	y: 10.5d,
+	description: "也许需要护目镜！",
+	text: [
+		"源质罐子是用于储存源质的容器，容量为250点，存满后无法再存入。",
+		"",
+		"其可以用黄铜进行升级，容量升为275点。"
+	],
+	dependencies: [
+		"629c29ba"
+	],
+	tasks: [{
+		uid: "bc7c3e41",
+		type: "item",
+		items: [{
+			item: "thaumcraft:jar_normal"
+		}]
+	}],
+	rewards: [{
+		uid: "6937afa0",
+		type: "item",
+		item: {
+			id: "thaumcraft:goggles",
+			tag: {}
+		}
+	}]
+}

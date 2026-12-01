@@ -1,0 +1,50 @@
+{
+	title: "人工材料",
+	x: 4.0d,
+	y: 2.0d,
+	text: [
+		"以后的消耗量想必是巨大的。"
+	],
+	dependencies: [
+		"0653d0c9"
+	],
+	tasks: [{
+		uid: "3118091b",
+		type: "item",
+		items: [{
+			item: "minecraft:glass"
+		}]
+	},
+	{
+		uid: "20adcb07",
+		type: "item",
+		items: [{
+			item: "minecraft:flint"
+		}]
+	},
+	{
+		uid: "a1499e7a",
+		type: "item",
+		items: [{
+			item: "minecraft:brick"
+		}]
+	}],
+	rewards: [{
+		uid: "1a3c4b86",
+		type: "item",
+		item: "minecraft:sand",
+		count: 64
+	},
+	{
+		uid: "3c157183",
+		type: "item",
+		item: "minecraft:gravel",
+		count: 64
+	},
+	{
+		uid: "2c1fc698",
+		type: "item",
+		item: "minecraft:clay",
+		count: 64
+	}]
+}

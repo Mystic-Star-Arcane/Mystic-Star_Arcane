@@ -1,0 +1,37 @@
+{
+	title: "疯狂塞入",
+	x: -3.0d,
+	y: 3.5d,
+	text: [
+		"上千赫兹的手速，源于无数黑夜的练习！"
+	],
+	dependencies: [
+		"c9d28d6c"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "08ce6ca0",
+		type: "stat",
+		icon: "minecraft:dirt",
+		stat: "stat.ae2.ItemsInserted",
+		value: 100000
+	}],
+	rewards: [{
+		uid: "1154880b",
+		type: "item",
+		item: "appliedenergistics2:material 1 38",
+		count: 4
+	},
+	{
+		uid: "644c4ace",
+		type: "item",
+		item: "appliedenergistics2:material 1 57",
+		count: 4
+	},
+	{
+		uid: "3ac8aff0",
+		type: "item",
+		item: "mekeng:gas_core_64k",
+		count: 4
+	}]
+}

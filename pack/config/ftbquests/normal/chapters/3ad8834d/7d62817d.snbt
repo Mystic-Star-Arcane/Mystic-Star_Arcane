@@ -1,0 +1,18 @@
+{
+	title: "六级虚空植物机",
+	x: -22.0d,
+	y: 11.0d,
+	text: [
+		"虚空植物采掘机能不断产出各种农作物、树木树苗树叶、花卉、植物魔法神秘花等，它也是产线人的必备机器。"
+	],
+	dependencies: [
+		"4e66646c"
+	],
+	tasks: [{
+		uid: "c880f948",
+		type: "item",
+		items: [{
+			item: "environmentaltech:void_botanic_miner_cont_6"
+		}]
+	}]
+}

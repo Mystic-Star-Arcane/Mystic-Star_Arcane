@@ -1,0 +1,38 @@
+{
+	title: "真无限水",
+	x: -6.5d,
+	y: 15.0d,
+	text: [
+		"水槽竟然跑这来了，懂得都懂……",
+		"",
+		"水槽本身拥有无限大的水容量，可被管道抽取，唯一的缺点就是无法主动输出。"
+	],
+	dependencies: [
+		"202ea3e1"
+	],
+	tasks: [{
+		uid: "a26c15d4",
+		type: "item",
+		items: [{
+			item: "cookingforblockheads:sink"
+		}],
+		consume_items: 1b
+	}],
+	rewards: [{
+		uid: "285dfa42",
+		type: "item",
+		item: {
+			id: "extendedae:infinity_cell",
+			tag: {
+				r: {
+					FluidName: "water",
+					Count: 0b,
+					Cnt: 1L,
+					Req: 0L,
+					Craft: 0b
+				},
+				t: "f"
+			}
+		}
+	}]
+}

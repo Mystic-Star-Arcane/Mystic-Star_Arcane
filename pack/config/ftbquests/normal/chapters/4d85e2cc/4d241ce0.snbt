@@ -1,0 +1,21 @@
+{
+	title: "神秘学",
+	x: 9.0d,
+	y: 5.5d,
+	shape: "gear",
+	text: [
+		"神秘时代6的法术从核心镶饰台开始，它是神秘学的核心设备。",
+		"",
+		"在神秘时代6中，在核心镶饰台中编写符印需要空白核心，从而在法师护手上装载法术。"
+	],
+	dependencies: [
+		"10d1bc31"
+	],
+	tasks: [{
+		uid: "92ac7766",
+		type: "item",
+		items: [{
+			item: "thaumcraft:wand_workbench"
+		}]
+	}]
+}

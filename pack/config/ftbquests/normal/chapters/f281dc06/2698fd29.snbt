@@ -1,0 +1,36 @@
+{
+	title: "临近星空！",
+	x: -6.0d,
+	y: -3.0d,
+	text: [
+		"匠魂为MC添加了更多与粘液球有关的材料，它们大多来源于史莱姆岛上。",
+		"",
+		"史莱姆岛是一类自然生成的中型岛状地形结构，很容易寻找到。",
+		"",
+		"除原版的绿色粘液球外，匠魂还添加了4种不同颜色的粘液球：蓝色、紫色、橙色、血色。",
+		"",
+		"这些粘液球在制作或升级匠魂工具时都有较大的用处。"
+	],
+	dependencies: [
+		"f1f27840"
+	],
+	tasks: [{
+		uid: "011f5267",
+		type: "item",
+		items: [{
+			item: "tconstruct:slime_congealed"
+		},
+		{
+			item: "tconstruct:slime_congealed 1 1"
+		},
+		{
+			item: "tconstruct:slime_congealed 1 2"
+		}]
+	}],
+	rewards: [{
+		uid: "1731aa05",
+		type: "choice",
+		icon: "tconstruct:slime_congealed 32",
+		table: 0
+	}]
+}

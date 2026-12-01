@@ -1,0 +1,38 @@
+{
+	title: "文档柜",
+	x: 5.5d,
+	y: 6.0d,
+	description: "前期的主力存储！",
+	text: [
+		"文档柜可以存储同一注册名的不同物品，按F3+H可打开高级提示框。",
+		"",
+		"以热力基础的铜锭为例：",
+		"",
+		"铜锭(#4277/128)，",
+		"4277是注册名对应的数字id，",
+		"128是元数据对应的数字id。",
+		"",
+		"那么同注册名的锡锭(#4277/129)，",
+		"也可以存储到文档柜中。",
+		"",
+		"",
+		"当然……它不可被ae2的存储总线读取。"
+	],
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"edb47426"
+	],
+	tasks: [{
+		uid: "b1d0a5a6",
+		type: "item",
+		items: [{
+			item: "filcabref:filing_cabinet"
+		}]
+	}],
+	rewards: [{
+		uid: "d9091993",
+		type: "item",
+		item: "filcabref:material 1 2",
+		count: 3
+	}]
+}

@@ -1,0 +1,20 @@
+{
+	title: "能量水晶",
+	x: -21.0d,
+	y: -2.0d,
+	text: [
+		"能量水晶是ic2中优于充电电池与高级充电电池的移动储电物品，电容量为1mEU。"
+	],
+	dependencies: [
+		"1ff8ea22"
+	],
+	tasks: [{
+		uid: "58438d90",
+		type: "item",
+		items: [{
+			id: "ic2:energy_crystal",
+			Damage: 27s,
+			tag: {}
+		}]
+	}]
+}

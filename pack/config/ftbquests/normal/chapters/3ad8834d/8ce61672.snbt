@@ -1,0 +1,31 @@
+{
+	title: "电动泵",
+	x: 8.0d,
+	y: 3.0d,
+	text: [
+		"电动泵就是个抽水机，需要放在水源方块的上方，抽取水时不会消耗下方的水源，原始抽取速率为50mb/t。",
+		"",
+		"为电动泵加装过滤升级后，可以使其从水中抽取重水，速率降低为原来的1%。",
+		"",
+		"",
+		"注：",
+		"电动泵也有四大等级，终极等级的抽取速率大概是初始等级的9倍。"
+	],
+	dependencies: [
+		"797d24fe"
+	],
+	tasks: [{
+		uid: "03ee5499",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock 1 12"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "3168c8cf",
+		type: "item",
+		item: "mekanism:filterupgrade",
+		only_one: 1b
+	}]
+}

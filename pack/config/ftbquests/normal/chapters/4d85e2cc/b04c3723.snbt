@@ -1,0 +1,19 @@
+{
+	title: "源质数据化监控",
+	x: 13.5d,
+	y: 3.5d,
+	text: [
+		"源质终端用于显示网络里存储的源质种类和数量。"
+	],
+	dependencies: [
+		"55c2eb2e",
+		"9c809a16"
+	],
+	tasks: [{
+		uid: "01efcf2f",
+		type: "item",
+		items: [{
+			item: "thaumicenergistics:essentia_terminal"
+		}]
+	}]
+}

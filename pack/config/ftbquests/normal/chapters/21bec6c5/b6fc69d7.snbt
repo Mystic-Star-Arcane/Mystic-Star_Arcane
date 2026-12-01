@@ -1,0 +1,20 @@
+{
+	title: "设备框架",
+	x: -8.0d,
+	y: -4.0d,
+	text: [
+		"设备框架是制作热力不耗能设备的主要材料。",
+		"",
+		"热力设备区别于热力机器的显著特点就是没有等级之说，不能升级，且工作也不消耗能量。"
+	],
+	dependencies: [
+		"43188b27"
+	],
+	tasks: [{
+		uid: "f28c2b8b",
+		type: "item",
+		items: [{
+			item: "thermalexpansion:frame 1 64"
+		}]
+	}]
+}

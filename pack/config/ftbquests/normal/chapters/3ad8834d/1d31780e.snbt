@@ -1,0 +1,39 @@
+{
+	title: "锔",
+	x: 19.0d,
+	y: 13.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"75309f58"
+	],
+	tasks: [{
+		uid: "4a4020f7",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:curium"
+		}]
+	},
+	{
+		uid: "bd3e6ba1",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:curium 1 5"
+		}]
+	},
+	{
+		uid: "b4d0662c",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:curium 1 10"
+		}]
+	},
+	{
+		uid: "ac6c9014",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:curium 1 15"
+		}]
+	}]
+}

@@ -1,0 +1,18 @@
+{
+	title: "强化框架",
+	x: -15.0d,
+	y: 2.0d,
+	text: [
+		"强化机器框架是所有机器框架中性能最好的，可用于建造坚固的钢筋结构底盘、合成强大的强化机器。"
+	],
+	dependencies: [
+		"05037217"
+	],
+	tasks: [{
+		uid: "6c20d373",
+		type: "item",
+		items: [{
+			item: "enderio:item_material 1 54"
+		}]
+	}]
+}

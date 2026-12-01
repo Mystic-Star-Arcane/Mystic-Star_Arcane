@@ -1,0 +1,23 @@
+{
+	x: 13.0d,
+	y: -7.0d,
+	text: [
+		"地母的词条，原则上令武器杀生所得的掉落物强制增加。"
+	],
+	dependencies: [
+		"b24b8ef2"
+	],
+	tasks: [{
+		uid: "d8d37c12",
+		type: "item",
+		items: [{
+			item: "taiga:terrax_ingot"
+		}]
+	}],
+	rewards: [{
+		uid: "07bf743d",
+		type: "item",
+		item: "taiga:terrax_ingot",
+		count: 3
+	}]
+}

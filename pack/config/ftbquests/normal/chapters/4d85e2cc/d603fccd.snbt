@@ -1,0 +1,18 @@
+{
+	x: -6.0d,
+	y: 2.5d,
+	shape: "gear",
+	text: [
+		"火花是植物魔法中用于设备间魔力输送的装置。"
+	],
+	dependencies: [
+		"0fc46903"
+	],
+	tasks: [{
+		uid: "3f31f978",
+		type: "item",
+		items: [{
+			item: "botania:spark"
+		}]
+	}]
+}

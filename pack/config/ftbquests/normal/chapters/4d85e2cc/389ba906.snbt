@@ -1,0 +1,30 @@
+{
+	title: "聚能水晶",
+	x: 2.0d,
+	y: -11.0d,
+	shape: "hexagon",
+	text: [
+		"有了共振宝石和共鸣水晶石，就可以效仿大理石神殿内的浮动水晶，制作出聚能水晶，它可被挖掘移动，拥有更强的效果，是完全的上位替代。",
+		"",
+		"说起上位替代，确实如此，用三满天辉水晶石制作会更好。",
+		"",
+		"注意：",
+		"聚能水晶周围半径16格正方体区域内不能放置另一个聚能水晶，否则星能的输出会被削弱。"
+	],
+	dependencies: [
+		"8e1f2804"
+	],
+	tasks: [{
+		uid: "e8d4f475",
+		type: "item",
+		items: [{
+			item: "astralsorcery:itemcraftingcomponent 1 4"
+		}]
+	}],
+	rewards: [{
+		uid: "4785fb1e",
+		type: "item",
+		item: "astralsorcery:itemcraftingcomponent 1 4",
+		count: 4
+	}]
+}

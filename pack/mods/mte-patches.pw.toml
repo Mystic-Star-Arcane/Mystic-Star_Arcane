@@ -1,0 +1,13 @@
+name = "MTE Patches"
+filename = "mtepatches-1.8.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "30da44e5356131944c0eb6d85f952ee6e2774363"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9491863
+project-id = 1145620

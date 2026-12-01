@@ -1,0 +1,19 @@
+{
+	title: "无尽燃料",
+	x: 11.5d,
+	y: 0.5d,
+	description: "真会有人拿去烧吗 *思考",
+	text: [
+		"锭状物的压缩十分困难，如果能转化为粉状物的话？"
+	],
+	dependencies: [
+		"4d6f2d86"
+	],
+	tasks: [{
+		uid: "3c09b256",
+		type: "item",
+		items: [{
+			item: "more_avaritia:endless_energy"
+		}]
+	}]
+}

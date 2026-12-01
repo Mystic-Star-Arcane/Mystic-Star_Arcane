@@ -1,0 +1,26 @@
+{
+	title: "消灭扭曲",
+	x: 7.0d,
+	y: 10.5d,
+	text: [
+		"净化浴盐之类降低扭曲的效果还是太差了，现在，扭曲学的登场，将使你完全摆脱所有的扭曲。"
+	],
+	dependencies: [
+		"d91ba99b"
+	],
+	tasks: [{
+		uid: "0fb356c2",
+		type: "item",
+		items: [{
+			item: "warptheory:item_cleanser"
+		}]
+	},
+	{
+		uid: "140d2439",
+		type: "item",
+		items: [{
+			item: "warptheory:item_cleansing_amulet"
+		}],
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,21 @@
+{
+	title: "额外植物学",
+	x: -7.0d,
+	y: 1.5d,
+	shape: "rsquare",
+	text: [
+		"将煤炭用魔力池转化即可获得梦魇燃料，这也是额外植物学的开端。",
+		"",
+		"（暗影之魂？）"
+	],
+	dependencies: [
+		"8336d293"
+	],
+	tasks: [{
+		uid: "b6211f03",
+		type: "item",
+		items: [{
+			item: "extrabotany:nightmarefuel"
+		}]
+	}]
+}

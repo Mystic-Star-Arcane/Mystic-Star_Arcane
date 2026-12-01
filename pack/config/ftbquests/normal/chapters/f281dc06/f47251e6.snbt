@@ -1,0 +1,30 @@
+{
+	title: "修补耐久与镐力强化",
+	x: 1.0d,
+	y: 5.0d,
+	text: [
+		"磨制工具，可以让你不用装配台，直接合成式手搓修复相应的工具或盔甲。",
+		"",
+		"磨制工具和燧石，可以在不替代工具部件的情况下，使工具的镐力直接升级为磨制工具材料对应的镐力，该强化不消耗强化槽。"
+	],
+	dependencies: [
+		"14728d6b"
+	],
+	tasks: [{
+		uid: "62fd255e",
+		type: "item",
+		items: [{
+			id: "tconstruct:cast",
+			tag: {
+				PartType: "tconstruct:sharpening_kit"
+			}
+		}]
+	},
+	{
+		uid: "b89e67ed",
+		type: "item",
+		items: [{
+			item: "minecraft:flint"
+		}]
+	}]
+}

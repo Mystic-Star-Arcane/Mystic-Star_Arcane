@@ -1,0 +1,75 @@
+{
+	title: "无线圆石家族",
+	x: 7.0d,
+	y: 3.0d,
+	text: [
+		"对于圆石的生产，致密造石机确实厉害，可以主动输出，但它不在网络之中，转移需要额外布线，于是你效仿无限水元件，做出了无限圆石元件。",
+		"",
+		"突然你又想到，沙砾由圆石被粉碎而得，沙子又由沙砾被粉碎而得，理应可以通过粉碎机进一步获得无限沙砾元件和无限沙子元件。",
+		"",
+		"不得不说，这确实是天才，利用最底层的数据代码之力而实现的吧？"
+	],
+	dependencies: [
+		"d6b929d3"
+	],
+	tasks: [{
+		uid: "6cbd4851",
+		type: "item",
+		items: [{
+			id: "extendedae:infinity_cell",
+			tag: {
+				r: {
+					Req: 0L,
+					Cnt: 1L,
+					Damage: 0s,
+					Count: 1,
+					id: "minecraft:cobblestone",
+					Craft: 0b
+				},
+				t: "i"
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "28a4d1f1",
+		type: "item",
+		items: [{
+			id: "extendedae:infinity_cell",
+			tag: {
+				r: {
+					Req: 0L,
+					Cnt: 1L,
+					Damage: 0s,
+					Count: 1,
+					id: "minecraft:gravel",
+					Craft: 0b
+				},
+				t: "i"
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "ade57f93",
+		type: "item",
+		items: [{
+			id: "extendedae:infinity_cell",
+			tag: {
+				r: {
+					Req: 0L,
+					Cnt: 1L,
+					Damage: 0s,
+					Count: 1,
+					id: "minecraft:sand",
+					Craft: 0b
+				},
+				t: "i"
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

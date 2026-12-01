@@ -1,0 +1,19 @@
+{
+	title: "大型清洗",
+	x: 4.0d,
+	y: -4.5d,
+	text: [
+		"显而易见，更大、更快、更强！"
+	],
+	dependencies: [
+		"7e8982c9"
+	],
+	tasks: [{
+		uid: "f1b4b5fa",
+		type: "item",
+		items: [{
+			item: "mekanismmultiblockmachine:largechemicalwasher"
+		}],
+		ignore_nbt: 1b
+	}]
+}

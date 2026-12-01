@@ -1,0 +1,18 @@
+{
+	title: "半自动化基因分析",
+	x: -11.0d,
+	y: 12.0d,
+	text: [
+		"一般用于大批量分析。"
+	],
+	dependencies: [
+		"d7326fa8"
+	],
+	tasks: [{
+		uid: "e8233a8d",
+		type: "item",
+		items: [{
+			item: "forestry:analyzer"
+		}]
+	}]
+}

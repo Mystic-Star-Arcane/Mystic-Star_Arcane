@@ -1,0 +1,28 @@
+{
+	title: "神秘工匠",
+	icon: {
+		id: "thaumictinkerer:share_book",
+		tag: {
+			player: "[none]"
+		}
+	},
+	x: 5.0d,
+	y: -1.5d,
+	shape: "rsquare",
+	text: [
+		"学会注魔后，你觉得你可以开始探索“神秘工匠非官方版”了。",
+		"",
+		"关于灵液的研究是众多神秘使对神秘工匠趋之若鹜的原因，但是你首先需要完成神秘6原版主要章节的大部分研究，如：基础学、神秘学、炼化学、炼金术、奥术注魔、傀儡学、邪术学。"
+	],
+	dependencies: [
+		"d41846ab"
+	],
+	tasks: [{
+		uid: "c91a7258",
+		type: "interaction",
+		title: "启动符文矩阵",
+		icon: "thaumcraft:infusion_matrix",
+		match_type: "block_id",
+		match: "thaumcraft:infusion_matrix"
+	}]
+}

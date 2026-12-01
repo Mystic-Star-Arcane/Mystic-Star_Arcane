@@ -1,0 +1,18 @@
+{
+	title: "虚域定位",
+	x: 9.0d,
+	y: 0.5d,
+	text: [
+		"虚域是存在的，这是你研究的结果，接下来就是寻找。"
+	],
+	dependencies: [
+		"0b8b809f"
+	],
+	tasks: [{
+		uid: "b4a7690e",
+		type: "item",
+		items: [{
+			item: "thaumicaugmentation:fracture_locator"
+		}]
+	}]
+}

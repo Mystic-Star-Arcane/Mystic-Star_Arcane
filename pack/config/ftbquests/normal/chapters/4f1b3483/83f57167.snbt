@@ -1,0 +1,20 @@
+{
+	title: "极限之真意",
+	x: 15.5d,
+	y: 0.5d,
+	description: "局外终局",
+	text: [
+		"尽恒己之性，寻无限之理，斯为极限之真意！"
+	],
+	dependencies: [
+		"4d81e598"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "b855cd28",
+		type: "item",
+		items: [{
+			item: "more_avaritia:compress_infinity_catalyst"
+		}]
+	}]
+}

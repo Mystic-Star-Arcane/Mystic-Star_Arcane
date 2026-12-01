@@ -1,0 +1,21 @@
+{
+	x: -11.0d,
+	y: 3.5d,
+	text: [
+		"消耗大量魔力获取升级装备物品的奥利哈钢锻造模板。",
+		"",
+		"为什么奥利哈钢锻造模板更像精灵钢？",
+		"",
+		"可以通过合成复制"
+	],
+	dependencies: [
+		"c73d7f58"
+	],
+	tasks: [{
+		uid: "ec560cfd",
+		type: "item",
+		items: [{
+			item: "contenttweaker:orichalcos_smithing_template"
+		}]
+	}]
+}

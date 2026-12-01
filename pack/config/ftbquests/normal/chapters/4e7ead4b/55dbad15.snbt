@@ -1,0 +1,30 @@
+{
+	title: "恶劣环境的应对策略",
+	icon: "minecraft:grass",
+	disable_toast: 1b,
+	x: 0.0d,
+	y: -1.5d,
+	text: [
+		"可以随处种植的云杉木，提供一个良好的开局。"
+	],
+	dependencies: [
+		"94965f3c"
+	],
+	tasks: [{
+		uid: "2467a2c7",
+		type: "dimension",
+		dim: 0
+	}],
+	rewards: [{
+		uid: "45aae936",
+		type: "item",
+		item: "minecraft:sapling 1 1",
+		count: 4
+	},
+	{
+		uid: "18a6f759",
+		type: "item",
+		item: "minecraft:dirt",
+		count: 4
+	}]
+}

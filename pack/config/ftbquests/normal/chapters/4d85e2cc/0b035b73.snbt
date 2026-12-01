@@ -1,0 +1,56 @@
+{
+	title: "精金套",
+	x: -5.0d,
+	y: 10.5d,
+	text: [
+		""
+	],
+	dependencies: [
+		"b49ca806"
+	],
+	tasks: [{
+		uid: "285e2860",
+		type: "item",
+		items: [{
+			id: "thaumadditions:adaminite_hood",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "9ea27337",
+		type: "item",
+		items: [{
+			id: "thaumadditions:adaminite_robe",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "2f1ffd45",
+		type: "item",
+		items: [{
+			id: "thaumadditions:adaminite_belt",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "fc39aedc",
+		type: "item",
+		items: [{
+			id: "thaumadditions:adaminite_boots",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "96465ac9",
+		type: "item",
+		item: "thaumcraft:primordial_pearl"
+	}]
+}

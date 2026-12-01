@@ -1,0 +1,18 @@
+{
+	title: "六级太阳能阵列",
+	x: -22.0d,
+	y: 7.0d,
+	text: [
+		"环境科技也有自己的太阳能发电机，最顶级的六级太阳能配满169个以太太阳能板，发电量可达1771965RF/t，在前期来看十分地不错。"
+	],
+	dependencies: [
+		"4e66646c"
+	],
+	tasks: [{
+		uid: "50dcfbec",
+		type: "item",
+		items: [{
+			item: "environmentaltech:solar_cont_6"
+		}]
+	}]
+}

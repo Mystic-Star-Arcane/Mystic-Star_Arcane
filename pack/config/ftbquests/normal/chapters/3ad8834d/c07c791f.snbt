@@ -1,0 +1,18 @@
+{
+	title: "热传导",
+	x: -13.0d,
+	y: -5.0d,
+	text: [
+		"热传导在合成热机相关机器时会用到，也用于加速流体热交换机的工作。"
+	],
+	dependencies: [
+		"ee40ae73"
+	],
+	tasks: [{
+		uid: "f669f081",
+		type: "item",
+		items: [{
+			item: "ic2:crafting 1 7"
+		}]
+	}]
+}

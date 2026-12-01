@@ -1,0 +1,21 @@
+{
+	title: "混合容器",
+	x: 0.5d,
+	y: 2.0d,
+	text: [
+		"混合存储器就是一个可以存很多种类的东西的大容器，它可以同时存储120种物品、2种化学品、1种流体和能量。",
+		"",
+		"在一些大型机器的合成中，你会用上它的。"
+	],
+	dependencies: [
+		"893333a0"
+	],
+	tasks: [{
+		uid: "c3351a6c",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock4 1 10"
+		}],
+		ignore_nbt: 1b
+	}]
+}

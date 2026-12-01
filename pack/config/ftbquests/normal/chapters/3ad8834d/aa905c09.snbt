@@ -1,0 +1,39 @@
+{
+	title: "钚",
+	x: 15.0d,
+	y: 13.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"8c5113df"
+	],
+	tasks: [{
+		uid: "447eda6d",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:plutonium"
+		}]
+	},
+	{
+		uid: "540f19e5",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:plutonium 1 5"
+		}]
+	},
+	{
+		uid: "30fafa27",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:plutonium 1 10"
+		}]
+	},
+	{
+		uid: "a585921d",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:plutonium 1 15"
+		}]
+	}]
+}

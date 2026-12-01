@@ -1,0 +1,22 @@
+{
+	title: "量子传送",
+	x: 0.5d,
+	y: 4.0d,
+	text: [
+		"量子传送装置是mek中用于无线传输物品、能量、流体、化学品、热量的机器，但速率有限。",
+		"",
+		"如果想要传输：流体、化学品、魔力（Mana），可选择末影储罐。"
+	],
+	dependencies: [
+		"cf55cd98",
+		"893333a0"
+	],
+	tasks: [{
+		uid: "f3215dce",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock3"
+		}],
+		ignore_nbt: 1b
+	}]
+}

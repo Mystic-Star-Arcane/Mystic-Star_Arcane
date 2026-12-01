@@ -1,0 +1,38 @@
+{
+	title: "种植",
+	x: -2.0d,
+	y: -6.0d,
+	text: [
+		"有机灌注器是一种农业机器，主要作用是通过消耗能量、水分和堆肥促进植物种子生长结果。",
+		"",
+		"根据堆肥的不同，其消耗和产量均递增。",
+		"",
+		"注：",
+		"它已被mekceu的有机农场全上位替代哩~"
+	],
+	dependencies: [
+		"00b48e0a"
+	],
+	tasks: [{
+		uid: "9c4fc027",
+		type: "item",
+		items: [{
+			id: "thermalexpansion:machine",
+			Damage: 4s,
+			tag: {
+				Facing: 3b,
+				SideCache: [B;
+					3b,
+					1b,
+					2b,
+					2b,
+					2b,
+					2b
+				],
+				RSControl: 0b,
+				Energy: 0,
+				Level: 0b
+			}
+		}]
+	}]
+}

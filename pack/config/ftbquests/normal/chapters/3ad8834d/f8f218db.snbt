@@ -1,0 +1,21 @@
+{
+	title: "分离",
+	x: 7.0d,
+	y: 13.0d,
+	shape: "gear",
+	text: [
+		"分离器，又称同位素分离器，能消耗能量将材料分离为它们的成分。",
+		"",
+		"它的主要用途是将固态的铀、硼、锂等分离为其同位素形式，也可以将已成型的核燃料分离回合成它的核原料。"
+	],
+	dependencies: [
+		"766389da"
+	],
+	tasks: [{
+		uid: "3e22e529",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:separator"
+		}]
+	}]
+}

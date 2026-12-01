@@ -1,0 +1,30 @@
+{
+	title: "聚变钥匙",
+	x: 21.5d,
+	y: 0.5d,
+	text: [
+		"黑体辐射腔是启动聚变反应堆的引燃燃料，内部需含有少量的D-T燃料。",
+		"",
+		"你可以将其放置于正在合成D-T燃料的化学灌住器内补充，然后放置于未启动的聚变反应堆中，等待激光的点火。"
+	],
+	dependencies: [
+		"6bb29c58"
+	],
+	tasks: [{
+		uid: "76333150",
+		type: "item",
+		items: [{
+			id: "mekanismgenerators:hohlraum",
+			tag: {
+				mekData: {
+					stored: {
+						gasName: "fusionfuel",
+						amount: 10
+					}
+				}
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

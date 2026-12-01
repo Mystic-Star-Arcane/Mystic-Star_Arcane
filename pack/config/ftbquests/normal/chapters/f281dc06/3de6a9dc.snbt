@@ -1,0 +1,25 @@
+{
+	title: "以太的收割",
+	x: 16.0d,
+	y: 1.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"21f91c6a"
+	],
+	tasks: [{
+		uid: "31c0709c",
+		type: "item",
+		items: [{
+			item: "moretcon:itematroniumsponge"
+		}]
+	},
+	{
+		uid: "ce89f65e",
+		type: "item",
+		items: [{
+			item: "moretcon:ingotatronium"
+		}]
+	}]
+}

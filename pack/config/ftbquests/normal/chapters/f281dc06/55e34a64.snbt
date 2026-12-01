@@ -1,0 +1,21 @@
+{
+	title: "基础模具",
+	x: 2.0d,
+	y: -1.0d,
+	text: [
+		"木制模具可以用空白模具直接在模具加工台中手搓出来，然后放进模具箱里等待调用。"
+	],
+	dependencies: [
+		"66d93b00"
+	],
+	tasks: [{
+		uid: "2d60c71b",
+		type: "item",
+		items: [{
+			id: "tconstruct:pattern",
+			tag: {
+				PartType: "tconstruct:pick_head"
+			}
+		}]
+	}]
+}

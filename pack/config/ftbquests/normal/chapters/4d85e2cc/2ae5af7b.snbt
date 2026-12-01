@@ -1,0 +1,22 @@
+{
+	title: "扭曲净化",
+	x: 6.0d,
+	y: 2.5d,
+	text: [
+		"净化铲被赋予了净化腐化的能力。",
+		"",
+		"§7§m让那些愚蠢的紫色方块知道，谁才是老大。"
+	],
+	dependencies: [
+		"d41846ab"
+	],
+	tasks: [{
+		uid: "8713abe5",
+		type: "item",
+		items: [{
+			item: "forbiddenmagicre:purifying_shovel"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

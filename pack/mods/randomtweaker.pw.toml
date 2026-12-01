@@ -1,0 +1,13 @@
+name = "RandomTweaker"
+filename = "RandomTweaker-1.4.11.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ffa2a5f30af8b8cb117b81061edf371d7cd7abf5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8436737
+project-id = 514170

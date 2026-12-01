@@ -1,0 +1,18 @@
+{
+	title: "“人造禽肉”",
+	x: -12.0d,
+	y: 6.0d,
+	text: [
+		"老豆腐可以用来做豆腐肉，在许多潘马斯食谱上，豆腐肉与真肉没啥区别，"
+	],
+	dependencies: [
+		"103ddec2"
+	],
+	tasks: [{
+		uid: "c4e701e6",
+		type: "item",
+		items: [{
+			item: "harvestcraft:firmtofuitem"
+		}]
+	}]
+}

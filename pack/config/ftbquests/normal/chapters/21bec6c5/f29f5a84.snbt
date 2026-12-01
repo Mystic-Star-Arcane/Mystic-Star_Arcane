@@ -1,0 +1,35 @@
+{
+	title: "处理芯片",
+	x: 11.0d,
+	y: 0.0d,
+	shape: "hexagon",
+	text: [
+		"运算、逻辑、工程处理器是用于合成ae2主体设备的基础材料，重要且需求量大，其自动化产线的构建是大部分懒人的首要工作。"
+	],
+	dependencies: [
+		"c40310af",
+		"5a55c231",
+		"e18a9abc"
+	],
+	tasks: [{
+		uid: "989d0f75",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 23"
+		}]
+	},
+	{
+		uid: "85395046",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 22"
+		}]
+	},
+	{
+		uid: "e435c999",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 24"
+		}]
+	}]
+}

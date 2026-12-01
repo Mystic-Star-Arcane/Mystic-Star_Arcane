@@ -1,0 +1,29 @@
+{
+	title: "热交换器",
+	x: 10.5d,
+	y: 9.0d,
+	text: [
+		"在nco中，热交换器是利用热量转化物质的多方块机器，本质上就是给物质升温或者降温，但是用的是热量而非能量。",
+		"",
+		"热交换器控制器主要是升温操作，而冷凝器控制器则是降温操作，它们可自由转换，且共用同一套热交换器结构组件。",
+		"",
+		"（虽然写着半成品，但是好像可以用哦。）"
+	],
+	dependencies: [
+		"07cb1021"
+	],
+	tasks: [{
+		uid: "ec2f6717",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:heat_exchanger_controller"
+		}]
+	},
+	{
+		uid: "fa0d3799",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:condenser_controller"
+		}]
+	}]
+}

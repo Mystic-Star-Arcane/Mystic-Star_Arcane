@@ -1,0 +1,37 @@
+{
+	title: "另类垃圾桶",
+	x: -3.0d,
+	y: 5.0d,
+	text: [
+		"只手破音障。"
+	],
+	dependencies: [
+		"146a1288"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "475479c4",
+		type: "stat",
+		icon: "minecraft:dirt",
+		stat: "stat.ae2.ItemsInserted",
+		value: 10000000
+	}],
+	rewards: [{
+		uid: "7c64192d",
+		type: "item",
+		item: "nae2:material 1 4",
+		count: 16
+	},
+	{
+		uid: "6aede56c",
+		type: "item",
+		item: "nae2:material 1 8",
+		count: 16
+	},
+	{
+		uid: "64116f24",
+		type: "item",
+		item: "nae2:material 1 12",
+		count: 16
+	}]
+}

@@ -1,0 +1,53 @@
+{
+	title: "杂项厨具",
+	x: -8.0d,
+	y: 6.0d,
+	text: [
+		"罐中奶牛随着时间的推移，会不断地产奶，很有用。",
+		"",
+		"其它无所谓了。"
+	],
+	dependencies: [
+		"cf5ecd6b"
+	],
+	tasks: [{
+		uid: "af35d936",
+		type: "item",
+		items: [{
+			item: "cookingforblockheads:tool_rack"
+		}]
+	},
+	{
+		uid: "da3908de",
+		type: "item",
+		items: [{
+			item: "cookingforblockheads:spice_rack"
+		}]
+	},
+	{
+		uid: "351862e0",
+		type: "item",
+		items: [{
+			item: "cookingforblockheads:fruit_basket"
+		}]
+	},
+	{
+		uid: "2e994c0e",
+		type: "item",
+		items: [{
+			item: "cookingforblockheads:toaster"
+		}]
+	},
+	{
+		uid: "a18b9064",
+		type: "item",
+		items: [{
+			item: "cookingforblockheads:cow_jar"
+		}]
+	}],
+	rewards: [{
+		uid: "10e2ab5f",
+		type: "item",
+		item: "cookingforblockheads:cow_jar"
+	}]
+}

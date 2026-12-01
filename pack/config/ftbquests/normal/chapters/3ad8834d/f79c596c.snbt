@@ -1,0 +1,27 @@
+{
+	title: "铀的同位素",
+	x: 7.0d,
+	y: 15.0d,
+	text: [
+		"铀-235和铀-238最初的来源就是对普通铀进行的同位素分离。",
+		"",
+		"有了它们，你可以制作出更高级的板材，也可以制作出铀裂变燃料，从而开始nco的裂变之旅。"
+	],
+	dependencies: [
+		"f8f218db"
+	],
+	tasks: [{
+		uid: "7908c121",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:uranium 1 5"
+		}]
+	},
+	{
+		uid: "73ccea48",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:uranium 1 10"
+		}]
+	}]
+}

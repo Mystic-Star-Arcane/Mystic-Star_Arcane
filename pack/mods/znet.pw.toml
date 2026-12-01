@@ -1,0 +1,13 @@
+name = "ZNet"
+filename = "XNet-1.8.24.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a09743c1170941c2a2f9d4a0c9ecde8cb98e67a5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9373711
+project-id = 1335763

@@ -1,0 +1,112 @@
+{
+	title: "前期发电方案",
+	x: -4.5d,
+	y: -2.5d,
+	shape: "hexagon",
+	text: [
+		"琥珀实际上是“可再生资源”，你可以通过不断合成分解来无限复制它们。",
+		"",
+		"对通货能源炉使用宝石刻印校准升级，则可以消耗琥珀产生能量。"
+	],
+	dependencies: [
+		"43188b27"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "fa7f397f",
+		type: "item",
+		items: [{
+			id: "thermalexpansion:dynamo",
+			Damage: 5s,
+			tag: {
+				Facing: 1b,
+				RSControl: 0b,
+				Energy: 0,
+				Level: 0b
+			}
+		}]
+	},
+	{
+		uid: "d087a930",
+		type: "item",
+		items: [{
+			item: "thaumcraft:amber"
+		},
+		{
+			item: "biomesoplenty:gem 1 7"
+		}]
+	}],
+	rewards: [{
+		uid: "61e51da4",
+		type: "item",
+		item: {
+			id: "thermalexpansion:dynamo",
+			Damage: 5s,
+			tag: {
+				Creative: 0b,
+				Level: 4b,
+				Augments: [{
+					Slot: 0,
+					id: "thermalexpansion:augment",
+					Count: 1,
+					Damage: 720s
+				},
+				{
+					Slot: 1,
+					id: "thermalexpansion:augment",
+					Count: 4,
+					Damage: 512s
+				},
+				{
+					Slot: 2,
+					id: "thermalexpansion:augment",
+					Count: 4,
+					Damage: 512s
+				},
+				{
+					Slot: 3,
+					id: "thermalexpansion:augment",
+					Count: 4,
+					Damage: 512s
+				},
+				{
+					Slot: 4,
+					id: "thermalexpansion:augment",
+					Count: 4,
+					Damage: 512s
+				},
+				{
+					Slot: 5,
+					id: "thermalexpansion:augment",
+					Count: 4,
+					Damage: 512s
+				},
+				{
+					Slot: 6,
+					id: "thermalexpansion:augment",
+					Count: 4,
+					Damage: 512s
+				},
+				{
+					Slot: 7,
+					id: "thermalexpansion:augment",
+					Count: 4,
+					Damage: 512s
+				},
+				{
+					Slot: 8,
+					id: "thermalexpansion:augment",
+					Count: 4,
+					Damage: 512s
+				}],
+				RSControl: 0b,
+				Energy: 0
+			}
+		}
+	},
+	{
+		uid: "48403ad8",
+		type: "item",
+		item: "thermalexpansion:augment 1 720"
+	}]
+}

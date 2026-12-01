@@ -1,0 +1,57 @@
+{
+	title: "欢迎来到世界",
+	icon: "minecraft:fish",
+	disable_toast: 1b,
+	x: 0.0d,
+	y: 0.0d,
+	shape: "square",
+	description: "欢迎游玩这个整合包！",
+	text: [
+		"本包任务线的脉络，以主要模组的主要发展路线为依据，实际总共划分六大板块(?)，最终目的是希望能够帮到萌新或老登的开荒发展。",
+		"",
+		"",
+		"本次任务线涵盖了大部分需要用到的模组，但是仍有一部分模组并未深度纳入任务线，如rftools之类必要性较低的、沉浸工程等机器效率偏低和上位替代较多的。",
+		"",
+		"这些模组中的一些设施和材料在开荒或者构建产线时仍然有必要的帮助，想深度游玩的萌新可以详细查询mc百科进行学习了解。",
+		"",
+		"",
+		"本次任务线并不完全是最优发展思路，更多只是指引与提示，希望大家能在进行任务时更多地配合模组指导书籍或模组咨询网站，如有发展任务线错误或者不合理之处，欢迎大家建议与指正！",
+		"",
+		"",
+		"休闲玩家有休闲心声，产线玩家有产线大脑，建筑玩家有建筑心得，希望大家能够真正让自己玩得开心！"
+	],
+	tasks: [{
+		uid: "a4f5e25e",
+		type: "checkmark",
+		title: "欢迎!"
+	},
+	{
+		uid: "35799685",
+		type: "item",
+		title: "提交物品以开启任务",
+		items: [{
+			id: "minecraft:command_block",
+			tag: {
+				display: {
+					Name: "仅用于提交任务"
+				},
+				RepairCost: 0
+			}
+		}],
+		consume_items: 1b
+	}],
+	rewards: [{
+		uid: "982262f3",
+		type: "item",
+		auto: "enabled",
+		item: "contenttweaker:nyonio",
+		only_one: 1b
+	},
+	{
+		uid: "f97d540e",
+		type: "item",
+		auto: "enabled",
+		item: "tconstruct:fancy_frame 1 6",
+		only_one: 1b
+	}]
+}

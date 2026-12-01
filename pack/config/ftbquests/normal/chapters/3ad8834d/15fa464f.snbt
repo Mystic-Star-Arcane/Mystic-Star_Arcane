@@ -1,0 +1,27 @@
+{
+	title: "混合",
+	x: -30.0d,
+	y: 0.0d,
+	text: [
+		"对高级太阳能发电机进一步加装材料后，你获得了不错的成果，并称呼这台新机器为混合太阳能发电机。",
+		"",
+		"它的数据令你十分欣喜，那可是8倍的进步：",
+		"在白天，发电功率为64EU/t ；",
+		"在晚上，发电功率为8EU/t 。"
+	],
+	dependencies: [
+		"3a8d80db"
+	],
+	tasks: [{
+		uid: "a519bf08",
+		type: "item",
+		items: [{
+			item: "advanced_solar_panels:machines 1 3"
+		}]
+	}],
+	rewards: [{
+		uid: "ca86ae00",
+		type: "item",
+		item: "advanced_solar_panels:machines 1 3"
+	}]
+}

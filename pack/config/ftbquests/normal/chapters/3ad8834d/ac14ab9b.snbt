@@ -1,0 +1,29 @@
+{
+	title: "钋与钚",
+	x: 17.5d,
+	y: 0.0d,
+	text: [
+		"利用中子活化器处理核废水可10：1获得钋；",
+		"",
+		"利用同位素离心机处理核废水可10：1获得钚。",
+		"",
+		"这些提取自核废水的独特的放射性元素或许有着更先进的应用。"
+	],
+	dependencies: [
+		"9d65eb91"
+	],
+	tasks: [{
+		uid: "eef1c044",
+		type: "item",
+		items: [{
+			item: "mekanism:poloniumpellet"
+		}]
+	},
+	{
+		uid: "bbbaf0a1",
+		type: "item",
+		items: [{
+			item: "mekanism:plutoniumpellet"
+		}]
+	}]
+}

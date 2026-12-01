@@ -1,0 +1,48 @@
+{
+	title: "钓鱼学徒",
+	x: 3.0d,
+	y: 2.0d,
+	shape: "diamond",
+	text: [
+		"初尝爽果，开钓！",
+		"",
+		"关于鱼竿：所有的鱼竿支持自动抛竿，现在你只需要全身心投入观察浮漂即可。"
+	],
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"94965f3c"
+	],
+	tasks: [{
+		uid: "80bd658f",
+		type: "stat",
+		icon: "minecraft:fishing_rod",
+		stat: "stat.fishCaught",
+		value: 10
+	}],
+	rewards: [{
+		uid: "ac968ec0",
+		type: "item",
+		item: {
+			id: "minecraft:enchanted_book",
+			tag: {
+				StoredEnchantments: [{
+					id: 62,
+					lvl: 3s
+				}]
+			}
+		}
+	},
+	{
+		uid: "edd00932",
+		type: "item",
+		item: {
+			id: "minecraft:enchanted_book",
+			tag: {
+				StoredEnchantments: [{
+					id: 61,
+					lvl: 3s
+				}]
+			}
+		}
+	}]
+}

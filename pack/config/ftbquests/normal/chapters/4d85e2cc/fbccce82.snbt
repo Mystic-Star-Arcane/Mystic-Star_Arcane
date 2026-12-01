@@ -1,0 +1,19 @@
+{
+	title: "基础学",
+	x: 2.0d,
+	y: 4.5d,
+	shape: "gear",
+	text: [
+		"将世界盐撒普通工作台即可获得奥术工作台，它将消耗所处区块内的灵气来进行合成。"
+	],
+	dependencies: [
+		"22bc4274"
+	],
+	tasks: [{
+		uid: "63bf2c08",
+		type: "item",
+		items: [{
+			item: "thaumcraft:arcane_workbench"
+		}]
+	}]
+}

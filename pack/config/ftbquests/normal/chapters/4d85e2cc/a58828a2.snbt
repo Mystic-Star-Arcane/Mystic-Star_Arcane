@@ -1,0 +1,17 @@
+{
+	x: 11.0d,
+	y: 7.5d,
+	text: [
+		"奥术封包合成器是自动化奥术合成的关键机器，工作时会消耗区块灵气，但其自带充能器，可吸收9大区块的灵气。"
+	],
+	dependencies: [
+		"4250884c"
+	],
+	tasks: [{
+		uid: "4fda1b33",
+		type: "item",
+		items: [{
+			item: "packagedthaumic:arcane_crafter"
+		}]
+	}]
+}

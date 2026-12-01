@@ -1,0 +1,91 @@
+{
+	title: "计算子系统搭建",
+	x: 21.5d,
+	y: 5.0d,
+	text: [
+		"计算子系统可根据其核心在jei中提供的多方块结构图纸进行搭建，最大长度12指的是CD晶阵驱动器那一列最多可搭建数为12。",
+		"",
+		"正确搭建完成后，右键核心即可成型，矩阵通讯接口用线缆接入ae2网络即可连网。",
+		"",
+		"计算子系统中的机械流体总线用于输入输出冷却液（如凛冰），可一定程度上提高工作效率？",
+		"",
+		"",
+		"计算子系统中的闪存晶阵等效于合成存储器，并行核心等效于并行处理单元，线程核心等效于能同时进行的合成任务的最大个数。",
+		"",
+		"相信你已经看懂它的原理，浅显地说，一整个计算子系统相当于一个特殊合成CPU，它能根据你发配的合成任务的大小，自动分裂出相应缓存容量的vCPU去进行合成，合成结束后这些vCPU又将自动回归并入到特殊合成CPU中。",
+		"",
+		"由此可知，vCPU的最大可存在个数即代表能同时进行的合成任务的个数，其取决于计算子系统的线程核心数和合成缓存容量。"
+	],
+	dependencies: [
+		"83ba3d3d"
+	],
+	tasks: [{
+		uid: "bf7e9370",
+		type: "item",
+		items: [{
+			item: "ecoaeextension:ecalculator_me_channel"
+		}]
+	},
+	{
+		uid: "7906ad73",
+		type: "item",
+		items: [{
+			item: "ecoaeextension:ecalculator_cell_drive"
+		}]
+	},
+	{
+		uid: "ff94e798",
+		type: "item",
+		items: [{
+			item: "ecoaeextension:ecalculator_transmitter_bus"
+		}]
+	},
+	{
+		uid: "228d3a17",
+		type: "item",
+		items: [{
+			item: "ecoaeextension:ecalculator_tail_l4"
+		},
+		{
+			item: "ecoaeextension:ecalculator_tail_l6"
+		},
+		{
+			item: "ecoaeextension:ecalculator_tail_l9"
+		}]
+	},
+	{
+		uid: "4f62bc9a",
+		type: "item",
+		items: [{
+			item: "ecoaeextension:ecalculator_parallel_proc_l4"
+		},
+		{
+			item: "ecoaeextension:ecalculator_parallel_proc_l6"
+		},
+		{
+			item: "ecoaeextension:ecalculator_parallel_proc_l9"
+		}]
+	},
+	{
+		uid: "74ac0f17",
+		type: "item",
+		items: [{
+			item: "ecoaeextension:ecalculator_thread_core_l4"
+		},
+		{
+			item: "ecoaeextension:ecalculator_thread_core_l6"
+		},
+		{
+			item: "ecoaeextension:ecalculator_thread_core_l9"
+		},
+		{
+			item: "ecoaeextension:ecalculator_thread_core_hyper_l4"
+		},
+		{
+			item: "ecoaeextension:ecalculator_thread_core_hyper_l6"
+		},
+		{
+			item: "ecoaeextension:ecalculator_thread_core_hyper_l9"
+		}]
+	}]
+}

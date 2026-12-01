@@ -1,0 +1,13 @@
+name = "Thaumic Wonders Unofficial"
+filename = "thaumicwonders-2.3.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "00d5645d3a073ff79817e2729b1eaf5558e7a640"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9202922
+project-id = 1307741

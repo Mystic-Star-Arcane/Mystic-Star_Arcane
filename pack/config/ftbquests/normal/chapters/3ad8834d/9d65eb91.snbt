@@ -1,0 +1,20 @@
+{
+	title: "模块化裂变",
+	x: 15.5d,
+	y: 0.0d,
+	text: [
+		"裂变反应堆是人类对原子能的开创性应用，它将为你产出巨额的能量、蒸汽以及核废水，前提是你能供应足够的裂变燃料。"
+	],
+	dependencies: [
+		"fbc9fb95",
+		"d96e0ff7"
+	],
+	tasks: [{
+		uid: "01c6d27c",
+		type: "item",
+		items: [{
+			item: "modularmachinery:fission_reactor_factory_controller"
+		}],
+		ignore_nbt: 1b
+	}]
+}

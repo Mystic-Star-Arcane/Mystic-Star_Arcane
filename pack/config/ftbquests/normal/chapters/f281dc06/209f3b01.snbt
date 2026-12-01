@@ -1,0 +1,21 @@
+{
+	title: "大型战利品制造机",
+	x: 7.0d,
+	y: 19.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"beeae3fa"
+	],
+	tasks: [{
+		uid: "b3496e14",
+		type: "item",
+		items: [{
+			item: "modularmachinery:largelootgenerator_controller"
+		},
+		{
+			item: "modularmachinery:largelootgenerator_factory_controller"
+		}]
+	}]
+}

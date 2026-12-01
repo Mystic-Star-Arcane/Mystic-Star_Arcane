@@ -1,0 +1,25 @@
+{
+	title: "工程师蓝图:处理器",
+	x: 11.0d,
+	y: -2.0d,
+	text: [
+		"难受的消息来也，现在可没有压印器，处理器芯片只能手动组装。",
+		"",
+		"为了保证精度，你需要蓝图。"
+	],
+	dependencies: [
+		"2c38b75c"
+	],
+	tasks: [{
+		uid: "54ac65f6",
+		type: "item",
+		items: [{
+			id: "immersiveengineering:blueprint",
+			tag: {
+				blueprint: "Processor"
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

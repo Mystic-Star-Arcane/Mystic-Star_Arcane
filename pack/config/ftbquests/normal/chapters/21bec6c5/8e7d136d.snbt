@@ -1,0 +1,34 @@
+{
+	title: "流体导管",
+	x: -4.5d,
+	y: 6.0d,
+	shape: "hexagon",
+	text: [
+		"末影流体导管是eio流体导管中传输速率最高、功能最强大的流体导管，且允许多种流体在同一导管内传输。",
+		"",
+		"末影流体导管的最大提取效率200mb/t，最大传输效率800mb/t，该数值可被导管速率升级调整。"
+	],
+	dependencies: [
+		"2e89ace5"
+	],
+	tasks: [{
+		uid: "ad4b322d",
+		type: "item",
+		items: [{
+			item: "enderio:item_alloy_ingot 1 2"
+		}]
+	},
+	{
+		uid: "fde2287e",
+		type: "item",
+		items: [{
+			item: "enderio:item_liquid_conduit 1 2"
+		}]
+	}],
+	rewards: [{
+		uid: "62ed4d4f",
+		type: "item",
+		item: "enderio:item_liquid_conduit 1 2",
+		count: 16
+	}]
+}

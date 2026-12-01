@@ -1,0 +1,38 @@
+{
+	title: "自动装配",
+	x: -14.0d,
+	y: 9.0d,
+	text: [
+		"装配杆是环境科技中用于自动组装多方块结构的重要工具。",
+		"",
+		"只要你按照正确顺序摆放控制器、预留结构建造空间、背包里准备好足够的材料，用装配杆不断右击控制器即可实现自动组装。",
+		"",
+		"操作指南：",
+		"1、右键单击控制器，自动组装多方块结构；",
+		"",
+		"2、潜行右键单击控制器，破坏整个多方块结构；",
+		"",
+		"3、左键单击控制器，获取该结构所需要材料列表。"
+	],
+	dependencies: [
+		"e9b51619"
+	],
+	tasks: [{
+		uid: "00b66029",
+		type: "item",
+		items: [{
+			item: "environmentaltech:litherite_crystal"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "19a90e2a",
+		type: "item",
+		items: [{
+			item: "environmentaltech:tool_multiblock_assembler"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

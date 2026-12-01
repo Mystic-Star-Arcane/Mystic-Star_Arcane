@@ -1,0 +1,25 @@
+{
+	x: 0.0d,
+	y: -9.5d,
+	shape: "gear",
+	text: [
+		"更大更强！"
+	],
+	dependencies: [
+		"ffc73d59"
+	],
+	tasks: [{
+		uid: "eba22900",
+		type: "item",
+		items: [{
+			item: "astralsorcery:blockaltar 1 2"
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "a9174a57",
+		type: "item",
+		item: "astralsorcery:blockmarble",
+		count: 64
+	}]
+}

@@ -1,0 +1,51 @@
+{
+	title: "无尽套",
+	x: 7.5d,
+	y: -1.5d,
+	text: [
+		"数值看上去不错，但是玩家受到攻击还会掉血是怎么回事？"
+	],
+	dependencies: [
+		"314d6963"
+	],
+	tasks: [{
+		uid: "3264b228",
+		type: "item",
+		items: [{
+			id: "more_avaritia:infinity_armorhelmet",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "19ee16b4",
+		type: "item",
+		items: [{
+			id: "more_avaritia:infinity_armorbody",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "e8e7ef53",
+		type: "item",
+		items: [{
+			id: "more_avaritia:infinity_armorlegs",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "f6782551",
+		type: "item",
+		items: [{
+			id: "more_avaritia:infinity_armorboots",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

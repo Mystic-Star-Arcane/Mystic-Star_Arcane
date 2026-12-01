@@ -1,0 +1,53 @@
+{
+	title: "核燃料特化",
+	x: 9.0d,
+	y: 13.0d,
+	text: [
+		"单纯的核燃料实际上不能用于裂变反应，你需要用一些元素来加工它们。",
+		"",
+		"在nco中，每种可用核燃料基本上都有4种类型，分别是氧化型、氮化型、锆合金型和TRISO型，不过目前TRISO燃料相关的核反应尚未实装，无法使用。",
+		"",
+		"其区别如下：",
+		"",
+		"氮化型燃料拥有较长的基础反应时间、较低的基础产热、较高的临界中子通量需求，较“保守”。",
+		"",
+		"氧化型燃料的所有参数居中，较“平衡”。",
+		"",
+		"锆合金燃料拥有较短的基础反应时间、较高的基础产热、较低的临界中子通量需求，较“激进”，不过相比于其它类型，其基础效率略高5%。"
+	],
+	dependencies: [
+		"5c1733ee"
+	],
+	tasks: [{
+		uid: "ed6c3959",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:fuel_uranium 1 10"
+		},
+		{
+			item: "nuclearcraft:fuel_uranium 1 9"
+		},
+		{
+			item: "nuclearcraft:fuel_uranium 1 11"
+		},
+		{
+			item: "nuclearcraft:fuel_uranium 1 8"
+		}]
+	},
+	{
+		uid: "20de3d5a",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:fuel_uranium 1 14"
+		},
+		{
+			item: "nuclearcraft:fuel_uranium 1 13"
+		},
+		{
+			item: "nuclearcraft:fuel_uranium 1 15"
+		},
+		{
+			item: "nuclearcraft:fuel_uranium 1 12"
+		}]
+	}]
+}

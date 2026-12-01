@@ -1,0 +1,13 @@
+name = "Where's That Structure?"
+filename = "wheresthatstructure-1.12.2-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a4a0dea9b8b96d06a6620f1f5bd2a1d123761161"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7850809
+project-id = 1497039

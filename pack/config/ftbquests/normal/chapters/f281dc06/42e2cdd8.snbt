@@ -1,0 +1,38 @@
+{
+	title: "故障材料",
+	x: 7.0d,
+	y: 17.0d,
+	text: [
+		"损坏的故障心脏是击杀系统故障所获得的掉落物，能受抢夺影响。",
+		"",
+		"系统故障只在高等级测试密钥的测试击杀挑战中随机出现，带有Empowered-Glitches词条的密钥将有更高概率刷出。",
+		"",
+		"使用损坏的故障心脏左键黑曜石，会获得三个不稳定故障碎片。",
+		"",
+		"把一个不稳定故障碎片，一个青金石，一个金锭扔进同一格水里，会得到故障灌注锭，就像福鲁伊克斯水晶那样。"
+	],
+	dependencies: [
+		"a81f8102"
+	],
+	tasks: [{
+		uid: "879b429f",
+		type: "item",
+		items: [{
+			item: "deepmoblearning:glitch_heart"
+		}]
+	},
+	{
+		uid: "0a80a17e",
+		type: "item",
+		items: [{
+			item: "deepmoblearning:glitch_fragment"
+		}]
+	},
+	{
+		uid: "dbc654c1",
+		type: "item",
+		items: [{
+			item: "deepmoblearning:glitch_infused_ingot"
+		}]
+	}]
+}

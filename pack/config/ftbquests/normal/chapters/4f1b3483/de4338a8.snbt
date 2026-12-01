@@ -1,0 +1,18 @@
+{
+	title: "无限源质",
+	x: 5.0d,
+	y: 4.5d,
+	text: [
+		"源质，被玩坏了~"
+	],
+	dependencies: [
+		"fc0cbb56"
+	],
+	tasks: [{
+		uid: "0ef7e944",
+		type: "item",
+		items: [{
+			item: "thaumicenergistics:essentia_cell_creative"
+		}]
+	}]
+}

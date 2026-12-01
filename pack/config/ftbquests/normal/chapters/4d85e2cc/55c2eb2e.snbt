@@ -1,0 +1,25 @@
+{
+	title: "源质数据化转换",
+	x: 13.0d,
+	y: 4.5d,
+	text: [
+		"仿造成型和破坏核心，你做出了能让源质在数据和物质两种形式之间转换的基础材料。"
+	],
+	dependencies: [
+		"b19d0b38"
+	],
+	tasks: [{
+		uid: "a7ace147",
+		type: "item",
+		items: [{
+			item: "thaumicenergistics:diffusion_core"
+		}]
+	},
+	{
+		uid: "eaa5c6ef",
+		type: "item",
+		items: [{
+			item: "thaumicenergistics:coalescence_core"
+		}]
+	}]
+}

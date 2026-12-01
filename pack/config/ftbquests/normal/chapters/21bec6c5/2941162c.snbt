@@ -1,0 +1,29 @@
+{
+	title: "RF工具箱系列",
+	x: -13.0d,
+	y: -4.0d,
+	shape: "square",
+	text: [
+		"RF工具箱系列（rftools）是集物流、显示、监控、安全于一身的科技实用类模组，其中屏幕、合成器、传感器、建造机等设备极大地便利了玩家的产线构造过程。",
+		"",
+		"如果你在构建自动化产线的过程中遇到了困难，可以来RF工具箱系列中寻找新的方法和灵感。"
+	],
+	dependencies: [
+		"94965f3c"
+	],
+	tasks: [{
+		uid: "e8661bde",
+		type: "checkmark",
+		title: "RF tools"
+	}],
+	rewards: [{
+		uid: "e48ab559",
+		type: "item",
+		item: "rftools:rftools_manual"
+	},
+	{
+		uid: "6cf04d7a",
+		type: "item",
+		item: "rftools:rftools_shape_manual"
+	}]
+}

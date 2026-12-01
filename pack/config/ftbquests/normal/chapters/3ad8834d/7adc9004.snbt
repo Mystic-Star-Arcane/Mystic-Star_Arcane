@@ -1,0 +1,21 @@
+{
+	title: "灌注",
+	x: 0.0d,
+	y: -5.0d,
+	text: [
+		"化学灌注机主要用于将2种化学品混合或合成以生成新化学品，是各大产线的关键机器。"
+	],
+	dependencies: [
+		"21e3aa61",
+		"d8846797"
+	],
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "0a8c689d",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock2 1 2"
+		}],
+		ignore_nbt: 1b
+	}]
+}

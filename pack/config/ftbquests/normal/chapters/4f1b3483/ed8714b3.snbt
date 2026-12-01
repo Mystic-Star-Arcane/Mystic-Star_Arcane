@@ -1,0 +1,20 @@
+{
+	title: "无限化学品供应",
+	x: 6.0d,
+	y: 4.5d,
+	text: [
+		"meka套不再缺少化学供应！这会带来什么？不会淹死、不会饥饿、用不尽的喷气背包……"
+	],
+	dependencies: [
+		"fc0cbb56"
+	],
+	tasks: [{
+		uid: "8b464f42",
+		type: "item",
+		items: [{
+			item: "moremekasuitmodules:module_infinite_gas_supply_unit"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

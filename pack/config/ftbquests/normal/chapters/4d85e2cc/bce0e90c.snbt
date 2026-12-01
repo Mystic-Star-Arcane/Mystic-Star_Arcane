@@ -1,0 +1,33 @@
+{
+	title: "气象之球",
+	x: 2.5d,
+	y: 2.5d,
+	text: [
+		"气象之球是“神秘奇境非官方版”的，通过消耗源质改变世界天气的装置。",
+		"",
+		"",
+		"输入：",
+		"",
+		"左方输入Aqua、后方输入Potentia、右方输入Aer。",
+		"",
+		"操作：",
+		"",
+		"右击打开GUI：",
+		"",
+		"消耗50点Aqua可以切换下雨天；",
+		"",
+		"消耗50点Potentia可以切换雷雨天；",
+		"",
+		"消耗50点Aer可以切换晴天。"
+	],
+	dependencies: [
+		"a5e134fc"
+	],
+	tasks: [{
+		uid: "06f00484",
+		type: "item",
+		items: [{
+			item: "thaumicwonders:meteorb"
+		}]
+	}]
+}

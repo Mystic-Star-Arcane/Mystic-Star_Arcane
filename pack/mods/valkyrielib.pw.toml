@@ -1,0 +1,13 @@
+name = "ValkyrieLib"
+filename = "valkyrielib-1.12.2-2.1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "26cc93ef4bdb61af55eecfc9c8a14feb8cd87b51"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9414642
+project-id = 245480

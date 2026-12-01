@@ -1,0 +1,30 @@
+{
+	title: "无尽的颜色",
+	x: 16.0d,
+	y: -1.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"76c9c854"
+	],
+	tasks: [{
+		uid: "93dd3885",
+		type: "item",
+		items: [{
+			item: "moretcon:itemtrichromadentiumsponge"
+		}]
+	},
+	{
+		uid: "9dc15cf9",
+		type: "item",
+		items: [{
+			item: "moretcon:ingottrichromadentium"
+		}]
+	}],
+	rewards: [{
+		uid: "5a98b4f3",
+		type: "item",
+		item: "moretcon:itemtrichromadentiumsponge"
+	}]
+}

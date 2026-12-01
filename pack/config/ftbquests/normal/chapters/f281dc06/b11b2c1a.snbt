@@ -1,0 +1,17 @@
+{
+	x: 18.0d,
+	y: 0.0d,
+	dependencies: [
+		"27cf7aa5"
+	],
+	tasks: [{
+		uid: "cd6b5e7e",
+		type: "item",
+		items: [{
+			id: "tconstruct:arrow_head",
+			tag: {
+				Material: "moretcon.cryosplinters"
+			}
+		}]
+	}]
+}

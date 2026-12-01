@@ -1,0 +1,13 @@
+name = "Forgiving Item"
+filename = "forgiving_item-1.12.2-forge-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6486a73ae7ce8eb49466ee1f757d189571851160"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9156003
+project-id = 1675865

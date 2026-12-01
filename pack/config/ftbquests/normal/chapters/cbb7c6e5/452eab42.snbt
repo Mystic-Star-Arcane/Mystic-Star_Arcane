@@ -1,0 +1,26 @@
+{
+	title: "天荒地老",
+	x: -1.0d,
+	y: 6.5d,
+	text: [
+		"吞天噬地，只为不朽之身！",
+		"",
+		"若能6天不死的话……"
+	],
+	dependencies: [
+		"2b8533eb"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "f5c56520",
+		type: "stat",
+		icon: "minecraft:totem_of_undying",
+		stat: "stat.timeSinceDeath",
+		value: 10000000
+	}],
+	rewards: [{
+		uid: "a7f0c298",
+		type: "item",
+		item: "avaritiaio:grindingballinfinity"
+	}]
+}

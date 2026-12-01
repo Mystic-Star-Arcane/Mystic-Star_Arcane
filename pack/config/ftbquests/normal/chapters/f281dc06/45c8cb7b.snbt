@@ -1,0 +1,32 @@
+{
+	title: "特殊模型",
+	x: 0.0d,
+	y: 21.0d,
+	text: [
+		"深度怪物学习原版是没有这些模型的，但现在，它们的存在将会大有助力。",
+		"",
+		"动物模型通过击杀绝大多数原版动物升级。",
+		"盖亚模型通过击杀盖亚升级。"
+	],
+	dependencies: [
+		"e0a669e1"
+	],
+	tasks: [{
+		uid: "2e4211df",
+		type: "item",
+		items: [{
+			item: "deepmoblearning:data_model_animals"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "6d4813a0",
+		type: "item",
+		items: [{
+			item: "deepmoblearning:data_model_guardianofgaia"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

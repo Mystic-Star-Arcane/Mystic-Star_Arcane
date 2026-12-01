@@ -1,0 +1,22 @@
+{
+	title: "种植",
+	x: 9.5d,
+	y: -1.0d,
+	shape: "heart",
+	text: [
+		"有机农场是mekceu中独特的作物种植机器，兼具了te5有机灌注器几乎所有的配方，而且不再消耗堆肥，只需要水蒸气，即可实现作物和树苗的快速生长收获。",
+		"",
+		"你也可以使用营养液代替水蒸气达到更高的产量，但是营养液的制作非常困难。"
+	],
+	dependencies: [
+		"797d24fe"
+	],
+	tasks: [{
+		uid: "ed25d231",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock3 1 12"
+		}],
+		ignore_nbt: 1b
+	}]
+}

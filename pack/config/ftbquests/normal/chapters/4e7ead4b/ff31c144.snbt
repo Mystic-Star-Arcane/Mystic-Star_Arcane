@@ -1,0 +1,23 @@
+{
+	title: "极寒之地",
+	x: 2.0d,
+	y: -2.5d,
+	text: [
+		"雪球和冰块是重要的。"
+	],
+	dependencies: [
+		"55dbad15"
+	],
+	tasks: [{
+		uid: "91e81faa",
+		type: "biome",
+		icon: "minecraft:snow",
+		biome: "minecraft:ice_flats"
+	}],
+	rewards: [{
+		uid: "26aca2a4",
+		type: "item",
+		item: "minecraft:ice",
+		count: 32
+	}]
+}

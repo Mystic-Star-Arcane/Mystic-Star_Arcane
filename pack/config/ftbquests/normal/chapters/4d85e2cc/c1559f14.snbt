@@ -1,0 +1,19 @@
+{
+	x: 13.0d,
+	y: -6.5d,
+	text: [
+		"这本书和血腥仪式好像，一定有着关于血腥教徒的更多秘密......"
+	],
+	dependencies: [
+		"94965f3c"
+	],
+	tasks: [{
+		uid: "2bbfe395",
+		type: "item",
+		items: [{
+			item: "thaumicconcilium:crimson_annales"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,23 @@
+{
+	title: "炎热之地",
+	x: -2.0d,
+	y: -2.5d,
+	text: [
+		"无尽的沙子也是资源。"
+	],
+	dependencies: [
+		"55dbad15"
+	],
+	tasks: [{
+		uid: "3bbd19c8",
+		type: "biome",
+		icon: "minecraft:sand",
+		biome: "minecraft:desert"
+	}],
+	rewards: [{
+		uid: "46b5e69d",
+		type: "item",
+		item: "minecraft:cactus",
+		count: 32
+	}]
+}

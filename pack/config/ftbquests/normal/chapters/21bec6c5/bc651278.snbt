@@ -1,0 +1,41 @@
+{
+	title: "mek化学品导管",
+	x: -5.5d,
+	y: 6.0d,
+	shape: "hexagon",
+	text: [
+		"eio导管中还有针对mek化学品传输的专属导管，其作用机理和eio流体导管类似，功能最好的依旧是末影化学品导管，且允许多种化学品在同一导管内传输。",
+		"",
+		"末影化学品导管的最大提取效率4096mb/t，最大传输效率16384mb/t，该数值可被导管速率升级调整。"
+	],
+	dependencies: [
+		"2e89ace5"
+	],
+	tasks: [{
+		uid: "23ae5933",
+		type: "item",
+		items: [{
+			item: "enderio:item_gas_conduit"
+		}]
+	},
+	{
+		uid: "a89c13d2",
+		type: "item",
+		items: [{
+			item: "enderio:item_gas_conduit 1 1"
+		}]
+	},
+	{
+		uid: "24bf6f82",
+		type: "item",
+		items: [{
+			item: "enderio:item_gas_conduit 1 2"
+		}]
+	}],
+	rewards: [{
+		uid: "b64d4408",
+		type: "item",
+		item: "enderio:item_gas_conduit 1 2",
+		count: 16
+	}]
+}

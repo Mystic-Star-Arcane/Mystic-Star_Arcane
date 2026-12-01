@@ -1,0 +1,13 @@
+name = "Mekanism-CE-Unofficial"
+filename = "Mekanism-CE-Unofficial-All-10.0.5.222.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "031bc0830d0f7703d1c6136827e39ba431c4db36"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9339590
+project-id = 840735

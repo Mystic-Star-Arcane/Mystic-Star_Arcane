@@ -1,0 +1,9 @@
+#PARSE_ESCAPES
+
+tile.botania.flower.asgardandelion_0.lore=以 1,000,000mana/tick 的速度生产魔力"
+tile.botania.flower.asgardandelion_1.lore=以 2,500,000mana/tick 的速度生产魔力
+tile.botania.flower.asgardandelion_2.lore=以 10,000,000mana/tick 的速度生产魔力
+
+tile.botaniaasgard.asgard_i.name=阿斯加德蒲公英
+tile.botaniaasgard.asgard_ii.name=§5史诗 阿斯加德蒲公英
+tile.botaniaasgard.asgard_iii.name=§6传说 阿斯加德蒲公英

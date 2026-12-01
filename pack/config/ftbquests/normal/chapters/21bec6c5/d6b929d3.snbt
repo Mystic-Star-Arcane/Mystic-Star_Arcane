@@ -1,0 +1,51 @@
+{
+	title: "无限基础液体",
+	x: 8.0d,
+	y: 3.0d,
+	text: [
+		"尽管拥有无限水的水槽已经很方便了，但它不会主动输出且在网络之外，考虑到存储元件的特性，你天才般地创造了无限水元件。",
+		"",
+		"既已如此便携，不如类比推理一步到位，做出无限熔岩元件？"
+	],
+	dependencies: [
+		"ac59067d"
+	],
+	tasks: [{
+		uid: "38cb48d3",
+		type: "item",
+		items: [{
+			id: "extendedae:infinity_cell",
+			tag: {
+				r: {
+					FluidName: "water",
+					Count: 0b,
+					Cnt: 1L,
+					Req: 0L,
+					Craft: 0b
+				},
+				t: "f"
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "2a09d5cd",
+		type: "item",
+		items: [{
+			id: "extendedae:infinity_cell",
+			tag: {
+				r: {
+					FluidName: "lava",
+					Count: 0b,
+					Cnt: 1L,
+					Req: 0L,
+					Craft: 0b
+				},
+				t: "f"
+			}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

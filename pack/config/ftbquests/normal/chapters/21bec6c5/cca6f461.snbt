@@ -1,0 +1,20 @@
+{
+	title: "水晶提纯2",
+	x: 10.0d,
+	y: -5.0d,
+	text: [
+		"与赛特斯水晶一样，福鲁伊克斯水晶也有高纯形态，是许多ae2设备的必要原料。",
+		"",
+		"如果你目前没有1：2快速转高纯的设备的话，试试ic2的方块切割机吧。"
+	],
+	dependencies: [
+		"2c38b75c"
+	],
+	tasks: [{
+		uid: "aac9aa88",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 12"
+		}]
+	}]
+}

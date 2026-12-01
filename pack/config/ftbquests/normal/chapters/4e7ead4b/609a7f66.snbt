@@ -1,0 +1,27 @@
+{
+	title: "滑翔之力",
+	x: -3.0d,
+	y: -10.0d,
+	text: [
+		"这下可以上天入地了。"
+	],
+	dependencies: [
+		"bb7c1174"
+	],
+	tasks: [{
+		uid: "2943d9b3",
+		type: "item",
+		items: [{
+			id: "minecraft:elytra",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "1c616a82",
+		type: "item",
+		item: "minecraft:dragon_breath",
+		count: 32
+	}]
+}

@@ -1,0 +1,21 @@
+{
+	title: "模块化UU利用",
+	x: -25.0d,
+	y: -6.0d,
+	text: [
+		"UU精炼炉是利用液态UU物质大幅增产矿物的模块化多方块机器，它可以为你的“矿机”锦上添花。"
+	],
+	dependencies: [
+		"205915e9"
+	],
+	tasks: [{
+		uid: "65efdd3a",
+		type: "item",
+		items: [{
+			item: "modularmachinery:uusmeltingfurnace_controller"
+		},
+		{
+			item: "modularmachinery:uusmeltingfurnace_factory_controller"
+		}]
+	}]
+}

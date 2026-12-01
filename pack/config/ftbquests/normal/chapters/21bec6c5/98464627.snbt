@@ -1,0 +1,19 @@
+{
+	x: -17.5d,
+	y: 3.0d,
+	text: [
+		"Sag磨粉机的上位，但是不兼容磨珠。"
+	],
+	can_repeat: 1b,
+	dependencies: [
+		"d96e0ff7",
+		"4e9a826d"
+	],
+	tasks: [{
+		uid: "d1e061a1",
+		type: "item",
+		items: [{
+			item: "modularmachinery:melody_grinder_controller"
+		}]
+	}]
+}

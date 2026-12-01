@@ -1,0 +1,43 @@
+{
+	title: "斗转星移",
+	x: 14.0d,
+	y: 11.0d,
+	text: [
+		"三大专精职业还有各自的专属法术和更深层次的发展，但那些就由各位亲自探索吧。",
+		"",
+		"能走到这里，证明你已经基本了解巫术学和古代咒法的玩法了，",
+		"",
+		"不过到现在，获得你想要的了吗？"
+	],
+	dependencies: [
+		"aef29219"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "d56f85ed",
+		type: "item",
+		items: [{
+			item: "ebwizardry:spell_book 1 170"
+		}],
+		consume_items: 1b
+	}],
+	rewards: [{
+		uid: "35eac89a",
+		type: "item",
+		item: {
+			id: "astralsorcery:itemtunedcelestialcrystal",
+			tag: {
+				astralsorcery: {
+					crystalProperties: {
+						size: 900,
+						purity: 100,
+						collectiveCapability: 100,
+						fract: 0,
+						sizeOverride: -1
+					},
+					constellationName: "astralsorcery.constellation.horologium"
+				}
+			}
+		}
+	}]
+}

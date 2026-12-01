@@ -1,0 +1,24 @@
+{
+	title: "末地的钥匙",
+	x: 0.0d,
+	y: -4.0d,
+	text: [
+		"意外组合诞生的诡异之物。"
+	],
+	dependencies: [
+		"55dbad15"
+	],
+	tasks: [{
+		uid: "d2b08690",
+		type: "item",
+		items: [{
+			item: "minecraft:ender_eye"
+		}]
+	}],
+	rewards: [{
+		uid: "066aad5f",
+		type: "item",
+		item: "minecraft:ender_pearl",
+		count: 16
+	}]
+}

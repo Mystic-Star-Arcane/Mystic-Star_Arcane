@@ -1,0 +1,21 @@
+{
+	title: "化学品存储",
+	x: -6.5d,
+	y: 0.5d,
+	text: [
+		"化学品储罐是mek中储存单种化学品的便携式容器，同mek的许多设备一样，它拥有基础、高级、精英、终极四个等级，是mek产线中缓存化学品的优选。"
+	],
+	dependencies: [
+		"f5103926"
+	],
+	tasks: [{
+		uid: "0ba7cbcf",
+		type: "item",
+		items: [{
+			id: "mekanism:gastank",
+			tag: {
+				tier: 0
+			}
+		}]
+	}]
+}

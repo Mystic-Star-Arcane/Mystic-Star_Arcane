@@ -1,0 +1,35 @@
+{
+	x: -5.0d,
+	y: 1.5d,
+	shape: "hexagon",
+	text: [
+		"森林法杖是植物魔法的重要工具，用于人工绑定魔力传输关系、调整方向与模式等操作。"
+	],
+	dependencies: [
+		"e2ae956b"
+	],
+	tasks: [{
+		uid: "6f25e50a",
+		type: "item",
+		items: [{
+			id: "botania:twigwand",
+			tag: {
+				color1: 0,
+				color2: 0
+			}
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "23a62f8b",
+		type: "item",
+		item: "botania:livingwood",
+		count: 32
+	},
+	{
+		uid: "a3824947",
+		type: "item",
+		item: "botania:livingrock",
+		count: 32
+	}]
+}

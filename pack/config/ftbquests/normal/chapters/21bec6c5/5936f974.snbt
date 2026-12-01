@@ -1,0 +1,65 @@
+{
+	title: "粉碎机",
+	x: 1.0d,
+	y: -1.0d,
+	text: [
+		"粉碎机是一种对材料进行粉碎以达成矿石增产等效果的重型机械。",
+		"",
+		"粉碎机本身无GUI，原料需投入顶部的碾轮结构来输入，可通过漏斗、管道或传送带实现自动输入，产品则在机器正面底层中部的输出口输出。",
+		"",
+		"粉碎机每2.5秒粉碎一个物品，耗电量较大，工作时会发出较强噪音。",
+		"",
+		"无适配配方的物品在被投入粉碎机后会保留在机器中，生物与粉碎机输入口接触时会受到伤害，可在停止电力供应后，进入机器捡起物品。"
+	],
+	dependencies: [
+		"31c0e490"
+	],
+	tasks: [{
+		uid: "989d3c36",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration0 1 4"
+		}],
+		count: 10L
+	},
+	{
+		uid: "4271d3d3",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration0 1 3"
+		}]
+	},
+	{
+		uid: "690d8e25",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration1 1 1"
+		}],
+		count: 10L
+	},
+	{
+		uid: "ce505ac1",
+		type: "item",
+		items: [{
+			item: "immersiveengineering:metal_decoration1"
+		}],
+		count: 8L
+	},
+	{
+		uid: "edeafdc5",
+		type: "item",
+		items: [{
+			item: "minecraft:hopper"
+		}],
+		count: 9L
+	},
+	{
+		uid: "25ba0372",
+		type: "observation",
+		title: "放置一个粉碎机指引器",
+		icon: "modularmachinery:crusherhelp_controller",
+		match_type: "block_id",
+		match: "modularmachinery:crusherhelp_controller",
+		timer: 0L
+	}]
+}

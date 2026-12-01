@@ -1,0 +1,27 @@
+{
+	title: "反物质",
+	x: 21.5d,
+	y: 3.5d,
+	text: [
+		"几经周转而诞生的超级材料，是一些特殊设备和模块化集成控制器的主要合成原料。"
+	],
+	dependencies: [
+		"91e3816e",
+		"cbb345b8"
+	],
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "6ce5e721",
+		type: "item",
+		items: [{
+			item: "mekanism:antimatterpellet"
+		}]
+	}],
+	rewards: [{
+		uid: "09a385be",
+		type: "item",
+		item: "mekanism:antimatterpellet",
+		count: 3,
+		only_one: 1b
+	}]
+}

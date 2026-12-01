@@ -1,0 +1,27 @@
+{
+	title: "斩首强化",
+	x: -1.0d,
+	y: 5.0d,
+	text: [
+		"每一级斩首+10%概率。",
+		"",
+		"如果有10级斩首，则100%斩首，提示：劈刀武器本身自带2级斩首。"
+	],
+	dependencies: [
+		"5294387d"
+	],
+	tasks: [{
+		uid: "4dc3396f",
+		type: "item",
+		items: [{
+			item: "minecraft:obsidian"
+		}]
+	},
+	{
+		uid: "25d3789e",
+		type: "item",
+		items: [{
+			item: "minecraft:ender_pearl"
+		}]
+	}]
+}

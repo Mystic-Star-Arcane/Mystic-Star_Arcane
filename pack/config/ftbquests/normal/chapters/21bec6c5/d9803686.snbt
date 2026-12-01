@@ -1,0 +1,20 @@
+{
+	title: "小分子",
+	x: 17.5d,
+	y: -3.0d,
+	text: [
+		"分子装配室用于自动化工作台合成，连入ae2网络时仅接受供能，不占用频道。",
+		"",
+		"分子装配室会将合成产物主动弹出到相邻容器，无法合成产物时则不工作。"
+	],
+	dependencies: [
+		"ad32c397"
+	],
+	tasks: [{
+		uid: "a41a8ce1",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:molecular_assembler"
+		}]
+	}]
+}

@@ -1,0 +1,20 @@
+{
+	title: "击杀血腥教皇",
+	x: 11.0d,
+	y: -6.5d,
+	text: [
+		"血腥年鉴的知识让你拥有了颠覆血腥教的想法，效仿精灵，将血腥仪式丢进六方的裂隙里试试？",
+		"",
+		"（注意是血腥仪式而非血腥年鉴哦！）"
+	],
+	dependencies: [
+		"4a2aeb0b",
+		"c1559f14"
+	],
+	tasks: [{
+		uid: "09eea80c",
+		type: "kill",
+		entity: "thaumicconcilium:crimson_pontifex",
+		value: 1L
+	}]
+}

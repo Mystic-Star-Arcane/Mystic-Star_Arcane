@@ -1,0 +1,20 @@
+{
+	title: "模块化组装机",
+	x: 13.5d,
+	y: 0.0d,
+	shape: "gear",
+	text: [
+		"模块化组装机是许多高级控制器的合成台，走到这一步，意味着你即将踏入高效与先进设备的门槛。"
+	],
+	dependencies: [
+		"daa7a0e2"
+	],
+	tasks: [{
+		uid: "dd7cc1e3",
+		type: "item",
+		items: [{
+			item: "modularmachinery:digital_assembly_machine_controller"
+		}],
+		ignore_nbt: 1b
+	}]
+}

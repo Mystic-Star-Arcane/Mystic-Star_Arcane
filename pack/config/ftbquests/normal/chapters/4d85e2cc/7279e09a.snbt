@@ -1,0 +1,18 @@
+{
+	x: -14.0d,
+	y: -2.5d,
+	description: "梦幻般的世界在此碰撞。",
+	text: [
+		"重要的材料，用于合成锻造模板和盖亚水晶。"
+	],
+	dependencies: [
+		"f76f2c9b"
+	],
+	tasks: [{
+		uid: "d3a321e8",
+		type: "item",
+		items: [{
+			item: "contenttweaker:alfsteel_ingot"
+		}]
+	}]
+}

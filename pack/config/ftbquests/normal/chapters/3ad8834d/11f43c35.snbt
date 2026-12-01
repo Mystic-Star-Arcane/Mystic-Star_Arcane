@@ -1,0 +1,38 @@
+{
+	title: "渗透器组件",
+	x: 7.0d,
+	y: 8.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"7ed04ae6"
+	],
+	tasks: [{
+		uid: "43b1d0cb",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:infiltrator_heating_unit"
+		}]
+	},
+	{
+		uid: "c2d7e64c",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:infiltrator_pressure_chamber"
+		}]
+	},
+	{
+		uid: "568f76f6",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:machine_diaphragm"
+		},
+		{
+			item: "nuclearcraft:machine_diaphragm 1 1"
+		},
+		{
+			item: "nuclearcraft:machine_diaphragm 1 2"
+		}]
+	}]
+}

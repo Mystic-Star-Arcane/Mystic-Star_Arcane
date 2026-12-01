@@ -1,0 +1,17 @@
+{
+	x: -3.5d,
+	y: -0.5d,
+	text: [
+		"这是主要用于制作魔力防具的基础材料。"
+	],
+	dependencies: [
+		"5700e18b"
+	],
+	tasks: [{
+		uid: "67070547",
+		type: "item",
+		items: [{
+			item: "botania:manaresource 1 22"
+		}]
+	}]
+}

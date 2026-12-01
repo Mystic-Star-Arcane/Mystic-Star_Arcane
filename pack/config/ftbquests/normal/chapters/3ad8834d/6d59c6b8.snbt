@@ -1,0 +1,22 @@
+{
+	title: "结晶",
+	x: 5.0d,
+	y: 17.0d,
+	shape: "gear",
+	text: [
+		"结晶器主要用于使溶液结晶以获取对应的盐类材料，是溶解的逆向过程。",
+		"",
+		"经过化学反应合成的材料都是流体或溶液形态，它们中的大多数都需要经过冷却或结晶来获得对应的固态物质，从而参与进一步的合成。"
+	],
+	dependencies: [
+		"3cfcc0c2"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "b98fc766",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:crystallizer"
+		}]
+	}]
+}

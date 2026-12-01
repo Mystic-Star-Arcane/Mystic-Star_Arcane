@@ -1,0 +1,25 @@
+{
+	title: "钓鱼专家",
+	x: 3.0d,
+	y: 3.5d,
+	text: [
+		"钓鱼佬，绝不空军！"
+	],
+	dependencies: [
+		"699e2fd4"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "c821847e",
+		type: "stat",
+		icon: "minecraft:fishing_rod",
+		stat: "stat.fishCaught",
+		value: 100
+	}],
+	rewards: [{
+		uid: "39891f92",
+		type: "item",
+		item: "environmentaltech:erodium_crystal",
+		count: 64
+	}]
+}

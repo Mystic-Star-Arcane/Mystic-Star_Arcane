@@ -1,0 +1,23 @@
+{
+	title: "要的就是这个",
+	x: 0.0d,
+	y: 14.0d,
+	text: [
+		"许多下届要塞被猪灵堡垒替代了。"
+	],
+	dependencies: [
+		"14228c5f"
+	],
+	tasks: [{
+		uid: "db11c632",
+		type: "kill",
+		entity: "minecraft:blaze",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "360fe9a6",
+		type: "item",
+		item: "minecraft:blaze_rod",
+		count: 8
+	}]
+}

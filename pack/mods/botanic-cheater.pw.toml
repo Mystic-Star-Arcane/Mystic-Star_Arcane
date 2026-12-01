@@ -1,0 +1,13 @@
+name = "Botanic Cheater"
+filename = "botaniccheater-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f56466a8269c0af2d6fd4aca9e7bced91bec78f4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7165452
+project-id = 1352248

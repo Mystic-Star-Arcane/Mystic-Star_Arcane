@@ -1,0 +1,28 @@
+{
+	title: "配置卡",
+	x: -2.0d,
+	y: -1.0d,
+	shape: "hexagon",
+	text: [
+		"配置卡主要用于保存并转写机器的GUI设置和各面配置，以便于快速的调整部署大量同类机器。",
+		"",
+		"使用方法：",
+		"SHIFT+右键机器可读取其配置保存到配置卡，再右键对准同种机器即可覆写其配置。",
+		"",
+		"",
+		"注：",
+		"读取不同机器的配置会覆盖配置卡中原有保存的数据。"
+	],
+	dependencies: [
+		"d8846797"
+	],
+	tasks: [{
+		uid: "dda681f4",
+		type: "item",
+		items: [{
+			item: "mekanism:configurationcard"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

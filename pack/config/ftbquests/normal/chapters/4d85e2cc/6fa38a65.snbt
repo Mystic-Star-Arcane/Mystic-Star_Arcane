@@ -1,0 +1,37 @@
+{
+	title: "黄金时代",
+	x: -11.0d,
+	y: 1.5d,
+	text: [
+		"emm，这就是活石祭坛唯二的用途。"
+	],
+	dependencies: [
+		"16ca6191"
+	],
+	tasks: [{
+		uid: "af09abd9",
+		type: "item",
+		items: [{
+			item: "extrabotany:material"
+		}]
+	},
+	{
+		uid: "f982793d",
+		type: "item",
+		items: [{
+			item: "extrabotany:gildedmashedpotato"
+		}]
+	}],
+	rewards: [{
+		uid: "de18312b",
+		type: "item",
+		item: "extrabotany:material",
+		count: 8
+	},
+	{
+		uid: "b774d2b4",
+		type: "item",
+		item: "extrabotany:gildedmashedpotato",
+		count: 8
+	}]
+}

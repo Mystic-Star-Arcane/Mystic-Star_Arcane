@@ -1,0 +1,17 @@
+{
+	x: -7.0d,
+	y: -0.5d,
+	text: [
+		"次元催化器类比炼金催化器，它可以巧妙地用魔力变换物质，常用来获得鞘翅或者不死图腾之类的物品。"
+	],
+	dependencies: [
+		"657a2467"
+	],
+	tasks: [{
+		uid: "3695b287",
+		type: "item",
+		items: [{
+			item: "extrabotany:dimensioncatalyst"
+		}]
+	}]
+}

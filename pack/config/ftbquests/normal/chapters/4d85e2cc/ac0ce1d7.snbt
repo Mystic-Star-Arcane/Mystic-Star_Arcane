@@ -1,0 +1,39 @@
+{
+	title: "精灵材料",
+	x: -13.0d,
+	y: -4.5d,
+	text: [
+		"精灵材料基本上是用魔力材料与精灵交易获得的，可以看作二级魔力材料。"
+	],
+	dependencies: [
+		"e275f2ac"
+	],
+	tasks: [{
+		uid: "995005a2",
+		type: "item",
+		items: [{
+			item: "botania:manaresource 1 7"
+		}]
+	},
+	{
+		uid: "32ae6e4e",
+		type: "item",
+		items: [{
+			item: "botania:manaresource 1 9"
+		}]
+	},
+	{
+		uid: "aa657295",
+		type: "item",
+		items: [{
+			item: "botania:manaresource 1 8"
+		}]
+	},
+	{
+		uid: "ec3b85f4",
+		type: "item",
+		items: [{
+			item: "botania:elfglass"
+		}]
+	}]
+}

@@ -1,0 +1,21 @@
+{
+	x: -14.0d,
+	y: 4.5d,
+	text: [
+		"杀了她，为了守护世界（更多的奖励）！"
+	],
+	dependencies: [
+		"3e613ded"
+	],
+	tasks: [{
+		uid: "58ed0e32",
+		type: "kill",
+		entity: "extrabotany:voidherrscher",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "4655201b",
+		type: "item",
+		item: "extrabotany:material 1 3"
+	}]
+}

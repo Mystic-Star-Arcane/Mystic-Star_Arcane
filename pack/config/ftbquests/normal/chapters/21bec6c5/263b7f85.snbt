@@ -1,0 +1,28 @@
+{
+	title: "石英扳手",
+	x: 5.0d,
+	y: -2.5d,
+	text: [
+		"石英扳手是专门调整ae2设备的工具。",
+		"",
+		"其功能：",
+		"1、右击ae2设备调整朝向（设备以扳手作用的面为轴进行顺时针翻转），特别地，右击ME接口会指定其物流方向。",
+		"",
+		"2、潜行右击可将大部分ae2设备拆卸为掉落物形式。"
+	],
+	dependencies: [
+		"041af502"
+	],
+	tasks: [{
+		uid: "10b2c0a4",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:certus_quartz_wrench"
+		},
+		{
+			item: "appliedenergistics2:nether_quartz_wrench"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,25 @@
+{
+	title: "锫",
+	x: 21.0d,
+	y: 13.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"1d31780e"
+	],
+	tasks: [{
+		uid: "919904ad",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:berkelium"
+		}]
+	},
+	{
+		uid: "6417aef6",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:berkelium 1 5"
+		}]
+	}]
+}

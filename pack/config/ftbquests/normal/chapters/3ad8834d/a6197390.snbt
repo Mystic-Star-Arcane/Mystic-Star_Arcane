@@ -1,0 +1,19 @@
+{
+	title: "解木",
+	x: 8.0d,
+	y: -3.5d,
+	text: [
+		"精密锯木机主要用来切割木制产品，它的独特作用是增产木板、生产木屑造纸和从橡胶树原木中获取更多橡胶。"
+	],
+	dependencies: [
+		"797d24fe"
+	],
+	tasks: [{
+		uid: "f431d25b",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock2 1 5"
+		}],
+		ignore_nbt: 1b
+	}]
+}

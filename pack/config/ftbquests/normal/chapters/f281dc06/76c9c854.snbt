@@ -1,0 +1,46 @@
+{
+	title: "三色合金原材料",
+	x: 13.0d,
+	y: -1.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"fbabcb57"
+	],
+	tasks: [{
+		uid: "798877af",
+		type: "item",
+		items: [{
+			item: "moretcon:gemenderal"
+		}]
+	},
+	{
+		uid: "291a69af",
+		type: "item",
+		items: [{
+			item: "minecraft:iron_ingot"
+		}]
+	},
+	{
+		uid: "969a99b4",
+		type: "item",
+		items: [{
+			item: "moretcon:ingotirradium"
+		}]
+	},
+	{
+		uid: "4c4f4e28",
+		type: "item",
+		items: [{
+			item: "tconstruct:ingots"
+		}]
+	},
+	{
+		uid: "5ac67eb0",
+		type: "item",
+		items: [{
+			item: "minecraft:obsidian"
+		}]
+	}]
+}

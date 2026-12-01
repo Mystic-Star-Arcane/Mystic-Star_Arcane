@@ -1,0 +1,17 @@
+{
+	x: 11.0d,
+	y: 4.0d,
+	text: [
+		"将能量凝固到晶体中，赋予工具强大的潜力。"
+	],
+	dependencies: [
+		"62daf6d2"
+	],
+	tasks: [{
+		uid: "412e0044",
+		type: "item",
+		items: [{
+			item: "contenttweaker:plasma"
+		}]
+	}]
+}

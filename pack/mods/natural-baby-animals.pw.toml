@@ -1,0 +1,13 @@
+name = "Natural Baby Animals"
+filename = "naturalbabyanimals-1.2.2-mc1.12.x.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "14022de8d9931bb676a814627caa2c3f45626007"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 2904439
+project-id = 278147

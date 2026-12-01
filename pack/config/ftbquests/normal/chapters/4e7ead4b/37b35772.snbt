@@ -1,0 +1,18 @@
+{
+	title: "下届的钥匙",
+	x: 0.0d,
+	y: 10.0d,
+	text: [
+		"这第一个黑曜石可能来自末地是吧？"
+	],
+	dependencies: [
+		"3bc3134a"
+	],
+	tasks: [{
+		uid: "8bb4099d",
+		type: "item",
+		items: [{
+			item: "minecraft:obsidian"
+		}]
+	}]
+}

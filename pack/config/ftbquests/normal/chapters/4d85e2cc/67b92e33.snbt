@@ -1,0 +1,27 @@
+{
+	title: "击杀盖亚3",
+	x: -14.0d,
+	y: 1.5d,
+	text: [
+		"献上挑战卷或满息宝珠，挑战盖亚3。",
+		"",
+		"温馨提示：难度较高！"
+	],
+	dependencies: [
+		"80611faf",
+		"4959df37"
+	],
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "0110e2a9",
+		type: "kill",
+		entity: "extrabotany:gaiaiii",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "8bb4ba4b",
+		type: "item",
+		item: "extrabotany:gildedmashedpotato",
+		count: 32
+	}]
+}

@@ -1,0 +1,19 @@
+{
+	title: "大型电解",
+	x: -2.0d,
+	y: -6.0d,
+	text: [
+		"显而易见，更大、更快、更强！"
+	],
+	dependencies: [
+		"8639d6d6"
+	],
+	tasks: [{
+		uid: "477d55b8",
+		type: "item",
+		items: [{
+			item: "mekanismmultiblockmachine:largeelectrolyticseparator"
+		}],
+		ignore_nbt: 1b
+	}]
+}

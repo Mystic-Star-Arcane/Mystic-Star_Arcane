@@ -1,0 +1,18 @@
+{
+	title: "废料盒",
+	x: 9.5d,
+	y: 2.5d,
+	text: [
+		"废料盒由废料在锇压缩机中制作获得，用于进一步制作空晶体。"
+	],
+	dependencies: [
+		"70216e61"
+	],
+	tasks: [{
+		uid: "8b78ca5e",
+		type: "item",
+		items: [{
+			item: "mekanism:scrapbox"
+		}]
+	}]
+}

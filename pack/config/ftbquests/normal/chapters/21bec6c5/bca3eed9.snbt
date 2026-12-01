@@ -1,0 +1,26 @@
+{
+	title: "信素谐振升级",
+	x: -8.0d,
+	y: -8.0d,
+	text: [
+		"制作较为困难的热力升级套件。"
+	],
+	dependencies: [
+		"b5ab1316",
+		"19d1e887"
+	],
+	tasks: [{
+		uid: "309325e4",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:upgrade 1 2"
+		}]
+	},
+	{
+		uid: "cbb35343",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:upgrade 1 3"
+		}]
+	}]
+}

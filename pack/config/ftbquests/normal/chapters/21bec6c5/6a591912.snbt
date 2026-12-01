@@ -1,0 +1,18 @@
+{
+	title: "懒人芯片",
+	x: 14.0d,
+	y: -3.0d,
+	text: [
+		"“懒人芯片”？听说是一种单片机，，，"
+	],
+	dependencies: [
+		"dd20db2c"
+	],
+	tasks: [{
+		uid: "d17e6ffb",
+		type: "item",
+		items: [{
+			item: "threng:material 1 4"
+		}]
+	}]
+}

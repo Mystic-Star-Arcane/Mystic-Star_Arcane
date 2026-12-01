@@ -1,0 +1,27 @@
+{
+	title: "折跃",
+	x: 2.0d,
+	y: -7.5d,
+	text: [
+		"星门，相当于星辉魔法版传送石碑。",
+		"",
+		"星门需要多方块结构才能工作，详情可查阅星芒宝典。"
+	],
+	dependencies: [
+		"ffc73d59"
+	],
+	tasks: [{
+		uid: "96ccafe8",
+		type: "item",
+		items: [{
+			item: "astralsorcery:blockcelestialgateway"
+		}]
+	}],
+	rewards: [{
+		uid: "81bfe385",
+		type: "item",
+		item: "astralsorcery:blockmarble",
+		count: 64,
+		only_one: 1b
+	}]
+}

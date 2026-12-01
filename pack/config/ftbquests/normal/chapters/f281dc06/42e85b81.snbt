@@ -1,0 +1,38 @@
+{
+	x: 0.0d,
+	y: 9.0d,
+	text: [
+		"巫术学及其附属中魔杖、法术等，均分为新手、学徒、进阶、大师四个等级。",
+		"",
+		"等级越高的魔杖能绑定的法术等级也越高，也拥有更多的升级槽位和更高的魔力存储。",
+		"",
+		"奥法宝典能将相应的已经拉满熟练度的魔杖进行升级，不过这些一般在只能在宝箱中找到或者与巫师交易获得。"
+	],
+	dependencies: [
+		"f93d9497"
+	],
+	tasks: [{
+		uid: "186f2553",
+		type: "item",
+		items: [{
+			item: "ebwizardry:arcane_tome 1 1"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "485bc0e1",
+		type: "item",
+		items: [{
+			item: "ebwizardry:arcane_tome 1 2"
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "99c32c41",
+		type: "item",
+		items: [{
+			item: "ebwizardry:arcane_tome 1 3"
+		}],
+		ignore_nbt: 1b
+	}]
+}

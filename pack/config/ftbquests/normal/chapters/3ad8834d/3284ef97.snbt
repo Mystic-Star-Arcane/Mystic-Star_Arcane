@@ -1,0 +1,27 @@
+{
+	title: "橡胶树",
+	x: -13.0d,
+	y: -2.0d,
+	shape: "hexagon",
+	text: [
+		"橡胶是ic2中的重要工业原料，而其根本来源则是橡胶树。",
+		"",
+		"破坏橡胶树树叶与橡胶原木有几率掉落橡胶树苗，将其种在地上可自然生长为橡胶树，并随机出现橡胶口，如果你在前期想获得稳定的橡胶来源，橡胶树树苗则是首要目标。"
+	],
+	dependencies: [
+		"173c0ff1"
+	],
+	tasks: [{
+		uid: "1472eba5",
+		type: "item",
+		items: [{
+			item: "ic2:sapling"
+		}]
+	}],
+	rewards: [{
+		uid: "cb977c8f",
+		type: "item",
+		item: "ic2:misc_resource 1 4",
+		count: 8
+	}]
+}

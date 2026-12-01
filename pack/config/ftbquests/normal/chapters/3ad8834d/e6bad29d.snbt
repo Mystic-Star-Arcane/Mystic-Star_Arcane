@@ -1,0 +1,18 @@
+{
+	title: "超冷却",
+	x: 3.0d,
+	y: 18.0d,
+	text: [
+		"超冷却机是一个非常强大的冷冻器，可以通过消耗能量将常温气体液化或降低流体温度，一般用于将氦、氮冷却成液氦和液氮，以及将高温冷却液还原成应急冷却液。"
+	],
+	dependencies: [
+		"0789361f"
+	],
+	tasks: [{
+		uid: "ac3469d4",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:supercooler"
+		}]
+	}]
+}

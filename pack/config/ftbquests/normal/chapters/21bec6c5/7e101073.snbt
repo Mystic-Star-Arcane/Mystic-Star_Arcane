@@ -1,0 +1,20 @@
+{
+	title: "石英玻璃",
+	x: 6.5d,
+	y: -6.0d,
+	text: [
+		"石英玻璃是合成一些AE2里的线缆和机器的基础材料，你会大量使用到它的。",
+		"",
+		"石英玻璃还有个升级版，叫做聚能石英玻璃，自带发光，有一定用处，但不大。"
+	],
+	dependencies: [
+		"c51d2bc5"
+	],
+	tasks: [{
+		uid: "8a1f29f6",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:quartz_glass"
+		}]
+	}]
+}

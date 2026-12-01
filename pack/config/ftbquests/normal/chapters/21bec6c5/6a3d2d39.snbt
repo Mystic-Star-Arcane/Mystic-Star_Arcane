@@ -1,0 +1,18 @@
+{
+	title: "简易磨粉机",
+	x: -8.0d,
+	y: 1.0d,
+	text: [
+		"简易sag磨粉机是eio的起步磨粉机，不需要电容，不能使用磨珠，无法响应红石信号，一般在进行完起步发展的磨粉工作后即可退役升级。"
+	],
+	dependencies: [
+		"742cdbf1"
+	],
+	tasks: [{
+		uid: "422d0ce9",
+		type: "item",
+		items: [{
+			item: "enderio:block_simple_sag_mill"
+		}]
+	}]
+}

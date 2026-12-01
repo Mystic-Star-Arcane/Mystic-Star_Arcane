@@ -1,0 +1,29 @@
+{
+	title: "eco系统",
+	x: 21.0d,
+	y: 2.0d,
+	shape: "rsquare",
+	text: [
+		"eco系统是专门服务于ae2超大量存储、发配和合成的多方块结构。",
+		"",
+		"但是想要完整制造这一系统，你首先需要有足够的自动化产线与稀有资源储备。",
+		"",
+		"eco的大部分工作方块都分三大级别（4、6、9），级别越高效率越高，但是低级控制核心无法向高级设备兼容，而高级控制核心可以向低级设备兼容，即只能向下兼容。"
+	],
+	dependencies: [
+		"3de434b2"
+	],
+	tasks: [{
+		uid: "8a172cef",
+		type: "item",
+		items: [{
+			item: "ecoaeextension:estorage_casing"
+		},
+		{
+			item: "ecoaeextension:ecalculator_casing"
+		},
+		{
+			item: "ecoaeextension:efabricator_casing"
+		}]
+	}]
+}

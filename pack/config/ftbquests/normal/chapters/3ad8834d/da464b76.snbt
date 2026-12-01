@@ -1,0 +1,22 @@
+{
+	title: "辐射监控",
+	x: -2.0d,
+	y: 9.0d,
+	text: [
+		"盖革计数器是一个十分有用的小工具，可以实时监控显示携带者当前正在受到的辐射量和总辐射量，放在背包或饰品栏中即可起作用。",
+		"",
+		"手持盖格计数器右键可以显示自己受到的详细辐射，对准其他生物右键显示该生物受到的辐射。"
+	],
+	dependencies: [
+		"46f34315"
+	],
+	tasks: [{
+		uid: "8bcf9eb5",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:geiger_counter"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

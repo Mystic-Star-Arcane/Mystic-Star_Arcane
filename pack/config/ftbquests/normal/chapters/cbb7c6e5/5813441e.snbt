@@ -1,0 +1,25 @@
+{
+	title: "千锤百炼",
+	x: 1.0d,
+	y: 5.0d,
+	text: [
+		"上千次的死亡，能耐你何？"
+	],
+	dependencies: [
+		"6b12dcbb"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "d266fb24",
+		type: "stat",
+		icon: "minecraft:skull",
+		stat: "stat.deaths",
+		value: 1000
+	}],
+	rewards: [{
+		uid: "001c35b0",
+		type: "item",
+		item: "avaritia:block_resource",
+		count: 16
+	}]
+}

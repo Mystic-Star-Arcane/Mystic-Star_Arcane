@@ -1,0 +1,21 @@
+{
+	title: "基础",
+	x: -17.0d,
+	y: 0.0d,
+	shape: "hexagon",
+	text: [
+		"基础机械外壳是制作ic2基础工业机械的元件之一,也是初期机器的必备合成材料之一。",
+		"",
+		"ic2！起！"
+	],
+	dependencies: [
+		"173c0ff1"
+	],
+	tasks: [{
+		uid: "fb1ecfa6",
+		type: "item",
+		items: [{
+			item: "ic2:resource 1 12"
+		}]
+	}]
+}

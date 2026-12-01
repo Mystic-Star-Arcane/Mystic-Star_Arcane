@@ -1,0 +1,19 @@
+{
+	x: -6.0d,
+	y: 12.0d,
+	text: [
+		"驱蜂烟雾能暂时让蜜蜂不伤害正在破坏蜂巢的你。"
+	],
+	dependencies: [
+		"18a7cb3d"
+	],
+	tasks: [{
+		uid: "1df07d4e",
+		type: "item",
+		items: [{
+			item: "forestry:smoker"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

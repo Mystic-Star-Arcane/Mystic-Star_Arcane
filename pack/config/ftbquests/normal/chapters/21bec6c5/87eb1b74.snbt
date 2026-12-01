@@ -1,0 +1,48 @@
+{
+	title: "热力元素棒",
+	x: -6.0d,
+	y: -7.0d,
+	text: [
+		"这三种元素棒是热力系列独有生物的掉落物，显然，它们都是对原版烈焰人和烈焰棒的模仿。",
+		"",
+		"暴雪棒：击杀暴雪人有概率掉落，暴雪人常在寒冷冰雪生物群系里于黑暗中生成。",
+		"",
+		"狂风棒：击杀狂风人有概率掉落，狂风人常在平原沙漠生物群系里于黑暗中生成。",
+		"",
+		"岩石棒：击杀岩石人有概率掉落，岩石人常在贫瘠多山生物群系里于黑暗中生成。"
+	],
+	dependencies: [
+		"9a0dcf25"
+	],
+	tasks: [{
+		uid: "a8f0e132",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:material 1 2048"
+		},
+		{
+			item: "thermalfoundation:material 1 2050"
+		},
+		{
+			item: "thermalfoundation:material 1 2052"
+		}]
+	}],
+	rewards: [{
+		uid: "f68b96d2",
+		type: "item",
+		item: "thermalfoundation:material 1 2048",
+		count: 4
+	},
+	{
+		uid: "0a2f90bf",
+		type: "item",
+		item: "thermalfoundation:material 1 2050",
+		count: 4
+	},
+	{
+		uid: "38ec00c1",
+		type: "item",
+		item: "thermalfoundation:material 1 2052",
+		count: 4
+	}]
+}

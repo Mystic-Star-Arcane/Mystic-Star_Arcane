@@ -1,0 +1,18 @@
+{
+	title: "电解池",
+	x: 9.0d,
+	y: 9.0d,
+	text: [
+		"nco的多方块电解池相比于其普通的单方块电解机，能运行的配方更少，还需要电解质，但是工作速率得到了大幅提升。"
+	],
+	dependencies: [
+		"419bbfba"
+	],
+	tasks: [{
+		uid: "de7c04f0",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:electrolyzer_controller"
+		}]
+	}]
+}

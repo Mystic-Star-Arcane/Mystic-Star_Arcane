@@ -1,0 +1,91 @@
+{
+	title: "快速搭建",
+	x: -1.0d,
+	y: -2.0d,
+	text: [
+		"借助模块化组装，现在你可以直接组装多方块了"
+	],
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"e1dddb69"
+	],
+	tasks: [{
+		uid: "7aebc90e",
+		type: "observation",
+		title: "五彩祭坛指引控制器",
+		icon: "modularmachinery:astralsorceryblockaltar3_controller",
+		match_type: "block_id",
+		match: "modularmachinery:astralsorceryblockaltar3_controller",
+		timer: 0L
+	},
+	{
+		uid: "c278f121",
+		type: "observation",
+		title: "强效仪式基座指引控制器",
+		icon: "modularmachinery:astralsorceryblockritualpedestal_controllerpro_controller",
+		match_type: "block_id",
+		match: "modularmachinery:astralsorceryblockritualpedestal_controllerpro_controller",
+		timer: 0L
+	},
+	{
+		uid: "00c28057",
+		type: "observation",
+		title: "强效天辉聚能水晶指引控制器",
+		icon: "modularmachinery:astralsorceryblockaltar4_controller",
+		match_type: "block_id",
+		match: "modularmachinery:astralsorceryblockaltar4_controller",
+		timer: 0L
+	},
+	{
+		uid: "403e5636",
+		type: "observation",
+		title: "星辉祭坛指引控制器",
+		icon: "modularmachinery:astralsorceryblockaltar1_controller",
+		match_type: "block_id",
+		match: "modularmachinery:astralsorceryblockaltar1_controller",
+		timer: 0L
+	},
+	{
+		uid: "bb111b28",
+		type: "observation",
+		title: "天辉祭坛指引控制器",
+		icon: "modularmachinery:astralsorceryblockaltar2_controller",
+		match_type: "block_id",
+		match: "modularmachinery:astralsorceryblockaltar2_controller",
+		timer: 0L
+	},
+	{
+		uid: "b76737e2",
+		type: "observation",
+		title: "共鸣祭坛指引控制器",
+		icon: "modularmachinery:astralsorceryblockattunementaltar_controller",
+		match_type: "block_id",
+		match: "modularmachinery:astralsorceryblockattunementaltar_controller",
+		timer: 0L
+	},
+	{
+		uid: "9ce80b8b",
+		type: "observation",
+		title: "星能注入器指引控制器",
+		icon: "modularmachinery:astralsorceryblockstarlightinfuser_controller",
+		match_type: "block_id",
+		match: "modularmachinery:astralsorceryblockstarlightinfuser_controller",
+		timer: 0L
+	},
+	{
+		uid: "bd8e10a8",
+		type: "observation",
+		title: "仪式基座指引控制器",
+		icon: "modularmachinery:astralsorceryblockritualpedestal_controller",
+		match_type: "block_id",
+		match: "modularmachinery:astralsorceryblockritualpedestal_controller",
+		timer: 0L
+	},
+	{
+		uid: "f3b7e42d",
+		type: "item",
+		items: [{
+			item: "minecraft:stick"
+		}]
+	}]
+}

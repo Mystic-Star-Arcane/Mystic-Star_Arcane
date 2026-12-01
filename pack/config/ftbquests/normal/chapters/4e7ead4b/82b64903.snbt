@@ -1,0 +1,25 @@
+{
+	title: "制作工具",
+	x: 0.0d,
+	y: 2.0d,
+	text: [
+		"从制作工具开始吧，别忘记那些工作台哦。"
+	],
+	dependencies: [
+		"55dbad15"
+	],
+	tasks: [{
+		uid: "93c6e4a0",
+		type: "item",
+		items: [{
+			item: "minecraft:stick"
+		}],
+		count: 4L
+	}],
+	rewards: [{
+		uid: "8f958b28",
+		type: "item",
+		item: "minecraft:log",
+		count: 64
+	}]
+}

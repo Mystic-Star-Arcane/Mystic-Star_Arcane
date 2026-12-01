@@ -1,0 +1,26 @@
+{
+	title: "轮回行者",
+	x: 1.0d,
+	y: 8.0d,
+	text: [
+		"以无尽轮回铸就不灭意志！",
+		"",
+		"若5s进行一次死亡重生，能持续29天的话……"
+	],
+	dependencies: [
+		"6429a461"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "e9d23331",
+		type: "stat",
+		icon: "minecraft:skull",
+		stat: "stat.deaths",
+		value: 500000
+	}],
+	rewards: [{
+		uid: "5b1b61b7",
+		type: "item",
+		item: "avaritia:resource 1 5"
+	}]
+}

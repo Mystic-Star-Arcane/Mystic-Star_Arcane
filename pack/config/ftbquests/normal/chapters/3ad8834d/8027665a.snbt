@@ -1,0 +1,53 @@
+{
+	title: "防辐套",
+	x: 11.0d,
+	y: 17.0d,
+	text: [
+		"由生物塑料和重型辐射防护板等材料改装皮革盔甲而制成的防护服，能够提供一定的护甲值（全套19点），以及相当可观的辐射抗性。",
+		"",
+		"好像没有耐久度，不会损坏？"
+	],
+	dependencies: [
+		"022eefa8"
+	],
+	tasks: [{
+		uid: "7ffb9633",
+		type: "item",
+		items: [{
+			id: "nuclearcraft:helm_hazmat",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "f17277a6",
+		type: "item",
+		items: [{
+			id: "nuclearcraft:chest_hazmat",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "eb0e6181",
+		type: "item",
+		items: [{
+			id: "nuclearcraft:legs_hazmat",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "3e1f6d5e",
+		type: "item",
+		items: [{
+			id: "nuclearcraft:boots_hazmat",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

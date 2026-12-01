@@ -1,0 +1,20 @@
+{
+	title: "变废为宝",
+	x: 11.0d,
+	y: 3.0d,
+	text: [
+		"将大量废料盒，灌入氘氚燃料和不稳定维度气体后，在核辐射反应中诞生出了一种纯粹的物质——空晶体，它似乎能承载很多奇异的能量。"
+	],
+	dependencies: [
+		"3cf0e928",
+		"28b9241d",
+		"714c423a"
+	],
+	tasks: [{
+		uid: "620d2954",
+		type: "item",
+		items: [{
+			item: "mekanism:emptycrystals"
+		}]
+	}]
+}

@@ -1,0 +1,17 @@
+{
+	x: -8.0d,
+	y: 18.0d,
+	text: [
+		"多用于林业自动农场设备的合成。"
+	],
+	dependencies: [
+		"99a1fb91"
+	],
+	tasks: [{
+		uid: "acabb20d",
+		type: "item",
+		items: [{
+			item: "forestry:flexible_casing"
+		}]
+	}]
+}

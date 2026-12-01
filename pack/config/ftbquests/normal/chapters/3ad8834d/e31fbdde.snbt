@@ -1,0 +1,43 @@
+{
+	title: "模块化输入与输出",
+	x: -14.0d,
+	y: 11.0d,
+	text: [
+		"这些是模块化多方块结构最高级的输入输出端口，分别对应物品、流体和能量。",
+		"",
+		"如果你材料储备不足的话，可以优先做它们的下级版本。"
+	],
+	dependencies: [
+		"1ab16185"
+	],
+	tasks: [{
+		uid: "88b40cd5",
+		type: "item",
+		items: [{
+			item: "modularmachinery:blockinputbus 1 6"
+		},
+		{
+			item: "modularmachinery:blockoutputbus 1 6"
+		}]
+	},
+	{
+		uid: "d25b390d",
+		type: "item",
+		items: [{
+			item: "modularmachinery:blockfluidinputhatch 1 7"
+		},
+		{
+			item: "modularmachinery:blockfluidoutputhatch 1 7"
+		}]
+	},
+	{
+		uid: "730e2318",
+		type: "item",
+		items: [{
+			item: "modularmachinery:blockenergyinputhatch 1 7"
+		},
+		{
+			item: "modularmachinery:blockenergyoutputhatch 1 7"
+		}]
+	}]
+}

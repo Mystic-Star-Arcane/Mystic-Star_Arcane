@@ -1,0 +1,23 @@
+{
+	x: -8.0d,
+	y: -5.5d,
+	description: "一对鸳鸯因爱而死",
+	text: [
+		"消耗魔力种植神秘花。",
+		"",
+		"速速长大吧！如果你缺神秘花……"
+	],
+	dependencies: [
+		"1b2e90eb"
+	],
+	tasks: [{
+		uid: "7ca19195",
+		type: "item",
+		items: [{
+			id: "botania:specialflower",
+			tag: {
+				type: "jadedAmaranthus"
+			}
+		}]
+	}]
+}

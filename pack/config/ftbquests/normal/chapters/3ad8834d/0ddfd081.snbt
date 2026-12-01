@@ -1,0 +1,21 @@
+{
+	title: "改造站",
+	x: 19.5d,
+	y: -1.0d,
+	text: [
+		"你发现钋球搭配不同的材料可以制作出各种升级单元，这些升级单元能像原版附魔一样，给独特的meka装备不断加装效果和功能。",
+		"",
+		"在此条件下，你设计出改造站，这是用于将升级单元安装至Meka套装、工具、武器的关键工作台。"
+	],
+	dependencies: [
+		"ac14ab9b"
+	],
+	tasks: [{
+		uid: "e30cc6b8",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock4 1 11"
+		}],
+		ignore_nbt: 1b
+	}]
+}

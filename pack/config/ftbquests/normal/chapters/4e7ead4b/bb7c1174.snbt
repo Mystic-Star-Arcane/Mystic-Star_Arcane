@@ -1,0 +1,23 @@
+{
+	x: -1.5d,
+	y: -8.0d,
+	text: [
+		"汲取虚空之力的植物。"
+	],
+	dependencies: [
+		"e430bc83"
+	],
+	tasks: [{
+		uid: "00216007",
+		type: "item",
+		items: [{
+			item: "minecraft:chorus_flower"
+		}]
+	}],
+	rewards: [{
+		uid: "ed1a59b1",
+		type: "item",
+		item: "minecraft:chorus_flower",
+		count: 4
+	}]
+}

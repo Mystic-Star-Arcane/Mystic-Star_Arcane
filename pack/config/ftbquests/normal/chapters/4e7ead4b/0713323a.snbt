@@ -1,0 +1,21 @@
+{
+	title: "雪怪洞窟",
+	x: 16.0d,
+	y: 2.0d,
+	text: [
+		"你在前往冰川之上的路途中偶遇到一些洞窟，里面是密密麻麻的大小雪怪。",
+		"",
+		"其实你不想这样的，但它们的毛真得十分暖和……"
+	],
+	dependencies: [
+		"f458eda6"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "631d44c5",
+		type: "kill",
+		icon: "twilightforest:alpha_fur",
+		entity: "twilightforest:yeti_alpha",
+		value: 1L
+	}]
+}

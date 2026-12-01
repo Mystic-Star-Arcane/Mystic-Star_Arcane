@@ -1,0 +1,27 @@
+{
+	title: "买卖之道",
+	x: -10.0d,
+	y: 5.0d,
+	text: [
+		"农贸市场很好用，可以用原版绿宝石购买作物种子，果树树苗，还能买原版的动物生成蛋。",
+		"",
+		"相反，出货箱用于用农产品交换绿宝石，通常是32换1，前期用它获得绿宝石很不错。"
+	],
+	dependencies: [
+		"5db1c596"
+	],
+	tasks: [{
+		uid: "f242b14f",
+		type: "item",
+		items: [{
+			item: "harvestcraft:market"
+		}]
+	},
+	{
+		uid: "91bb3f64",
+		type: "item",
+		items: [{
+			item: "harvestcraft:shippingbin"
+		}]
+	}]
+}

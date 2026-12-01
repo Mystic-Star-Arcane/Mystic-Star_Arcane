@@ -1,0 +1,20 @@
+{
+	title: "致密无限水",
+	x: -6.5d,
+	y: 14.0d,
+	text: [
+		"无限水的低级形态产出速率都太慢了，更推荐大家做出它的最高形态，致密无限水。",
+		"",
+		"致密无限水的缓存容量为76800mB，产出速率为640mB/t，前期可观。"
+	],
+	dependencies: [
+		"ec985864"
+	],
+	tasks: [{
+		uid: "76c44b2e",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:water_source_dense"
+		}]
+	}]
+}

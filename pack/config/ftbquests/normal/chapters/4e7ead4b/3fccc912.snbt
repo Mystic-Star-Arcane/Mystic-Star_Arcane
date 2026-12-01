@@ -1,0 +1,20 @@
+{
+	x: -1.0d,
+	y: 6.0d,
+	dependencies: [
+		"4b2e2978"
+	],
+	tasks: [{
+		uid: "ebd5c6f4",
+		type: "item",
+		items: [{
+			item: "minecraft:coal"
+		}]
+	}],
+	rewards: [{
+		uid: "80614319",
+		type: "item",
+		item: "minecraft:coal_ore",
+		count: 32
+	}]
+}

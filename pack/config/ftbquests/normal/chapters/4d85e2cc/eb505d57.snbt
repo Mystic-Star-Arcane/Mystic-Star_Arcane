@@ -1,0 +1,20 @@
+{
+	title: "虚域风景",
+	x: 13.0d,
+	y: 0.5d,
+	text: [
+		"这里除了遍布的虚空石和腐化外，竟然还有神秘的堡垒？",
+		"",
+		"或许你携带着元动能量的法师护手能解开它的大门。"
+	],
+	dependencies: [
+		"44181fd3"
+	],
+	tasks: [{
+		uid: "4f8617e3",
+		type: "item",
+		items: [{
+			item: "thaumicaugmentation:stone"
+		}]
+	}]
+}

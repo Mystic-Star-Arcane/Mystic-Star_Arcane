@@ -1,0 +1,20 @@
+{
+	title: "世界之最",
+	x: 6.5d,
+	y: 0.5d,
+	description: "汝掌心中者，寰宇之力也。",
+	text: [
+		"五彩斑斓？律动？金属锭？将无尽之力化为心中最熟悉的形状，你的第一枚彩虹铁诞生了哟~"
+	],
+	dependencies: [
+		"7c18ba16",
+		"c12be764"
+	],
+	tasks: [{
+		uid: "421021d0",
+		type: "item",
+		items: [{
+			item: "avaritia:resource 1 6"
+		}]
+	}]
+}

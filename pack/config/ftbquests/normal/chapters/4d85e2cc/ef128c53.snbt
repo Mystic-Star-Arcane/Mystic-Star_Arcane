@@ -1,0 +1,20 @@
+{
+	title: "元始虹吸器",
+	x: 0.0d,
+	y: 10.5d,
+	text: [
+		"元始虹吸器可以从附近的咒波裂隙中汲取虚空之力，形成元始晶粒，这可能是获得第一颗元始晶粒的唯一法。",
+		"",
+		"显而易见，这是利用虚空吸管改装的结果，它来自“神秘奇境非官方版”。"
+	],
+	dependencies: [
+		"5ad8b13e"
+	],
+	tasks: [{
+		uid: "1530241b",
+		type: "item",
+		items: [{
+			item: "thaumicwonders:primordial_siphon"
+		}]
+	}]
+}

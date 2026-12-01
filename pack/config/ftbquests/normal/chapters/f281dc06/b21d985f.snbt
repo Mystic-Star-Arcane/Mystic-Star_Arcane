@@ -1,0 +1,20 @@
+{
+	title: "林业扳手",
+	x: -6.0d,
+	y: 17.0d,
+	text: [
+		"林业中的设备可以用它改变方向，按住shift右击可旋转方块。",
+		"",
+		"但是，它无法用于拆除工业时代2的机器。"
+	],
+	dependencies: [
+		"cdbfef67"
+	],
+	tasks: [{
+		uid: "cce230ce",
+		type: "item",
+		items: [{
+			item: "forestry:wrench"
+		}]
+	}]
+}

@@ -1,0 +1,13 @@
+name = "Thaumcraft Aspect Annotations"
+filename = "thaumcraftaspectannotations-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b47e7273bbc7d3f913bbcaeb056bee84c7b6f704"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8674228
+project-id = 1651568

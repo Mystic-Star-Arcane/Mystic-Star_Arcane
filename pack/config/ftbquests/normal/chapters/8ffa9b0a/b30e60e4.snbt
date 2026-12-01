@@ -1,0 +1,18 @@
+{
+	x: -3.0d,
+	y: -1.0d,
+	text: [
+		"工程师护目镜可以戴在头上使用。",
+		"这只是一个装饰品。"
+	],
+	dependencies: [
+		"acaa4808"
+	],
+	tasks: [{
+		uid: "ffd025ef",
+		type: "item",
+		items: [{
+			item: "contenttweaker:goggles"
+		}]
+	}]
+}

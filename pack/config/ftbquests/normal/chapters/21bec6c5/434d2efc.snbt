@@ -1,0 +1,27 @@
+{
+	title: "包层线缆",
+	x: 8.5d,
+	y: -6.0d,
+	text: [
+		"感觉玻璃线缆细小而脆弱？那你可以试试它的升级版——包层线缆。包层线缆是渲染压力最小的ae2线缆，推荐大量使用。",
+		"",
+		"包层线缆与玻璃线缆功能一致，属于细线缆，只是材质变了而已，唯一特别的是，粗线缆的制作需要包层线缆，你可以理解为只有包层线缆才能更好地捆在一起。"
+	],
+	dependencies: [
+		"aef053fe"
+	],
+	tasks: [{
+		uid: "164e93da",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:part 1 36"
+		}]
+	},
+	{
+		uid: "0a2d1677",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:part 1 516"
+		}]
+	}]
+}

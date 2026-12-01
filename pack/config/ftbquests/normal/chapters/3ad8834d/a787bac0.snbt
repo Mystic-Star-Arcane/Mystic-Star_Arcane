@@ -1,0 +1,36 @@
+{
+	title: "蒸馏塔的特殊外壳组件",
+	x: 8.0d,
+	y: 7.0d,
+	text: [
+		"蒸馏塔的外壳上还可以安装一些特殊组件。",
+		"",
+		"其具体作用如下：",
+		"",
+		"重沸装置——只能布置于非棱的底面上，每个会额外耗能，布满获得最高50%的效率加成。",
+		"",
+		"回流装置——只能布置于非棱的顶面上，不耗能，布满获得最高50%的效率加成。",
+		"",
+		"布液装置——只能布置于非棱的顶面上，不耗能，布满获得最高33.3%的效率加成。（回流装置表示这是个渣渣。）"
+	],
+	dependencies: [
+		"e1235b38"
+	],
+	tasks: [{
+		uid: "66fe5647",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:distiller_reboiling_unit"
+		}]
+	},
+	{
+		uid: "f890555b",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:distiller_reflux_unit"
+		},
+		{
+			item: "nuclearcraft:distiller_liquid_distributor"
+		}]
+	}]
+}

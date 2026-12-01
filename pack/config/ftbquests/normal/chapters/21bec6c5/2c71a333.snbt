@@ -1,0 +1,28 @@
+{
+	title: "致密能量缓存",
+	x: 10.0d,
+	y: -1.0d,
+	text: [
+		"如之前所说，致密能源元件就是8个能源元件的合一形态，能储存1.6MAE的能量，在前期制作是有点贵的。"
+	],
+	dependencies: [
+		"cf62e8da",
+		"f29f5a84"
+	],
+	tasks: [{
+		uid: "73990c5c",
+		type: "item",
+		items: [{
+			id: "appliedenergistics2:dense_energy_cell",
+			tag: {}
+		}]
+	}],
+	rewards: [{
+		uid: "4f39ba72",
+		type: "item",
+		item: {
+			id: "appliedenergistics2:dense_energy_cell",
+			tag: {}
+		}
+	}]
+}

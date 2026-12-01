@@ -1,0 +1,13 @@
+name = "Crafter Backport (Forge / Fabric)"
+filename = "crafter-1.0.0.1-1.12.2-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "99d8aabda404089499be27c7d91212a0036cb61d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8977830
+project-id = 1710605

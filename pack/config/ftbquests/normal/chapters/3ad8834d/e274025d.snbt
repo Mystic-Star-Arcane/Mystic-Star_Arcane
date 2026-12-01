@@ -1,0 +1,21 @@
+{
+	title: "结晶（五倍矿其三）",
+	x: 4.0d,
+	y: -3.5d,
+	text: [
+		"化学结晶器的主要作用是能纯净矿物浆液（化学品）加工成矿物晶体（固体）。"
+	],
+	dependencies: [
+		"7e8982c9",
+		"797d24fe"
+	],
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "d9627f1d",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock2 1 8"
+		}],
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,75 @@
+{
+	title: "超级食物",
+	x: -14.0d,
+	y: 5.0d,
+	text: [
+		"这些是食物中最顶级的存在，它们提供庞大的饱食度的同时，还会提供较强的buff。",
+		"",
+		"来吧，让上天知道你是厨艺打破常理的存在！"
+	],
+	dependencies: [
+		"2a312c1e"
+	],
+	tasks: [{
+		uid: "18fbb287",
+		type: "item",
+		items: [{
+			item: "harvestcraft:southernstylebreakfastitem"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "510ea656",
+		type: "item",
+		items: [{
+			item: "harvestcraft:meatfeastpizzaitem"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "1acff375",
+		type: "item",
+		items: [{
+			item: "harvestcraft:thankfuldinneritem"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "bd5bedb3",
+		type: "item",
+		items: [{
+			item: "harvestcraft:koreandinneritem"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "a40c6b5e",
+		type: "item",
+		items: [{
+			item: "harvestcraft:gourmetvenisonburgeritem"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "0a581bcf",
+		type: "item",
+		items: [{
+			item: "harvestcraft:minerstewitem"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "129dc5e8",
+		type: "item",
+		items: [{
+			item: "harvestcraft:cornedbeefbreakfastitem"
+		}],
+		consume_items: 1b
+	}],
+	rewards: [{
+		uid: "8925d665",
+		type: "item",
+		item: "deepmoblearning:glitch_heart",
+		count: 32
+	}]
+}

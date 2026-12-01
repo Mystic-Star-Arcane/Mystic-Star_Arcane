@@ -1,0 +1,52 @@
+{
+	title: "工厂升级安装器",
+	x: -2.5d,
+	y: 2.5d,
+	text: [
+		"工厂升级安装器本质上是简化机器升级套娃合成操作的升级卡。（不过要多消耗一个木板）",
+		"",
+		"手持工厂安装器SHIFT右击相应的低一个等级的机器和储罐，即可将其提升到安装器对应的等级。",
+		"",
+		"令人开心的是，mekceu提供了复合升级安装套件，类比于te5的谐振转换套件，可将机器一步升级到终极等级。（曾今为了把一堆机器升到终极，要右键每个机器四次，现在，手被解放啦！）"
+	],
+	dependencies: [
+		"893333a0"
+	],
+	tasks: [{
+		uid: "74ba3c08",
+		type: "item",
+		items: [{
+			item: "mekanism:tierinstaller"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "c4383b4a",
+		type: "item",
+		items: [{
+			item: "mekanism:tierinstaller 1 1"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "9bfeb7d3",
+		type: "item",
+		items: [{
+			item: "mekanism:tierinstaller 1 2"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "c39db7f7",
+		type: "item",
+		items: [{
+			item: "mekanism:tierinstaller 1 3"
+		}],
+		consume_items: 1b
+	}],
+	rewards: [{
+		uid: "390b95cd",
+		type: "item",
+		item: "mekceumoremachine:compositetierinstaller"
+	}]
+}

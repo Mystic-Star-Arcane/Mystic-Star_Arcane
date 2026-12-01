@@ -1,0 +1,19 @@
+{
+	disable_toast: 1b,
+	x: -5.0d,
+	y: -5.5d,
+	shape: "gear",
+	text: [
+		"泰拉凝聚板原本是专门用于合成泰拉钢的工具。"
+	],
+	dependencies: [
+		"3d1b2256"
+	],
+	tasks: [{
+		uid: "8d821c8c",
+		type: "item",
+		items: [{
+			item: "botania:terraplate"
+		}]
+	}]
+}

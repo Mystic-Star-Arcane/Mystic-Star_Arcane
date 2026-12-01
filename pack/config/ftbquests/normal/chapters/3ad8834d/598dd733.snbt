@@ -1,0 +1,20 @@
+{
+	title: "溶解（五倍矿其一）",
+	x: 5.0d,
+	y: -6.0d,
+	text: [
+		"化学溶解室是消耗硫酸的大户，主要用于用硫酸溶解矿物，形成对应的矿物浆液，不过此浆液是化学品，而非流体。"
+	],
+	dependencies: [
+		"7adc9004"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "3ea11ff1",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock2 1 6"
+		}],
+		ignore_nbt: 1b
+	}]
+}

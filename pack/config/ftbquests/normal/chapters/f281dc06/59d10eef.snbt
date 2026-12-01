@@ -1,0 +1,41 @@
+{
+	title: "KFC,v50,懂？",
+	x: -14.0d,
+	y: 3.0d,
+	text: [
+		"上天喜欢吃这个，来笔交易吧？"
+	],
+	dependencies: [
+		"2a312c1e"
+	],
+	tasks: [{
+		uid: "001c6740",
+		type: "item",
+		items: [{
+			item: "harvestcraft:friedfeastitem"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "e810a0b1",
+		type: "item",
+		items: [{
+			item: "harvestcraft:delightedmealitem"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "7d7e50b5",
+		type: "item",
+		items: [{
+			item: "harvestcraft:paradiseburgeritem"
+		}],
+		consume_items: 1b
+	}],
+	rewards: [{
+		uid: "95c599cc",
+		type: "item",
+		item: "deepmoblearning:glitch_heart",
+		count: 16
+	}]
+}

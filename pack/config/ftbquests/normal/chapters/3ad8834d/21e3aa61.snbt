@@ -1,0 +1,23 @@
+{
+	title: "氧化",
+	x: -1.0d,
+	y: -5.0d,
+	text: [
+		"化学氧化机主要用于将部分固体材料通过空气直接氧化为其氧化态化学品。",
+		"",
+		"其实它主要就两个作用，其一是生产二氧化硫，以制造硫酸；其二是生产氧化铀，以制造裂变燃料。"
+	],
+	dependencies: [
+		"d8846797",
+		"8639d6d6"
+	],
+	dependency_requirement: "one_completed",
+	tasks: [{
+		uid: "328a8c19",
+		type: "item",
+		items: [{
+			item: "mekanism:machineblock2 1 1"
+		}],
+		ignore_nbt: 1b
+	}]
+}

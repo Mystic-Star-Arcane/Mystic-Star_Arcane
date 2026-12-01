@@ -1,0 +1,27 @@
+{
+	title: "铲除祸害",
+	x: 18.0d,
+	y: 0.0d,
+	text: [
+		"九头蛇潜伏于沼泽林的深处，为这个水滩生态园带来了火焰与灾难。",
+		"",
+		"真是无法无天，让它知道是它的头长得快还是你的手砍得快！"
+	],
+	dependencies: [
+		"7270a416"
+	],
+	hide: 1b,
+	tasks: [{
+		uid: "9c26491b",
+		type: "kill",
+		icon: "twilightforest:trophy 1 2",
+		entity: "twilightforest:hydra",
+		value: 1L
+	}],
+	rewards: [{
+		uid: "a97d46e8",
+		type: "item",
+		item: "twilightforest:trophy_pedestal",
+		count: 4
+	}]
+}

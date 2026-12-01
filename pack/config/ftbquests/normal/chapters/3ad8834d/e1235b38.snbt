@@ -1,0 +1,39 @@
+{
+	title: "蒸馏塔的内部组件",
+	x: 8.0d,
+	y: 8.0d,
+	text: [
+		"蒸馏塔内部主要由层层相扣的筛网和筛板组成。",
+		"",
+		"搭建指南如下：",
+		"",
+		"筛网组件和筛板必须满足上下层放置，即筛板层上方必须要有筛网组件层，且同层方块必须相同（空气也是方块）。",
+		"",
+		"每个筛板与其上方所有筛网组件称为1个筛板组合，蒸馏塔基础效率等于其中所有筛板组合的效率之和。",
+		"",
+		"“一层筛网组件一层筛板”的完全填充结构，蒸馏塔基础效率最高。"
+	],
+	dependencies: [
+		"b2bf2406"
+	],
+	tasks: [{
+		uid: "66ddf35d",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:machine_sieve_assembly"
+		},
+		{
+			item: "nuclearcraft:machine_sieve_assembly 1 1"
+		},
+		{
+			item: "nuclearcraft:machine_sieve_assembly 1 2"
+		}]
+	},
+	{
+		uid: "ad6a2d03",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:distiller_sieve_tray"
+		}]
+	}]
+}

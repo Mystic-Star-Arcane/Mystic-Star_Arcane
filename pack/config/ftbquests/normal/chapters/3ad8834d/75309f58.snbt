@@ -1,0 +1,32 @@
+{
+	title: "镅",
+	x: 17.0d,
+	y: 13.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"aa905c09"
+	],
+	tasks: [{
+		uid: "9ab8b784",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:americium"
+		}]
+	},
+	{
+		uid: "a851e5dd",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:americium 1 5"
+		}]
+	},
+	{
+		uid: "8044f6f3",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:americium 1 10"
+		}]
+	}]
+}

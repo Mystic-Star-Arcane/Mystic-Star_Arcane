@@ -1,0 +1,13 @@
+name = "Rebooter"
+filename = "`rebooter-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4da225aee7c570dc2d6a17f0229b75ab036a199e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8518809
+project-id = 1625784

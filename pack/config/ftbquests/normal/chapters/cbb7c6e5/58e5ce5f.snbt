@@ -1,0 +1,29 @@
+{
+	title: "开启死亡不掉落",
+	x: 3.0d,
+	y: 0.0d,
+	text: [
+		"为了防止发生人财两空的悲剧，点击复选标记可开启死亡不掉落。",
+		"",
+		"如果你想开的话…",
+		"",
+		"这是全局生效的。"
+	],
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"94965f3c"
+	],
+	tasks: [{
+		uid: "813f6f68",
+		type: "checkmark",
+		title: "开启死亡不掉落"
+	}],
+	rewards: [{
+		uid: "85bc20ad",
+		type: "command",
+		title: "开启死亡不掉落",
+		icon: "minecraft:red_flower",
+		auto: "enabled",
+		command: "/gamerule keepInventory true"
+	}]
+}

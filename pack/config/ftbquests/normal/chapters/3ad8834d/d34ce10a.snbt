@@ -1,0 +1,31 @@
+{
+	title: "热交换器的内部组件",
+	x: 10.5d,
+	y: 7.0d,
+	text: [
+		""
+	],
+	dependencies: [
+		"2f23aeb7"
+	],
+	tasks: [{
+		uid: "f10bd361",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:heat_exchanger_tube_copper"
+		},
+		{
+			item: "nuclearcraft:heat_exchanger_tube_hard_carbon"
+		},
+		{
+			item: "nuclearcraft:heat_exchanger_tube_thermoconducting"
+		}]
+	},
+	{
+		uid: "f09d6b3f",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:heat_exchanger_baffle"
+		}]
+	}]
+}

@@ -1,0 +1,31 @@
+{
+	title: "奥术注魔",
+	icon: "thaumcraft:infusion_matrix",
+	x: 5.0d,
+	y: 0.5d,
+	shape: "gear",
+	text: [
+		"注魔祭坛用于神秘6的奥术注魔，是合成神秘高级材料和装备的重要装置。",
+		"",
+		"注魔祭坛可按魔导手册上图示进行搭建，撒完世界盐成型后，使用法师护手右击符文矩阵即可启动注魔祭坛。",
+		"",
+		"当然，为了更安全便携地注魔，推荐带上揭示之护目镜。"
+	],
+	dependencies: [
+		"0b55c7c8"
+	],
+	tasks: [{
+		uid: "19ca75b2",
+		type: "item",
+		items: [{
+			item: "thaumcraft:infusion_matrix"
+		}]
+	},
+	{
+		uid: "51cd8f4b",
+		type: "item",
+		items: [{
+			item: "thaumcraft:pedestal_arcane"
+		}]
+	}]
+}

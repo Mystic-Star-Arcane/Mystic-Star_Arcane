@@ -1,0 +1,27 @@
+{
+	title: "镎",
+	x: 13.0d,
+	y: 13.0d,
+	text: [
+		"你可以从枯竭的核燃料中分离出很多新奇的元素，它们往往有着更高的辐射，当然，它们也有着更强的裂变能力，能制作出更独特的核燃料。",
+		"",
+		"从镎开始，寻找那最终的结果吧！"
+	],
+	dependencies: [
+		"70ed79b3"
+	],
+	tasks: [{
+		uid: "ff1dfb3c",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:neptunium"
+		}]
+	},
+	{
+		uid: "94a56be3",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:neptunium 1 5"
+		}]
+	}]
+}

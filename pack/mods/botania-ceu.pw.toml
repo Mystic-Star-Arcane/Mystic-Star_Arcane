@@ -1,0 +1,13 @@
+name = "Botania CEu"
+filename = "botania-r1.10-377.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f014b42dab1c2d5e6fd8371df7d503a0876b86f9"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9249272
+project-id = 1179448

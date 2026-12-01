@@ -1,0 +1,13 @@
+name = "AE2 Cell Render"
+filename = "ae2cellrender-2.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "23dd028579a0c6aacc3135216d37afdb815db6a4"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8362112
+project-id = 1493498

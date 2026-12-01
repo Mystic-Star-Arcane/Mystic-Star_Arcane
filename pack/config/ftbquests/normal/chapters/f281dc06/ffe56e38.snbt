@@ -1,0 +1,25 @@
+{
+	title: "贤者",
+	x: 9.0d,
+	y: 11.0d,
+	text: [
+		"魔辉丝线是专精职业——贤者的核心魔法材料，只能通过打开战利品箱子小概率获得。",
+		"",
+		"魔辉丝线主要用于将巫师防具升级为贤者防具，其次级材料则用于打造其它贤者装备。",
+		"",
+		"贤者防具的主要效果：",
+		"更高的高级附魔权重、更高的魔力消耗减免。"
+	],
+	dependencies: [
+		"a63db24a"
+	],
+	tasks: [{
+		uid: "5e0c7c6e",
+		type: "item",
+		items: [{
+			item: "ebwizardry:resplendent_thread"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

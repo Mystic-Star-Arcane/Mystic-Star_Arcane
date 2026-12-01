@@ -1,0 +1,25 @@
+{
+	title: "冰火元素粉",
+	x: -6.0d,
+	y: -8.0d,
+	text: [
+		"元素粉是利用元素棒、红石和对应材料制成的高级合成材料，其中的炽焱粉和凛冰粉最为重要。"
+	],
+	dependencies: [
+		"87eb1b74"
+	],
+	tasks: [{
+		uid: "ebf41a8c",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:material 1 1025"
+		}]
+	},
+	{
+		uid: "c3430b50",
+		type: "item",
+		items: [{
+			item: "thermalfoundation:material 1 1024"
+		}]
+	}]
+}

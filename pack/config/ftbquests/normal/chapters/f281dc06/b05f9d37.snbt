@@ -1,0 +1,39 @@
+{
+	title: "部件组装",
+	x: 4.0d,
+	y: 1.0d,
+	text: [
+		"想要组装出一把完整的匠魂工具，所需的部件当然不止一个，这同样适用于匠魂盔甲的制作。",
+		"",
+		"当凑齐部件后，即可在工具装配台上手搓成型。",
+		"",
+		"一把完整工具的基础数值属性和词条特性，也是由构成它的部件共同决定的。",
+		"",
+		"所以，想要搭配出自己所想要的最好的工具，了解所有材料的特性是必不可少的，可以参考匠魂宝典自由考量哦。"
+	],
+	dependencies: [
+		"81f29e01"
+	],
+	tasks: [{
+		uid: "7231f046",
+		type: "item",
+		items: [{
+			id: "tconstruct:binding",
+			tag: {
+				Material: "wood"
+			}
+		}],
+		ignore_nbt: 1b
+	},
+	{
+		uid: "bae76d28",
+		type: "item",
+		items: [{
+			id: "tconstruct:tool_rod",
+			tag: {
+				Material: "wood"
+			}
+		}],
+		ignore_nbt: 1b
+	}]
+}

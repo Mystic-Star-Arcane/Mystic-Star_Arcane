@@ -1,0 +1,26 @@
+{
+	title: "稳步求生",
+	x: -1.0d,
+	y: 2.0d,
+	shape: "diamond",
+	text: [
+		"活着就是胜利……"
+	],
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"94965f3c"
+	],
+	tasks: [{
+		uid: "bcba3fdb",
+		type: "stat",
+		icon: "minecraft:totem_of_undying",
+		stat: "stat.timeSinceDeath",
+		value: 10000
+	}],
+	rewards: [{
+		uid: "8404bbd1",
+		type: "item",
+		item: "minecraft:diamond_block",
+		count: 8
+	}]
+}

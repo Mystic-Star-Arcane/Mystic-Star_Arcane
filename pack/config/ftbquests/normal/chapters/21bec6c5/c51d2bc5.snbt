@@ -1,0 +1,23 @@
+{
+	title: "水晶粉碎1",
+	x: 6.0d,
+	y: -5.0d,
+	text: [
+		"粉末与对应普通水晶的转化比一般都是1：1。",
+		"",
+		"可惜的是，ae2模组本身只有一个石英磨具用来磨粉，而且还是手动的，所以想要提高磨粉效率，只能用其它模组的设备。"
+	],
+	dependencies: [
+		"041af502"
+	],
+	tasks: [{
+		uid: "d06a6dc0",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:material 1 2"
+		},
+		{
+			item: "nuclearcraft:gem_dust 1 2"
+		}]
+	}]
+}

@@ -1,0 +1,58 @@
+{
+	title: "黄色多方块机器通用的外壳组件",
+	x: 8.0d,
+	y: 11.0d,
+	text: [
+		"nco有很多多方块机器，其中以黄色结构方块为通用的，就有蒸馏塔、电解池、渗透器这三种。",
+		"",
+		"这些外壳组件的具体作用如下：",
+		"",
+		"大型机器外壳——用作棱和面，且棱上只能放置它；",
+		"",
+		"大型机器观察窗——用作面；",
+		"",
+		"大型机器处理端口——放置于面，输入原料/输出产物，多功能工具右键切换状态；",
+		"",
+		"大型机器能量端口——放置于面，输入能量；",
+		"",
+		"大型机器红石端口——放置于面，代替控制器接收红石信号；"
+	],
+	dependencies: [
+		"766389da"
+	],
+	tasks: [{
+		uid: "e2ef6876",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:machine_frame"
+		}]
+	},
+	{
+		uid: "9db0175e",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:machine_glass"
+		}]
+	},
+	{
+		uid: "b5d2ab4e",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:machine_process_port"
+		}]
+	},
+	{
+		uid: "fac53484",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:machine_power_port"
+		}]
+	},
+	{
+		uid: "65674202",
+		type: "item",
+		items: [{
+			item: "nuclearcraft:machine_redstone_port"
+		}]
+	}]
+}

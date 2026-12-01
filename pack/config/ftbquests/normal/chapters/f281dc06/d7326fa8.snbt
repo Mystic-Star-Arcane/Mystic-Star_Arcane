@@ -1,0 +1,19 @@
+{
+	x: -11.0d,
+	y: 13.0d,
+	text: [
+		"消耗蜂蜜滴探查某一个体基因与性状的工具，十分的重要。"
+	],
+	dependencies: [
+		"8da57550"
+	],
+	tasks: [{
+		uid: "49a058ce",
+		type: "item",
+		items: [{
+			item: "forestry:portable_alyzer"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

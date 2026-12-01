@@ -1,0 +1,25 @@
+{
+	title: "红石兵工厂",
+	x: -7.0d,
+	y: -5.0d,
+	text: [
+		"红石琥珀金和红石水晶是来自于红石兵工厂这一模组的材料，该模组与热力系列联系紧密，可视为对热力系列材料和装备的补充。"
+	],
+	dependencies: [
+		"9a0dcf25"
+	],
+	tasks: [{
+		uid: "d8e9c0c0",
+		type: "item",
+		items: [{
+			item: "redstonearsenal:material 1 32"
+		}]
+	},
+	{
+		uid: "15accbe2",
+		type: "item",
+		items: [{
+			item: "redstonearsenal:material 1 160"
+		}]
+	}]
+}

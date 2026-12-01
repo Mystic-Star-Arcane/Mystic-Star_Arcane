@@ -1,0 +1,18 @@
+{
+	title: "灵魂框架",
+	x: -10.0d,
+	y: 5.0d,
+	text: [
+		"灵魂机器框架是简易机器框架的特化版，可用于制作独特的灵魂加工机器。"
+	],
+	dependencies: [
+		"750db6cd"
+	],
+	tasks: [{
+		uid: "87eb28e7",
+		type: "item",
+		items: [{
+			item: "enderio:item_material 1 53"
+		}]
+	}]
+}

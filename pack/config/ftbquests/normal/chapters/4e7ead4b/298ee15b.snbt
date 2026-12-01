@@ -1,0 +1,33 @@
+{
+	title: "原始“农业”",
+	x: -3.5d,
+	y: 1.0d,
+	text: [
+		"还是村庄物资多。"
+	],
+	dependencies: [
+		"b43149fc"
+	],
+	tasks: [{
+		uid: "e94b670f",
+		type: "item",
+		items: [{
+			item: "minecraft:wheat_seeds"
+		},
+		{
+			item: "minecraft:beetroot_seeds"
+		},
+		{
+			item: "minecraft:potato"
+		},
+		{
+			item: "minecraft:carrot"
+		}]
+	}],
+	rewards: [{
+		uid: "1160b3ae",
+		type: "item",
+		item: "minecraft:dye 1 15",
+		count: 64
+	}]
+}

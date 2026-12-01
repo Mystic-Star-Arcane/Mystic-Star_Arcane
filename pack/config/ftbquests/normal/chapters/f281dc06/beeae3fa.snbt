@@ -1,0 +1,27 @@
+{
+	x: 7.0d,
+	y: 21.0d,
+	text: [
+		"从模拟室获得相应的原始生物物质后，你就需要战利品制造机将原始物质转化为你想要的掉落物。",
+		"",
+		"这个过程消耗能量和原始生物物质。",
+		"",
+		"战利品制造机也可以用管道进行自动化，其上方用于物品输入，其它侧用于成品输出。",
+		"鉴于还要输入能量，xnet将是个不错的选择。"
+	],
+	dependencies: [
+		"35ed7344"
+	],
+	tasks: [{
+		uid: "a19d6f8b",
+		type: "item",
+		items: [{
+			item: "deepmoblearning:extraction_chamber"
+		}]
+	}],
+	rewards: [{
+		uid: "4e71ad90",
+		type: "item",
+		item: "deepmoblearning:extraction_chamber"
+	}]
+}

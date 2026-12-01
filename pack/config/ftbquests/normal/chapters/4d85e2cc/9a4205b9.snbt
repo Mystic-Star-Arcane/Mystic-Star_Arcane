@@ -1,0 +1,19 @@
+{
+	x: 12.0d,
+	y: 7.5d,
+	text: [
+		"封包神秘炼金塔是自动化坩埚合成的关键设备，需要放置在底部有热源的坩埚上。",
+		"",
+		"它的使用不会产生任何咒波。"
+	],
+	dependencies: [
+		"939f7a15"
+	],
+	tasks: [{
+		uid: "52a11f72",
+		type: "item",
+		items: [{
+			item: "packagedthaumic:crucible_crafter"
+		}]
+	}]
+}

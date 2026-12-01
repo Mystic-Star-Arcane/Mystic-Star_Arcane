@@ -1,0 +1,14 @@
+{
+	x: 20.0d,
+	y: 1.0d,
+	dependencies: [
+		"ebb6521c"
+	],
+	tasks: [{
+		uid: "90708303",
+		type: "item",
+		items: [{
+			item: "moretcon:spacetimedisruptionpowder"
+		}]
+	}]
+}
