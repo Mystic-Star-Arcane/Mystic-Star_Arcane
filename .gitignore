@@ -7,6 +7,7 @@
 !/ServerLauncher.java
 !/StartServer.cmd
 !/StartServer.sh
+!/server.properties
 !/mods-lock.tsv
 !/pack/
 !/licenses/
