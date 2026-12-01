@@ -7,6 +7,9 @@ Thumbs.db
 /minecraft/OpenComputersMod-1.8.9a-53-libjnlua53-windows-x86_64.dll
 /minecraft/OpenComputersMod-1.8.9a-54-libjnlua54-windows-x86_64.dll
 /minecraft/config/cleanroom_load_timings.dat
+/minecraft/config/customloadingscreen_timings.nbt
+/minecraft/config/stellarcore_*_cache_*.dat
+/minecraft/config/tconstruct_oredictcache.dat
 /minecraft/cache/
 /minecraft/logs/
 /minecraft/crash-reports/
