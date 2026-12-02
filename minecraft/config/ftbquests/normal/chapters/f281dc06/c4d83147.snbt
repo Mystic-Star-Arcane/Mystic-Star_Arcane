@@ -1,0 +1,64 @@
+{
+	title: "舒香",
+	x: -10.5d,
+	y: 4.0d,
+	text: [
+		"“香飘十里呀！”",
+		"",
+		"路过的食神似乎被你吸引，或许可以来笔交易？"
+	],
+	dependencies: [
+		"236ac5f4"
+	],
+	tasks: [{
+		uid: "b737f403",
+		type: "item",
+		items: [{
+			item: "farmersdelight:noodle_soup"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "78f27494",
+		type: "item",
+		items: [{
+			item: "farmersdelight:baked_cod_stew"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "12613837",
+		type: "item",
+		items: [{
+			item: "farmersdelight:pumpkin_soup"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "7dbbbd99",
+		type: "item",
+		items: [{
+			item: "farmersdelight:fried_rice"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "c516b820",
+		type: "item",
+		items: [{
+			item: "farmersdelight:chicken_soup"
+		}],
+		consume_items: 1b
+	}],
+	rewards: [{
+		uid: "3367a6b2",
+		type: "item",
+		item: "botania:manaresource 1 7"
+	},
+	{
+		uid: "674f79df",
+		type: "item",
+		item: "deepmoblearning:glitch_heart",
+		count: 4
+	}]
+}

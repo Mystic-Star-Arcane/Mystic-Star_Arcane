@@ -1,8 +1,13 @@
 {
 	title: "深度怪物学习",
-	icon: "deepmoblearning:deep_learner",
+	icon: {
+		id: "patchouli:guide_book",
+		tag: {
+			"patchouli:book": "deepmoblearning:book"
+		}
+	},
 	x: -4.0d,
-	y: 19.0d,
+	y: 16.5d,
 	shape: "square",
 	text: [
 		"深度怪物学习是专门用于自动化刷取生物掉落物的模组，但其开荒发展仍需要玩家亲身参与战斗来刷熟练度。",
@@ -14,9 +19,14 @@
 	dependencies: [
 		"94965f3c"
 	],
-	tasks: [{
-		uid: "6b615364",
-		type: "checkmark",
-		title: "深度怪物学习"
+	rewards: [{
+		uid: "3ce7b803",
+		type: "item",
+		item: {
+			id: "patchouli:guide_book",
+			tag: {
+				"patchouli:book": "deepmoblearning:book"
+			}
+		}
 	}]
 }

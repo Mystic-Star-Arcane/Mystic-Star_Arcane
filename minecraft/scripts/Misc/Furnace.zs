@@ -15,9 +15,6 @@ furnace.addRecipe(<farmers_future_delight:netherite_ingot>, <contenttweaker:dust
 //陨石粉-陨石
 furnace.addRecipe(<appliedenergistics2:sky_stone_block>,<appliedenergistics2:material:45>,1.0);
 
-//枯叶堆
-furnace.addRecipe(<suikecherry:leaf_litter>, <ore:treeLeaves>, 0.1);
-
 //焦黑砖
 furnace.addRecipe(<tconstruct:materials>, <contenttweaker:unshaped_seared_brick>, 0.0);
 

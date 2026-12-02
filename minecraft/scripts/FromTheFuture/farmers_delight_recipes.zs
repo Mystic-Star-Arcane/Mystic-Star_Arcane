@@ -172,7 +172,7 @@ registerCuttingBoardRecipe([<contenttweaker:refined_bare_glass>],[<contenttweake
 registerCuttingBoardRecipe([<minecraft:cobblestone>],[<botania:manaresource:21>,<botania:manaresource:21>], 1,[<tconstruct:mattock>],[1.0,0.6]);
 registerCuttingBoardRecipe([<tconstruct:soil>],[<contenttweaker:unshaped_seared_brick>*4], 1,[<minecraft:trapdoor>],[1.0]);
 registerCuttingBoardRecipe([<tconstruct:soil>],[<contenttweaker:unshaped_seared_brick>*5], 1,[<bamboodecor:bamboo_trapdoor>],[1.0]);
-registerCuttingBoardRecipe([<tconstruct:soil>],[<contenttweaker:unshaped_seared_brick>*9], 1,[<suikecherry:cherry_trapdoor>],[1.0]);
+registerCuttingBoardRecipe([<tconstruct:soil>],[<contenttweaker:unshaped_seared_brick>*9], 1,[<farmers_future_delight:cherry_trapdoor>],[1.0]);
 registerCuttingBoardRecipe([<tconstruct:soil>],[<contenttweaker:unshaped_seared_brick>*3], 1,[<farmers_future_delight:crimson_trapdoor>],[1.0]);
 registerCuttingBoardRecipe([<tconstruct:soil>],[<contenttweaker:unshaped_seared_brick>*3], 1,[<farmers_future_delight:warped_trapdoor>],[1.0]);
 registerCuttingBoardRecipe([<tconstruct:soil>],[<contenttweaker:unshaped_seared_brick>*3], 1,[<twilightforest:sort_trapdoor>],[1.0]);

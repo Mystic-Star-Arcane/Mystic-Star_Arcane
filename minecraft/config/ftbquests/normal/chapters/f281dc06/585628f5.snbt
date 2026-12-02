@@ -9,13 +9,6 @@
 		"c0d2bb59"
 	],
 	tasks: [{
-		uid: "4431fd91",
-		type: "item",
-		items: [{
-			item: "moretcon:itemsolarsteelsponge"
-		}]
-	},
-	{
 		uid: "f4a8fe6e",
 		type: "item",
 		items: [{

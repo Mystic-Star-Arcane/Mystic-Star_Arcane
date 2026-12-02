@@ -1,9 +1,9 @@
 {
-	title: "重要厨具",
-	x: -8.0d,
+	title: "无限水",
+	x: -5.0d,
 	y: 2.0d,
 	text: [
-		"水槽的制作挺麻烦的，所以，，，（小点声///）",
+		"水槽中含有无尽的水源，不仅能用于烹饪，还能用于庞大的工业体系供水，但水槽的制作初期是有点麻烦的，所以，，，（小点声///）",
 		"",
 		"厨柜可以勉强存点东西，而厨房转角纯装饰。"
 	],
@@ -23,14 +23,6 @@
 		items: [{
 			item: "cookingforblockheads:corner"
 		}]
-	},
-	{
-		uid: "3bc61664",
-		type: "item",
-		items: [{
-			item: "harvestcraft:well"
-		}],
-		consume_items: 1b
 	}],
 	rewards: [{
 		uid: "d10554bd",

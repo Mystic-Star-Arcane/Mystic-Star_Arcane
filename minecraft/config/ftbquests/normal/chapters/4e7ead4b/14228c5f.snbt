@@ -1,6 +1,6 @@
 {
 	title: "统领地狱",
-	icon: "minecraft:obsidian",
+	icon: "minecraft:magma",
 	x: 0.0d,
 	y: 12.0d,
 	shape: "square",

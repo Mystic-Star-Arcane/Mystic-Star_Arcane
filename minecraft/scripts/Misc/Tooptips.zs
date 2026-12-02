@@ -30,7 +30,6 @@ for hammer in thermalHammerCompressionTooltipHammers {
     //已弃用
 val yqy as IItemStack[] = [
     <eplus:table_upgrade>,
-    <suikecherry:smithing_table>,
     <appliedenergistics2:part:301>,
     <mekanism:basicblock3:1>,
     <gugu-utils:energyoutputport>,

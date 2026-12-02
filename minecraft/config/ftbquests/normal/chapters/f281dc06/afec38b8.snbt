@@ -9,17 +9,15 @@
 		"834175a1"
 	],
 	tasks: [{
-		uid: "5e96b643",
-		type: "item",
-		items: [{
-			item: "moretcon:itemsanguiseeliumsponge"
-		}]
-	},
-	{
 		uid: "22c479ba",
 		type: "item",
 		items: [{
 			item: "moretcon:ingotsanguiseelium"
 		}]
+	}],
+	rewards: [{
+		uid: "4626d5bd",
+		type: "item",
+		item: "moretcon:itemsanguiseeliumsponge"
 	}]
 }

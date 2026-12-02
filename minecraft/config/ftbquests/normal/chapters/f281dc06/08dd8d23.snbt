@@ -1,7 +1,8 @@
 {
 	title: "巫术学与古代咒法",
+	icon: "ebwizardry:wizard_handbook",
 	x: -4.0d,
-	y: 11.0d,
+	y: 8.5d,
 	shape: "square",
 	text: [
 		"巫术学不像其他大多数的魔法模组，它几乎没有合成配方，也没有复杂的多方块结构。",
@@ -20,13 +21,9 @@
 	dependencies: [
 		"94965f3c"
 	],
-	tasks: [{
-		uid: "e369ad87",
+	rewards: [{
+		uid: "a5830761",
 		type: "item",
-		items: [{
-			item: "ebwizardry:wizard_handbook"
-		}],
-		ignore_damage: 1b,
-		ignore_nbt: 2b
+		item: "ebwizardry:wizard_handbook"
 	}]
 }

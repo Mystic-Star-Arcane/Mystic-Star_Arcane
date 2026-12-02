@@ -3,13 +3,14 @@ import crafttweaker.item.IItemStack;
 
 //唱片
 val Record as IItemStack[] = [
-<suikecherry:music_disc_relic>,
 <botania:recordgaia1>,
 <botania:recordgaia2>,
 <extrabotany:recordgaia3>,
 <extrabotany:recordherrscher>,
 <farmers_future_delight:music_disc_otherside>,
-<farmers_future_delight:music_disc_pigstep>
+<farmers_future_delight:music_disc_pigstep>,
+<farmers_future_delight:music_disc_5>,
+<farmers_future_delight:music_disc_relic>
 ];
 
 for recipeItem in Record {
@@ -66,33 +67,6 @@ val dye as IItemStack[] = [
 
 for recipeItem in dye {
 <ore:dye>.add(dye);
-}
-
-//纹饰
-val armor_trim_smithing_template as IItemStack[] = [
-<suikecherry:coast_armor_trim_smithing_template>,
-<suikecherry:sentry_armor_trim_smithing_template>,
-<suikecherry:eye_armor_trim_smithing_template>,
-<suikecherry:dune_armor_trim_smithing_template>,
-<suikecherry:host_armor_trim_smithing_template>,
-<suikecherry:shaper_armor_trim_smithing_template>,
-<suikecherry:raiser_armor_trim_smithing_template>,
-<suikecherry:raiser_armor_trim_smithing_template>,
-<suikecherry:flow_armor_trim_smithing_template>,
-<suikecherry:vex_armor_trim_smithing_template>,
-<suikecherry:ward_armor_trim_smithing_template>,
-<suikecherry:snout_armor_trim_smithing_template>,
-<suikecherry:spire_armor_trim_smithing_template>,
-<suikecherry:tide_armor_trim_smithing_template>,
-<suikecherry:silence_armor_trim_smithing_template>,
-<suikecherry:rib_armor_trim_smithing_template>,
-<suikecherry:wild_armor_trim_smithing_template>,
-<suikecherry:bolt_armor_trim_smithing_template>,
-<suikecherry:wayfinder_armor_trim_smithing_template>
-];
-
-for recipeItem in armor_trim_smithing_template {
-<ore:armor_trim_smithing_template>.add(armor_trim_smithing_template);
 }
 
 //远古残骸 凝矿兰用

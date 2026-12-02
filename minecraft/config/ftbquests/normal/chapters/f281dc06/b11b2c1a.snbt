@@ -13,5 +13,15 @@
 				Material: "moretcon.cryosplinters"
 			}
 		}]
+	},
+	{
+		uid: "d9d24a70",
+		type: "item",
+		items: [{
+			id: "tconstruct:tough_binding",
+			tag: {
+				Material: "moretcon.shotgun"
+			}
+		}]
 	}]
 }

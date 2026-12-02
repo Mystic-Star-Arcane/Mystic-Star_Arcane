@@ -1,0 +1,27 @@
+{
+	title: "沃土种植",
+	x: -6.0d,
+	y: 5.5d,
+	text: [
+		"放置后的有机肥料会在一段时间后会转变为沃土，其推进转化的速率与它周围3×3×3范围内的方块有关。",
+		"",
+		"沃土上可以直接种植部分作物，并且沃土会随机的对其生长产生加速效果，还可以被锄头开垦为沃土耕地。沃土耕地不会因缺水、生物踩踏或者上方是西瓜或南瓜等原因退化。"
+	],
+	dependencies: [
+		"9e97a974"
+	],
+	tasks: [{
+		uid: "964f9c2c",
+		type: "item",
+		items: [{
+			item: "farmersdelight:organic_compost"
+		}],
+		count: 4L
+	}],
+	rewards: [{
+		uid: "3ba02b96",
+		type: "item",
+		item: "randomthings:fertilizeddirt",
+		count: 4
+	}]
+}

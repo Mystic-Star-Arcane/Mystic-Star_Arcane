@@ -658,7 +658,7 @@ recipes.addShaped(<ae2stuff:wireless_hub:15>*8,[[<ae2stuff:wireless_hub:*>,<ae2s
 recipes.addShaped(<ae2stuff:wireless_hub:16>*8,[[<ae2stuff:wireless_hub:*>,<ae2stuff:wireless_hub:*>,<ae2stuff:wireless_hub:*>],[<ae2stuff:wireless_hub:*>,<ore:dyeBlack>,<ae2stuff:wireless_hub:*>],[<ae2stuff:wireless_hub:*>,<ae2stuff:wireless_hub:*>,<ae2stuff:wireless_hub:*>]]);
 
 //樱花木橱柜
-recipes.addShaped(<farmersdelight:cherry_cabinet>,[[<suikecherry:cherry_planks>,<suikecherry:cherry_planks>,<suikecherry:cherry_planks>],[<suikecherry:cherry_trapdoor>,null,<suikecherry:cherry_trapdoor>],[<suikecherry:cherry_planks>,<suikecherry:cherry_planks>,<suikecherry:cherry_planks>]]);
+recipes.addShaped(<farmersdelight:cherry_cabinet>,[[<farmers_future_delight:cherry_planks>,<farmers_future_delight:cherry_planks>,<farmers_future_delight:cherry_planks>],[<farmers_future_delight:cherry_trapdoor>,null,<farmers_future_delight:cherry_trapdoor>],[<farmers_future_delight:cherry_planks>,<farmers_future_delight:cherry_planks>,<farmers_future_delight:cherry_planks>]]);
 
 //竹橱柜
 recipes.addShaped(<farmersdelight:bamboo_cabinet>,[[<bamboodecor:bamboo_planks>,<bamboodecor:bamboo_planks>,<bamboodecor:bamboo_planks>],[<bamboodecor:bamboo_trapdoor>,null,<bamboodecor:bamboo_trapdoor>],[<bamboodecor:bamboo_planks>,<bamboodecor:bamboo_planks>,<bamboodecor:bamboo_planks>]]);

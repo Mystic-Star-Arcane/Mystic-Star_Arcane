@@ -13,5 +13,15 @@
 				Material: "moretcon.dematerializer"
 			}
 		}]
+	},
+	{
+		uid: "86b1402b",
+		type: "item",
+		items: [{
+			id: "tconstruct:large_plate",
+			tag: {
+				Material: "moretcon.quakestruck"
+			}
+		}]
 	}]
 }

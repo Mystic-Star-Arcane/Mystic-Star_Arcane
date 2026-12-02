@@ -5,7 +5,6 @@ import mods.jei.JEI;
 val jeiHiddenItems as IItemStack[] = [
     <ic2:dust:31>,
     <eplus:table_upgrade>,
-    <suikecherry:smithing_table>,
     <appliedenergistics2:part:301>,
     <ic2:te:1>,
     <ic2:te:65>,

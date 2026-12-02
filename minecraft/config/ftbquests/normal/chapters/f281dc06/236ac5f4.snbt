@@ -1,0 +1,51 @@
+{
+	title: "温暖",
+	x: -9.0d,
+	y: 4.0d,
+	text: [
+		"人是铁饭是钢，一顿不吃饿得慌，先来个三菜一汤犒劳自己吧！"
+	],
+	dependencies: [
+		"bb0d015b"
+	],
+	tasks: [{
+		uid: "32141bbc",
+		type: "item",
+		items: [{
+			item: "farmersdelight:cooked_rice"
+		}]
+	},
+	{
+		uid: "84d90417",
+		type: "item",
+		items: [{
+			item: "farmersdelight:bone_broth"
+		}]
+	},
+	{
+		uid: "b6885998",
+		type: "item",
+		items: [{
+			item: "farmersdelight:steak_and_potatoes"
+		}]
+	},
+	{
+		uid: "b2716998",
+		type: "item",
+		items: [{
+			item: "farmersdelight:ratatouille"
+		}]
+	},
+	{
+		uid: "222e09c3",
+		type: "item",
+		items: [{
+			item: "farmersdelight:fish_stew"
+		}]
+	}],
+	rewards: [{
+		uid: "b124af2d",
+		type: "xp_levels",
+		xp_levels: 50
+	}]
+}

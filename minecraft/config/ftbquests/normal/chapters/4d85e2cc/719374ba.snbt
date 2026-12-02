@@ -1,7 +1,8 @@
 {
 	title: "植物魔法及其附属",
+	icon: "botania:lexicon",
 	x: -1.0d,
-	y: 1.5d,
+	y: 1.0d,
 	shape: "square",
 	text: [
 		"植物魔法的主题是对自然与花中的魔力(mana)进行生产和运用。",
@@ -18,16 +19,12 @@
 		"这些会在你通往无尽的道路上为你助力。"
 	],
 	dependencies: [
+		"4b42342e",
 		"94965f3c"
 	],
-	tasks: [{
-		uid: "7b4bd2e2",
+	rewards: [{
+		uid: "678eaddc",
 		type: "item",
-		items: [{
-			id: "botania:lexicon",
-			tag: {}
-		}],
-		ignore_damage: 1b,
-		ignore_nbt: 2b
+		item: "botania:lexicon"
 	}]
 }

@@ -9,17 +9,15 @@
 		"21f91c6a"
 	],
 	tasks: [{
-		uid: "31c0709c",
-		type: "item",
-		items: [{
-			item: "moretcon:itematroniumsponge"
-		}]
-	},
-	{
 		uid: "ce89f65e",
 		type: "item",
 		items: [{
 			item: "moretcon:ingotatronium"
 		}]
+	}],
+	rewards: [{
+		uid: "85bfa1d2",
+		type: "item",
+		item: "moretcon:itematroniumsponge"
 	}]
 }
