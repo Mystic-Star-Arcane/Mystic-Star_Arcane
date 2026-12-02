@@ -3,6 +3,9 @@ param(
     [Parameter(Mandatory = $true, ParameterSetName = 'Sync')]
     [string] $SourceRoot,
 
+    [Parameter(ParameterSetName = 'Sync')]
+    [string] $BaseRevision,
+
     [Parameter(Mandatory = $true, ParameterSetName = 'Publish')]
     [switch] $PublishOnly
 )
@@ -65,13 +68,57 @@ if ($remote -match '^https?://' -and -not ($env:HTTPS_PROXY -or $env:HTTP_PROXY 
     }
 }
 
+function Update-RemoteBranches {
+    & git -C $repoRoot @pushOptions fetch --no-tags --prune origin
+    if ($LASTEXITCODE -ne 0) { throw 'Could not fetch origin. Check the network or Git proxy and retry.' }
+}
+
 try {
     $syncLock = [IO.File]::Open((Join-Path $gitDir 'sync-to-packwiz.lock'), 'OpenOrCreate', 'ReadWrite', 'None')
 } catch [IO.IOException] {
     throw 'A Packwiz sync is already running.'
 }
 try {
+    $pending = & git -C $repoRoot status --porcelain
+    if ($LASTEXITCODE -ne 0) { throw 'Could not check the Packwiz checkout.' }
+    if ($pending) { throw "The Packwiz checkout has uncommitted changes: $repoRoot. Commit or set them aside before syncing." }
+
+    $baseFile = $null
     if (-not $PublishOnly) {
+        $SourceRoot = (Resolve-Path -LiteralPath $SourceRoot).ProviderPath
+        $sha = [Security.Cryptography.SHA256]::Create()
+        try {
+            $instanceId = [BitConverter]::ToString($sha.ComputeHash([Text.Encoding]::UTF8.GetBytes($SourceRoot.ToUpperInvariant()))).Replace('-', '')
+        } finally {
+            $sha.Dispose()
+        }
+        $baseFile = Join-Path $gitDir "packwiz-sync-base-$instanceId"
+        $initializeBase = [bool] $BaseRevision
+        if (-not $BaseRevision -and (Test-Path -LiteralPath $baseFile -PathType Leaf)) {
+            $BaseRevision = [IO.File]::ReadAllText($baseFile).Trim()
+        }
+        if (-not $BaseRevision) {
+            throw 'This instance has no sync base. See README.md and set -BaseRevision to the dev commit this instance was based on.'
+        }
+        $base = & git -C $repoRoot rev-parse --verify --end-of-options "${BaseRevision}^{commit}"
+        if ($LASTEXITCODE -ne 0) { throw 'Cannot read the instance base commit. Check the sync base or pass -BaseRevision with the correct dev commit.' }
+        if ($initializeBase) { [IO.File]::WriteAllText($baseFile, "$base`n", [Text.Encoding]::ASCII) }
+    }
+
+    Write-Host 'Pulling the latest dev changes'
+    Update-RemoteBranches
+    $remoteDev = & git -C $repoRoot rev-parse --verify refs/remotes/origin/dev
+    if ($LASTEXITCODE -ne 0) { throw 'The origin/dev branch was not found.' }
+    & git -C $repoRoot merge --ff-only $remoteDev
+    if ($LASTEXITCODE -ne 0) { throw "Could not fast-forward dev from origin/dev. Integrate the remote changes in $repoRoot and retry." }
+
+    if (-not $PublishOnly) {
+        $pulled = & git -C $repoRoot rev-parse HEAD
+        if ($LASTEXITCODE -ne 0) { throw 'Could not read the pulled dev commit.' }
+        $updateGame = Join-Path $PSScriptRoot 'UpdateGameFromDev.py'
+        & $python.Source $updateGame $repoRoot $SourceRoot $base $pulled --dirs @syncDirs --exclude-config @runtimeConfig
+        if ($LASTEXITCODE -ne 0) { throw 'Could not update the game instance from dev. No files were committed or pushed by this sync.' }
+
         Write-Host 'Syncing the game instance to Packwiz'
         Write-Host "Source: $SourceRoot"
         Write-Host "Target: $packRoot"
@@ -112,6 +159,7 @@ try {
 
     $revision = & git -C $repoRoot rev-parse HEAD
     if ($LASTEXITCODE -ne 0) { throw 'Could not read the dev commit.' }
+    if ($baseFile) { [IO.File]::WriteAllText($baseFile, "$revision`n", [Text.Encoding]::ASCII) }
     $trackedTools = & git -C $repoRoot ls-tree --name-only $revision -- tools/server
     if ($LASTEXITCODE -ne 0 -or $trackedTools) { throw 'The dev commit must exclude the local tools/server directory.' }
 
@@ -130,8 +178,11 @@ try {
         if ($LASTEXITCODE -ne 0) { throw 'Could not build the Server pack.' }
         Copy-Item -LiteralPath (Join-Path $snapshot '.github') -Destination (Join-Path $serverPack '.github') -Recurse
 
-        & git -C $repoRoot @pushOptions fetch --no-tags --prune origin
-        if ($LASTEXITCODE -ne 0) { throw 'Could not fetch the remote branch tips.' }
+        Update-RemoteBranches
+        & git -C $repoRoot merge-base --is-ancestor refs/remotes/origin/dev $revision
+        if ($LASTEXITCODE -ne 0) {
+            throw 'The remote dev advanced during sync or could not be verified. The local dev commit is saved. Integrate origin/dev and retry.'
+        }
         $serverParent = & git -C $repoRoot rev-parse --verify --quiet refs/remotes/origin/Server
         if ($LASTEXITCODE -ne 0 -and $LASTEXITCODE -ne 1) { throw 'Could not read the Server branch tip.' }
         $parents = @()
