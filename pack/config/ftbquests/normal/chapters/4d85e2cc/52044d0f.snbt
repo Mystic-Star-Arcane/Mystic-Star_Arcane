@@ -1,6 +1,6 @@
 {
 	title: "神秘花花瓣",
-	x: -3.0d,
+	x: -2.0d,
 	y: 1.5d,
 	shape: "hexagon",
 	text: [

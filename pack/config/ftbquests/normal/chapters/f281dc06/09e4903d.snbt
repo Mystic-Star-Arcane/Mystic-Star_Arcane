@@ -9,13 +9,6 @@
 		"76c9c854"
 	],
 	tasks: [{
-		uid: "93dd3885",
-		type: "item",
-		items: [{
-			item: "moretcon:itemtrichromadentiumsponge"
-		}]
-	},
-	{
 		uid: "9dc15cf9",
 		type: "item",
 		items: [{

@@ -13,6 +13,6 @@ mods.thermalexpansion.Insolator.addRecipe(<farmers_future_delight:warped_stem> *
 mods.thermalexpansion.Insolator.addRecipe(<farmers_future_delight:warped_stem> * 6 , <farmers_future_delight:warped_fungus> , <thermalfoundation:fertilizer:1>, 7200, <farmers_future_delight:warped_fungus>, 125 , 1200 );
 mods.thermalexpansion.Insolator.addRecipe(<farmers_future_delight:warped_stem> * 9 , <farmers_future_delight:warped_fungus> , <thermalfoundation:fertilizer:2>, 9600, <farmers_future_delight:warped_fungus>, 150 , 1200 );
 
-mods.thermalexpansion.Insolator.addRecipe(<suikecherry:cherry_log> * 3 , <suikecherry:cherry_sapling> , <thermalfoundation:fertilizer>, 4800, <suikecherry:cherry_sapling>, 100 , 1200 );
-mods.thermalexpansion.Insolator.addRecipe(<suikecherry:cherry_log> * 6 , <suikecherry:cherry_sapling> , <thermalfoundation:fertilizer:1>, 7200, <suikecherry:cherry_sapling>, 125 , 1200 );
-mods.thermalexpansion.Insolator.addRecipe(<suikecherry:cherry_log> * 9 , <suikecherry:cherry_sapling> , <thermalfoundation:fertilizer:2>, 9600, <suikecherry:cherry_sapling>, 150 , 1200 );
+mods.thermalexpansion.Insolator.addRecipe(<farmers_future_delight:cherry_log> * 3 , <farmers_future_delight:cherry_sapling> , <thermalfoundation:fertilizer>, 4800, <farmers_future_delight:cherry_sapling>, 100 , 1200 );
+mods.thermalexpansion.Insolator.addRecipe(<farmers_future_delight:cherry_log> * 6 , <farmers_future_delight:cherry_sapling> , <thermalfoundation:fertilizer:1>, 7200, <farmers_future_delight:cherry_sapling>, 125 , 1200 );
+mods.thermalexpansion.Insolator.addRecipe(<farmers_future_delight:cherry_log> * 9 , <farmers_future_delight:cherry_sapling> , <thermalfoundation:fertilizer:2>, 9600, <farmers_future_delight:cherry_sapling>, 150 , 1200 );

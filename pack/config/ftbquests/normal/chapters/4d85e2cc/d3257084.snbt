@@ -17,11 +17,6 @@
 		"d06ad143"
 	],
 	tasks: [{
-		uid: "71785475",
-		type: "checkmark",
-		title: "扫描咒波裂隙和血腥教徒"
-	},
-	{
 		uid: "f026996b",
 		type: "item",
 		items: [{

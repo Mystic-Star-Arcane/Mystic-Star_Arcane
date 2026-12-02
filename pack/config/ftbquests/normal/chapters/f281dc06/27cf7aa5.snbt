@@ -9,17 +9,15 @@
 		"105da40e"
 	],
 	tasks: [{
-		uid: "7ea80617",
-		type: "item",
-		items: [{
-			item: "moretcon:itemvalasiumsponge"
-		}]
-	},
-	{
 		uid: "358212fb",
 		type: "item",
 		items: [{
 			item: "moretcon:ingotvalasium"
 		}]
+	}],
+	rewards: [{
+		uid: "0ec60f95",
+		type: "item",
+		item: "moretcon:itemvalasiumsponge"
 	}]
 }

@@ -12,7 +12,7 @@ mods.mythicbotany.addRuneRitual(
 
 mods.mythicbotany.addRuneRitual(
     <environmentaltech:void_ore_miner_cont_4>,
-    [<astralsorcery:itemcraftingcomponent:4>, mods.mythicbotany.entity("raids:ravager")],
+    [<astralsorcery:itemcraftingcomponent:4>, mods.mythicbotany.entity("farmers_future_delight:ravager")],
     <environmentaltech:void_ore_miner_cont_5>,
     [
     1, -1, <environmentaltech:litherite_crystal>,

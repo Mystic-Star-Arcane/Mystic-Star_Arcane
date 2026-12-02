@@ -31,9 +31,6 @@
 		type: "item",
 		items: [{
 			item: "thaumcraft:amber"
-		},
-		{
-			item: "biomesoplenty:gem 1 7"
 		}]
 	}],
 	rewards: [{

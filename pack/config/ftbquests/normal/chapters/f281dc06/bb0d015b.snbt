@@ -1,0 +1,45 @@
+{
+	title: "新作物",
+	x: -7.5d,
+	y: 4.0d,
+	text: [
+		"农家乐为世界新添加了四种农作物，你的美食会需要他们的。"
+	],
+	dependencies: [
+		"9e97a974"
+	],
+	tasks: [{
+		uid: "7dd900c6",
+		type: "item",
+		items: [{
+			item: "farmersdelight:tomato"
+		},
+		{
+			item: "farmersdelight:tomato_seeds"
+		}]
+	},
+	{
+		uid: "4468bf5e",
+		type: "item",
+		items: [{
+			item: "farmersdelight:cabbage"
+		},
+		{
+			item: "farmersdelight:cabbage_seeds"
+		}]
+	},
+	{
+		uid: "d6f8f1d3",
+		type: "item",
+		items: [{
+			item: "farmersdelight:onion"
+		}]
+	},
+	{
+		uid: "a76d8b8a",
+		type: "item",
+		items: [{
+			item: "farmersdelight:rice"
+		}]
+	}]
+}

@@ -1,6 +1,6 @@
 {
-	x: -2.5d,
-	y: 4.5d,
+	x: 2.5d,
+	y: 4.0d,
 	dependencies: [
 		"4b2e2978"
 	],
@@ -10,5 +10,11 @@
 		items: [{
 			item: "thermalfoundation:material 1 132"
 		}]
+	}],
+	rewards: [{
+		uid: "a6c9c7d3",
+		type: "item",
+		item: "immersiveengineering:ore 1 1",
+		count: 32
 	}]
 }

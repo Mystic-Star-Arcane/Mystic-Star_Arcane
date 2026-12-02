@@ -10,7 +10,7 @@ organicfarm.addRecipe(<minecraft:quartz>, <gas:silicon>, <minecraft:quartz> * 24
 // 有副产物的植物
 addCropRecipes(<farmers_future_delight:warped_fungus>, <farmers_future_delight:warped_stem>, 6, 24);
 addCropRecipes(<farmers_future_delight:crimson_fungus>, <farmers_future_delight:crimson_stem>, 6, 24);
-addCropRecipes(<suikecherry:cherry_sapling>, <suikecherry:cherry_log>, 6, 24);
+addCropRecipes(<farmers_future_delight:cherry_sapling>, <farmers_future_delight:cherry_log>, 6, 24);
 
 // 无副产物的植物
 addPlantRecipes(<farmers_future_delight:spore_blossom>, 6, 24);

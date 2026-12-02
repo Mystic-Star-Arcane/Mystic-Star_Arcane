@@ -1,4 +1,4 @@
-dev commit: 92748ea5e7066712469f3a7478686121328852f0
+dev commit: c12fb3a7f24cef9a3e56c4a13ecabbf710949e0b
 Pack version: 0.1.0-dev
 Managed mods: 219
 Bundled local mods: 15

@@ -18,7 +18,7 @@ hash = "420355a1d0a8a3008fc38ab7cd84e12dc7ec945eb0eaacbecc554d8f808230e5"
 
 [[files]]
 file = "config/AppliedEnergistics2/CustomRecipes.cfg"
-hash = "d0d9bbce4c38668dbb4ef138d8060d2d5b5be37851534a1393e071a7807bf687"
+hash = "8d5ad167da6121dbc4f9efbc2feceb2bf6c1e54a76b65a25ea31e1e19d095ee1"
 
 [[files]]
 file = "config/AppliedEnergistics2/Facades.cfg"
@@ -26,11 +26,11 @@ hash = "661cd844fe44c188c95368174e115681b69d63f5b6f62a676bb9331860599ebb"
 
 [[files]]
 file = "config/AppliedEnergistics2/VersionChecker.cfg"
-hash = "fbf63412cc1d0bd3eed55511789afe233cf2a222a380e79b174e0c6924091573"
+hash = "621e2bb9ae2c3b5107789cfdd04b3c59b5e82e02aa72116d891d970f8d0f1b88"
 
 [[files]]
 file = "config/AppliedEnergistics2/items.csv"
-hash = "da2702b4aa34f624255b240c24d435974e12b6a6d95b719c7a72558686f7e2b2"
+hash = "4c92c8e024f0a6541c0f516b01b8be682e6b02a15d3b3750047e71673f874aef"
 
 [[files]]
 file = "config/BambooDecor.cfg"
@@ -50,11 +50,11 @@ hash = "4a8d6a3a0012959913c2288df340320e7e8aee245b81a90586cb001be701a4ff"
 
 [[files]]
 file = "config/IC2.ini"
-hash = "7bd7719cc4ffdd70012f78bf355692fc5ac3e5b5f56859c486e29ebc4722259f"
+hash = "237d06c4e76176bfc4feb6e3915410329ffa2b14823135227f9022b8c331a264"
 
 [[files]]
 file = "config/InvTweaks.cfg"
-hash = "7b0d36b3254b6de126842ec53e1456162f68e7fb066000dd41dd979bd1e7e3b4"
+hash = "f66c64fb42e803ae54ff42f2450a9ba21bdd51a922b1cbb842558e2f76f27e0c"
 
 [[files]]
 file = "config/InvTweaksRules.txt"
@@ -74,7 +74,7 @@ hash = "15defa2231405161af2e424e6fc1713d79557b02d581eadd2d336c3b4ef0bd8c"
 
 [[files]]
 file = "config/Mob Drops/Mob Drops.cfg"
-hash = "12e888c0b37983b75a5a5c769e6679fbef0ed718688bb0f0d76bd67c5f075899"
+hash = "2e18df7e0d9b56ca433d7beb1f75b81ba145312d96a726e2a2890854c5331872"
 
 [[files]]
 file = "config/MoreOverlays.cfg"
@@ -374,7 +374,7 @@ hash = "6b07d912612fa348a3765283d9373a1a5b3459f2ac4721f56bdd0a0c0e8a4c94"
 
 [[files]]
 file = "config/astralsorcery/amulet_enchantments.cfg"
-hash = "e835b4da31e3561376e4916e89dcd798a83a2a87ac3c2137174b3f0e1a5ae277"
+hash = "05b191d9786f2d1b977eeb893dd9b646eb63cee6859e146945e689929d05c772"
 
 [[files]]
 file = "config/astralsorcery/fluid_rarities.cfg"
@@ -1042,7 +1042,7 @@ hash = "7947a6f9f1ee1611cc52e1bf88bec915253676cbb07e3661079474997cef3c64"
 
 [[files]]
 file = "config/farmers_future_delight.cfg"
-hash = "2899fd8cd60c23a7eab45983dc76829be2f42fa45e5799a6eadae6000eea943e"
+hash = "65a3d5e6409462ef3bc4c3bb52b13edf8857b6d96ec98fee475fb0371ef7860e"
 
 [[files]]
 file = "config/farmers_future_delight/client-options.cfg"
@@ -1123,6 +1123,14 @@ hash = "0f763e5089125cce3c582e4bd9fb8743c08e945860bcbe3c26db5111c2fe7c8d"
 [[files]]
 file = "config/farmers_future_delight/custom_stripped_woods/_example.json"
 hash = "f141c2166634803a6f42f14c8fde529254ab40fe15b09e9530d94c1828f85d04"
+
+[[files]]
+file = "config/farmers_future_delight/deep_caves/enabled.cfg"
+hash = "3e03126b8c913eaaab8a842ccc89e882c373f42194122dfb6a81c657254f08a1"
+
+[[files]]
+file = "config/farmers_future_delight/deep_caves/world_types.cfg"
+hash = "0bd9c49503860fe3b653446b6bf8e66350a18852675c8f4e77b46d781e61a94f"
 
 [[files]]
 file = "config/farmers_future_delight/friends.cfg"
@@ -1247,6 +1255,10 @@ hash = "7c8db5e40867d4adc12f920ed5f22a7194d8cb68da287108d92af74604592c9f"
 [[files]]
 file = "config/fermiumbooter.cfg"
 hash = "cfc0f747a66accad37b8c49643d109f5340108537574a280ede1d107c470fbbb"
+
+[[files]]
+file = "config/ffd-client.cfg"
+hash = "cc7a6329bb45f3e2f5cfd1a80e211e2fdb9c62de216ae44573c949d1225b6137"
 
 [[files]]
 file = "config/flux_applied.cfg"
@@ -1642,7 +1654,7 @@ hash = "6b73ea11c6abdaf9ff9ba6f0923ad1e0667da83b104a91a60f48df0e1111d53c"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/21bec6c5/4e3ca02c.snbt"
-hash = "ed2d18832c26e4a5d1e9339c637eee54b9be1857e866eb55e713f6fac8899283"
+hash = "38169abf9408eceb9be1656cc76b3165493026c0a34a3b09c2bd376971a454a5"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/21bec6c5/4e9a826d.snbt"
@@ -1798,7 +1810,7 @@ hash = "03b794197e16ae83e52456c1d2efd51a03efd7a1a359a20acc32990f1648a2fe"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/21bec6c5/81b1d779.snbt"
-hash = "d9b85daadb0fa1606ad7f77b00936646ddeeb6dbbaf49144b9d1098c1e487165"
+hash = "077bbdf8fe3ac3dd7876d01d51e942971f2b83e9ddf68cf12445d05ceea6fac8"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/21bec6c5/8216ef74.snbt"
@@ -3350,7 +3362,7 @@ hash = "de8cf97cdbfa178410fda383cbe57d1a29a69646acc56bf6d708e8e1933d169a"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/22cac2ea.snbt"
-hash = "4a1659be90f76ab3d3ca734b7c7dc0a31e8b34f8b5fbc1fc50b4137ea37c0e2f"
+hash = "6e62c780a26df29879d090247b89846a4264ee5aec5db292b9405b3946b9e768"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/230a2d1a.snbt"
@@ -3426,7 +3438,7 @@ hash = "e0526c016349329d8fa28e62497dd92dcb99a1b23de5cc1feabc54c844146a5a"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/355bea7a.snbt"
-hash = "50831f0e6cc777ba51ca8b445a8b0921ece03a48589703321afd660f1d6cfd13"
+hash = "2469f7615b87d6c5236e8e15fd5071e9ca221fdb6d5689664b85824d7ede4373"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/3585cde2.snbt"
@@ -3509,6 +3521,10 @@ file = "config/ftbquests/normal/chapters/4d85e2cc/4b10e27c.snbt"
 hash = "0f535452cb489e690d47f00d070a25fd56c84b32f12262bc6ae61120bfdcae3f"
 
 [[files]]
+file = "config/ftbquests/normal/chapters/4d85e2cc/4b42342e.snbt"
+hash = "b13a0e82384205e805b596e81bfede2148a4dd2f9c840f6c7a3237596bb9c5ad"
+
+[[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/4d241ce0.snbt"
 hash = "7c70aaae433862c80ef4dbe3db6482402643fc14bfc09805302ecb4d620ab9cc"
 
@@ -3530,7 +3546,7 @@ hash = "115814a2160eb55a76078805f93dd05fbb571fb8f69ee89306ff010453f9ab85"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/52044d0f.snbt"
-hash = "584dd0fe7580a4a650e92c53731ee61badb5c8bc55f39f418a597550c73d082d"
+hash = "39ea625608ab89cc837bc98fa5c59e59c5d9a7613ed83045122c13a93f51df16"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/521372a4.snbt"
@@ -3634,7 +3650,7 @@ hash = "da3fbc6de21355c903ee3b5b60ebe5830475231a649c6dc0488feded28a0bb96"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/719374ba.snbt"
-hash = "e10cff8a5555f64be73edf115b9065cbaf1692c2e1d0959e40180b2e7066dd30"
+hash = "82eff7d1f2ddc67d974c56a3115c493ced279cee96c2fb145762b969e21f38b4"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/7258bf0f.snbt"
@@ -3662,7 +3678,7 @@ hash = "d0b8eb7224b5eb408c186b52cbd6eaa80077c9271b577da5fac53c3d3d4a6d8c"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/7ead1a85.snbt"
-hash = "2a759cf54f60ca520ef9f89584e26c96c95f7342f1d920c399fef155312530f5"
+hash = "2527d952e9f1231d5652d3bf2a6b169e41e3bfe6da481110de8173e83956ad8a"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/7f119882.snbt"
@@ -3770,7 +3786,7 @@ hash = "34db48cbf1a0c48932c16310d3a22219b2aadeda5c8f869448ffc0a944d66f94"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/9acbd53e.snbt"
-hash = "e1fedacc041dde221a6270325477e2ef974c2a6953465a0c140772c702b8ef67"
+hash = "15983f150f8fc330545d6c11719f67dcfcfee0e36707b300fedf10acb39acf3f"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/9af23c8a.snbt"
@@ -3802,7 +3818,7 @@ hash = "a9058b43382e8fd8adb38e8a39f304b9377d09a79ecf7fb9e640ae5b69f6ede2"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/a5e134fc.snbt"
-hash = "414f3088e0934545ce55ccd09ae0135f9dcdc82c1afea9d3df722c3e5eaa6ed3"
+hash = "8b48d82f17cc4e17ce36f9ba562f4ea6f712ced1bb794ef360b37d5aecfec5ae"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/a5e6cc82.snbt"
@@ -3886,7 +3902,7 @@ hash = "9860e20021e41c759f4529df0c9e13d063cd3e063c91c637dda6f831280ac42c"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/bce0e90c.snbt"
-hash = "ebee9648e70c13face0a344c2130e45224b73b85c8a2bd7c2a61d325b6118636"
+hash = "ba3e617f765e328e56ddf5fcba9ec948fe843ed0736215ce3715b4f2d4a2ca50"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/be160e57.snbt"
@@ -3934,7 +3950,7 @@ hash = "653bc67bdb4bea01dd3a2b8154df20cb1df6974836bf965d4aaa2ef92b4af748"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/c97b3436.snbt"
-hash = "44a4f8fb517c21ceb036833b6d2190fb98e725d31c90b37e3c12b013dde5fd28"
+hash = "45492739d00ab1edffd6176f679df20d2386c7917379cf3667891fa5dc28ebb1"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/c99476df.snbt"
@@ -3974,7 +3990,7 @@ hash = "91edbadaa61d72199e7cc0ce7504e10e91021b429a4fefdd930705ffc57191de"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/d3257084.snbt"
-hash = "d8911f3edcbc2bc12fcd2e96b6866ba81aa42e4446a9e5671a69359e7b87f2ea"
+hash = "3a4f90468f9cafa9088c6296ace0277bb3be23c78887f41b8858066f687451f4"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/d41846ab.snbt"
@@ -4018,7 +4034,7 @@ hash = "8debfa8e344051dfcdd77072e05bee9ff09640b442ebd270e203997426c2ede1"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/e1dddb69.snbt"
-hash = "5024915e10e8caa1f34be84653c97b4883604103b9d1a53f31b49db5e342ccb1"
+hash = "0f3459f85362b43c69f5a2ad7ff0374286d53619f83ca5d617046b0a96e8bcec"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/e2269e87.snbt"
@@ -4030,7 +4046,7 @@ hash = "302b69915d11c79111034061e586dc1c7908fd095e0d521ef8502b33698af6a7"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/e2ae956b.snbt"
-hash = "6d21a75d42daa16a2662b5ec6be0d5c802adca4ed1f2cc9396c5ce914c285b22"
+hash = "c3e23bebee47c4f8ef21cfb21cbf8658bd713e404487a4f5f9bd9bad48c95541"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/e38bcdbf.snbt"
@@ -4074,7 +4090,7 @@ hash = "76e07d2462e2fec237c41981ebc785d163cd88a61f592e4c23097a2cfefa7f67"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/f76f2c9b.snbt"
-hash = "b19d9f9662529f071e8f502d232e76e3e5b8295355653c2f31d92fd8ed828306"
+hash = "29f024e2857a957e000521f068f1151e23dbd916f963a05cb9e02d31ae686fe3"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4d85e2cc/f91fc7e0.snbt"
@@ -4122,7 +4138,7 @@ hash = "bda78dde0e5d436f94f8ae5d778ceb0693f3e44e7766e120fbd35c34f17f10f3"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/0713323a.snbt"
-hash = "e31ef75ae42676b734c2c13223cdfdeb05ea61793af62a0d59c5f59f9a45eb3a"
+hash = "688b8530f72cd7b878af80bd68a1f4dcb6bf762e047e2b93fef95827dffe3c9f"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/0f2fa805.snbt"
@@ -4130,7 +4146,7 @@ hash = "234b89823c37dd37f477a382d0c7050fc1542e2c0cd786c7b5e98094d2139ef7"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/14228c5f.snbt"
-hash = "5a6af401699dddca35f4ce15550776ae0bc0858ebe73c5c41801659002ae418a"
+hash = "7adbf5f7ed6d6fc94c71f73c412c4e5e6ffeb64c0e6009df0c2da31a250bd393"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/151977c6.snbt"
@@ -4138,11 +4154,11 @@ hash = "16dae6932a7dd29af818703d66b71dcf7dd9ca30b076916bbce419f80e0a6197"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/155ff7bb.snbt"
-hash = "e06111168ca43c5f1f3f7eb35eb854c8f8a620057c38ca49d71b1b700f99a56e"
+hash = "b7caf1c84db51af238d09fb0390051999d241ce5092265bce08326083784f809"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/162f150d.snbt"
-hash = "5fe6eea98f05c3980aeadc5a23bb53b23a58bdba3cc967cfe07d9ae94b62981a"
+hash = "41db7dde8753e6eb82799c47f52ebebbbf0aea2df15cc3456467ef41f54d94c9"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/1ba5bdca.snbt"
@@ -4150,7 +4166,7 @@ hash = "807b070ffe4eaab5294c42ee996b08f831797c7ef6cee6d6bb02ea877262d10c"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/21aa34e7.snbt"
-hash = "9e68f2f5a928b9860f245750b99675c88ee8d430b9a22e042d2b3cacf1a48ec9"
+hash = "5f20e4e67378dd780172397e42da7d64c5d5a02ca607a9ff7f3552f7d13fe254"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/298ee15b.snbt"
@@ -4162,11 +4178,11 @@ hash = "34b2a6d9782c024a76f3551fa261f8670ffa3aa7e733189b8821943ced1d90a2"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/2c27e1f5.snbt"
-hash = "dc38921408e81a2ddb1cfdfab4be2605b5f4818cd0193005a8cccb88da84b3b0"
+hash = "cca8032ce828b6a5cee040f115ff1a24348ce7e5432dc3e9f103105a6aa35b45"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/37b35772.snbt"
-hash = "c59df1d3a12e8644bc7f93acefac6af0ad8dae49645700133225a014ffc384b4"
+hash = "c81959b2dd33fdf5676ec4bd44308cbf3bf10732c7e1de223e94df13e9d36e05"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/3af6dea3.snbt"
@@ -4186,11 +4202,11 @@ hash = "dd4be1ed4d02e8ac103643bbdb06658337ab27df4002df29e44e3d0503289b48"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/3fccc912.snbt"
-hash = "ccc1795ad0794d5c73080b544a2a8ef5905e59a6fae92be83b136aee3a6409d3"
+hash = "6b8e30a7511b64fd8840a184a83387f63ee77efc9c0fd37bf4304d8efa175863"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/457b2d7e.snbt"
-hash = "9cbaeade5df94d008b1df07cc9705dd053752054a43e533fb9988b8cedef09d1"
+hash = "ed01a87790a5d786f5078bb1f23bba8b4cabd5dd74d309c7d2438ec0f679a91a"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/4b2e2978.snbt"
@@ -4198,11 +4214,11 @@ hash = "5150c761b70bf6a807ed097b582c071406046be0850eecfe85d89aa5ed141b96"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/50039431.snbt"
-hash = "d20e8eb98feb062afb23a729762e85b425c86318bc083827d7dbf1c3a15ee140"
+hash = "a0ab6301a014e0d53eb4a5117a490ba9f18b6cc5d01d391a9eeb70f08a6ac387"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/517f1bbf.snbt"
-hash = "554cc286ece27e3f0d9627b66bd8d489da084c014877dd89df81ee204870036a"
+hash = "d99de82435b8e36bd2b8562d130b4efdd3dc320ad0313a03992ea99737747d5b"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/55dbad15.snbt"
@@ -4222,7 +4238,7 @@ hash = "dec523c86b168e71f39de7250402c32610901323dc4e3f294871d1a1b2a8560f"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/6a195efa.snbt"
-hash = "1b4fcf2a2a919048a2e615ce5ed856c13f20aac50369ecc332a769c7f8fab09a"
+hash = "aac2bc2f150cee1a74fc0a8692e64226d174c405f7caebf042af41e587705044"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/6b216042.snbt"
@@ -4230,11 +4246,11 @@ hash = "3f73a3691d3005dcdec0c7da4c21b145be4b2cd0062bd695a629072bd0014348"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/704ee74d.snbt"
-hash = "64059a533509a5adfa929757181ce54d0039fe662dd6188179f042a3f446646e"
+hash = "04ea2e5eedcb5789e3f0e46f0ce2a38d9e528b53ca90e77ef1553667e778db17"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/7270a416.snbt"
-hash = "bf6fdb819a109376151237e22d79f51f025da6ebb0c11b11972c5b51032b246d"
+hash = "4914e17ab91fa86074f895a2a7c70bea5afc57d57861f3559ca2f8d02aa33a92"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/82b64903.snbt"
@@ -4242,23 +4258,23 @@ hash = "6feb263fcb81543b7a436c7d015a2616d42566b64ca7755fcd618c9dc33336a8"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/89a0016b.snbt"
-hash = "cb8d8dff02dde76bc05eb57a8148bf0b8d14b4f8822a191bf3e5c3affe6fbda2"
+hash = "cb6ee7178ca849bb7603847081580469d1fa2f80f611bb0cd337d436f490e959"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/942fa4c6.snbt"
-hash = "1c87a55dd52a664b53bdaa5c66a4918221cbf47067881a9d33d251fbfe32b24d"
+hash = "ac091b45865cc1c328a1c0a38d27cc84f50afe2a515fff39018bcfb247d486cf"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/97bcbdaa.snbt"
-hash = "ab80c78f438d3cdc2f109b35af56e319704cffebb6230c1f372c8a7b67534513"
+hash = "f851be6c8e74f1ec4b5f8f8580e56eb26892efc1cfebd684dfaa84433b12f0ee"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/9bcca294.snbt"
-hash = "018d72b67dd6f52204ff6a6d42ff36f8966f542ba9b3720d91d20569a371db00"
+hash = "72f641db70a1800b6a3af15fc422f07ab59506ae1d90f3a13a5ece40955f5616"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/9c15c41f.snbt"
-hash = "0c62bdadc3700607c25869183b61bf1715758807ed12f7e80d68045bdbf561c3"
+hash = "a007de70ca37ed75eb2ce1457bc50f39d214e7bdcab888289031d12e65b21b89"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/9d53a706.snbt"
@@ -4270,7 +4286,7 @@ hash = "1407a7cff592746db6c258c4598691c25043c9d7e9e1bb7ed4b5d1357cf3b0a9"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/a8b38d3b.snbt"
-hash = "a15ae36ea0ebdb609f8d055ad28bde4f5b3b81c194c93317042eca1b97dc5b79"
+hash = "59004aff32ef5b6e9d708025faf8f5a4f791f1f2e9b51b2a338f19aa2d5e04f4"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/b0f276dc.snbt"
@@ -4278,7 +4294,7 @@ hash = "ee39e0f8ed6dfdfc60109541b1896ebecb4ea1cec4999fb4b686890c72472663"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/b283609b.snbt"
-hash = "6d051e34c83839769d024563ef512e36ed27e7cbb082cd81a9ad3c6a4972cf23"
+hash = "cb191320689c46892d1e6c711f1f61d26561071247b8db283b064ccba977853c"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/b43149fc.snbt"
@@ -4302,19 +4318,19 @@ hash = "e278a0a92901fb1e4ad0f830e75cf64db407c8c157c03302e71445339cb83478"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/bddf505f.snbt"
-hash = "380fd2e43ed1dc3dc2e37bdb38f29020cad3c02a9ae1e7a24b659903e6114857"
+hash = "d36ad8408545133793572484961ce0ed940dc0d7d73455d2f01ae42e77a93864"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/c8e83ed5.snbt"
-hash = "23956ec9d6bd92e759982a95d4c27eb2574becc554f09d93eb4de0725e73c11b"
+hash = "869302441b6975477011fba39b099e867f7e4b09c2980603029f061679c1039c"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/chapter.snbt"
-hash = "5c4f378916e062fc26690e029874c6e7a5550f25f26b1779e1e6051274a1954e"
+hash = "63575c006ae302a76206e337c98918d40a5b9ccf891a719d571cb48a2fdce6c1"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/d220f7d9.snbt"
-hash = "3af3f8f73cdf1e87c8a265b3752ceb84b94e614139ac89bbc658f58bab78d6a4"
+hash = "9da0d894395f0768a67027532451bcf9ceaffa20b656c0ffde7b0e1bd0a7c412"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/dc7f3ebe.snbt"
@@ -4326,19 +4342,19 @@ hash = "cc9b2451fc631aedf7c482860e2736bbdaa56399f7b3e067f0e8adf81023c3c8"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/e7b570f5.snbt"
-hash = "28963a9518b8aee68dfeb1e7777ef4ebb31637477f4117144265794bd8799df5"
+hash = "a6da90511279f6c582a6b80a00a22b7062ef9706abd104321dd8f7b281284070"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/edb47426.snbt"
-hash = "288da70a2e33f1a1d96bbe459dc5f2bc2562f75a0b6434aa924848da634ad3dc"
+hash = "2f0735d74c0c5505c8f04b298d80ddd5a85ca1e5daad189509bfa536460e77bf"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/f0c2e37b.snbt"
-hash = "fe2ac2d73b90bc1ec0d68eced293ef58a9353865cd5839c81e6b943c93cbab0b"
+hash = "00ed2b3a6d95cd02438aeff4fca62c1b0dc2b75f63949aa3b08efb3456008d5f"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/f458eda6.snbt"
-hash = "68752e47ad5c2d27423c1b6f89c8d1f95c15f766d18f2b3a440a82336a1a7d9a"
+hash = "5d1b9e05ee8508e63b21d42b1b09b2f1defa017c0829ac0329b4138e1d613bf8"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/f515a753.snbt"
@@ -4346,15 +4362,15 @@ hash = "6f5111369fead4574d1c98f181bb1004fbc0c95b667d9189eb625610ad9e79fb"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/f570a5c9.snbt"
-hash = "17169d006f9dededc27c77fc235f1f13d9ebf72afd115c17ff7220b82e452a8f"
+hash = "4a3a39112bb38e2ecda4f71779a4d76e7ac50de31d95f720eee41f97b904c594"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/fb20bfe6.snbt"
-hash = "dd1f8a3b143044eec01019033fac36eb52c5ba451c0c6d682905d2d147cfa83e"
+hash = "6121f1643e476dfbc0cd04ab4dabdbeb4fc918c2c4b8f47aa4c70e34976d1f43"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/fbd661f3.snbt"
-hash = "2971975f7e058df4ed1f3453deb1a650b6b26097c62e2b785319b53089afe000"
+hash = "45f6e6a2f9b27f749d930df07c06527adbb9d42d63fd6abd75b0ceedf802b422"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/4e7ead4b/fd9af42a.snbt"
@@ -4614,7 +4630,7 @@ hash = "d86ddc906b871c8d12bd4b16b78d546dfb75d76d6fe5349e59f826eb2e571a54"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/00a71176.snbt"
-hash = "97807acf74ba7f4a8e46f895c137d92ebe1582cd54d1ac60775036d58149efbe"
+hash = "82568e0f0bab6c27309005d39af6adfac97e75009a22ee96c5822e28db79c6a6"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/01aea0ee.snbt"
@@ -4622,23 +4638,23 @@ hash = "fb6d2ee4a1e525f3fe252a62f9f1b2696d77171929bb41abbc6f0659bf888f66"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/063b84a9.snbt"
-hash = "a7483b530c221c9fdfcb26f2a5daffcbf5d4bf3e4a874cd54681f6a8861ea925"
+hash = "52b0f4ab31a299bde31797c59e0b8577036e8c2fdad38f395605ad86745f7d66"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/06ac5cf7.snbt"
-hash = "fdb2d7886c3595deea8c7ce325f105bd4c3ae77e45288e76a65e4da1dc04cf41"
+hash = "157ae11b3c3dc8d03eeb8624847d370413a0dfe319614740048f038e7c6f336a"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/08dd8d23.snbt"
-hash = "6eeb1217ae3228c44dc43d9ecde6f847cfd6ae77d50e59b1ea2ec66200aa5e91"
+hash = "f83cce768e74dfc250d4ad909f8c76cbb04921229d01ea99a8fcd82cdf47af65"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/09e4903d.snbt"
-hash = "5062dba49085b5dde068891198029deb3b8f09d67d6d08706b1579d7d038c391"
+hash = "abc881ca202373926a127b65ff55d756d7e77c8a63cccfd32bf797753d48117d"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/0c35189e.snbt"
-hash = "95bbce1523720a3baecf6722ab01cf29c542daf92eea5f6170a5f9d6e4f3757f"
+hash = "73d5d1ed230c5c1f317a33082f901336bedd3c2bdb36337675d071234d903aec"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/0da090b8.snbt"
@@ -4646,7 +4662,7 @@ hash = "c628872f6e5acd8e15c063e390af507185b03f1bb83e2aa2961b506ebfe44b2f"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/0db2349f.snbt"
-hash = "6813c5f467b1b5156a0059c249a80b9c0a0fe71a243b505f46472fdde3a867f2"
+hash = "38dd17e0e34ee2f23b6411ab48680aa1bf1db2f2057ce9ee25fdd98baa5aa157"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/103ddec2.snbt"
@@ -4662,11 +4678,11 @@ hash = "9bf9c453ad8569570997e1cadeba290d1e725eba04d6285ff25944ce5402ce61"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/17854226.snbt"
-hash = "5590d8b2cb2ec812ae3661302f566f395306b5495858ae7943b7219475dea844"
+hash = "3165c21c907eb5b8dbf7281c14c30a127e33af563af0052479d94902dc62752e"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/18a7cb3d.snbt"
-hash = "839caaa8a448ae7d05ee826e8255ccbcfe4f20de1effd6e6c0c4d74189948ca0"
+hash = "82558b847ac79acdeac1cb47ae15609b66c494c0e0da56a04622eefba12c7da7"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/1d8454ce.snbt"
@@ -4674,11 +4690,11 @@ hash = "ca24a6c2a6bca789932f1af41496f49469ce00b306950ca70db36ba5ecec68c7"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/1e390055.snbt"
-hash = "25fc9959a0723869f6d583e3792ae33306efe480d2d80c7fbfe3d22bfce16c27"
+hash = "5e50c2ee5a5028193fefbf74fc4826a87df760f07ff94baeb1e3ddf3e40cb156"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/1f2be1a1.snbt"
-hash = "01a725d095f2d05e7d7d7b48a984ee17ed03ffa4e71abebfab830a3c92a16057"
+hash = "1e526acd42cb334d6472a2188dd14bec45fbe847c0600bfc7083657cc866362a"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/209f3b01.snbt"
@@ -4690,15 +4706,19 @@ hash = "2e55a8f50fae7616e8bb68581fc12b07ee90603e695386452168442d68d9054e"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/2249014b.snbt"
-hash = "8feedaeaab7d3e3e0081c3246a4bcd97f50937fd379c212f10558db41b0da3ab"
+hash = "1461de90beba43546b97d27d555f87505d0b1cb0686196783a9e68f1a87ffad3"
+
+[[files]]
+file = "config/ftbquests/normal/chapters/f281dc06/236ac5f4.snbt"
+hash = "230a9bedcc6b69bf7e5756fddaad68ce916cbc710fffb506b579b6afc14db6f0"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/23cf7656.snbt"
-hash = "1c1a10fa31e54ec4160506e189f087830d906bec3f86cd90c86056e88583e90d"
+hash = "083e6f8c5df30c12e49bf7699eb640d93b808f6a8f1d9aa6263d67231ed3104f"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/25aebbe5.snbt"
-hash = "a9d7fa54d7b6685c570739257e11dc17bb95c9906979a28632d3c0ea87ce3a0c"
+hash = "862d46577a6678daee76b72caac6c7fc872ffa76fc333b5e550b9f72824345a0"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/2698fd29.snbt"
@@ -4706,11 +4726,11 @@ hash = "2c05457a5d7c6f475a544c897ad216fff47bfe06642e895e28453f5d4d3b9dd6"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/279a5616.snbt"
-hash = "470637c7bd401dcdb4f14fd7b50bf1917a11585e4092dfe79703bef04e6b46f2"
+hash = "509c4ad13061161de300684a984666eba49cbbe1e7091c03ce555e4179669c83"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/27cf7aa5.snbt"
-hash = "5e2387a85427e2878c16a840c5b7060e7528d05ec334cabe2847aec3aa9cff4f"
+hash = "d50d7c0507103bcb1d57186c269efb4039349f0bcb9d53bc304df5975bb9c0be"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/2a312c1e.snbt"
@@ -4722,35 +4742,35 @@ hash = "b6d04d11dee38d7760ce5de3f16d718d867b1cad6573eda070f6a20bfd0eb498"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/35ed7344.snbt"
-hash = "26544878aea8c238979f40a1a99f4298662aec219209bf34cdb1763eb1f068ad"
+hash = "fa76254db1abdbdf192075ee6c1fe195fad1886cfebf6ec6f8f4439b7d313797"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/39bf5364.snbt"
-hash = "737283a8b09bb6c3cc6c04d5938545fbe42da1720f011d525476790315408682"
+hash = "02b27d761b7ff59730a6f07514ab6412cbfc7283e7a34b07e1d939ca912fc47a"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/3b01072b.snbt"
-hash = "9e8fa7e0898d2b6ddfebc34b47c2878104f42b54755481d260be1398dd2ae4df"
+hash = "87269e82fc4f0df7024fb0a60ff1ae05423098507a0ca433a93ba76a6bba8872"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/3c70ea1f.snbt"
-hash = "c6b032082aa2dfb6c6f99d36b83da5a7fc14abd8b6a5cdccc1aa83436038e948"
+hash = "a64712e9b58fb52db481dad27596d005bef6fa1996b4ef5c1f64591618f4cb21"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/3c71260b.snbt"
-hash = "7820514a1adcc17f5976a99f9daabbdca48b40b48bb7bb10080a38af797e445d"
+hash = "19d97ba09e3a699dca4aa33fddcbafce400fd42510d50359c71a994381348b6b"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/3db6bb43.snbt"
-hash = "ee253f950f5894242a79836c2aa02b26b00b8fff095c044b03caf76ce3466f68"
+hash = "c770666213aefa887d3f65069ec0c2c92422b622ed4f728da44ef044e254a513"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/3de6a9dc.snbt"
-hash = "7b70bdc3a03002a2827c49c64dd38219be7a8b161ca4852c95fff63db6feb633"
+hash = "6606ade0590b5d5a41e45e43f953062b622ba348c771a62bd9c3c6ec9e718597"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/417a3ba6.snbt"
-hash = "b2cc2cfb4a9c501e697af1f60568c8105dbc9e43da89e15e2bc554e787d73ed5"
+hash = "8b8c5508de85677aec17c853a3851af61a61e7c6b35cf03f2f845262e3459bf1"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/4195ebcd.snbt"
@@ -4758,15 +4778,15 @@ hash = "65b1f8a151ee3c2df0a1c0ca8857269c425a1f9155e60503a194660537838f44"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/42e2cdd8.snbt"
-hash = "e8cf15facd2a98c072ba594ed56930e2668ec0cbdcea0fa76f8215c85d57c511"
+hash = "8068c043846954ecdc5923ea0d9e72ab95f41a6977812e3baea7a725edca7a63"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/42e85b81.snbt"
-hash = "af6c661a739265944674bfe198e37de8e6e7049731b0dd800e26e654c4c4b212"
+hash = "9af2b430391ade8e764fda89f4671a426cdab450217882f74e0b4b72cd1ce1d2"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/43894b50.snbt"
-hash = "8bad9b14e2e0cbcd5ebf9001cd82354b732a535d423eff758fb7d21a3ac48f20"
+hash = "78191a57b6c8d3443460806e9a4a910208b016b874b478e25c680acedff6f377"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/4576d10f.snbt"
@@ -4774,11 +4794,11 @@ hash = "33f719372bc84cb855dfd1d2397ef3a6893a3fc7336229a0e210ed98d31d9b47"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/45c8cb7b.snbt"
-hash = "4318f9324d706499293117dee42f0e446890c8bc4639fb6725cb12cd710cb269"
+hash = "42d6f4569e7e5255f0e713c8289b3d1ea91c8aa517fa826a105aac7daeae0bd4"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/460495d1.snbt"
-hash = "7868f3811ccd3721815b3b4420912e40bd24a593beff779b7a5e28ed4abf4489"
+hash = "c90eca879c9ebe3b85e56b45cc08355abd99632eb3ffb0b2021fcb21156dac36"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/48394fec.snbt"
@@ -4786,7 +4806,7 @@ hash = "bb8a6b8d6f3cab2aedc41e340a1cdb3abd076eb1e253283aa86325cbdc6fb560"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/48b2b5a1.snbt"
-hash = "e6f9e9fcecb381c8f896cfd26432793b1c91d17066b1d67ee21ece9074b7cbeb"
+hash = "baabab08998026d58ed2fee01aec50cc459fe84bd857ada0be6610a9157cfd91"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/4959ab0f.snbt"
@@ -4794,11 +4814,11 @@ hash = "484af9fd2c8950a61f2fb648855b22f38c2d6adef3048e9bd2b64f4793da884f"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/4d8bc7cf.snbt"
-hash = "7475b4481144b22d8f0906df2c5783fd96b1ac47c0c96d54cd71c3c58be800ef"
+hash = "428b793d38c83778be2b96f8e3adb32ececb54035ef93dbf75c2141d143476fc"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/508e627d.snbt"
-hash = "8827d999cfc239c5218dcd7c5e5b6c3370cb706dcb44fa5aef57ae5a6dcc1d41"
+hash = "012b1532b5a3b766d61dd25af2fe08b2ab368761f2193fe6c1aaa5934bcda7a1"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/50f9bfe0.snbt"
@@ -4806,7 +4826,7 @@ hash = "a3e678784014c70f8767d95289adce70a71b955a67b981c97e71813996bc4ef3"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/51bc0313.snbt"
-hash = "78329205a9026500c8b542846a1f095bce18bade165eb5b16c4020e75099b204"
+hash = "723661c96236aa43ef2f4d026899f88b3fc859911615996deb9ae276855c8b11"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/5294387d.snbt"
@@ -4818,7 +4838,7 @@ hash = "ea0279be4bce6070c89a40e6739fcfdfeabb5f1853c0c78f645b0455bdc9f8f4"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/53bad1c5.snbt"
-hash = "3443f643e415e1745771e78d158c10c1dcbb754c39f6bf5ae05216988738477d"
+hash = "677a1a0da545bb741c3db2cf246195581c8348060f764e2bb17bee1ae54242ae"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/55d5ace5.snbt"
@@ -4830,7 +4850,7 @@ hash = "ca839da9fa6cce658c88c32013be3290f76e0ff72663eb78402c861637af2d68"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/585628f5.snbt"
-hash = "f718a8a79ea4330b9fb7a248803888187e68de4e60cbd8eee3f6356bc9e09987"
+hash = "ac38f9dca8ae35495e003688365a10ed89650c8edfcc048ad4b6b1207b9ba83b"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/59d10eef.snbt"
@@ -4846,7 +4866,7 @@ hash = "bb280fe14e2f03103ee9c5a939fa70dbd9437e3f6d517062a5b192950149c376"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/5e809d8c.snbt"
-hash = "e9ccce18587b2e8bd4b170d3d4aaf2c9f52fb33d6dca252478bb3f5b53f64b1e"
+hash = "3cf0c61f2113bfc27052a877a3e868394ffc14dd747c0291487f16a7a4336b0c"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/60d2457a.snbt"
@@ -4858,7 +4878,7 @@ hash = "e35e5a0f4dec7f68b42328abfe0b685c41a83e0b7d8288cfac2e9e52c05f276f"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/62e8ec9a.snbt"
-hash = "8c7156c2011ee48d5f49e001ffe824b81206a37e082328a46b75fbc597ec55bd"
+hash = "466679d8814d7d11b3daae096b3d3bfcbfa7abff533f3e9aa62df9b6a511fc4a"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/66d93b00.snbt"
@@ -4866,7 +4886,7 @@ hash = "67f92605989627fc50836f4af904906b6f6bca35fb2659ea872f7f3e78a5baf4"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/68d87321.snbt"
-hash = "b4d743a396fc17ff7e9804e1c03402d1eaec334edb11da9ceca4032fee2383fa"
+hash = "200f7b014a15a6779b8078ccd4909d381d95343c6d6dcc287fce1c2c3106dbe5"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/69b4d681.snbt"
@@ -4874,23 +4894,27 @@ hash = "2114f8d4df1c5a928f3ad1ed10467586e7fbc5c7ce8064298e18ddff6c949903"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/69f239d3.snbt"
-hash = "8e7fccbb8624c56d3419af7c29c1f45e18d22dfd25422ddf881292d776f1af36"
+hash = "6899c9a80a4557a5e8b0fcba89002df6714f07d4163baa5c88ea70d7e40a04f7"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/6bc32ae5.snbt"
 hash = "68505ffda717d5b70742fe0b2f3967cd2196b5804c83bb57ebfa9520509e6b1e"
 
 [[files]]
+file = "config/ftbquests/normal/chapters/f281dc06/6fd31d27.snbt"
+hash = "88b1d4c5decd8b8ce180c85738a41696f0c402ff6bedee6095ad8c9ab4df6628"
+
+[[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/70a3a167.snbt"
-hash = "a31910014b0c5a814187c6be5c34f5838ca8e462926ff244ad53d7d86d716521"
+hash = "f24549ecdb169e0fa6c3eebafa8f8199f40bc2b62f0275dd24fafe425f708769"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/73e635ba.snbt"
-hash = "fb863382e7f92e93205d26dfa799fd19cde863884eadce6ade727563a81df2d8"
+hash = "831b57fb0b63749ecaca4978646a0656dc4eb85979324e54b55be16d9fdbca26"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/768215f0.snbt"
-hash = "0fb988fe9750cf5229072bdc0f4ec2f889ef1693c00ac06d802ad6985ff96cd4"
+hash = "e9c2cbf156d0962439d04d8096f1a6b2f023b19c8ded516f3d437044b5448e33"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/76c9c854.snbt"
@@ -4898,7 +4922,7 @@ hash = "2eb49269887d9f0ebae58cddd5fbb8363149272583e03303dd948ece10dd4b7d"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/789d7e82.snbt"
-hash = "6499e86d6923aed1fa2a7b70a6a905c039d565eb4440d79b6da97c89b13637a0"
+hash = "8ebf3689be56c3d7a5d06433fa54e8207a97608f82fa4c2e55637816a7468b19"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/78d51245.snbt"
@@ -4906,11 +4930,11 @@ hash = "981aa1b167cdb97a95c8c7e8feab982f6b31a385e368287983779bd7c49f9f91"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/7a531415.snbt"
-hash = "021b48d7112cd1aa43f4c3a50701023a4849fff67b0612b1af00acd15f807524"
+hash = "d6bbc41d1d7996b349f20fabaef3c27116dac98c5e4727e0200b45d12c6227e7"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/819c76f8.snbt"
-hash = "47ad0331386d72fd47ca05713b30b355386946ca44c4e3bbc75a343efd5c3d7a"
+hash = "bcb5cb8ae4ccb4dd4e57480062eb98b28d34faa06a1ac82b92ca2c870dc907cc"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/81f29e01.snbt"
@@ -4918,11 +4942,11 @@ hash = "26fb6ee82134700c9d54276f309658f0db9e02c7f12e6506b40b8f1f9ffbf050"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/821f61e1.snbt"
-hash = "7f6ce10119858fc43e112cbe44abc97eb1a5f6df24a0c8afc5fa664e57a7997d"
+hash = "63ab3ecc9d9f5d6df5940739d5841480251cc33af358182a445c51a3ff40c740"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/824fa22b.snbt"
-hash = "14fd877fe7678032f28d1007f1931e0c7a2576727ae12594141c64d01717edc7"
+hash = "dc322e270436eaf2eb7443380f3a50433c95041246b516d1b442e3ade01b8083"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/82a04de4.snbt"
@@ -4930,11 +4954,11 @@ hash = "a3a885dad64a62e304c41d6730c3babe2d6f29f600cab46fedc389d626ef798b"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/834175a1.snbt"
-hash = "1bf59a8df08010638293b88da7ca3c9cb2be3b7692436b1b6583a3f766ae4829"
+hash = "b583173c90d92a89bda713404a86054e64e74733d4f6807e1e516072bc2b3897"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/85de10c9.snbt"
-hash = "7baa4570d369fcc717e23b3facc117805797320bd97d797f934cfa369c6639af"
+hash = "a9e3d9bafa02ee767705cbf8f41148965607addc62e32789f03722fbeb2a1faf"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/8b3de959.snbt"
@@ -4942,11 +4966,11 @@ hash = "7cf41e9e977e0b12efee44e9766ecbcb9c43e12b5ef0be9be1122dc22b58c3b7"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/8bea45da.snbt"
-hash = "437b5e96778e6b875de58485cdb8b57260438a2122dd9f9c95fff45292d87715"
+hash = "1013390a6688207786d6fefd2d61c947de065ebcb98f649cb8e3f907efd508ae"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/8c3b62e0.snbt"
-hash = "463a3a987e28a97df04ba7e2fb569fdcd86e979d7ca91f00f048139ddcf021ba"
+hash = "90856baf946c38406df3f6139968d16f480471dde50aa12bd1cabd97a630a56c"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/8d5f89a2.snbt"
@@ -4954,11 +4978,11 @@ hash = "7898ce49ba363514c53bea2138abd2032d7647a9b932bbec8810a6f1192b2419"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/8da57550.snbt"
-hash = "4d7617a2f56ff5bdf746b7343cf26956557d488f90549fb4fbde1b322ac015fa"
+hash = "6c137a9d09b4fb58bcc1c2e8498e0fb1b2a2a1d2783aa3201ae14270e3630509"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/8dad316f.snbt"
-hash = "c56a140ccb088978f661e4c0f81a161a70aed168b54b5ba9ee722ab7cc693d54"
+hash = "9436a1346cf524d378708b10e0084198925bb9a5ab5ce97e49482f9d10cad46a"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/8e4e35b3.snbt"
@@ -4966,7 +4990,7 @@ hash = "9ab798c0cec7f391706ef8411f6b193788b9cfc7301810a6a6b4302fb4f68845"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/8f0806b4.snbt"
-hash = "e318e845aeecc5cff0219caf47fce9b8f96f2f60fb4365be02e57d45f3e1675b"
+hash = "a0ddffc0e0ccbf72c99a806ab6c57cebaf83e50410a2774edada360aaf9e7ed8"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/93e403eb.snbt"
@@ -4974,19 +4998,23 @@ hash = "4e4b65a0ce90fe192ad1f8dd26fdf4d378c18f3351974480d282dd89cc2cc761"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/9899a79b.snbt"
-hash = "050808860c505d16242f6c2706cb135dfd16cdafd0008955db0899cf4d3706f9"
+hash = "c9ec13abe2430ea2e5dcbbbe170cdb4e4890f43a38987bf53951d9531464ae90"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/99a1fb91.snbt"
-hash = "8c5ff3c0a59594865bb2d67a23c1548b6a5af14d2273a55d75357e686968f8aa"
+hash = "8ec0d0474f100a9539e7c7718b0487d3069c013594d6e7a122b2598e95f508a7"
+
+[[files]]
+file = "config/ftbquests/normal/chapters/f281dc06/9e97a974.snbt"
+hash = "3ae5b7dae61164c79b63d8bf90c72c53d2e1f5358c06cf001e224b12815da397"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/9fa1cd9f.snbt"
-hash = "4fa549a240195d984038b6e7b5b4f7d3a41a6caa09c4064cd86ee392ec843ca3"
+hash = "a8352a77a58a67cbc5c960bbc0255e5a7f5f1ecf55ab70e7318b280bf1417e38"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/a0b38b6b.snbt"
-hash = "2c7079394227a3469f786cd796a96f623385abdcdfcbbf56881f7b55833ccc30"
+hash = "14dff1b8d34f77fd96fc7d39c9665759f5be324d0bf48d6e5dce521260e40de0"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/a4a4c93b.snbt"
@@ -4998,35 +5026,35 @@ hash = "224701c6b28123d3660ecd5b986838b6b44c7f4d1a952c51355cf67865006683"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/a63db24a.snbt"
-hash = "77802a89f7601752f79bef70b63e2d2f2a7775e491de156833824ce2a9dda024"
+hash = "9c854e3bdfafe22661e2e819d5e37b4f8ab329cc377668a320797fbb8ec76cef"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/a81f8102.snbt"
-hash = "47d67b1ab29874b4120bdfc95ee9337372612075f634a9b61bf458e7ec678fc6"
+hash = "e2f95a7e9b2cb9fc1893331e0a7c2c053075bb1e776156648187cd3126401ba6"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/a8f35e41.snbt"
-hash = "a0a4f935a6eeae362c9b607c4ba8a1aecfdc7154052d6c4b5bf93ca1a57197af"
+hash = "751b0c5f56858e2e80b1c87d40a68a00241dc21e46415e16a42554a02066c2c9"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/ab04dae3.snbt"
-hash = "17634d6844a55e273d06bddf2b397420a9a64573380dd006908a2b9785e3f3eb"
+hash = "8ff884bdef8f7d326863ad97b62d873cc769c3ec291728d58c31d319d887d58a"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/adb7b71a.snbt"
-hash = "be90b7d388c1848d5585fc75f8d28a6a58326efcfcd6481758481f6d8a44bc6d"
+hash = "61b5e591cc6bd93fc556c90af84c6388d385f0e2487e43ae121bbc1bac36d1d2"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/ae91a4bb.snbt"
-hash = "8ae249cf6a88ecf29a097ba3d37fdfaa2a06a0ba825d6d1fbe90c36a6e79150c"
+hash = "4d3954fef2b2c099a20e45714a76e3c41750d1eea7b45848bfdf5b44f207520d"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/aef29219.snbt"
-hash = "f77d62c7a98c9854ac08c0dd3b44c21cd27444b04043d6485763aaec0e341aa4"
+hash = "80765f321792a59f37aaaa429eea73c8796bc0c99ac8a05227dd30183641f6a5"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/afec38b8.snbt"
-hash = "f467e0ab5caf6c4c4554452abe6dd9dd176f5d8d966e1715c0690e951a2cb488"
+hash = "2c0e4d96274c775c7681f561b26b0a0338d1b96028f20cff18aea1ba80903db7"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/b05f9d37.snbt"
@@ -5034,15 +5062,15 @@ hash = "c6f3f292710b0d1fce2018390e90f0a116b3d8530732808469f4eb41df15960e"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/b11b2c1a.snbt"
-hash = "6031809af416d8524d8ef207813e6924e6cea389e97c9f01b4149b412c930501"
+hash = "76531058fc3a76baf8aa67ff2bd431e9f886e56de710a5b5da35cbacf1035cb2"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/b21d985f.snbt"
-hash = "501f10caa8c66c4487eaeba3a9215046111da30290307cb6b933953a68a3f31d"
+hash = "f1d3c97451c2a2f781867089a2ed345c8b411d649b9903598d036bc4b3a28271"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/b2370529.snbt"
-hash = "238d1c8799bacdc913f5268536eb00b3b17a0d951ed187f119dda130d3b1a934"
+hash = "5049eb10e8a49f8b300be3e541c98b0666a7eda464fee8f5d919e4db8e2787e3"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/b24b8ef2.snbt"
@@ -5054,23 +5082,27 @@ hash = "13509aced159df4fe76e77209f2f07698335e96b8b640493c3123b2947d90aa8"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/baa56761.snbt"
-hash = "943577d511f0a4af59ddb5383f910d07159b4c7161836f1910431c6388345ce0"
+hash = "fba57a3e7c467b017ccdbeaa76b7aad2deb9fffb58d273d1b7d977067fd9000f"
+
+[[files]]
+file = "config/ftbquests/normal/chapters/f281dc06/bb0d015b.snbt"
+hash = "cb8684db391886e2a20810cfdc86ce64c09f7515d5bd25fe431566d85de7fd04"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/beeae3fa.snbt"
-hash = "085b2687a2a752f11687c0f85c683f4b20d96e18dbc44f0315840e1dc2564527"
+hash = "56ac8c2b8042b7d88160b9bcdaea4830980247b15152755cbb78fa1672c75c20"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/bfb24aa1.snbt"
-hash = "91910c05ecf9337b2075e672c6863120d22b22a93802cf1a5bf30b65e773ed0e"
+hash = "089d7c7f2604833d8f99c3f0687016e03b0e594c8c718eb8dbb5dc6bb5dd57c9"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/bff1527a.snbt"
-hash = "c6bd4346ce747fbd919224a304ce8d123f5225b6afad63cd061e75838caba5e6"
+hash = "c063078f0d40d8e969991b9a61d74b7c1de974081249075ffd5f0aed1410df83"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/c065a012.snbt"
-hash = "1d736fd1989db349e811792f78fddd553157a41a917181094b57d9f8bbf6b068"
+hash = "26622a52b7f68a76b67f51b193d7e2b3a73aab256f2fb2c44c98e154e608b0a9"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/c0d2bb59.snbt"
@@ -5082,39 +5114,47 @@ hash = "3efebb3ff9de6482857c5d6ef7118918a021e21901a71fffc23d0d0883213405"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/c3b9ae7a.snbt"
-hash = "04a4421260f72263768c586059c066bebeb74467f429e1db286012438b04cc71"
+hash = "0275794399e57ec7bbe4e6521421da01f129c5b98aadf257f077efd930d5403d"
+
+[[files]]
+file = "config/ftbquests/normal/chapters/f281dc06/c4d83147.snbt"
+hash = "a3adc8b7e8edd50ff762fc9c857228e82f6971e0c28664e7746787d9fc551c81"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/c735ed70.snbt"
-hash = "78d8b862e43c290dd38f57c542a730022372fe1e1aed5783385847d1269ff96d"
+hash = "b3871ba19c9ecdc408a39666977f81fc3b715bec29d5faaac7768e6713c55231"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/cad2d493.snbt"
-hash = "480b870c29d7c26cbc3b41fc6bd3775f44872235ccb0df7efcc687f441a7db28"
+hash = "3398cf642335186c8ad5c35bd14e265bbfd7faf3151c0ca69160443171c2e0d6"
+
+[[files]]
+file = "config/ftbquests/normal/chapters/f281dc06/cc3a15ed.snbt"
+hash = "bcf19378e9192598167af652ae9cf6d9ae33025a9f5df491060ebafa00b294c4"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/cc9b1ed8.snbt"
-hash = "4b95da1fd982fde0d2af8d087577d95319f2f1640199730b43b539527a7ff576"
+hash = "5516c5faae4c8ac0c8f180015c5b69b37013c056d481753e0701981d45f26c40"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/cce90d5d.snbt"
-hash = "4c2d6741c0ee7e2e6fa9178b07f43f0a8f0ea6b3e66e8144dac349847f959359"
+hash = "a6e3d96197abfcc6c9ef5df5d28a09789211e7abc08115b2767aa2bd64b4fd93"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/cdbfef67.snbt"
-hash = "bfe3746b807d8c981704c4caa1662e67a6e8fc19536b09aaba9a5da779f42c8f"
+hash = "f9f0bcfee109318ae3dd611a6616fc03db7a1f1d1a0f81407fe9b15f8a181e7b"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/ce1018da.snbt"
-hash = "79ec3c93cff8260f49fa97e2979f7c0981445508a3e7500ac94bd0cc5db9f1ce"
+hash = "04a18a8fa3495aae0db1bfebb484f0375fbcddd207dc4927137f479453c3fa00"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/cf55cd98.snbt"
-hash = "ec66c2be172a074c7f08fa214315371b1e5c2297e0de52bf9876fdc6eea7bc8a"
+hash = "f26ea161d98daa712ab9ec01f721f8d226f5e3e3b47d2da2e52864ff4b078e87"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/cf5ecd6b.snbt"
-hash = "ce325aa6feb70d229de1f2dc751734488f768515b8ece7dd203e25a84392cbe7"
+hash = "88c0a507b753457f161f419fd8b413ca3b1fefe3753c89b56b8ad320584b852c"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/cf7e372a.snbt"
@@ -5138,19 +5178,19 @@ hash = "add26c438562f452cbc075a81137da2100590d530ad2ef347b0d8fd5c2be1167"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/d6a3b0ea.snbt"
-hash = "e95932daa268bf9fb4e69384b03c4a82fd4cd879e0df388bb4bc7c456a559a9c"
+hash = "4c611e16447c61c458c69fb3b0e496f4270a4ae2bd6504868f0d5e3460985d78"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/d7326fa8.snbt"
-hash = "a2c43bcdf09d14c047cdbbc6ba8e02a565a64e9af76e212eec2f738a0b0d5efe"
+hash = "629279442aea4d84331fc5d5c57d56f2970776e526f58339e66c5b9e4bf0f041"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/d775405a.snbt"
-hash = "5f7d7ee1dfeeb67064abbb9bce22b43759594057208f1bf20f2a8d02f1456b95"
+hash = "b52d4e4b221e0d8a0ee5517e7548149a5077ab1873b1e7e2b62d640427a5f970"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/d7dba53b.snbt"
-hash = "48691612b74898cf48fc69a3f41dd1fabd5844dc75ce9700f2804d2b97c9c098"
+hash = "528ab607309ad51e35eb6ad6d21852648e3a659c55ee5378f0b197e0d620a130"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/dcbf6ee8.snbt"
@@ -5158,11 +5198,11 @@ hash = "daabf82491b07c156e2c09780bc7776f6231db6471beb6b7438d5bac2da94472"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/dfe8e733.snbt"
-hash = "7fa0ad3f0dfde1380c88fa769fc5fc1392857ac5e7adf9a331a587b6e176d657"
+hash = "ab5ecab146dc57a556d7a03a332036fd57f973456c8d93d8ff06136ff4ed7e21"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/e0a669e1.snbt"
-hash = "6ce509fbb2b733477e00c72139d0f07fdfb8ce91be9011a8b9e9f2c3264a0056"
+hash = "7baa734b715dd3f69cba1833f871ca4fb142a1d8abd1818906cb09191413a359"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/e1cc336e.snbt"
@@ -5174,15 +5214,15 @@ hash = "6c4e9c632e2ff287b930cb19ab1316bec7d3ac295789d4899c2b32eddcb61c18"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/e65a521e.snbt"
-hash = "649ce632366777beb14bdab45f3d4dbfe4ed3ea722cc1f31ab7cddf594efc338"
+hash = "7dc39dad2253c5e17c51afb847654228af8359ae8f9643e5786e66b8bc5a88ff"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/e852a304.snbt"
-hash = "2bc63cb14b722ac14d3d619edeb28bf167ba1fd2505d9a5e8992aae4b3fed68f"
+hash = "625a9401e4b6df9193e0e9209fb51eab86d3c62fcf099ee452339f449320a746"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/eb165cca.snbt"
-hash = "ace4006dc727a9f71df2482008b38c82cb203c6c1b24075fc4d34ad3a7045ad8"
+hash = "a9ff066ca54a725c7a19375585d4492056aa3a197bbdc8bdd70e1ce5b5fc8be9"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/ebb6521c.snbt"
@@ -5190,19 +5230,19 @@ hash = "2a933933aa6ca020df41dc0e21125e814e707f77598972c1499ad2fae473a5d6"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/ec6af85c.snbt"
-hash = "2f87fb4775d6a6bef233e10a05ed2f050461d11e136f6cdd929f386dcde0352e"
+hash = "778658b4f70193406967a0060bed78337ab9e05134393931cc9f3d49f614c62c"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/ed04abd7.snbt"
-hash = "f5689487d77ed96c9d53f03ce7f2758121f7ae6e190c139d238ae21eed35a3c5"
+hash = "ab4983d919d4c77c06baf13562909ee55bfc142525aa6f821676cc3ad7cd6840"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/ed635b5f.snbt"
-hash = "35e2ff7bec69d2a1d4a3740a3497b267d4984f52fb0d07fd0ce9dd35152af976"
+hash = "e5657b2094d5be7d3a68954ff90dba7782976510d5b42a19e1200de64be588cc"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/ee3bc134.snbt"
-hash = "40bb15d80bf650691167c8c0fc46d7c3c033ba0e779f420d8ace7196ad8cb232"
+hash = "ca18383ba05e551e05d04f7edd426dbba2964ce1b791c80f2622317e6997cdae"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/efa9adcf.snbt"
@@ -5210,11 +5250,11 @@ hash = "7cce52f05e2da6c6b8cc3c0ed0f9f38b25af8dfec2645ba14fdbeb27554dd27e"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/f1f27840.snbt"
-hash = "a23c1d9a92fb112e023c5db40ac674c566b8bca9d09fea7f37da28388f494e4a"
+hash = "a916aea0ca7856ee92ec03d8d9b2201495ca4e16cab4221e9eef6ed1c2ae21d0"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/f23d9c70.snbt"
-hash = "7655acefa8806034d69f372acb391cb26334464904bd7788dd06edce6cd6347d"
+hash = "5963297cd9945b293cfc367caa8ca878a78a2cd4023ab857d6a0152852da7020"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/f2b7799d.snbt"
@@ -5222,7 +5262,7 @@ hash = "b81cef1f1f1fb4095438161315d4c3e7cf6d3ed1baba5f074e8b4506cb87d526"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/f47251e6.snbt"
-hash = "3a9002fdd226c66a857258023dffbc3323ee688cf2215d868f49172e2ec3ca23"
+hash = "078a2d8c863ccb4336a9e75bdb13f74f26480f62459b9f8b0d4cb7da6f431267"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/f6a0128a.snbt"
@@ -5230,19 +5270,19 @@ hash = "d73f06cb3f5d3e9a7cb0a0037fe6e6ffbb07c9ee4e2767ae529615a5efdf5be7"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/f80c98bd.snbt"
-hash = "cf620c79b43f90a9ca91b63ab307132380f61489a51e0502664ed722c6fe9cc8"
+hash = "a8c5d27030768b70d4a6d09971c1caf8026ff9e2bb1e44d212e56828f41a416a"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/f93d9497.snbt"
-hash = "41039a2ae30d87639edad79970a434d07c98f646ea64946886ac42c869d34af0"
+hash = "1be3a58aadc035f3ef40396697d65c3bde7d3327f698445c870525a01dd24dbd"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/fbabcb57.snbt"
-hash = "1cfac4e49388ab4a36ed4b8000aa54ba652a317eea89a074fe14a7f637aedc4b"
+hash = "2f5f802ad3f5489ace5973adad7e8fbc3e3b4a4a4ea32d81696b797c56f3158f"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/fbf1b9ca.snbt"
-hash = "5acbd3947a9e2564d66d18f3808668a50bf43047049b2d8f71c60fad1933538a"
+hash = "90d2c92620fbc98384fa949658eadd7ae3ebed8a2ebf42adced3d596ab210dcf"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/fedbdc21.snbt"
@@ -5250,7 +5290,7 @@ hash = "fdab38d8c59e531ec5ff904ad4755f87e53b4e77e7debb2e7f1a5ae92da64e43"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/f281dc06/ffe56e38.snbt"
-hash = "6cc81a8da596ada45fd9c3912743efdb8fdc1cca70cf8cac736ece709f232ee3"
+hash = "2a096d1d8ccbd34f4a144c269df85c65a92637abc15f93be00f5cd573cad1549"
 
 [[files]]
 file = "config/ftbquests/normal/chapters/index.snbt"
@@ -5842,7 +5882,7 @@ hash = "bcee94944c4c2331387ece2f39afaad322cd0074885b439e7092ff98a0c0b722"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "6f86b6ac8725020bc7daf925ac5f94ff8fa73605d11ceb5fd353c68fb21c6169"
+hash = "548194ccea52f654c6b9c385863c0033d02b53a4a33e97edcbb686a290102a40"
 
 [[files]]
 file = "config/particleculling.cfg"
@@ -5962,7 +6002,7 @@ hash = "1156b4f064c014d9a8dcaa8c3ea5ca70e5aa773a92961520140c7df337d88a74"
 
 [[files]]
 file = "config/relauncher.json"
-hash = "1ea7b3e2f2ae6df9ee1af4b0be57c75287ad626024e9993b8f7321fe93188951"
+hash = "14f0b5a8e26c5c7c2b97b498c3a5b5139f4fb07cc2bc7689814e72808bbcf032"
 
 [[files]]
 file = "config/rftools/rftools.cfg"
@@ -11169,7 +11209,7 @@ hash = "7ebe903e82be468d534fe7a6ddcc81107b7fef7c7f49255b739079d74149442c"
 
 [[files]]
 file = "scripts/AppliedEnergistics2/AE2-Inscriber.zs"
-hash = "5d95880accce7fc20f6d95a52e3500c3bf8b51a4b1da95034c2856e35063027c"
+hash = "67eb3bdec75a5121feecbadfa245e5b06073441d09603df192e4afddd2b6b090"
 
 [[files]]
 file = "scripts/AppliedEnergistics2/AE2Utilix/CrystalGrowthChamber.zs"
@@ -11221,7 +11261,7 @@ hash = "390a8c7289692e46f09ea289c4bc2038993d1228784bd834bf358d8955f6101c"
 
 [[files]]
 file = "scripts/Botania/MythicBotany/RuneRitual.zs"
-hash = "a70a85ed6a595b216ade8cf5cd56aaa06e83d6fb71717a88e055a886dc64ae4a"
+hash = "e0b02411d502a58b045ef8354f80faa612ec2762d8b399724202dc4b95ab75a6"
 
 [[files]]
 file = "scripts/Botania/OrechidIgnem.zs"
@@ -11313,7 +11353,7 @@ hash = "08d3539c3141d9eab44197848330192809e488df1ec8ee0e4ceafa8ac562b456"
 
 [[files]]
 file = "scripts/FromTheFuture/farmers_delight_recipes.zs"
-hash = "b51866c65716b17e18c39737b68208c20baec3a7ec2a148474277209e6e794f9"
+hash = "cb7662a08efc23ab96c0ce31ab07b3496394c5c06f0bc35ff61fa097a7ad4f34"
 
 [[files]]
 file = "scripts/FromTheFuture/smithing_table.zs"
@@ -11429,7 +11469,7 @@ hash = "5b59957d0c958ebf80f88ba4dc7dbd5f0e7fb48ba752c126c4fc0c41dab63026"
 
 [[files]]
 file = "scripts/Mekanism/Mek-Organicfarm.zs"
-hash = "00c21e7286692b24ab3b5d4a0b54425244b34b502b5e0dbf7545117e2faf83cb"
+hash = "12335d3817f037af0c6857e76750d816265faa590b0b81ffe189f3a47378c8b5"
 
 [[files]]
 file = "scripts/Mekanism/Mek-Purification.zs"
@@ -11489,23 +11529,23 @@ hash = "d44ba0b837651c4c8467c66148d502e5d149b4ee5bb9cc010da63ce6c57e9916"
 
 [[files]]
 file = "scripts/Misc/Furnace.zs"
-hash = "014f86534fd5bf1e5daa09a74587c403f878688982ca6ea9282368732f8485ee"
+hash = "dcc2f16490e0a5de885fac5fbada724306f63f5c597d6cce1ad1edf067484300"
 
 [[files]]
 file = "scripts/Misc/OreDict.zs"
-hash = "b71dd972d86a0ef05403495ec0875fe57c49f4b031d0c710d41dd120aa696270"
+hash = "5439b1ceebd7a01deea7008231bc739ad775ef2944cb3f5d3d1e854dd3d5eb0e"
 
 [[files]]
 file = "scripts/Misc/Remove.zs"
-hash = "e5ef0b9f5d1e28f11cd8660561a636192e7b409560b4b1a1dda7bde7743ca2fd"
+hash = "c668fd5dedb11494c162591bedc4e9cda89f566814fab5c3b5be8a090c382e92"
 
 [[files]]
 file = "scripts/Misc/Tooptips.zs"
-hash = "b28f60ae8aba05722c51604a893f429993fdeeddbf527f93087778b6297e4959"
+hash = "3f0d51b843bfeed9e1fd076c95d3c4dcbedda70119b0418e8330dc8cccdffc59"
 
 [[files]]
 file = "scripts/Misc/Tweaker.zs"
-hash = "eaadb4bcd77fc22a35d61b495512a147be83e9d9e319277cb1b456c766c8e2a0"
+hash = "30fd3a4a8199d77c07e4229366320d74662dda5ea7776215c41c07d78b7ade8d"
 
 [[files]]
 file = "scripts/Misc/Undisappear.zs"
@@ -11637,7 +11677,7 @@ hash = "86080cbe3a41acfc0bc6ea8ceff74442380b70a5fbfbfe08987633b30a623c68"
 
 [[files]]
 file = "scripts/ThermalExpansion/TE-Insolator.zs"
-hash = "5cab99297d3147e8b374c60bde3f76536e2281204bbde5cb5a677ff91ff54d5d"
+hash = "cfc4e8023ae68bdb841be62c034e2b6f428645dc37a4602c251ba2bcb9273059"
 
 [[files]]
 file = "scripts/ThermalExpansion/TE-Pulverizer.zs"

@@ -14,9 +14,14 @@
 	dependencies: [
 		"94965f3c"
 	],
-	tasks: [{
-		uid: "fedec06f",
-		type: "checkmark",
-		title: "匠魂"
+	rewards: [{
+		uid: "1dca2742",
+		type: "item",
+		item: "tconstruct:book"
+	},
+	{
+		uid: "cd2f6c3b",
+		type: "item",
+		item: "conarm:book"
 	}]
 }

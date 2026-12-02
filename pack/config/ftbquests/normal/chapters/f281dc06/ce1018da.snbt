@@ -3,7 +3,9 @@
 	x: 7.0d,
 	y: -2.5d,
 	text: [
-		"虽然主世界的虚空晶体和硬胶都很稀有，但血石在地狱基岩上层随处可见哦！"
+		"虽然主世界的虚空晶体和硬胶都很稀有，但血石在地狱基岩上层随处可见哦！",
+		"",
+		"据说地狱上层还能找到由边缘原石构成的新的群系，世际石和地铱矿也大概率存在于这个群系里。"
 	],
 	dependencies: [
 		"a4a4c93b"
@@ -20,6 +22,20 @@
 		type: "item",
 		items: [{
 			item: "moretcon:oreebonite"
+		}]
+	},
+	{
+		uid: "9b484867",
+		type: "item",
+		items: [{
+			item: "moretcon:gemperimidum"
+		}]
+	},
+	{
+		uid: "2ddc9996",
+		type: "item",
+		items: [{
+			item: "moretcon:blockbrinkstone"
 		}]
 	}]
 }

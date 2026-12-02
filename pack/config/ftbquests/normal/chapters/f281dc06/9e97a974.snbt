@@ -1,0 +1,85 @@
+{
+	title: "农家乐",
+	x: -6.0d,
+	y: 4.0d,
+	text: [
+		"农家乐是农夫乐事的非官方1.12.2移植版。在这里，你只需几个简单的烹饪用具和几种熟悉的食材，就能制作出各种丰盛的甚至具有增益的菜肴！",
+		"",
+		"农家乐为玩家提供了一种全新的用于搜集作物的工具——小刀。它可以从草类植物中获得草杆，从而进一步制作出有更多用处的布或绳，当然它更主要是配合砧板对食物材料进行加工。",
+		"",
+		"砧板是对物品进行加工的平台，将物品右键其即可放置上去，然后用工具右键物品即可完成加工。嗯，，，某些工业材料的初期加工甚至也需要它......",
+		"",
+		"若是想自动化：砧板的产物总沿着砧板手柄的反方向飞出，漏斗和投掷器可以将物品放置到砧板上，发射器可以对砧板使用各种工具（此过程消耗耐久），篮子则是一个可以自动收集朝向侧掉落物并可与漏斗管道等交互的容器。",
+		"",
+		"炉灶可以简单理解为“煤气灶”，一个永久的热源方块，厨锅和煎锅都需要放置在其上来进行烹饪。当然煎锅的话，你也可以一手拿食物，一手拿煎锅，靠近热源来烹饪，，，"
+	],
+	dependencies: [
+		"baa56761"
+	],
+	tasks: [{
+		uid: "15654d8f",
+		type: "item",
+		items: [{
+			item: "farmersdelight:flint_knife"
+		},
+		{
+			item: "farmersdelight:iron_knife"
+		},
+		{
+			item: "farmersdelight:golden_knife"
+		},
+		{
+			item: "farmersdelight:diamond_knife"
+		},
+		{
+			item: "farmersdelight:netherite_knife"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "a49ec4bf",
+		type: "item",
+		items: [{
+			item: "farmersdelight:cutting_board"
+		}]
+	},
+	{
+		uid: "9075f231",
+		type: "item",
+		items: [{
+			item: "farmersdelight:basket"
+		}]
+	},
+	{
+		uid: "cbbcb81f",
+		type: "item",
+		items: [{
+			item: "farmersdelight:stove"
+		}]
+	},
+	{
+		uid: "60379f21",
+		type: "item",
+		items: [{
+			item: "farmersdelight:cooking_pot"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "95993e9a",
+		type: "item",
+		items: [{
+			item: "farmersdelight:skillet"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "08f2a124",
+		type: "item",
+		item: "minecraft:diamond",
+		count: 4
+	}]
+}

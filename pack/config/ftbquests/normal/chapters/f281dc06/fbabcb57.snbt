@@ -17,12 +17,10 @@
 		{
 			item: "moretcon:oregravitoniumdense"
 		}]
-	},
-	{
-		uid: "b4101b82",
+	}],
+	rewards: [{
+		uid: "32db5edb",
 		type: "item",
-		items: [{
-			item: "moretcon:gravitoniumsponge"
-		}]
+		item: "moretcon:gravitoniumsponge"
 	}]
 }

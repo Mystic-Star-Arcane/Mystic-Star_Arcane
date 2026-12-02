@@ -1,0 +1,87 @@
+{
+	title: "丰盛",
+	x: -12.0d,
+	y: 4.0d,
+	text: [
+		"来吧，向上帝证明，你的厨艺无上限！"
+	],
+	dependencies: [
+		"c4d83147"
+	],
+	tasks: [{
+		uid: "3f0d0474",
+		type: "item",
+		items: [{
+			item: "farmersdelight:shepherds_pie"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "4f9e37cb",
+		type: "item",
+		items: [{
+			item: "farmersdelight:honey_glazed_ham"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "2d9d4c33",
+		type: "item",
+		items: [{
+			item: "farmersdelight:stuffed_pumpkin"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "6b6f3446",
+		type: "item",
+		items: [{
+			item: "farmersdelight:roast_chicken"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "5bfad912",
+		type: "item",
+		items: [{
+			item: "farmersdelight:squid_ink_pasta"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "dfeea586",
+		type: "item",
+		items: [{
+			item: "farmersdelight:vegetable_noodles"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "34c9d140",
+		type: "item",
+		items: [{
+			item: "farmersdelight:roasted_mutton_chops"
+		}],
+		consume_items: 1b
+	},
+	{
+		uid: "82c6cb05",
+		type: "item",
+		items: [{
+			item: "farmersdelight:grilled_salmon"
+		}],
+		consume_items: 1b
+	}],
+	rewards: [{
+		uid: "686ea953",
+		type: "item",
+		item: "botania:manaresource 1 7",
+		count: 2
+	},
+	{
+		uid: "74769d43",
+		type: "item",
+		item: "deepmoblearning:glitch_heart",
+		count: 8
+	}]
+}
