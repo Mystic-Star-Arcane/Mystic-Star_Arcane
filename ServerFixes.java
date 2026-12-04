@@ -18,15 +18,6 @@ import java.util.zip.ZipEntry;
 
 class ServerFixes {
     static void apply() throws Exception {
-        // Forge reflects over the hammer's block break subscriber on the server.
-        // The tooltip method requires a class that exists only on the client.
-        patchJar("HexCastingLegacy-0.1.6-1.12.2.jar", "970110a08a60fd8d6f83081d31d1f3b2e495731d",
-                "hex-server-tooltip", "at/petra_k/hexcasting/common/item/ItemJewelerHammer.class", (builder, element) -> {
-                    if (element instanceof MethodModel method && method.methodName().equalsString("func_77624_a")
-                            && method.methodType().stringValue().contains("Lnet/minecraft/client/util/ITooltipFlag;")) return;
-                    builder.with(element);
-                });
-
         // Baubles EX shares module configuration on both sides, but ConfigRecord
         // implements a client resource reload listener in this release.
         ClassTransform removeReloadListener = (builder, element) -> {

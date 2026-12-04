@@ -1,13 +1,13 @@
 name = "Hex Casting: Legacy"
-filename = "HexCastingLegacy-0.1.6-1.12.2.jar"
+filename = "HexCastingLegacy-0.1.8-1.12.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "970110a08a60fd8d6f83081d31d1f3b2e495731d"
+hash = "9bfd0217cf42a009f06d53005db02fb354edfb18"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9841441
+file-id = 10033282
 project-id = 1716000
