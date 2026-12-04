@@ -502,7 +502,7 @@ hash = "728e1be7aeac1447eb6ecac73cb7a8eaec7caef51cdc730269c26c8a57542996"
 
 [[files]]
 file = "config/catalogue.cfg"
-hash = "e32d8844ea601b895b0dc87b5b46da6a0d1179dc333da177be2b90f5805bc5fe"
+hash = "d180eebb39a97e475567d98ebdb1e937dd15cbe7cf3f98917beebd5237d7e915"
 
 [[files]]
 file = "config/catalogue_favourites.txt"
@@ -6146,7 +6146,7 @@ hash = "e4d32a6342d005692e8060260559a7f3ca10fb897bb0949c6f18777bbcb1f386"
 
 [[files]]
 file = "config/splash.properties"
-hash = "b065c67cfc21a2222193b47ff39df07251f0661662152ed0ca92b885b1bc80c6"
+hash = "828c8c41d7746b7b65ed6072e560bb4faa1c58297b1527750937bc5e284ff570"
 
 [[files]]
 file = "config/stellar_core.cfg"
