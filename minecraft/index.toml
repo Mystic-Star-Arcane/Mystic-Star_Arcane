@@ -7040,7 +7040,7 @@ metafile = true
 
 [[files]]
 file = "mods/farmers-future-delight.pw.toml"
-hash = "def4a3956bd09ccdaa341fd5cdb7d49f6e443cf8cb676d0b32ce5a37a1bfa751"
+hash = "e67c929af22f8f800d3355e9c8e92fafe14598c4408f0d1b8ac6cb08431dc2e8"
 metafile = true
 
 [[files]]
@@ -7155,7 +7155,7 @@ metafile = true
 
 [[files]]
 file = "mods/hexcasting-legacy.pw.toml"
-hash = "27a930e0d91838837c5edf8099b216978b2391a598d6b47751ee7e4b3b60ddee"
+hash = "68ddc3a1bb8a9f5cf03cbec4499c7825b9997d76aa5cc8f1e8598841d41027b9"
 metafile = true
 
 [[files]]
