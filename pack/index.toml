@@ -494,7 +494,7 @@ hash = "728e1be7aeac1447eb6ecac73cb7a8eaec7caef51cdc730269c26c8a57542996"
 
 [[files]]
 file = "config/catalogue.cfg"
-hash = "e32d8844ea601b895b0dc87b5b46da6a0d1179dc333da177be2b90f5805bc5fe"
+hash = "d180eebb39a97e475567d98ebdb1e937dd15cbe7cf3f98917beebd5237d7e915"
 
 [[files]]
 file = "config/catalogue_favourites.txt"
