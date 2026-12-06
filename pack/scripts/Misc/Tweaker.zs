@@ -490,9 +490,9 @@ recipes.addShaped(<botaniverse:morerock:3> * 8, [[<botaniverse:morerock:2>, <bot
 
 // 空白数据模型
 recipes.addShaped(<deepmoblearning:data_model_blank> * 1, [
-[<minecraft:dye:4>, <minecraft:comparator>, <minecraft:dye:4>],
+[<ore:dyeBlue>, <minecraft:comparator>, <ore:dyeBlue>],
 [<deepmoblearning:soot_covered_redstone>, <botania:manaresource:7>, <deepmoblearning:soot_covered_redstone>],
-[<minecraft:dye:4>, <tconstruct:edible:3>, <minecraft:dye:4>]
+[<ore:dyeBlue>, <tconstruct:edible:3>, <ore:dyeBlue>]
 ]);
 
 recipes.addShapeless("deepmoblearningdatamodelttt01", <deepmoblearning:data_model_dragon>, [
@@ -851,9 +851,9 @@ recipes.addShaped(<mekeng:gas_core_1k>,[
 
 //1k-ME流体存储组件
 recipes.addShaped(<appliedenergistics2:material:54>,[
-    [<minecraft:dye:4>,<minecraft:dye:4>,<minecraft:dye:4>],
+    [<ore:dyeBlue>,<ore:allcrystalQuartzLiquid>,<ore:dyeBlue>],
     [<ore:allcrystalQuartzLiquid>,<appliedenergistics2:material:22>,<ore:allcrystalQuartzLiquid>],
-    [<minecraft:dye:4>,<ore:allcrystalQuartzLiquid>,<minecraft:dye:4>]
+    [<ore:dyeBlue>,<ore:allcrystalQuartzLiquid>,<ore:dyeBlue>]
 ]);
 
 //硼锭
