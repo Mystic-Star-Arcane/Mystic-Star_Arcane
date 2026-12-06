@@ -1,6 +1,6 @@
 {
   "selectedVersion": "0.6.5-alpha",
-  "latestVersion": "0.7.17-alpha",
+  "latestVersion": "0.7.18-alpha",
   "targetJavaVersion": 0,
   "javaPath": "D:\\java25\\bin\\javaw.exe",
   "args": "-XX:+UseCompactObjectHeaders -javaagent:agents/cleanroom-turbo.jar ",
