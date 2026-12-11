@@ -1,0 +1,17 @@
+{
+  "damageTypes": [
+    {
+      "damageType": "set_on_fire",
+      "amplifier": 1
+    }
+  ],
+  "specialAbilities": ["resourcefulbees:flammable"],
+  "particleType": ["minecraft:flame"],
+  "displayItem": "minecraft:blaze_rod",
+  "damageImmunities": [
+    "lava",
+    "hotFloor",
+    "inFire",
+    "onFire"
+  ]
+}

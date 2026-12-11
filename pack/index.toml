@@ -18,7 +18,7 @@ hash = "420355a1d0a8a3008fc38ab7cd84e12dc7ec945eb0eaacbecc554d8f808230e5"
 
 [[files]]
 file = "config/AppliedEnergistics2/CustomRecipes.cfg"
-hash = "20708ceab3923ebf446d4be499beec3b6a5476609fb01223cfa68dc1730d7a15"
+hash = "d65d99d3464781a1520d23642d1a1071f20e8917711f1ca6ff2492a99889d947"
 
 [[files]]
 file = "config/AppliedEnergistics2/Facades.cfg"
@@ -30,7 +30,7 @@ hash = "b6213af49ef2146b838e4300381a5a1700b1173a390d2c9eed755cfdedfd38fb"
 
 [[files]]
 file = "config/AppliedEnergistics2/items.csv"
-hash = "0f6f012232c3e76d9dcfe3b8be8f127c245ab9a091bc1cf508f9ce5476797982"
+hash = "8ae747be2fe0c43c61d1f17a5c2e7d5a43cf35370726faf223a79176f0efc4bb"
 
 [[files]]
 file = "config/BambooDecor.cfg"
@@ -50,11 +50,11 @@ hash = "4a8d6a3a0012959913c2288df340320e7e8aee245b81a90586cb001be701a4ff"
 
 [[files]]
 file = "config/IC2.ini"
-hash = "f076e7ba3f4a77a3397319c745c642bd2cf0d4c113b1b6474516677a3156f563"
+hash = "23fa974045f2346206b262e013203fd49091814f39c0cfb9100e4b96cff9b3f6"
 
 [[files]]
 file = "config/InvTweaks.cfg"
-hash = "dc83997db71bc6e950bb1201a65ed38347c009b1c6a697a0a5e829adac0d827f"
+hash = "5805d2fa4acc5ee7e9e62aeef539a7d063d428282b43286574d89338c9816ca0"
 
 [[files]]
 file = "config/InvTweaksRules.txt"
@@ -82,7 +82,7 @@ hash = "15defa2231405161af2e424e6fc1713d79557b02d581eadd2d336c3b4ef0bd8c"
 
 [[files]]
 file = "config/Mob Drops/Mob Drops.cfg"
-hash = "956c7f8595b9fd8e9719e6a767cd98e707e5756d43f95316366dc600242c2865"
+hash = "0fdcbeb5d5152b1e4fd2c92ba8d43c11b3aa4f5a980d6be2abe6097814a85301"
 
 [[files]]
 file = "config/MoreOverlays.cfg"
@@ -382,7 +382,7 @@ hash = "6b07d912612fa348a3765283d9373a1a5b3459f2ac4721f56bdd0a0c0e8a4c94"
 
 [[files]]
 file = "config/astralsorcery/amulet_enchantments.cfg"
-hash = "05b191d9786f2d1b977eeb893dd9b646eb63cee6859e146945e689929d05c772"
+hash = "993fec4a1e2c96b5338705111cec314bca20a07dc6269e01c5eb1ed0bb9e201a"
 
 [[files]]
 file = "config/astralsorcery/fluid_rarities.cfg"
@@ -1211,6 +1211,10 @@ hash = "92d80772b24d24ec3c5262cdb85cd2420c3fa31e22505436d7804279846e6c17"
 [[files]]
 file = "config/farmers_future_delight/trades/villagers/minecraft/smith.json"
 hash = "5999a15209e60a608d19bed19b5f858bf5a4413fd4b1b3917b584220767365fb"
+
+[[files]]
+file = "config/farmers_future_delight/trades/villagers/resourcefulbees/beekeeper.json"
+hash = "a3e9ea4609b816c4a928cf7eaa975c9c6caaeeee8d2d52399bd36d81a5a01c2a"
 
 [[files]]
 file = "config/farmers_future_delight/trades/wandering_trader.json"
@@ -5902,7 +5906,7 @@ hash = "bcee94944c4c2331387ece2f39afaad322cd0074885b439e7092ff98a0c0b722"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "353467c3cafe1b89d287b401afff38946df059d8f14062f895681405bf1b0ea1"
+hash = "4198b1ca6463e8840ba6115d9acb90b37d6f76cf086916d9050b9fe8a5ec255d"
 
 [[files]]
 file = "config/particleculling.cfg"
@@ -6025,6 +6029,254 @@ file = "config/relauncher.json"
 hash = "249957b893402d74f47d576367a3f36351204434854b3895214f0eebbef288f1"
 
 [[files]]
+file = "config/resourcefulbees.cfg"
+hash = "12119492cefc5b3a509de230701c8d14dd6c65fcfd6cebc58f1294fe232522af"
+
+[[files]]
+file = "config/resourcefulbees/bee_traits/angry.json"
+hash = "194b73578a637b6df7b3be18597aa661d277141fbe369bc4654a759f014aeec0"
+
+[[files]]
+file = "config/resourcefulbees/bee_traits/blaze.json"
+hash = "2af998a5335385d7a1c4689f74918497cf02580186d1dfa2356532cacc56e9c5"
+
+[[files]]
+file = "config/resourcefulbees/bee_traits/can_swim.json"
+hash = "c19466b6435f8a9e62f225f9e9d822d7959bd3b48053915097467061d54d4b73"
+
+[[files]]
+file = "config/resourcefulbees/bee_traits/courier.json"
+hash = "8afb7a159d97707786084c13b97304f8e8c1fb19a692fbb73bc99321c9c0ee73"
+
+[[files]]
+file = "config/resourcefulbees/bee_traits/creeper.json"
+hash = "d0a57908e5a27436df322a5aaeab5740635a3840e19f99f71cda9602ed8906b8"
+
+[[files]]
+file = "config/resourcefulbees/bee_traits/desert.json"
+hash = "8cbfb737f37fc52297bee8235a19b64a28eb942f09a9236f174fb83e1857f901"
+
+[[files]]
+file = "config/resourcefulbees/bee_traits/ender.json"
+hash = "827974bb0ba6598f35d1ee5bc674fdb8855adfc5fe97c99c31766b22aeb9b6e5"
+
+[[files]]
+file = "config/resourcefulbees/bee_traits/healer.json"
+hash = "6199d7ba06054f398dd4acafabcea772b5e3cfd10c0d414d021fb71255d6f371"
+
+[[files]]
+file = "config/resourcefulbees/bee_traits/nether.json"
+hash = "1e50c4ff183fa0a15d340cf2f0bfc9d05edd257da895e63928a188c66599cdcb"
+
+[[files]]
+file = "config/resourcefulbees/bee_traits/pigman.json"
+hash = "fffdcd9bec7e2d9a5ffdb51b96bda2f9e0f8968884da0e2695e3f4d28d4bf1da"
+
+[[files]]
+file = "config/resourcefulbees/bee_traits/sculk.json"
+hash = "5537143a574f3d2e30439881da9d57af86c636e5e3a7055ea28ca7c738950fa0"
+
+[[files]]
+file = "config/resourcefulbees/bee_traits/slimy.json"
+hash = "064e307c6c2a582a0d1ebe9c6fa62098ffd241378dbf5ee9fcd0292b4445300c"
+
+[[files]]
+file = "config/resourcefulbees/bee_traits/spider.json"
+hash = "562141750a0e972efdd41c750704a549dbc0ad0795d8e08a9dde5e17ff15c4dd"
+
+[[files]]
+file = "config/resourcefulbees/bee_traits/wither.json"
+hash = "1c64714f91840d50d78ab2c085d0fec784e8a81b98fec1268e042d1c8d0eebfb"
+
+[[files]]
+file = "config/resourcefulbees/bee_traits/zombie.json"
+hash = "1b5edb9fb3b4086a2d09e3470ef9cae04e1fa58b583b307378fa02da10d49d4a"
+
+[[files]]
+file = "config/resourcefulbees/bees.cfg"
+hash = "8ed1f6e7240003224e362506d8e7ddf10a785523e4dd2416c49e5317e59f369b"
+
+[[files]]
+file = "config/resourcefulbees/bees/Beeper.json"
+hash = "86cd9662269395c0e58b24d71434af8973ee70584cf76f3840a776c4e943dbee"
+
+[[files]]
+file = "config/resourcefulbees/bees/Brown_Mushroom.json"
+hash = "8b50a4a85411bd5ce2b839c2909a83449c3121479f2af3272a1d6ca8973f01af"
+
+[[files]]
+file = "config/resourcefulbees/bees/Coal.json"
+hash = "0c440ffbb0a10b41a94b3b7431a082edeb2bc894dd6f1794bf4b96f76b83ef2f"
+
+[[files]]
+file = "config/resourcefulbees/bees/Crimson_Fungus.json"
+hash = "557ca783ee89384fb7a2ee1423a53289c3d8dd79cfedae6dfb27f8043e85729a"
+
+[[files]]
+file = "config/resourcefulbees/bees/Diamond.json"
+hash = "f9e03f916427da5df0d812be86efc8aaee5c2e66486eaae7b1002a060788fbd4"
+
+[[files]]
+file = "config/resourcefulbees/bees/Dragon.json"
+hash = "589abeb9a97a2172cf3a425eab400c3a4a02c0aaaede0da29e72bdb574227296"
+
+[[files]]
+file = "config/resourcefulbees/bees/Dungeon.json"
+hash = "171f8a5ff56c96f1748fb19196c5a081d65702c76f1208ee1dd925068a60956a"
+
+[[files]]
+file = "config/resourcefulbees/bees/Emerald.json"
+hash = "8479951eb49f45cd18d19f0a10cafc02c4c5e763f21b88a66a45ae3263a6bad3"
+
+[[files]]
+file = "config/resourcefulbees/bees/Ender.json"
+hash = "94a75af0983d4fd1517059457a3af6f88d414020578b93b5fe39113df8103d53"
+
+[[files]]
+file = "config/resourcefulbees/bees/Gold.json"
+hash = "fa2f1896909a5faef475c905162d88209e1b395d855eb1f898ccef886830d86b"
+
+[[files]]
+file = "config/resourcefulbees/bees/Icy.json"
+hash = "7477cd8acdc921e33ea1fe54452679ef3f6b58bd178f2b6b01f83347cbf05446"
+
+[[files]]
+file = "config/resourcefulbees/bees/Iron.json"
+hash = "64234b4535fe45a4fad09b0b5932ce57f30dc82ad0b7da44897edeb405db9bbb"
+
+[[files]]
+file = "config/resourcefulbees/bees/Lapis.json"
+hash = "5369216d45fba4ea20759db1ff2d5abe9e9adfb9abde93df9eab78071873db9e"
+
+[[files]]
+file = "config/resourcefulbees/bees/Nether_Quartz.json"
+hash = "3adc534c8900a64bf9234387b5627a707f67f45007a21a84188284276e5f2d2c"
+
+[[files]]
+file = "config/resourcefulbees/bees/Netherite.json"
+hash = "f84b625fe02aee18734eeb0940eaada8f367d7d8b78aabf6e020331f29a30e68"
+
+[[files]]
+file = "config/resourcefulbees/bees/Pigman.json"
+hash = "71eeea4f1041467a052c6413b80c877929fcad3ce4f9f9f007f6a69db8788891"
+
+[[files]]
+file = "config/resourcefulbees/bees/RGBee.json"
+hash = "9ed28d8fac88750c673d21bc3786cc60f96da0b225bb9e6877453c5d9666def7"
+
+[[files]]
+file = "config/resourcefulbees/bees/Red_Mushroom.json"
+hash = "54fb3a3d77d1df1c6802cfe9a9a344af0921582f227ccdfa72545f41adab90c7"
+
+[[files]]
+file = "config/resourcefulbees/bees/Redstone.json"
+hash = "1556793059211343b32ab2a2f2b09aec92640ca2b9cb989154af5efc19f92366"
+
+[[files]]
+file = "config/resourcefulbees/bees/Skeleton.json"
+hash = "3145c36c93397e34f92a34c760a1e86e1d1bc849d151b87690cd33ae5dac40a3"
+
+[[files]]
+file = "config/resourcefulbees/bees/Slimy.json"
+hash = "a892700e40ad9e4545adcb485f7b962e3947c07d3a54125dbde9bd3bbc4effd9"
+
+[[files]]
+file = "config/resourcefulbees/bees/Warped_Fungus.json"
+hash = "390e5ba7f0230c353cc4fef5078b702d25e7a9ef586a799940c6f4e8b7d607f9"
+
+[[files]]
+file = "config/resourcefulbees/bees/Wither.json"
+hash = "20a6c543686320b9266796e45fd39504fa823e845da5687ded37ee3fcb1c6b3d"
+
+[[files]]
+file = "config/resourcefulbees/bees/Zombee.json"
+hash = "3321bc569bc10e920d077d736929ad1a212186f88e92e407faee8e225d07e925"
+
+[[files]]
+file = "config/resourcefulbees/bees/courier.json"
+hash = "53a9c1172b2716b18d2c9616fc9c52c9afd29f09e04413c871bd7e4f315264f6"
+
+[[files]]
+file = "config/resourcefulbees/ender_beecon.cfg"
+hash = "0c969ba241031609db8d06978d9c2f129e220698acf38a61da615f3e738a0db3"
+
+[[files]]
+file = "config/resourcefulbees/honey/Rainbow.json"
+hash = "c70e964aa4aee14c288b3d86bf89320341b0d5c5bd48ba81bcd1bb0415bdffd7"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/Beeper.json"
+hash = "b6c9350ee858f99481160b81ae6709f8f0173245b042d2bb7556c02d31c222a2"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/Coal.json"
+hash = "2ee6b0e72296fd9b7dd82ba83cdc5a522ca18c0c64929b3c22e15bb2dfbd8f9b"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/Diamond.json"
+hash = "c3cb7aeb36844ea50e37c58ef63ee8a4b4a7fe1baa3280366c185f26bfc81f6f"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/Dragon.json"
+hash = "b8b687512fa384e481d2b752ba6f96568830d9cb25fe15aa77c18d679a4c03e2"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/Emerald.json"
+hash = "3169cf7dc8810e42158ac8279ada94401177ba5a66bc6d9dc1fdfe64e6700fac"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/Ender.json"
+hash = "3c5ae43519ed6ce809f9ece5892cbc096a683663899c25c06f7b869c1684c8d3"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/Gold.json"
+hash = "c1f5b544f437fa965142c336289928157282d59d3655fc5b11d25cfb2711b1db"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/Iron.json"
+hash = "e70eda1fc6f4daa9613fd3414c687e067ef2c1d28abf631c3060f63a2b471964"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/Nether_Quartz.json"
+hash = "0a2ffa31190936d8cf37711c75406589a734d44b3573df5d014967d808bca479"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/Netherite.json"
+hash = "e2d0bcf6225171e2c21c835b8f87f930b99e4fe5199599f9de6a733d6529865c"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/RGBee.json"
+hash = "02437137cc64783074d8e3d3edc6a9212254e4e789de32051efcbdda6d73e8a6"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/Redstone.json"
+hash = "b5a2b614924fcbf1d5d4b6efda2d63ea5729e7c46fb773d316a9a8da03480828"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/Skeleton.json"
+hash = "598ccc0e630360b2e80bd9bc6bfb3322e106363f94f185aa6a9f73d1add2dd07"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/Slimy.json"
+hash = "145bb0744188a65e2a6d697b66b8e3293cf42af6167308c395753c84267b8709"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/Wither.json"
+hash = "28a9001ecd5122c014270e393668feefbb5f53da91ae4a42407dd5967e8d8eed"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/Zombee.json"
+hash = "fe7806f282c20ba763b4465ece6ec49796e6ecf254c9fc7aad37262153a0f9b8"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/lapis.json"
+hash = "ebfc072ebd1ecb241c905071daed97d6809ac9c655a7e60bc20fd5e645767a40"
+
+[[files]]
+file = "config/resourcefulbees/worldgen.cfg"
+hash = "cd5f9b1e7d188f31dbd21aa8506e7b98753a56e5e4e1d7da1d412ffd6fec0184"
+
+[[files]]
 file = "config/rftools/rftools.cfg"
 hash = "2fb9da4131c8fec97561c437e6950d47d293b60d5a80b38a5029d653aa4b425e"
 
@@ -6130,7 +6382,7 @@ hash = "b25295006846c2e58b8f24b1d6a5bb0ca6c22bf2e926a592ead0911e402a8c83"
 
 [[files]]
 file = "config/teamreborn/configData.nbt"
-hash = "4a401e424d122b6ef71bd89cf48b8440f079fbdb90c21576f9d7507bd0016bac"
+hash = "f891e462d3891ee9f7a71415207df5e5c9d6fca9351aabae40fc279d87a781ec"
 
 [[files]]
 file = "config/teamreborn/reborncore/client.cfg"
@@ -11557,7 +11809,7 @@ hash = "0c6dcb2c7fcdc87683c1a237452e18ff66da409c94cc5857fc23932dde9c546c"
 
 [[files]]
 file = "scripts/Misc/ComputeHardware.zs"
-hash = "7b6a78ca8860005d66c939cc3dff6dc3c7796f3dd042113d8d12450b68bbef84"
+hash = "4dfee5590e75fb125e4235569378715c963c2ac71aefa7d3ed8e0e1c91362d2a"
 
 [[files]]
 file = "scripts/Misc/Dropt.zs"
@@ -11577,7 +11829,7 @@ hash = "5439b1ceebd7a01deea7008231bc739ad775ef2944cb3f5d3d1e854dd3d5eb0e"
 
 [[files]]
 file = "scripts/Misc/Remove.zs"
-hash = "012a71cc38754ab45cdbe579232d018b7f235fc6c60c290c81ae678673967112"
+hash = "99d2c8a85cd8af19f47897c266cd2a89207bb1f67174fb1842df518a2983dc86"
 
 [[files]]
 file = "scripts/Misc/Tooptips.zs"
@@ -11585,11 +11837,15 @@ hash = "3f0d51b843bfeed9e1fd076c95d3c4dcbedda70119b0418e8330dc8cccdffc59"
 
 [[files]]
 file = "scripts/Misc/Tweaker.zs"
-hash = "3b45ae08e98360eb34635e20b0e69bcb4334c51838c010da868595a5da849d63"
+hash = "589a40f6df8f43706f9028c70addc54cd0fa60ab098e6cc5e684b67f3cc41230"
 
 [[files]]
 file = "scripts/Misc/Undisappear.zs"
 hash = "ebd0331960f8549941aa13a873bc9ea9359d8dc5bc2e929834a8afad8a34e091"
+
+[[files]]
+file = "scripts/Misc/UniDye.zs"
+hash = "7323bc6584b5abf5b7e7c8d67897a229127bf2b5b13265b6ef506d3c6fc2daa0"
 
 [[files]]
 file = "scripts/Misc/Upgrade.zs"
