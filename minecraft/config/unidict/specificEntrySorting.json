@@ -2,9 +2,9 @@
     {
         "entryName": "plateBrass",
         "modIdPriorityList": [
+            "thermalfoundation",
             "thaumcraft",
             "minecraft",
-            "thermalfoundation",
             "substratum",
             "ic2",
             "mekanism",

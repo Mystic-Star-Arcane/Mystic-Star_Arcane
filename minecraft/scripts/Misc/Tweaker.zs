@@ -880,7 +880,7 @@ recipes.addShapeless(<immersiveengineering:mold:7>,[
 recipes.addShapeless(<immersiveengineering:mold:6>,[
 <thermalfoundation:material:352>,<thermalfoundation:material:352>,<thermalfoundation:material:352>,
 <thermalfoundation:material:352>,<thermalfoundation:material:352>,<contenttweaker:precision_cutting_machine:*>.transformDamage(),
-<immersiveengineering:blueprint>.withTag({blueprint: "molds"}),<farmers_future_delight:warped_trapdoor>
+<immersiveengineering:blueprint>.withTag({blueprint: "molds"}),<farmers_future_delight:cherry_trapdoor>
 ]);
 
 recipes.addShapeless(<immersiveengineering:mold:5>,[
@@ -1046,7 +1046,19 @@ recipes.addShaped(<farmers_future_delight:campfire>, [
     [<ore:logWood>, <ore:logWood>, <ore:logWood>]
 ]);
 
+//机箱
+recipes.addShaped(<arcane_core:compute_chassis>,[
+    [<nuclearcraft:alloy:2>,<tconstruct:large_plate>.withTag({Material: "hard_carbon"}),<nuclearcraft:alloy:2>],
+    [<ic2:crafting:15>,<appliedenergistics2:drive>,<ic2:crafting:15>],
+    [<appliedenergistics2:part:180>,<appliedenergistics2:material:39>,<appliedenergistics2:part:180>]
+]);
 
+//oc线缆
+recipes.addShaped(<opencomputers:cable>,[
+    [<ic2:crafting>,<contenttweaker:fiberglass>,<ic2:crafting>],
+    [<minecraft:gold_nugget>,<minecraft:redstone>,<minecraft:gold_nugget>],
+    [<ic2:crafting>,<contenttweaker:fiberglass>,<ic2:crafting>]
+]);
 /*
 //
 recipes.addShaped(,[
