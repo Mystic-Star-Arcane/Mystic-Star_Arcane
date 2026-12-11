@@ -19,7 +19,10 @@ $packRoot = Join-Path $repoRoot 'minecraft'
 if (-not (Test-Path -LiteralPath (Join-Path $packRoot 'pack.toml') -PathType Leaf)) {
     throw "Packwiz project not found: $packRoot"
 }
-if (-not $PublishOnly -and -not (Test-Path -LiteralPath (Join-Path $SourceRoot 'mods') -PathType Container)) {
+if (-not $PublishOnly -and -not (Test-Path -LiteralPath $SourceRoot -PathType Container)) {
+    throw "Game instance directory not found: $SourceRoot"
+}
+if (-not $PublishOnly -and -not $PullOnly -and -not (Test-Path -LiteralPath (Join-Path $SourceRoot 'mods') -PathType Container)) {
     throw "Expected instance mods directory not found: $SourceRoot"
 }
 
@@ -214,13 +217,17 @@ try {
         Write-Host 'Refreshing the Packwiz index and committing the pack'
         Push-Location -LiteralPath $packRoot
         try {
-            & $packwizExe refresh
+            & $packwizExe refresh --build
             if ($LASTEXITCODE -ne 0) { throw "Packwiz refresh failed (exit code $LASTEXITCODE)." }
         } finally {
             Pop-Location
         }
         & git -C $repoRoot add -A -- minecraft
         if ($LASTEXITCODE -ne 0) { throw 'Could not stage the Packwiz files.' }
+        # After staging new and deleted paths, re-read tracked contents even when
+        # an editor preserved the size and mtime or the index marked them unchanged.
+        & git -C $repoRoot add --renormalize -- minecraft
+        if ($LASTEXITCODE -ne 0) { throw 'Could not recheck tracked Packwiz file contents.' }
         & git -C $repoRoot diff --cached --quiet -- minecraft
         if ($LASTEXITCODE -eq 1) {
             & git -C $repoRoot commit --only -m 'Sync Mystic Star Arcane pack from the game instance' -- minecraft

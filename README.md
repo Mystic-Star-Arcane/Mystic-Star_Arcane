@@ -11,11 +11,17 @@
 - **双向同步并发布：**退出游戏后，双击游戏实例目录里的 `SyncToPackwiz.cmd`。脚本先拉取 `origin/dev`，把队友修改更新到游戏，再把游戏改动同步到 Packwiz，提交 `dev`，生成并推送 `Server`。
 - **只拉取到游戏：**在游戏实例目录打开 PowerShell，运行 `.\SyncToPackwiz.cmd -PullOnly`。此模式无需 `tools/server/`，也不会提交或推送你的游戏改动。直接在仓库里运行 `git pull` 只会更新仓库；用这个命令才能同时更新游戏目录。
 
-同步范围包括 `mods/` 中启用的 JAR、配置、脚本、资源包和其他整合包文件。新增或换版的 JAR 会先用 Packwiz 检测是否匹配 CurseForge 的精确版本；匹配时保存 `.pw.toml`，其余可随包分发的 JAR 保存到 `minecraft/mods/submods/client/`。拉取时会下载并校验锁定版本，将仓库里的本地 JAR 也放进游戏的 `mods/`。
+同步 `config/`（游戏实例的 `relauncher.json` 除外）、`mods/`、`resources/`、`scripts/`、`groovy/`、`fontfiles/`、`agents/`，也继续同步资源包等原有发行内容。整合包自带的 Relauncher 初始配置保留；同步不会覆盖实例内的这份文件。
 
-已同步过的文件可以从任一端删除，另一端会同步删除。首次同步时，实例中原本没有的文件不会被当作本地删除；用 `-PullOnly` 可以把这些文件补到游戏里。如果确认要删除仓库里未安装过的模组，可删除对应 `.pw.toml` 或 `submods/` 中的 JAR 后再同步。已禁用的 JAR 不会作为新模组发布。
+本地 JAR 按完整文件的 SHA-256 比较，同名、同大小、同修改时间的换版也会被发现。CurseForge 模组通过 `.pw.toml` 锁定精确版本并校验下载。新模组会尝试匹配 CurseForge；可随包分发的本地 JAR 存放在 `minecraft/mods/submods/client/`，拉取后放入游戏的 `mods/`。控制台会列出变化的模组及它们的哈希。
+
+配置、脚本等按内容比较。少数配置里的自动时间戳、版本检查时间、JEI 当前搜索词单独变化时，不会触发同步或冲突；同一文件里的实际设置修改仍会同步。
+
+已同步过的文件可以从任一端删除，另一端会同步删除。首次同步时，游戏实例中缺少的必需文件会补齐；未安装的可选模组不会被当作删除。只拉取时会保留本机独有的修改。已禁用的 JAR 不会作为新模组发布。
 
 `fancymenu_setups`、`shaderpacks`、OpenComputers 的三个本机 DLL、`mods/memory_repo`、`mods/1.12.2`、Create 的 `.jar.meta`、存档、日志和 Cleanroom 的用户目录仍不参与同步。
+
+整合包通过 CurseForge 锁定 `Scalar Legacy 1.0.1`。它运行时下载到 `mods/1.12.2/` 的 Scala 依赖不单独跟踪、打包或同步。
 
 ### 首次设置与多人协作
 

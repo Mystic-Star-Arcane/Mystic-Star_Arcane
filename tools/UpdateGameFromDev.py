@@ -19,11 +19,22 @@ import zipfile
 
 
 GAME_DIRS = {"agents", "config", "fontfiles", "groovy", "patchouli_books", "resourcepacks", "resources", "scripts"}
-EXCLUDED_CONFIG = {"cleanroom_load_timings.dat", "customloadingscreen_timings.nbt",
+EXCLUDED_CONFIG = {"cleanroom_load_timings.dat", "customloadingscreen_timings.nbt", "relauncher.json",
                    "stellarcore_*_cache_*.dat", "tconstruct_oredictcache.dat"}
+# These specific fields are rewritten by the game or contain a player's current search text.
+PROPERTIES_STAMP = rb"(?m)^#(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) [A-Za-z]{3} \d{2} \d{2}:\d{2}:\d{2} [^\r\n ]+ \d{4}(?:\r?\n|$)"
+VOLATILE_CONFIG = {
+    "config/ic2.ini": (rb"(?m)^; created [^\r\n]*(?:\r?\n|$)", b""),
+    "config/appliedenergistics2/versionchecker.cfg": (rb"(?m)^([ \t]*S:lastCheck=)[^\r\n]*", rb"\1"),
+    "config/jei/worldsettings.cfg": (rb"(?m)^([ \t]*S:filterText=)[^\r\n]*", rb"\1"),
+    **{f"config/{name}": (PROPERTIES_STAMP, b"") for name in (
+        "invtweaks.cfg", "lookatit.properties", "packetfixer.properties", "splash.properties",
+    )},
+}
 EXCLUDED_ROOT = {".cleanroom", "cache", "crash-reports", "fancymenu_setups", "index.toml", "libraries", "local",
                  "logs", "pack.toml", "pcl", "saves", "screenshots", "shaderpacks", "unzipped", "versions"}
 MODS = "mods/"
+LOCAL_JAR_HASH = "sha256"
 
 
 @dataclass(frozen=True)
@@ -34,10 +45,11 @@ class Entry:
     digest: str
     source: str | Path | bytes  # Git blob, worktree file, or generated metafile
     metadata: dict | None = None
+    comparable_digest: str | None = None
 
     @property
     def payload(self):
-        return self.game.casefold(), self.algorithm, self.digest
+        return self.game.casefold(), self.algorithm, self.comparable_digest or self.digest
 
 
 @dataclass(frozen=True)
@@ -129,6 +141,7 @@ class Sync:
                                      capture_output=True, text=True).stdout.strip()
         self.hashes = {}
         self.raw_ids = {}
+        self.raw_blob_digests = {}
 
     def hash_file(self, path, algorithms):
         if not path.is_file() or path.is_symlink() or path.resolve() != path:
@@ -157,13 +170,31 @@ class Sync:
             return source.read_bytes()
         return git(self.repo, "cat-file", "blob", source, capture_output=True).stdout
 
-    def raw(self, name, source, digest):
+    def ordinary(self, name, source, digest):
+        comparison = VOLATILE_CONFIG.get(name.casefold())
+        comparable_digest = None
+        if comparison:
+            pattern, replacement = comparison
+            content = re.sub(pattern, replacement, self.data(source))
+            comparable_digest = hashlib.sha256(content).hexdigest()
+        return Entry(name, name, self.git_hash, digest, source, comparable_digest=comparable_digest)
+
+    def raw(self, name, source, digest=None):
         filename = name.rsplit("/", 1)[-1]
-        if digest not in self.raw_ids:
-            file = source if isinstance(source, Path) else io.BytesIO(self.data(source))
-            self.raw_ids[digest] = mod_identity(file)
+        if isinstance(source, Path):
+            digest = digest or self.hash_file(source, [LOCAL_JAR_HASH])[LOCAL_JAR_HASH]
+            if digest not in self.raw_ids:
+                self.raw_ids[digest] = mod_identity(source)
+        else:
+            digest = self.raw_blob_digests.get(source)
+            if digest is None:
+                data = self.data(source)
+                digest = self.raw_blob_digests[source] = hashlib.sha256(data).hexdigest()
+                if digest not in self.raw_ids:
+                    self.raw_ids[digest] = mod_identity(io.BytesIO(data))
+        # The Forge ID or filename pairs versions; only byte hashes prove equality.
         identity = self.raw_ids[digest] or filename.casefold()
-        return "jar:" + identity, Entry(name, MODS + filename, self.git_hash, digest, source)
+        return "jar:" + identity, Entry(name, MODS + filename, LOCAL_JAR_HASH, digest, source)
 
     def pin(self, name, source, data):
         mod = tomllib.loads(data.decode("utf-8-sig"))
@@ -219,8 +250,8 @@ class Sync:
                 path = safe_path(self.pack, name)
                 if not path.exists():
                     continue  # local deletion
-                if name.startswith(MODS) and name.endswith(".pw.toml"):
-                    yield name, path, None, path.read_bytes()
+                if name.startswith(MODS):
+                    yield name, path, None, path.read_bytes() if name.endswith(".pw.toml") else None
                 else:
                     yield name, path, self.hash_file(path, [self.git_hash])[self.git_hash], None
 
@@ -230,9 +261,9 @@ class Sync:
         entries = {}
         for name, source, digest, pin_data in files:
             if name.startswith(MODS):
-                key, entry = self.pin(name, source, pin_data) if pin_data is not None else self.raw(name, source, digest)
+                key, entry = self.pin(name, source, pin_data) if pin_data is not None else self.raw(name, source)
             else:
-                key, entry = "file:" + name.casefold(), Entry(name, name, self.git_hash, digest, source)
+                key, entry = "file:" + name.casefold(), self.ordinary(name, source, digest)
             safe_path(self.instance, entry.game)
             put_once(entries, key, entry)
         return entries
@@ -247,14 +278,14 @@ class Sync:
                 if pack_file(name):
                     digest = self.hash_file(path, [self.git_hash])[self.git_hash]
                     key = "file:" + name.casefold()
-                    put_once(result, key, Entry(name, name, self.git_hash, digest, path))
+                    put_once(result, key, self.ordinary(name, path, digest))
         for name in tracked | {"icon.png"}:
             if "file:" + name.casefold() in result:
                 continue
             path = safe_path(self.instance, name)
             if path.exists():
                 digest = self.hash_file(path, [self.git_hash])[self.git_hash]
-                result["file:" + name.casefold()] = Entry(name, name, self.git_hash, digest, path)
+                result["file:" + name.casefold()] = self.ordinary(name, path, digest)
         return {key: Installed(entry, entry.source) for key, entry in result.items()}
 
     def installed_mods(self, base, target, result, hydrate):
@@ -273,8 +304,10 @@ class Sync:
                 by_content.setdefault((entry.algorithm, entry.digest), {}).setdefault(key, []).append(entry)
                 if entry.metadata:
                     pinned[key] = entry
-        algorithms = {self.git_hash, *(e.algorithm for e in pinned.values())}
+        algorithms = {LOCAL_JAR_HASH, *(algorithm for algorithm, _ in by_content)}
         mod_dir = safe_path(self.instance, "mods")
+        if self.args.pull_only and not mod_dir.exists():
+            return
         if not mod_dir.is_dir():
             raise ValueError(f"Game mods directory not found: {mod_dir}")
         unknown = []
@@ -300,21 +333,21 @@ class Sync:
                 put_once(result, key, Installed(entry, path))
                 continue
             expected = by_name.get(name, {})
-            old_raw = next((e for e in expected.values() if not e.metadata), None)
+            old_key, old_raw = next(((key, e) for key, e in expected.items() if not e.metadata), (None, None))
             pack_path = old_raw.pack if old_raw else "mods/submods/client/" + path.name.removesuffix(".disabled")
-            key, entry = self.raw(pack_path, path, digests[self.git_hash])
-            raw_ancestor = target.get(key) or base.get(key)
+            key, entry = self.raw(pack_path, path, digests[LOCAL_JAR_HASH])
+            if old_raw:
+                # Same filename means a possible replacement, even when the embedded mod ID changed.
+                key = old_key
+            raw_ancestor = next((e for e in (target.get(key), base.get(key)) if e and not e.metadata), None)
             if disabled:
                 if expected or raw_ancestor:
                     raise ValueError(f"Disabled JAR differs from the pack: {path.name}. Enable or reconcile it before syncing.")
                 continue
             if raw_ancestor:
+                # Keep the existing storage folder; use the new filename for renamed versions.
                 folder = raw_ancestor.pack.rsplit("/", 1)[0]
-                entry = replace(entry, pack=folder + "/" + path.name)
-            if old_raw or raw_ancestor:
-                # Keep an existing raw mod in its current storage folder after a version change.
-                if old_raw and key not in base and key not in target:
-                    key = next(k for k, e in expected.items() if e == old_raw)
+                entry = replace(entry, pack=folder + "/" + path.name, game=MODS + path.name)
                 put_once(result, key, Installed(entry, path))
             else:
                 unknown.append((key, entry, path, {k for k, e in expected.items() if e.metadata}))
@@ -389,7 +422,11 @@ class Sync:
         for i, entry in enumerate(entries):
             (folder / "mods" / f"{i}.pw.toml").write_bytes(self.data(entry.source))
         archive = folder / "client.mrpack"
-        self.packwiz(folder, "modrinth", "export", "--yes", "--restrictDomains=false", "-o", str(archive))
+        try:
+            self.packwiz(folder, "modrinth", "export", "--yes", "--restrictDomains=false", "-o", str(archive))
+        except subprocess.CalledProcessError as error:
+            raise ValueError("Packwiz could not download the pinned mods. If it listed manual downloads above, "
+                             "place those exact JARs in the game's mods folder and retry.") from error
         files = {}
         with zipfile.ZipFile(archive) as exported:
             names = set(exported.namelist())
@@ -449,32 +486,46 @@ class Sync:
         bootstrap = recorded.get("revision") != self.args.base
         exempt = set(recorded.get("omitted", ())) if not bootstrap else set()
         local = self.installed(base, target)
-        hydrate = self.args.pull_only and any(key in target and e.metadata and (bootstrap or key in exempt)
-                                             for key, e in base.items())
+        missing_mod_dir = self.args.pull_only and not safe_path(self.instance, "mods").exists()
+
+        def unobserved(key, before):
+            return before and (bootstrap or key in exempt or missing_mod_dir and before.game.startswith(MODS))
+
+        hydrate = any(key in target and e.metadata and unobserved(key, e) for key, e in base.items())
         self.installed_mods(base, target, local, hydrate)
         omitted = set()
         pull = []
         push = []
+        kept = []
         conflicts = []
 
         for key in sorted(base.keys() | target.keys() | local.keys()):
             before, after, disk = base.get(key), target.get(key), local.get(key)
-            unobserved = bool(before and not disk and (bootstrap or key in exempt))
-            actual = disk.entry if disk else before if unobserved else None
-            if payload(actual) == payload(after):
-                if unobserved and after:
-                    if self.args.pull_only and not (after.metadata or {}).get("option", {}).get("optional", False):
-                        pull.append((None, after))
-                    else:
+            if not disk and unobserved(key, before):
+                # An instance that has never seen this file cannot have deleted it.
+                # Fill required files in both modes, even when dev did not change them.
+                if after:
+                    if (after.metadata or {}).get("option", {}).get("optional", False):
                         omitted.add(key)
-            elif payload(actual) == payload(before):
+                    else:
+                        pull.append((None, after))
+                continue
+            actual = disk.entry if disk else None
+            if payload(actual) == payload(after):
+                continue
+            if payload(actual) == payload(before):
                 pull.append((disk, after))
             elif payload(after) == payload(before):
-                if not self.args.pull_only:
-                    push.append((after, disk.entry if disk else None))
+                if self.args.pull_only:
+                    kept.append((after, actual))
+                else:
+                    push.append((after, actual))
             else:
                 files = {entry.game for entry in (before, after, actual) if entry}
-                conflicts.append(" / ".join(sorted(files)))
+                if any(name.startswith(MODS) for name in files):
+                    conflicts.append(f"mod (base / game / dev): {mod_version(before)} / {mod_version(actual)} / {mod_version(after)}")
+                else:
+                    conflicts.append(" / ".join(sorted(files)))
 
         if conflicts:
             raise ValueError("Both the game and dev changed these files:\n  " + "\n  ".join(conflicts)
@@ -483,6 +534,8 @@ class Sync:
         self.preflight(workspace, pull, push)
         downloads = self.download([incoming for _, incoming in pull if incoming and incoming.metadata])
         self.preflight(workspace, pull, push)
+        # Read affected files again; an editor can preserve the old size and mtime.
+        self.hashes.clear()
         for disk, _ in pull:
             if disk and self.hash_file(disk.path, [disk.entry.algorithm])[disk.entry.algorithm] != disk.entry.digest:
                 raise ValueError(f"Game file changed while syncing: {disk.path}")
@@ -497,6 +550,10 @@ class Sync:
                 self.write(self.pack, new.pack, new.source)
             if old and old.pack.casefold() not in retained:
                 safe_path(self.pack, old.pack).unlink()
+            if (new or old).game.startswith(MODS):
+                print(f"Copy mod to Packwiz: {mod_version(old)} -> {mod_version(new)}")
+            else:
+                print(f"{'Copy file to' if new else 'Remove file from'} Packwiz: {(new or old).pack}")
         for disk, incoming in pull:
             old_path = disk.path if disk else None
             if incoming:
@@ -511,9 +568,14 @@ class Sync:
                     old_path = None
             if old_path:
                 old_path.unlink()
+            if (incoming or disk.entry).game.startswith(MODS):
+                print(f"Update game mod: {mod_version(disk.entry if disk else None)} -> {mod_version(incoming)}")
         print(f"Game files updated: {len(pull)}. Game changes copied to Packwiz: {len(push)}.")
-        if bootstrap and omitted:
-            print(f"First full sync: preserved {len(omitted)} existing pack files absent from this instance.")
+        if kept:
+            for before, actual in kept:
+                if (actual or before).game.startswith(MODS):
+                    print(f"Local mod change kept: {mod_version(before)} -> {mod_version(actual)}")
+            print(f"Local changes kept without publishing: {len(kept)}.")
         self.args.next_state.write_text(json.dumps({"revision": self.args.target, "omitted": sorted(omitted)}),
                                         encoding="utf-8")
 
@@ -581,6 +643,10 @@ def name_key(entry):
     return entry.game.casefold()
 
 
+def mod_version(entry):
+    return f"{entry.game} ({entry.algorithm}:{entry.digest[:12]})" if entry else "absent"
+
+
 def payload(entry):
     return entry.payload if entry else None
 
@@ -606,4 +672,6 @@ def main():
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(errors="backslashreplace")
+    sys.stderr.reconfigure(errors="backslashreplace")
     sys.exit(main())
