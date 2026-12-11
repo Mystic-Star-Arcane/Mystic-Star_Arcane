@@ -54,11 +54,11 @@ hash = "4a8d6a3a0012959913c2288df340320e7e8aee245b81a90586cb001be701a4ff"
 
 [[files]]
 file = "config/IC2.ini"
-hash = "182f8f0849ac7e89209ca370206cc1726e5426cbe312981e38e3627ae71d2549"
+hash = "9d7773040c210b3779c61b25a8e6773363aeda593a20e215d6550278bec77a31"
 
 [[files]]
 file = "config/InvTweaks.cfg"
-hash = "11163725961628cdb079c95885f97ac94543d7a144fe838fbed7d45c8310e01a"
+hash = "45440b52d8f821b962e0fd48971c3275f88f5c05f2ee0d92dccca38c753a0828"
 
 [[files]]
 file = "config/InvTweaksRules.txt"
@@ -5526,7 +5526,7 @@ hash = "37063325efc43a8396530587822ee5aa1a0f7cba31bbf77f66d6c7042e8cc8ea"
 
 [[files]]
 file = "config/jei/worldSettings.cfg"
-hash = "828be10bf00acadbe52c8cc57e2c4a84c84eb59e2551890fe527f07746bef958"
+hash = "c5b01a1c1858d7cc351a2421b5b58daabc187d96cc3f9b1442d50d8a763061c5"
 
 [[files]]
 file = "config/jeibees.cfg"
@@ -5578,7 +5578,7 @@ hash = "be9e0445a15c075d26f3fe2407a25acfc8cce3574946d97b0ce824da8fd0f564"
 
 [[files]]
 file = "config/lookatit.properties"
-hash = "405e835ba32e71f1270ee307d83829edb35a1922522648f819f01b1968259d83"
+hash = "0d1a4c366737c719fd43e1c1789bbf13a848b1f9d05dcbcf39ca0d0843b193b3"
 
 [[files]]
 file = "config/lootcapacitortooltips.cfg"
@@ -6022,7 +6022,7 @@ hash = "bcee94944c4c2331387ece2f39afaad322cd0074885b439e7092ff98a0c0b722"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "764f559119b0cc761d481e8cecad4fe506c73f4f59e16f028224fcb5ed05bd05"
+hash = "2e16106ab784f748c2398569ec47176993a66cf058d70714a709e455add418ec"
 
 [[files]]
 file = "config/particleculling.cfg"
@@ -6142,7 +6142,7 @@ hash = "1156b4f064c014d9a8dcaa8c3ea5ca70e5aa773a92961520140c7df337d88a74"
 
 [[files]]
 file = "config/relauncher.json"
-hash = "c6c49a0b1bff109f715d475212dba2f3cfc8e9f373b175244dba4733ac4c6bea"
+hash = "7445b4647a6c8b93bbefa8e5bb2384ae49bf7106884efa0ee7c3b8caf16f48b9"
 
 [[files]]
 file = "config/resourcefulbees.cfg"
@@ -6422,7 +6422,7 @@ hash = "e4d32a6342d005692e8060260559a7f3ca10fb897bb0949c6f18777bbcb1f386"
 
 [[files]]
 file = "config/splash.properties"
-hash = "10bb83319784da9095f48603c197feef262b376bd822f0f8f931de6b6b61e714"
+hash = "b1edebb5991ae3bde55a8857e8b1348449c26fc90a7d5721c3aa1024466f0daa"
 
 [[files]]
 file = "config/stellar_core.cfg"
@@ -6510,7 +6510,7 @@ hash = "b25295006846c2e58b8f24b1d6a5bb0ca6c22bf2e926a592ead0911e402a8c83"
 
 [[files]]
 file = "config/teamreborn/configData.nbt"
-hash = "f891e462d3891ee9f7a71415207df5e5c9d6fca9351aabae40fc279d87a781ec"
+hash = "4a401e424d122b6ef71bd89cf48b8440f079fbdb90c21576f9d7507bd0016bac"
 
 [[files]]
 file = "config/teamreborn/reborncore/client.cfg"
