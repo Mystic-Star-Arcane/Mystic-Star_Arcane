@@ -605,6 +605,7 @@ minecraft:banner:3, 棕色旗帜
 minecraft:banner:2, 绿色旗帜
 minecraft:banner:1, 红色旗帜
 minecraft:banner:0, 黑色旗帜
+minecraft:banner:15, Ominous Banner
 minecraft:end_crystal, 末影水晶
 minecraft:spruce_door, 云杉木门
 minecraft:birch_door, 白桦木门
@@ -1877,10 +1878,6 @@ ic2:fluid_cell:0, 通用流体单元
 ic2:fluid_cell:0, 通用流体单元
 ic2:fluid_cell:0, 通用流体单元
 ic2:fluid_cell:0, 通用流体单元
-ic2:fluid_cell:0, 通用流体单元
-ic2:fluid_cell:0, 通用流体单元
-ic2:fluid_cell:0, 通用流体单元
-ic2:fluid_cell:0, 通用流体单元
 ic2:cable:0, 铜质导线
 ic2:cable:0, 绝缘铜质导线
 ic2:cable:1, 玻璃纤维导线
@@ -1999,87 +1996,6 @@ forestry:resource_storage:2, 锡块
 forestry:resource_storage:3, 青铜块
 forestry:ash_brick:0, 灰砖
 forestry:ash_stairs:0, 灰砖楼梯
-forestry:mushroom:0, tile.for.mushroom.name
-forestry:mushroom:1, tile.for.mushroom.name
-forestry:ffarm:0, 农场方块
-forestry:ffarm:0, 农场方块
-forestry:ffarm:0, 农场方块
-forestry:ffarm:0, 农场方块
-forestry:ffarm:0, 农场方块
-forestry:ffarm:0, 农场方块
-forestry:ffarm:0, 农场方块
-forestry:ffarm:0, 农场方块
-forestry:ffarm:0, 农场方块
-forestry:ffarm:0, 农场方块
-forestry:ffarm:0, 农场方块
-forestry:ffarm:2, 农场齿轮箱
-forestry:ffarm:2, 农场齿轮箱
-forestry:ffarm:2, 农场齿轮箱
-forestry:ffarm:2, 农场齿轮箱
-forestry:ffarm:2, 农场齿轮箱
-forestry:ffarm:2, 农场齿轮箱
-forestry:ffarm:2, 农场齿轮箱
-forestry:ffarm:2, 农场齿轮箱
-forestry:ffarm:2, 农场齿轮箱
-forestry:ffarm:2, 农场齿轮箱
-forestry:ffarm:2, 农场齿轮箱
-forestry:ffarm:3, 农场出货箱
-forestry:ffarm:3, 农场出货箱
-forestry:ffarm:3, 农场出货箱
-forestry:ffarm:3, 农场出货箱
-forestry:ffarm:3, 农场出货箱
-forestry:ffarm:3, 农场出货箱
-forestry:ffarm:3, 农场出货箱
-forestry:ffarm:3, 农场出货箱
-forestry:ffarm:3, 农场出货箱
-forestry:ffarm:3, 农场出货箱
-forestry:ffarm:3, 农场出货箱
-forestry:ffarm:4, 农场水阀
-forestry:ffarm:4, 农场水阀
-forestry:ffarm:4, 农场水阀
-forestry:ffarm:4, 农场水阀
-forestry:ffarm:4, 农场水阀
-forestry:ffarm:4, 农场水阀
-forestry:ffarm:4, 农场水阀
-forestry:ffarm:4, 农场水阀
-forestry:ffarm:4, 农场水阀
-forestry:ffarm:4, 农场水阀
-forestry:ffarm:4, 农场水阀
-forestry:ffarm:5, 农场控制盒
-forestry:ffarm:5, 农场控制盒
-forestry:ffarm:5, 农场控制盒
-forestry:ffarm:5, 农场控制盒
-forestry:ffarm:5, 农场控制盒
-forestry:ffarm:5, 农场控制盒
-forestry:ffarm:5, 农场控制盒
-forestry:ffarm:5, 农场控制盒
-forestry:ffarm:5, 农场控制盒
-forestry:ffarm:5, 农场控制盒
-forestry:ffarm:5, 农场控制盒
-forestry:greenhouse:0, Greenhouse Block
-forestry:greenhouse:3, 温室能量分配器
-forestry:greenhouse:4, 温室控制器
-forestry:greenhouse:5, 温室屏幕
-forestry:climatiser:0, 温室湿度控制器
-forestry:climatiser:1, 温室加热器
-forestry:climatiser:2, 温室风扇
-forestry:climatiser:3, 温室加湿器
-forestry:climatiser:4, 温室除湿器
-forestry:greenhouse.window:0, 温室窗户
-forestry:greenhouse.window_up:0, 温室天窗
-forestry:crate, 板条箱
-forestry:stamps:0, 邮票(1n)
-forestry:stamps:1, 邮票(2n)
-forestry:stamps:2, 邮票(5n)
-forestry:stamps:3, 邮票(10n)
-forestry:stamps:4, 邮票(20n)
-forestry:stamps:5, 邮票(50n)
-forestry:stamps:6, 邮票(100n)
-forestry:letters, 信件
-forestry:catalogue, 贸易目录
-forestry:mailbox:0, 信箱
-forestry:trade_station:0, 贸易站
-forestry:stamp_collector:0, 集邮箱
 forestry:grafter, 剪枝器
 forestry:grafter_proven, 标定剪枝器
 forestry:logs.0:0, 落叶树原木
@@ -2532,26 +2448,29 @@ forestry:leaves.decorative.2:0, 木瓜树叶
 forestry:leaves.decorative.2:1, 椰枣树叶
 forestry:leaves.decorative.2:2, 白杨树叶
 forestry:tree_chest:0, 林业员箱子
-forestry:butterfly_chest:0, 鳞翅目昆虫学家箱子
-forestry:cocoon:0, tile.for.cocoon.name
-forestry:cocoon.solid:0, tile.for.cocoon.solid.name
-forestry:habitat_former:0, Habitat Former
-forestry:habitat_screen, Habitat Screen
-forestry:arboretum:0, 自动伐木机
-forestry:arboretum:1, 手动伐木机
-forestry:farm_crops:0, 自动收割机
-forestry:farm_crops:1, 手动收割机
-forestry:farm_mushroom:0, 自动蘑菇收割机
-forestry:farm_mushroom:1, 手动蘑菇收割机
-forestry:farm_gourd:0, 自动瓜类收割机
-forestry:farm_gourd:1, 手动瓜类收割机
-forestry:farm_nether:0, 自动地狱收割机
-forestry:farm_nether:1, 手动地狱收割机
-forestry:farm_ender:0, 自动末影收割机
-forestry:farm_ender:1, 手动末影收割机
-forestry:peat_bog:0, 自动泥炭沼泽
-forestry:peat_bog:1, 手动泥炭沼泽
 forestry:book_forester, 林务员手册
+forestry:bottler:0, 装瓶机
+forestry:carpenter:0, 木工机
+forestry:centrifuge:0, 离心机
+forestry:fermenter:0, 发酵机
+forestry:moistener:0, 加湿器
+forestry:squeezer:0, 榨汁机
+forestry:still:0, 蒸馏器
+forestry:rainmaker:0, 造雨机
+forestry:fabricator:0, 热电子加工台
+forestry:raintank:0, 集雨蓄水槽
+forestry:crate, 板条箱
+forestry:greenhouse:0, Greenhouse Block
+forestry:greenhouse:3, 温室能量分配器
+forestry:greenhouse:4, 温室控制器
+forestry:greenhouse:5, 温室屏幕
+forestry:climatiser:0, 温室湿度控制器
+forestry:climatiser:1, 温室加热器
+forestry:climatiser:2, 温室风扇
+forestry:climatiser:3, 温室加湿器
+forestry:climatiser:4, 温室除湿器
+forestry:greenhouse.window:0, 温室窗户
+forestry:greenhouse.window_up:0, 温室天窗
 forestry:fluid.bio.ethanol, 乙醇
 forestry:fluid.biomass, 生物质
 forestry:fluid.glass, 液态玻璃
@@ -2563,8 +2482,14 @@ forestry:fluid.short.mead, 蜂蜜酒
 forestry:can, item.for.can.name
 forestry:capsule, item.for.capsule.name
 forestry:refractory, item.for.refractory.name
+forestry:butterfly_chest:0, 鳞翅目昆虫学家箱子
+forestry:cocoon:0, tile.for.cocoon.name
+forestry:cocoon.solid:0, tile.for.cocoon.solid.name
+forestry:database:0, 数据库
+forestry:honeyed_slice, 蜂蜜面包
+forestry:ambrosia, 仙馔密酒
+forestry:honey_pot, 蜜罐
 forestry:genetic_filter:0, 基因过滤器
-forestry:worktable:0, 工作台
 forestry:habitat_locator, 栖息地定位仪
 forestry:imprinter, 染色体变换仪
 forestry:cart.beehouse:0, 蜂房车
@@ -2624,16 +2549,6 @@ forestry:alveary.heater:0, 蜂箱组加热器
 forestry:alveary.hygro:0, 蜂箱组保湿器
 forestry:alveary.stabiliser:0, 蜂箱组稳定器
 forestry:alveary.sieve:0, 蜂箱组滤网
-forestry:bottler:0, 装瓶机
-forestry:carpenter:0, 木工机
-forestry:centrifuge:0, 离心机
-forestry:fermenter:0, 发酵机
-forestry:moistener:0, 加湿器
-forestry:squeezer:0, 榨汁机
-forestry:still:0, 蒸馏器
-forestry:rainmaker:0, 造雨机
-forestry:fabricator:0, 热电子加工台
-forestry:raintank:0, 集雨蓄水槽
 forestry:charcoal:0, 木炭块
 forestry:wood_pile:0, 原木堆
 forestry:wood_pile_decorative:0, 装饰用原木堆
@@ -2642,12 +2557,89 @@ forestry:ash_block_1:0, Ash Block
 forestry:ash_block_2:0, Ash Block
 forestry:ash_block_3:0, Ash Block
 forestry:loam:0, 壤土
-forestry:engine_peat:0, 泥炭引擎
-forestry:engine_biogas:0, 沼气引擎
-forestry:engine_clockwork:0, 发条引擎
-forestry:honeyed_slice, 蜂蜜面包
-forestry:ambrosia, 仙馔密酒
-forestry:honey_pot, 蜜罐
+forestry:mushroom:0, tile.for.mushroom.name
+forestry:mushroom:1, tile.for.mushroom.name
+forestry:ffarm:0, 农场方块
+forestry:ffarm:0, 农场方块
+forestry:ffarm:0, 农场方块
+forestry:ffarm:0, 农场方块
+forestry:ffarm:0, 农场方块
+forestry:ffarm:0, 农场方块
+forestry:ffarm:0, 农场方块
+forestry:ffarm:0, 农场方块
+forestry:ffarm:0, 农场方块
+forestry:ffarm:0, 农场方块
+forestry:ffarm:0, 农场方块
+forestry:ffarm:2, 农场齿轮箱
+forestry:ffarm:2, 农场齿轮箱
+forestry:ffarm:2, 农场齿轮箱
+forestry:ffarm:2, 农场齿轮箱
+forestry:ffarm:2, 农场齿轮箱
+forestry:ffarm:2, 农场齿轮箱
+forestry:ffarm:2, 农场齿轮箱
+forestry:ffarm:2, 农场齿轮箱
+forestry:ffarm:2, 农场齿轮箱
+forestry:ffarm:2, 农场齿轮箱
+forestry:ffarm:2, 农场齿轮箱
+forestry:ffarm:3, 农场出货箱
+forestry:ffarm:3, 农场出货箱
+forestry:ffarm:3, 农场出货箱
+forestry:ffarm:3, 农场出货箱
+forestry:ffarm:3, 农场出货箱
+forestry:ffarm:3, 农场出货箱
+forestry:ffarm:3, 农场出货箱
+forestry:ffarm:3, 农场出货箱
+forestry:ffarm:3, 农场出货箱
+forestry:ffarm:3, 农场出货箱
+forestry:ffarm:3, 农场出货箱
+forestry:ffarm:4, 农场水阀
+forestry:ffarm:4, 农场水阀
+forestry:ffarm:4, 农场水阀
+forestry:ffarm:4, 农场水阀
+forestry:ffarm:4, 农场水阀
+forestry:ffarm:4, 农场水阀
+forestry:ffarm:4, 农场水阀
+forestry:ffarm:4, 农场水阀
+forestry:ffarm:4, 农场水阀
+forestry:ffarm:4, 农场水阀
+forestry:ffarm:4, 农场水阀
+forestry:ffarm:5, 农场控制盒
+forestry:ffarm:5, 农场控制盒
+forestry:ffarm:5, 农场控制盒
+forestry:ffarm:5, 农场控制盒
+forestry:ffarm:5, 农场控制盒
+forestry:ffarm:5, 农场控制盒
+forestry:ffarm:5, 农场控制盒
+forestry:ffarm:5, 农场控制盒
+forestry:ffarm:5, 农场控制盒
+forestry:ffarm:5, 农场控制盒
+forestry:ffarm:5, 农场控制盒
+forestry:arboretum:0, 自动伐木机
+forestry:arboretum:1, 手动伐木机
+forestry:farm_crops:0, 自动收割机
+forestry:farm_crops:1, 手动收割机
+forestry:farm_mushroom:0, 自动蘑菇收割机
+forestry:farm_mushroom:1, 手动蘑菇收割机
+forestry:farm_gourd:0, 自动瓜类收割机
+forestry:farm_gourd:1, 手动瓜类收割机
+forestry:farm_nether:0, 自动地狱收割机
+forestry:farm_nether:1, 手动地狱收割机
+forestry:farm_ender:0, 自动末影收割机
+forestry:farm_ender:1, 手动末影收割机
+forestry:peat_bog:0, 自动泥炭沼泽
+forestry:peat_bog:1, 手动泥炭沼泽
+forestry:stamps:0, 邮票(1n)
+forestry:stamps:1, 邮票(2n)
+forestry:stamps:2, 邮票(5n)
+forestry:stamps:3, 邮票(10n)
+forestry:stamps:4, 邮票(20n)
+forestry:stamps:5, 邮票(50n)
+forestry:stamps:6, 邮票(100n)
+forestry:letters, 信件
+forestry:catalogue, 贸易目录
+forestry:mailbox:0, 信箱
+forestry:trade_station:0, 贸易站
+forestry:stamp_collector:0, 集邮箱
 forestry:apiarist_bag, 养蜂员背包
 forestry:lepidopterist_bag, 鳞翅目昆虫学家背包
 forestry:miner_bag, 采矿者背包
@@ -2662,7 +2654,12 @@ forestry:adventurer_bag, 冒险家背包
 forestry:adventurer_bag_t2, 冒险家编织背包
 forestry:builder_bag, 建筑师背包
 forestry:builder_bag_t2, 建筑师编织背包
-forestry:database:0, 数据库
+forestry:engine_peat:0, 泥炭引擎
+forestry:engine_biogas:0, 沼气引擎
+forestry:engine_clockwork:0, 发条引擎
+forestry:worktable:0, 工作台
+forestry:habitat_former:0, Habitat Former
+forestry:habitat_screen, Habitat Screen
 forestry:engine_electrical:0, 电动引擎
 forestry:engine_generator:0, 生物质发电机
 thermalfoundation:ore:0, 铜矿石
@@ -4318,158 +4315,6 @@ nuclearcraft:fluid_europium_155, 熔融铕-155
 nuclearcraft:fluid_soul, Concentrated Souls
 nuclearcraft:fluid_mysterious_soul, Mysterious Souls
 nuclearcraft:fluid_roentgen_josh, Roentgen Josh
-opencomputers:adapter:0, 适配器
-opencomputers:assembler:0, 电子装配机
-opencomputers:cable:0, 线缆
-opencomputers:capacitor:0, 电容器
-opencomputers:case1:0, T1机箱
-opencomputers:case3:0, T3机箱
-opencomputers:case2:0, T2机箱
-opencomputers:chameliumblock:0, 变色材料块
-opencomputers:charger:0, 充电机
-opencomputers:disassembler:0, 分解机
-opencomputers:diskdrive:0, 软盘驱动器
-opencomputers:geolyzer:0, 地质分析仪
-opencomputers:hologram1:0, T1全息投影仪
-opencomputers:hologram2:0, T2全息投影仪
-opencomputers:keyboard:0, 键盘
-opencomputers:motionsensor:0, 运动传感器
-opencomputers:powerconverter:0, 能量转换器
-opencomputers:powerdistributor:0, 能量分配器
-opencomputers:printer:0, 3D打印机
-opencomputers:raid:0, 硬盘阵列柜
-opencomputers:redstone:0, 红石I/O端口
-opencomputers:relay:0, 中继器
-opencomputers:screen1:0, T1显示屏
-opencomputers:screen3:0, T3显示屏
-opencomputers:screen2:0, T2显示屏
-opencomputers:rack:0, 机架
-opencomputers:waypoint:0, 路径点
-opencomputers:casecreative:0, 创造模式机箱
-opencomputers:microcontroller:0, 微控制器
-opencomputers:print:0, 3D打印件
-opencomputers:robotafterimage:0, 机器人
-opencomputers:robot:0, robot.name
-opencomputers:endstone:0, 人工末地石
-opencomputers:netsplitter:0, 网络分断器
-opencomputers:transposer:0, 转运器
-opencomputers:carpetedcapacitor:0, 地毯式电容器
-opencomputers:material:1, 腐蚀液
-opencomputers:material:10, 算术逻辑单元(ALU)
-opencomputers:material:15, 方向键
-opencomputers:material:14, 按钮组
-opencomputers:material:5, 扩展卡基板
-opencomputers:material:28, 变色材料
-opencomputers:material:3, 电路板
-opencomputers:material:11, 控制单元(CU)
-opencomputers:material:0, 切割线
-opencomputers:material:29, 钻石片
-opencomputers:material:12, 盘片
-opencomputers:material:23, T1无人机外壳
-opencomputers:material:24, T2无人机外壳
-opencomputers:material:25, 创造模式无人机外壳
-opencomputers:material:27, 墨盒
-opencomputers:material:26, 墨盒(空)
-opencomputers:material:13, 因特网
-opencomputers:material:7, T1微芯片
-opencomputers:material:8, T2微芯片
-opencomputers:material:9, T3微芯片
-opencomputers:material:20, T1微控制器外壳
-opencomputers:material:21, T2微控制器外壳
-opencomputers:material:22, 创造模式微控制器外壳
-opencomputers:material:16, 数字键盘
-opencomputers:material:4, 印刷电路板(PCB)
-opencomputers:material:2, 未加工电路板
-opencomputers:material:17, T1平板电脑外壳
-opencomputers:material:18, T2平板电脑外壳
-opencomputers:material:19, T3平板电脑外壳
-opencomputers:material:6, 晶体管
-opencomputers:tool:0, 分析器
-opencomputers:tool:1, 网络调试器
-opencomputers:tool:4, 开放式电脑手册
-opencomputers:tool:5, 纳米机器
-opencomputers:tool:2, 远程终端
-opencomputers:tool:3, 材质获取器
-opencomputers:wrench, 螺丝刀扳手
-opencomputers:hoverboots, 悬浮靴子
-opencomputers:component:16, T1加速处理器(APU)
-opencomputers:component:17, T2加速处理器(APU)
-opencomputers:component:18, 创造模式加速处理器(APU)
-opencomputers:component:3, T1组件总线
-opencomputers:component:4, T2组件总线
-opencomputers:component:5, T3组件总线
-opencomputers:component:0, T1中央处理器(CPU)
-opencomputers:component:1, T2中央处理器(CPU)
-opencomputers:component:2, T3中央处理器(CPU)
-opencomputers:component:20, 机架式软盘驱动器
-opencomputers:component:6, T1内存条
-opencomputers:component:7, T1.5内存条
-opencomputers:component:8, T2内存条
-opencomputers:component:9, T2.5内存条
-opencomputers:component:10, T3内存条
-opencomputers:component:11, T3.5内存条
-opencomputers:component:13, T1服务器
-opencomputers:component:14, T2服务器
-opencomputers:component:15, T3服务器
-opencomputers:component:12, 创造模式服务器
-opencomputers:component:19, 终端服务器
-opencomputers:card:10, T1数据卡
-opencomputers:card:11, T2数据卡
-opencomputers:card:12, T3数据卡
-opencomputers:card:0, 调试卡
-opencomputers:card:1, T1显卡
-opencomputers:card:2, T2显卡
-opencomputers:card:3, T3显卡
-opencomputers:card:8, 因特网卡
-opencomputers:card:9, 直连卡
-opencomputers:card:6, 网卡
-opencomputers:card:4, T1红石卡
-opencomputers:card:7, T2无线网卡
-opencomputers:upgrade:32, 创造模式组件总线
-opencomputers:upgrade:0, 天使方块升级
-opencomputers:upgrade:1, T1电池升级
-opencomputers:upgrade:2, T2电池升级
-opencomputers:upgrade:3, T3电池升级
-opencomputers:upgrade:4, 区块加载升级
-opencomputers:upgrade:5, T1扩展卡容器
-opencomputers:upgrade:6, T2扩展卡容器
-opencomputers:upgrade:7, T3扩展卡容器
-opencomputers:upgrade:8, T1升级容器
-opencomputers:upgrade:9, T2升级容器
-opencomputers:upgrade:10, T3升级容器
-opencomputers:upgrade:11, 合成升级
-opencomputers:upgrade:12, T1数据库升级
-opencomputers:upgrade:13, T2数据库升级
-opencomputers:upgrade:14, T3数据库升级
-opencomputers:upgrade:15, 经验升级
-opencomputers:upgrade:16, 发电机升级
-opencomputers:upgrade:27, T1悬浮升级
-opencomputers:upgrade:28, T2悬浮升级
-opencomputers:upgrade:17, 物品栏升级
-opencomputers:upgrade:18, 物品栏交互升级
-opencomputers:upgrade:26, 拴绳升级
-opencomputers:upgrade:30, MFU
-opencomputers:upgrade:19, 导航升级
-opencomputers:upgrade:20, 活塞升级
-opencomputers:upgrade:21, 告示牌读写升级
-opencomputers:upgrade:22, 太阳能发电机升级
-opencomputers:upgrade:33, 粘性活塞升级
-opencomputers:upgrade:23, 储罐升级
-opencomputers:upgrade:24, 储罐交互升级
-opencomputers:upgrade:25, 牵引光束升级
-opencomputers:upgrade:29, 交易升级
-opencomputers:upgrade:31, T1无线网卡
-opencomputers:storage:0, EEPROM
-opencomputers:storage:1, 软盘
-opencomputers:storage:2, T1硬盘 (1MB)
-opencomputers:storage:3, T2硬盘 (2MB)
-opencomputers:storage:4, T3硬盘 (4MB)
-opencomputers:misc:1, Crecopter
-opencomputers:misc:0, 微控制器
-opencomputers:misc:0, Creatix
-opencomputers:misc:0, 平板电脑
-opencomputers:misc:0, 悬浮靴子
-opencomputers:misc:0, EEPROM (Lua BIOS)
 randomthings:fertilizeddirt, 沃土
 randomthings:fertilizeddirttilled, 沃土
 randomthings:playerinterface, 玩家接口
@@ -5077,14 +4922,6 @@ sonarcore:stablestonerimmed_yellow, 黄色镶边稳定石块
 sonarcore:stablestoneblackrimmed_yellow, 黄色镶边深色稳定石块
 sonarcore:stableglass, 稳定玻璃
 sonarcore:clearstableglass, 透明稳定玻璃
-packaged_botania:mana_pool_crafter, 封包魔力池
-packaged_botania:rune_altar_crafter, 封包符文祭坛
-packaged_botania:terra_plate_crafter, 封包泰拉凝聚板
-packaged_botania:apothecary_crafter, 封包花药台
-packaged_botania:alfheim_portal_crafter, 封包精灵门
-packaged_botania:brewery_crafter, 封包植物酿造台
-packaged_botania:pure_daisy_crafter, 封包白雏菊
-packaged_botania:mana_infuser_crafter, 封包精灵凝聚板
 moretcon:liquidslimesteel, 熔融史莱姆钢
 moretcon:liquidfusionite, 熔融聚变
 moretcon:liquidirradium, 熔融镭
@@ -5261,6 +5098,158 @@ moretcon:itematroniumsponge:0, 完全填充 阿特尼亚 重力鎓海绵
 moretcon:itemsolarsteelsponge:0, 完全填充 太阳钢 重力鎓海绵
 moretcon:itemvalasiumsponge:0, 完全填充 维拉西恩 重力鎓海绵
 moretcon:itemsanguiseeliumsponge:0, 完全填充 汲血魂金 重力鎓海绵
+opencomputers:adapter:0, 适配器
+opencomputers:assembler:0, 电子装配机
+opencomputers:cable:0, 线缆
+opencomputers:capacitor:0, 电容器
+opencomputers:case1:0, T1机箱
+opencomputers:case3:0, T3机箱
+opencomputers:case2:0, T2机箱
+opencomputers:chameliumblock:0, 变色材料块
+opencomputers:charger:0, 充电机
+opencomputers:disassembler:0, 分解机
+opencomputers:diskdrive:0, 软盘驱动器
+opencomputers:geolyzer:0, 地质分析仪
+opencomputers:hologram1:0, T1全息投影仪
+opencomputers:hologram2:0, T2全息投影仪
+opencomputers:keyboard:0, 键盘
+opencomputers:motionsensor:0, 运动传感器
+opencomputers:powerconverter:0, 能量转换器
+opencomputers:powerdistributor:0, 能量分配器
+opencomputers:printer:0, 3D打印机
+opencomputers:raid:0, 硬盘阵列柜
+opencomputers:redstone:0, 红石I/O端口
+opencomputers:relay:0, 中继器
+opencomputers:screen1:0, T1显示屏
+opencomputers:screen3:0, T3显示屏
+opencomputers:screen2:0, T2显示屏
+opencomputers:rack:0, 机架
+opencomputers:waypoint:0, 路径点
+opencomputers:casecreative:0, 创造模式机箱
+opencomputers:microcontroller:0, 微控制器
+opencomputers:print:0, 3D打印件
+opencomputers:robotafterimage:0, 机器人
+opencomputers:robot:0, robot.name
+opencomputers:endstone:0, 人工末地石
+opencomputers:netsplitter:0, 网络分断器
+opencomputers:transposer:0, 转运器
+opencomputers:carpetedcapacitor:0, 地毯式电容器
+opencomputers:material:1, 腐蚀液
+opencomputers:material:10, 算术逻辑单元(ALU)
+opencomputers:material:15, 方向键
+opencomputers:material:14, 按钮组
+opencomputers:material:5, 扩展卡基板
+opencomputers:material:28, 变色材料
+opencomputers:material:3, 电路板
+opencomputers:material:11, 控制单元(CU)
+opencomputers:material:0, 切割线
+opencomputers:material:29, 钻石片
+opencomputers:material:12, 盘片
+opencomputers:material:23, T1无人机外壳
+opencomputers:material:24, T2无人机外壳
+opencomputers:material:25, 创造模式无人机外壳
+opencomputers:material:27, 墨盒
+opencomputers:material:26, 墨盒(空)
+opencomputers:material:13, 因特网
+opencomputers:material:7, T1微芯片
+opencomputers:material:8, T2微芯片
+opencomputers:material:9, T3微芯片
+opencomputers:material:20, T1微控制器外壳
+opencomputers:material:21, T2微控制器外壳
+opencomputers:material:22, 创造模式微控制器外壳
+opencomputers:material:16, 数字键盘
+opencomputers:material:4, 印刷电路板(PCB)
+opencomputers:material:2, 未加工电路板
+opencomputers:material:17, T1平板电脑外壳
+opencomputers:material:18, T2平板电脑外壳
+opencomputers:material:19, T3平板电脑外壳
+opencomputers:material:6, 晶体管
+opencomputers:tool:0, 分析器
+opencomputers:tool:1, 网络调试器
+opencomputers:tool:4, 开放式电脑手册
+opencomputers:tool:5, 纳米机器
+opencomputers:tool:2, 远程终端
+opencomputers:tool:3, 材质获取器
+opencomputers:wrench, 螺丝刀扳手
+opencomputers:hoverboots, 悬浮靴子
+opencomputers:component:16, T1加速处理器(APU)
+opencomputers:component:17, T2加速处理器(APU)
+opencomputers:component:18, 创造模式加速处理器(APU)
+opencomputers:component:3, T1组件总线
+opencomputers:component:4, T2组件总线
+opencomputers:component:5, T3组件总线
+opencomputers:component:0, T1中央处理器(CPU)
+opencomputers:component:1, T2中央处理器(CPU)
+opencomputers:component:2, T3中央处理器(CPU)
+opencomputers:component:20, 机架式软盘驱动器
+opencomputers:component:6, T1内存条
+opencomputers:component:7, T1.5内存条
+opencomputers:component:8, T2内存条
+opencomputers:component:9, T2.5内存条
+opencomputers:component:10, T3内存条
+opencomputers:component:11, T3.5内存条
+opencomputers:component:13, T1服务器
+opencomputers:component:14, T2服务器
+opencomputers:component:15, T3服务器
+opencomputers:component:12, 创造模式服务器
+opencomputers:component:19, 终端服务器
+opencomputers:card:10, T1数据卡
+opencomputers:card:11, T2数据卡
+opencomputers:card:12, T3数据卡
+opencomputers:card:0, 调试卡
+opencomputers:card:1, T1显卡
+opencomputers:card:2, T2显卡
+opencomputers:card:3, T3显卡
+opencomputers:card:8, 因特网卡
+opencomputers:card:9, 直连卡
+opencomputers:card:6, 网卡
+opencomputers:card:4, T1红石卡
+opencomputers:card:7, T2无线网卡
+opencomputers:upgrade:32, 创造模式组件总线
+opencomputers:upgrade:0, 天使方块升级
+opencomputers:upgrade:1, T1电池升级
+opencomputers:upgrade:2, T2电池升级
+opencomputers:upgrade:3, T3电池升级
+opencomputers:upgrade:4, 区块加载升级
+opencomputers:upgrade:5, T1扩展卡容器
+opencomputers:upgrade:6, T2扩展卡容器
+opencomputers:upgrade:7, T3扩展卡容器
+opencomputers:upgrade:8, T1升级容器
+opencomputers:upgrade:9, T2升级容器
+opencomputers:upgrade:10, T3升级容器
+opencomputers:upgrade:11, 合成升级
+opencomputers:upgrade:12, T1数据库升级
+opencomputers:upgrade:13, T2数据库升级
+opencomputers:upgrade:14, T3数据库升级
+opencomputers:upgrade:15, 经验升级
+opencomputers:upgrade:16, 发电机升级
+opencomputers:upgrade:27, T1悬浮升级
+opencomputers:upgrade:28, T2悬浮升级
+opencomputers:upgrade:17, 物品栏升级
+opencomputers:upgrade:18, 物品栏交互升级
+opencomputers:upgrade:26, 拴绳升级
+opencomputers:upgrade:30, MFU
+opencomputers:upgrade:19, 导航升级
+opencomputers:upgrade:20, 活塞升级
+opencomputers:upgrade:21, 告示牌读写升级
+opencomputers:upgrade:22, 太阳能发电机升级
+opencomputers:upgrade:33, 粘性活塞升级
+opencomputers:upgrade:23, 储罐升级
+opencomputers:upgrade:24, 储罐交互升级
+opencomputers:upgrade:25, 牵引光束升级
+opencomputers:upgrade:29, 交易升级
+opencomputers:upgrade:31, T1无线网卡
+opencomputers:storage:0, EEPROM
+opencomputers:storage:1, 软盘
+opencomputers:storage:2, T1硬盘 (1MB)
+opencomputers:storage:3, T2硬盘 (2MB)
+opencomputers:storage:4, T3硬盘 (4MB)
+opencomputers:misc:1, Crecopter
+opencomputers:misc:0, 微控制器
+opencomputers:misc:0, Creatix
+opencomputers:misc:0, 平板电脑
+opencomputers:misc:0, 悬浮靴子
+opencomputers:misc:0, EEPROM (Lua BIOS)
 packagedastral:marked_relay, 标记星辉转继器
 packagedastral:discovery_crafter, 星辉封包合成器
 packagedastral:attunement_crafter, 星辉封包合成祭坛
@@ -5268,6 +5257,14 @@ packagedastral:constellation_crafter, 天辉封包合成祭坛
 packagedastral:trait_crafter, 五彩封包合成祭坛
 packagedastral:constellation_focus, 星座核心
 packagedavaritia:extreme_crafter, 终极封包合成器
+packaged_botania:mana_pool_crafter, 封包魔力池
+packaged_botania:rune_altar_crafter, 封包符文祭坛
+packaged_botania:terra_plate_crafter, 封包泰拉凝聚板
+packaged_botania:apothecary_crafter, 封包花药台
+packaged_botania:alfheim_portal_crafter, 封包精灵门
+packaged_botania:brewery_crafter, 封包植物酿造台
+packaged_botania:pure_daisy_crafter, 封包白雏菊
+packaged_botania:mana_infuser_crafter, 封包精灵凝聚板
 packagedfluidcrafting:fluid_packet_encoder, 流体封包编码器
 packagedfluidcrafting:gas_packet_encoder, 化学品封包编码器
 packagedthaumic:reinforced_porous_stone, 强化透水石
@@ -6853,8 +6850,6 @@ thermaldynamics:cover:0, 覆盖板：荒芜土壤
 thermaldynamics:cover:0, 覆盖板：辐射废土传送门
 thermaldynamics:cover:0, 覆盖板：氚灯
 thermaldynamics:cover:0, 覆盖板：固态堆芯熔融物
-thermaldynamics:cover:0, 覆盖板：变色材料块
-thermaldynamics:cover:0, 覆盖板：人工末地石
 thermaldynamics:cover:0, 覆盖板：沃土
 thermaldynamics:cover:0, 覆盖板：青金石玻璃
 thermaldynamics:cover:0, 覆盖板：青金石灯
@@ -7113,6 +7108,8 @@ thermaldynamics:cover:0, 覆盖板：世际菇
 thermaldynamics:cover:0, 覆盖板：世际菇杆
 thermaldynamics:cover:0, 覆盖板：暗化边缘原石
 thermaldynamics:cover:0, 覆盖板：企鹅块
+thermaldynamics:cover:0, 覆盖板：变色材料块
+thermaldynamics:cover:0, 覆盖板：人工末地石
 thermaldynamics:cover:0, 覆盖板：强化透水石
 thermaldynamics:cover:0, 覆盖板：自魔匣
 thermaldynamics:cover:0, 覆盖板：红石琥珀金块
@@ -7508,6 +7505,98 @@ thaumcraft:placeholder_cauldron, 傀儡工坊
 thaumcraft:placeholder_table, 傀儡工坊
 thaumcraft:empty, 间隙
 thaumcraft:barrier, 屏障
+suikecherry:cherry_sapling, 樱花树苗
+suikecherry:cherry_boat, 樱花木船
+suikecherry:oak_chest_boat, 橡木运输船
+suikecherry:spruce_chest_boat, 云杉木运输船
+suikecherry:birch_chest_boat, 白桦木运输船
+suikecherry:jungle_chest_boat, 丛林木运输船
+suikecherry:acacia_chest_boat, 金合欢木运输船
+suikecherry:dark_oak_chest_boat, 深色橡木运输船
+suikecherry:cherry_chest_boat, 樱花木运输船
+suikecherry:brush, 刷子
+suikecherry:music_disc_relic, §e音乐唱片
+suikecherry:heart_pottery_sherd, §e爱心纹样陶片
+suikecherry:heartbreak_pottery_sherd, §e心碎纹样陶片
+suikecherry:angler_pottery_sherd, §e垂钓纹样陶片
+suikecherry:archer_pottery_sherd, §e弓箭纹样陶片
+suikecherry:brewer_pottery_sherd, §e佳酿纹样陶片
+suikecherry:explorer_pottery_sherd, §e探险纹样陶片
+suikecherry:mourner_pottery_sherd, §e悲恸纹样陶片
+suikecherry:snort_pottery_sherd, §e嗅探纹样陶片
+suikecherry:danger_pottery_sherd, §e危机纹样陶片
+suikecherry:plenty_pottery_sherd, §e富饶纹样陶片
+suikecherry:prize_pottery_sherd, §e珍宝纹样陶片
+suikecherry:sheaf_pottery_sherd, §e麦捆纹样陶片
+suikecherry:skull_pottery_sherd, §e头颅纹样陶片
+suikecherry:arms_up_pottery_sherd, §e举臂纹样陶片
+suikecherry:blade_pottery_sherd, §e利刃纹样陶片
+suikecherry:burn_pottery_sherd, §e烈焰纹样陶片
+suikecherry:friend_pottery_sherd, §e挚友纹样陶片
+suikecherry:howl_pottery_sherd, §e狼嚎纹样陶片
+suikecherry:miner_pottery_sherd, §e采矿纹样陶片
+suikecherry:shelter_pottery_sherd, §e树荫纹样陶片
+suikecherry:flow_pottery_sherd, §e涡流纹样陶片
+suikecherry:scrape_pottery_sherd, §e刮削纹样陶片
+suikecherry:guster_pottery_sherd, §e旋风纹样陶片
+suikecherry:coast_armor_trim_smithing_template, §e海岸盔甲纹饰
+suikecherry:dune_armor_trim_smithing_template, §e沙丘盔甲纹饰
+suikecherry:eye_armor_trim_smithing_template, §e眼眸盔甲纹饰
+suikecherry:host_armor_trim_smithing_template, §e雇主盔甲纹饰
+suikecherry:raiser_armor_trim_smithing_template, §e牧民盔甲纹饰
+suikecherry:rib_armor_trim_smithing_template, §e肋骨盔甲纹饰
+suikecherry:sentry_armor_trim_smithing_template, §e哨兵盔甲纹饰
+suikecherry:shaper_armor_trim_smithing_template, §e塑造盔甲纹饰
+suikecherry:silence_armor_trim_smithing_template, §e幽静盔甲纹饰
+suikecherry:snout_armor_trim_smithing_template, §e猪鼻盔甲纹饰
+suikecherry:spire_armor_trim_smithing_template, §e尖塔盔甲纹饰
+suikecherry:tide_armor_trim_smithing_template, §e潮汐盔甲纹饰
+suikecherry:vex_armor_trim_smithing_template, §e恼鬼盔甲纹饰
+suikecherry:ward_armor_trim_smithing_template, §e监守盔甲纹饰
+suikecherry:wayfinder_armor_trim_smithing_template, §e向导盔甲纹饰
+suikecherry:wild_armor_trim_smithing_template, §e荒野盔甲纹饰
+suikecherry:bolt_armor_trim_smithing_template, §e镶铆盔甲纹饰
+suikecherry:flow_armor_trim_smithing_template, §e涡流盔甲纹饰
+suikecherry:torch_flower_seeds, 火把花种子
+suikecherry:pitcher_pod, 瓶子草荚果
+suikecherry:pink_petals, 落英
+suikecherry:wild_flowers, 野花簇
+suikecherry:leaf_litter, 枯叶堆
+suikecherry:cherry_log, 樱花原木
+suikecherry:cherry_wood, 樱花木头
+suikecherry:cherry_stripped_log, 樱花去皮原木
+suikecherry:cherry_stripped_wood, 樱花去皮木头
+suikecherry:cherry_leaves, 樱花树叶
+suikecherry:cherry_planks, 樱花木板
+suikecherry:cherry_door, 樱花木门
+suikecherry:cherry_stairs, 樱花木楼梯
+suikecherry:cherry_slab:0, 樱花木台阶
+suikecherry:cherry_trapdoor, 樱花木活板门
+suikecherry:cherry_fence, 樱花木栅栏
+suikecherry:cherry_fence_gate, 樱花木栅栏门
+suikecherry:cherry_button, 樱花木按钮
+suikecherry:cherry_pressure_plate, 樱花木压力板
+suikecherry:spruce_sign, 云杉木告示牌
+suikecherry:birch_sign, 白桦木告示牌
+suikecherry:jungle_sign, 丛林木告示牌
+suikecherry:acacia_sign, 金合欢木告示牌
+suikecherry:dark_oak_sign, 深色橡木告示牌
+suikecherry:cherry_sign, 樱花木告示牌
+suikecherry:oak_hanging_sign, 悬挂式橡木告示牌
+suikecherry:spruce_hanging_sign, 悬挂式云杉木告示牌
+suikecherry:birch_hanging_sign, 悬挂式白桦木告示牌
+suikecherry:jungle_hanging_sign, 悬挂式丛林木告示牌
+suikecherry:acacia_hanging_sign, 悬挂式金合欢木告示牌
+suikecherry:dark_oak_hanging_sign, 悬挂式深色橡木告示牌
+suikecherry:cherry_hanging_sign, 悬挂式樱花木告示牌
+suikecherry:suspicious_sand, 可疑的沙子
+suikecherry:suspicious_gravel, 可疑的沙砾
+suikecherry:sniffer_egg, §e嗅探兽蛋
+suikecherry:decorated_pot, 饰纹陶罐
+suikecherry:smithing_table, 锻造台
+suikecherry:chiseled_bookshelf, 雕纹书架
+suikecherry:torch_flower, 火把花
+suikecherry:pitcher_crop, 瓶子草
 bamboodecor:bamboo_door, 竹门
 bamboodecor:bamboo_slab:0, 竹台阶
 bamboodecor:bamboo_slab_mosaic:0, 竹马赛克台阶
@@ -7905,15 +7994,6 @@ appliedenergistics2:facade:0, 线缆伪装板 - 铜块
 appliedenergistics2:facade:0, 线缆伪装板 - 锡块
 appliedenergistics2:facade:0, 线缆伪装板 - 青铜块
 appliedenergistics2:facade:0, 线缆伪装板 - 灰砖
-appliedenergistics2:facade:0, 线缆伪装板 - Greenhouse Block
-appliedenergistics2:facade:0, 线缆伪装板 - 温室能量分配器
-appliedenergistics2:facade:0, 线缆伪装板 - 温室控制器
-appliedenergistics2:facade:0, 线缆伪装板 - 温室屏幕
-appliedenergistics2:facade:0, 线缆伪装板 - 温室湿度控制器
-appliedenergistics2:facade:0, 线缆伪装板 - 温室加热器
-appliedenergistics2:facade:0, 线缆伪装板 - 温室风扇
-appliedenergistics2:facade:0, 线缆伪装板 - 温室加湿器
-appliedenergistics2:facade:0, 线缆伪装板 - 温室除湿器
 appliedenergistics2:facade:0, 线缆伪装板 - 落叶树原木
 appliedenergistics2:facade:0, 线缆伪装板 - 柚树原木
 appliedenergistics2:facade:0, 线缆伪装板 - 金合欢树原木
@@ -8077,6 +8157,15 @@ appliedenergistics2:facade:0, 线缆伪装板 - 绿心樟树叶
 appliedenergistics2:facade:0, 线缆伪装板 - 木瓜树叶
 appliedenergistics2:facade:0, 线缆伪装板 - 椰枣树叶
 appliedenergistics2:facade:0, 线缆伪装板 - 白杨树叶
+appliedenergistics2:facade:0, 线缆伪装板 - Greenhouse Block
+appliedenergistics2:facade:0, 线缆伪装板 - 温室能量分配器
+appliedenergistics2:facade:0, 线缆伪装板 - 温室控制器
+appliedenergistics2:facade:0, 线缆伪装板 - 温室屏幕
+appliedenergistics2:facade:0, 线缆伪装板 - 温室湿度控制器
+appliedenergistics2:facade:0, 线缆伪装板 - 温室加热器
+appliedenergistics2:facade:0, 线缆伪装板 - 温室风扇
+appliedenergistics2:facade:0, 线缆伪装板 - 温室加湿器
+appliedenergistics2:facade:0, 线缆伪装板 - 温室除湿器
 appliedenergistics2:facade:0, 线缆伪装板 - 蜜蜂蜂窝块
 appliedenergistics2:facade:0, 线缆伪装板 - 激化蜂窝块
 appliedenergistics2:facade:0, 线缆伪装板 - 纤维蜂窝块
@@ -8201,8 +8290,6 @@ appliedenergistics2:facade:0, 线缆伪装板 - 荒芜土壤
 appliedenergistics2:facade:0, 线缆伪装板 - 辐射废土传送门
 appliedenergistics2:facade:0, 线缆伪装板 - 氚灯
 appliedenergistics2:facade:0, 线缆伪装板 - 固态堆芯熔融物
-appliedenergistics2:facade:0, 线缆伪装板 - 变色材料块
-appliedenergistics2:facade:0, 线缆伪装板 - 人工末地石
 appliedenergistics2:facade:0, 线缆伪装板 - 沃土
 appliedenergistics2:facade:0, 线缆伪装板 - 青金石玻璃
 appliedenergistics2:facade:0, 线缆伪装板 - 青金石灯
@@ -8420,6 +8507,8 @@ appliedenergistics2:facade:0, 线缆伪装板 - 损坏的沙子
 appliedenergistics2:facade:0, 线缆伪装板 - 覆藓边缘原石
 appliedenergistics2:facade:0, 线缆伪装板 - 暗化边缘原石
 appliedenergistics2:facade:0, 线缆伪装板 - 企鹅块
+appliedenergistics2:facade:0, 线缆伪装板 - 变色材料块
+appliedenergistics2:facade:0, 线缆伪装板 - 人工末地石
 appliedenergistics2:facade:0, 线缆伪装板 - 强化透水石
 appliedenergistics2:facade:0, 线缆伪装板 - 自魔匣
 appliedenergistics2:facade:0, 线缆伪装板 - 红石琥珀金块
@@ -8738,6 +8827,13 @@ appliedenergistics2:facade:0, 线缆伪装板 - 微光尼弗尔海姆之木
 appliedenergistics2:facade:0, 线缆伪装板 - 微光穆斯贝尔海姆之木
 appliedenergistics2:facade:0, 线缆伪装板 - 微光艾尔夫海姆之木
 appliedenergistics2:facade:0, 线缆伪装板 - 微光阿斯加德之木
+appliedenergistics2:facade:0, 线缆伪装板 - 樱花原木
+appliedenergistics2:facade:0, 线缆伪装板 - 樱花木头
+appliedenergistics2:facade:0, 线缆伪装板 - 樱花去皮原木
+appliedenergistics2:facade:0, 线缆伪装板 - 樱花去皮木头
+appliedenergistics2:facade:0, 线缆伪装板 - 樱花树叶
+appliedenergistics2:facade:0, 线缆伪装板 - 樱花木板
+appliedenergistics2:facade:0, 线缆伪装板 - 锻造台
 appliedenergistics2:facade:0, 线缆伪装板 - 黄铜块
 appliedenergistics2:facade:0, 线缆伪装板 - 锌块
 appliedenergistics2:facade:0, 线缆伪装板 - 纸板块
@@ -9037,8 +9133,6 @@ appliedenergistics2:facade:0, 线缆伪装板 - 雕琢褐岩块
 appliedenergistics2:facade:0, 线缆伪装板 - 三角纹褐岩石砖
 appliedenergistics2:facade:0, 线缆伪装板 - 细纹褐岩石砖
 appliedenergistics2:facade:0, 线缆伪装板 - 褐岩瓷砖块
-appliedenergistics2:facade:0, 线缆伪装板 - 故障灌注块
-appliedenergistics2:facade:0, 线缆伪装板 - 炭灰板材机械外壳
 appliedenergistics2:facade:0, 线缆伪装板 - 铜矿石
 appliedenergistics2:facade:0, 线缆伪装板 - 铝土矿石
 appliedenergistics2:facade:0, 线缆伪装板 - 铅矿石
@@ -9275,6 +9369,8 @@ appliedenergistics2:facade:0, 线缆伪装板 - 去皮竹木
 appliedenergistics2:facade:0, 线缆伪装板 - 竹木板
 appliedenergistics2:facade:0, 线缆伪装板 - 竹马赛克
 appliedenergistics2:facade:0, 线缆伪装板 - 厨房地板
+appliedenergistics2:facade:0, 线缆伪装板 - 故障灌注块
+appliedenergistics2:facade:0, 线缆伪装板 - 炭灰板材机械外壳
 appliedenergistics2:facade:0, 线缆伪装板 - 水晶矿石
 appliedenergistics2:facade:0, 线缆伪装板 - 水晶块
 appliedenergistics2:facade:0, 线缆伪装板 - 赤焰晶块
@@ -9321,9 +9417,6 @@ appliedenergistics2:facade:0, 线缆伪装板 - 绿色电梯
 appliedenergistics2:facade:0, 线缆伪装板 - 红色电梯
 appliedenergistics2:facade:0, 线缆伪装板 - 黑色电梯
 appliedenergistics2:facade:0, 线缆伪装板 - 通量方块
-appliedenergistics2:facade:0, 线缆伪装板 - 乌洛魔品
-appliedenergistics2:facade:0, 线缆伪装板 - 咒波收容器
-appliedenergistics2:facade:0, 线缆伪装板 - 聚合矩阵
 appliedenergistics2:facade:0, 线缆伪装板 - 粉碎轮
 appliedenergistics2:facade:0, 线缆伪装板 - 硅岩矿石
 appliedenergistics2:facade:0, 线缆伪装板 - 末地硅岩矿石
@@ -9340,31 +9433,6 @@ appliedenergistics2:facade:0, 线缆伪装板 - 腐化石头
 appliedenergistics2:facade:0, 线缆伪装板 - 腐化石砖
 appliedenergistics2:facade:0, 线缆伪装板 - 腐化木板
 appliedenergistics2:facade:0, 线缆伪装板 - 下界之星方块
-appliedenergistics2:facade:0, 线缆伪装板 - 猫薄荷蜜脾块
-appliedenergistics2:facade:0, 线缆伪装板 - 星光蜜脾块
-appliedenergistics2:facade:0, 线缆伪装板 - 哔哔蜜脾块
-appliedenergistics2:facade:0, 线缆伪装板 - 煤炭蜜脾块
-appliedenergistics2:facade:0, 线缆伪装板 - 钻石蜜脾块
-appliedenergistics2:facade:0, 线缆伪装板 - 龙蜜脾块
-appliedenergistics2:facade:0, 线缆伪装板 - 绿宝石蜜脾块
-appliedenergistics2:facade:0, 线缆伪装板 - 末影蜜脾块
-appliedenergistics2:facade:0, 线缆伪装板 - 金蜜脾块
-appliedenergistics2:facade:0, 线缆伪装板 - 铁蜜脾块
-appliedenergistics2:facade:0, 线缆伪装板 - 青金石蜜脾块
-appliedenergistics2:facade:0, 线缆伪装板 - 下界合金蜜脾块
-appliedenergistics2:facade:0, 线缆伪装板 - 下界石英蜜脾块
-appliedenergistics2:facade:0, 线缆伪装板 - 红石蜜脾块
-appliedenergistics2:facade:0, 线缆伪装板 - RGBee蜜脾块
-appliedenergistics2:facade:0, 线缆伪装板 - 骷髅蜜脾块
-appliedenergistics2:facade:0, 线缆伪装板 - 史莱姆蜜脾块
-appliedenergistics2:facade:0, 线缆伪装板 - 凋灵蜜脾块
-appliedenergistics2:facade:0, 线缆伪装板 - 僵尸蜜脾块
-appliedenergistics2:facade:0, 线缆伪装板 - 蜂蜡块
-appliedenergistics2:facade:0, 线缆伪装板 - 蜡木板
-appliedenergistics2:facade:0, 线缆伪装板 - 修边蜡木板
-appliedenergistics2:facade:0, 线缆伪装板 - 蜡木机械方块
-appliedenergistics2:facade:0, 线缆伪装板 - 蜡木原木
-appliedenergistics2:facade:0, 线缆伪装板 - 去皮蜡木原木
 appliedenergistics2:facade:0, 线缆伪装板 - Gilded Twilight Oak Wood
 appliedenergistics2:facade:0, 线缆伪装板 - Gilded Canopy Wood
 appliedenergistics2:facade:0, 线缆伪装板 - Gilded Mangrove Wood
@@ -9375,6 +9443,9 @@ appliedenergistics2:facade:0, 线缆伪装板 - Gilded Minewood
 appliedenergistics2:facade:0, 线缆伪装板 - Gilded Sortingwood
 appliedenergistics2:facade:0, 线缆伪装板 - 烟黑石英块
 appliedenergistics2:facade:0, 线缆伪装板 - 灵液块
+appliedenergistics2:facade:0, 线缆伪装板 - 乌洛魔品
+appliedenergistics2:facade:0, 线缆伪装板 - 咒波收容器
+appliedenergistics2:facade:0, 线缆伪装板 - 聚合矩阵
 appliedenergistics2:facade:0, 线缆伪装板 - 口袋维度边界
 appliedenergistics2:facade:0, 线缆伪装板 - 口袋维度焦点
 appliedenergistics2:facade:0, 线缆伪装板 - 赤焰水晶矿石
@@ -10193,6 +10264,343 @@ thaumcraft:seal:18, 操控印记：仓储
 thaumcraft:seal:19, 操控印记：高级方块采掘
 thaumcraft:seal:20, 操控印记：治安
 thaumcraft:seal:21, 高级操控印记：治安
+botania:lexicon, item.lexicon.name
+botania:petal:0, 白色神秘花瓣
+botania:petal:1, 橙色神秘花瓣
+botania:petal:2, 品红色神秘花瓣
+botania:petal:3, 淡蓝色神秘花瓣
+botania:petal:4, 黄色神秘花瓣
+botania:petal:5, 黄绿色神秘花瓣
+botania:petal:6, 粉色神秘花瓣
+botania:petal:7, 灰色神秘花瓣
+botania:petal:8, 淡灰色神秘花瓣
+botania:petal:9, 青色神秘花瓣
+botania:petal:10, 紫色神秘花瓣
+botania:petal:11, 蓝色神秘花瓣
+botania:petal:12, 棕色神秘花瓣
+botania:petal:13, 绿色神秘花瓣
+botania:petal:14, 红色神秘花瓣
+botania:petal:15, 黑色神秘花瓣
+botania:dye:0, 白色花粉
+botania:dye:1, 橙色花粉
+botania:dye:2, 品红色花粉
+botania:dye:3, 淡蓝色花粉
+botania:dye:4, 黄色花粉
+botania:dye:5, 黄绿色花粉
+botania:dye:6, 粉色花粉
+botania:dye:7, 灰色花粉
+botania:dye:8, 淡灰色花粉
+botania:dye:9, 青色花粉
+botania:dye:10, 紫色花粉
+botania:dye:11, 蓝色花粉
+botania:dye:12, 棕色花粉
+botania:dye:13, 绿色花粉
+botania:dye:14, 红色花粉
+botania:dye:15, 黑色花粉
+botania:pestleandmortar, item.pestleAndMortar.name
+botania:twigwand:0, 森林法杖
+botania:twigwand:0, 森林法杖
+botania:twigwand:0, 森林法杖
+botania:twigwand:0, 森林法杖
+botania:twigwand:0, 森林法杖
+botania:twigwand:0, 森林法杖
+botania:twigwand:0, 森林法杖
+botania:twigwand:0, 森林法杖
+botania:twigwand:0, 森林法杖
+botania:twigwand:0, 森林法杖
+botania:twigwand:0, 森林法杖
+botania:twigwand:0, 森林法杖
+botania:twigwand:0, 森林法杖
+botania:twigwand:0, 森林法杖
+botania:twigwand:0, 森林法杖
+botania:twigwand:0, 森林法杖
+botania:manaresource:0, 魔力钢锭
+botania:manaresource:1, 魔力珍珠
+botania:manaresource:2, 魔力钻石
+botania:manaresource:3, 活木枝
+botania:manaresource:4, 泰拉钢锭
+botania:manaresource:5, 盖亚之魂
+botania:manaresource:6, 红石根
+botania:manaresource:7, 源质钢锭
+botania:manaresource:8, 精灵尘
+botania:manaresource:9, 龙石
+botania:manaresource:11, 合成占位符
+botania:manaresource:12, 红线
+botania:manaresource:13, 梦之木棍
+botania:manaresource:14, 盖亚魂锭
+botania:manaresource:15, 瓶装末地空气
+botania:manaresource:16, 蕴魔丝线
+botania:manaresource:17, 魔钢粒
+botania:manaresource:18, 泰拉钢粒
+botania:manaresource:19, 源质钢粒
+botania:manaresource:20, 活根
+botania:manaresource:21, 卵石
+botania:manaresource:22, 魔源布匹
+botania:manaresource:23, 魔力尘
+botania:lens:0, 魔力透镜
+botania:lens:1, 魔力透镜:速度
+botania:lens:2, 魔力透镜:强度
+botania:lens:3, 魔力透镜:阻力
+botania:lens:4, 魔力透镜:效率
+botania:lens:5, 魔力透镜:反射
+botania:lens:6, 魔力透镜:引力
+botania:lens:7, 魔力透镜:挖掘
+botania:lens:8, 魔力透镜:伤害
+botania:lens:9, 魔力透镜:虚化
+botania:lens:10, 魔力透镜:磁化
+botania:lens:11, 魔力透镜:爆炸
+botania:lens:12, 魔力透镜:推力
+botania:lens:13, 魔力透镜:重力
+botania:lens:14, 魔力透镜:涂色
+botania:lens:15, 魔力透镜:引燃
+botania:lens:16, 魔力透镜:力量
+botania:lens:17, 魔力透镜:闪光
+botania:lens:18, 魔力透镜:传送
+botania:lens:19, 魔力透镜:变向
+botania:lens:20, 魔力透镜:喜庆
+botania:lens:21, 魔力透镜:闪耀
+botania:lens:22, 魔力透镜:信使
+botania:lens:23, 魔力透镜:绊线
+botania:rune:0, 水之符文
+botania:rune:1, 火之符文
+botania:rune:2, 地之符文
+botania:rune:3, 风之符文
+botania:rune:4, 春之符文
+botania:rune:5, 夏之符文
+botania:rune:6, 秋之符文
+botania:rune:7, 冬之符文
+botania:rune:8, 魔力符文
+botania:rune:9, 欲望符文
+botania:rune:10, 暴食符文
+botania:rune:11, 贪婪符文
+botania:rune:12, 懒惰符文
+botania:rune:13, 暴怒符文
+botania:rune:14, 嫉妒符文
+botania:rune:15, 傲慢符文
+botania:manatablet, item.manaTablet.name
+botania:managun, item.manaGun.name
+botania:manacookie, item.manaCookie.name
+botania:fertilizer, item.fertilizer.name
+botania:grassseeds:0, 草地之种
+botania:grassseeds:1, 寒地之种
+botania:grassseeds:2, 菌丝孢子
+botania:grassseeds:3, 干草之种
+botania:grassseeds:4, 黄金草种
+botania:grassseeds:5, 鲜草之种
+botania:grassseeds:6, 焦土草种
+botania:grassseeds:7, 注魔草种
+botania:grassseeds:8, 异变草种
+botania:dirtrod, item.dirtRod.name
+botania:terraformrod, item.terraformRod.name
+botania:grasshorn:0, 狂野号角
+botania:grasshorn:1, 林冠号角
+botania:grasshorn:2, 雪原号角
+botania:manamirror, item.manaMirror.name
+botania:manasteelhelm, item.manasteelHelm.name
+botania:manasteelhelmreveal, item.manasteelHelmReveal.name
+botania:manasteelchest, item.manasteelChest.name
+botania:manasteellegs, item.manasteelLegs.name
+botania:manasteelboots, item.manasteelBoots.name
+botania:manasteelpick, item.manasteelPick.name
+botania:manasteelshovel, item.manasteelShovel.name
+botania:manasteelaxe, item.manasteelAxe.name
+botania:manasteelsword, item.manasteelSword.name
+botania:manasteelshears, item.manasteelShears.name
+botania:terrasteelhelm, item.terrasteelHelm.name
+botania:terrasteelhelmreveal, item.terrasteelHelmReveal.name
+botania:terrasteelchest, item.terrasteelChest.name
+botania:terrasteellegs, item.terrasteelLegs.name
+botania:terrasteelboots, item.terrasteelBoots.name
+botania:terrasword, item.terraSword.name
+botania:tinyplanet, item.tinyPlanet.name
+botania:manaring, item.manaRing.name
+botania:auraring, item.auraRing.name
+botania:manaringgreater, item.manaRingGreater.name
+botania:auraringgreater, item.auraRingGreater.name
+botania:travelbelt, item.travelBelt.name
+botania:knockbackbelt, item.knockbackBelt.name
+botania:icependant, item.icePendant.name
+botania:lavapendant, item.lavaPendant.name
+botania:magnetring, item.magnetRing.name
+botania:waterring, item.waterRing.name
+botania:miningring, item.miningRing.name
+botania:terrapick, item.terraPick.name
+botania:divacharm, item.divaCharm.name
+botania:flighttiara:0, 天翼族之冠
+botania:flighttiara:1, 天翼族之冠
+botania:flighttiara:2, 天翼族之冠
+botania:flighttiara:3, 天翼族之冠
+botania:flighttiara:4, 天翼族之冠
+botania:flighttiara:5, 天翼族之冠
+botania:flighttiara:6, 天翼族之冠
+botania:flighttiara:7, 天翼族之冠
+botania:flighttiara:8, 天翼族之冠
+botania:enderdagger, item.enderDagger.name
+botania:quartz:0, 烟熏石英
+botania:quartz:1, 魔力石英
+botania:quartz:2, 烈焰石英
+botania:quartz:3, 熏香石英
+botania:quartz:4, 红色石英
+botania:quartz:5, 精灵石英
+botania:quartz:6, 金黄石英
+botania:waterrod, item.waterRod.name
+botania:elementiumhelm, item.elementiumHelm.name
+botania:elementiumhelmreveal, item.elementiumHelmReveal.name
+botania:elementiumchest, item.elementiumChest.name
+botania:elementiumlegs, item.elementiumLegs.name
+botania:elementiumboots, item.elementiumBoots.name
+botania:elementiumpick, item.elementiumPick.name
+botania:elementiumshovel, item.elementiumShovel.name
+botania:elementiumaxe, item.elementiumAxe.name
+botania:elementiumsword, item.elementiumSword.name
+botania:elementiumshears, item.elementiumShears.name
+botania:openbucket, item.openBucket.name
+botania:spawnermover, item.spawnerMover.name
+botania:pixiering, item.pixieRing.name
+botania:supertravelbelt, item.superTravelBelt.name
+botania:rainbowrod, item.rainbowRod.name
+botania:tornadorod, item.tornadoRod.name
+botania:firerod, item.fireRod.name
+botania:vineball, item.vineBall.name
+botania:slingshot, item.slingshot.name
+botania:manabottle, item.manaBottle.name
+botania:laputashard:0, 拉普达碎片
+botania:laputashard:4, 拉普达碎片
+botania:laputashard:9, 拉普达碎片
+botania:laputashard:14, 拉普达碎片
+botania:laputashard:19, 拉普达碎片
+botania:virus:0, 僵尸病毒
+botania:virus:1, 骷髅病毒
+botania:reachring, item.reachRing.name
+botania:skydirtrod, item.skyDirtRod.name
+botania:itemfinder, item.itemFinder.name
+botania:superlavapendant, item.superLavaPendant.name
+botania:enderhand, item.enderHand.name
+botania:glasspick, item.glassPick.name
+botania:spark, item.spark.name
+botania:sparkupgrade:0, 火花升级:弥散
+botania:sparkupgrade:1, 火花升级:聚集
+botania:sparkupgrade:2, 火花升级:扩散
+botania:sparkupgrade:3, 火花升级:隔绝
+botania:diviningrod, item.diviningRod.name
+botania:gravityrod, item.gravityRod.name
+botania:manainkwell, item.manaInkwell.name
+botania:vial:0, 魔法玻璃小瓶
+botania:vial:1, 精灵玻璃烧瓶
+botania:brewvial, item.brewVial.name
+botania:brewflask, item.brewFlask.name
+botania:bloodpendant, item.bloodPendant.name
+botania:missilerod, item.missileRod.name
+botania:holycloak, item.holyCloak.name
+botania:unholycloak, item.unholyCloak.name
+botania:balancecloak, item.balanceCloak.name
+botania:craftinghalo, item.craftingHalo.name
+botania:blacklotus:0, 黑莲花
+botania:blacklotus:1, 暗黑莲花
+botania:monocle, item.monocle.name
+botania:clip, item.clip.name
+botania:cobblerod, item.cobbleRod.name
+botania:smeltrod, item.smeltRod.name
+botania:worldseed, item.worldSeed.name
+botania:spellcloth, item.spellCloth.name
+botania:thornchakram:0, 荆棘飞轮
+botania:thornchakram:1, 闪耀飞轮
+botania:overgrowthseed, item.overgrowthSeed.name
+botania:craftpattern:0, 合成模板#1: 1x1
+botania:craftpattern:1, 合成模板#2: 2x2
+botania:craftpattern:2, 合成模板#3: 1x2
+botania:craftpattern:3, 合成模板#4: 2x1
+botania:craftpattern:4, 合成模板#5: 1x3
+botania:craftpattern:5, 合成模板#6: 3x1
+botania:craftpattern:6, 合成模板#7: 2x3
+botania:craftpattern:7, 合成模板#8: 3x2
+botania:craftpattern:8, 合成模板#9: 圈形
+botania:ancientwill:0, 艾琳的意志
+botania:ancientwill:1, 达洛克的意志
+botania:ancientwill:2, 古赞的意志
+botania:ancientwill:3, 托拉格的意志
+botania:ancientwill:4, 威拉克的意志
+botania:ancientwill:5, 卡瑞的意志
+botania:corporeaspark:0, 多媒体火花
+botania:corporeaspark:1, 主媒体火花
+botania:livingwoodbow, item.livingwoodBow.name
+botania:crystalbow, item.crystalBow.name
+botania:cosmetic:0, 黑领结
+botania:cosmetic:1, 黑领带
+botania:cosmetic:2, 红眼镜
+botania:cosmetic:3, 蓬松围巾
+botania:cosmetic:4, 工程师护目镜
+botania:cosmetic:5, 眼罩
+botania:cosmetic:6, 中二眼罩
+botania:cosmetic:7, 红丝带
+botania:cosmetic:8, 粉花蕾
+botania:cosmetic:9, 斑点蝴蝶结
+botania:cosmetic:10, 蓝蝴蝶
+botania:cosmetic:11, 猫耳
+botania:cosmetic:12, 女巫别针
+botania:cosmetic:13, 恶魔尾巴
+botania:cosmetic:14, 神威之眼
+botania:cosmetic:15, 青蛙眼
+botania:cosmetic:16, 四叶草
+botania:cosmetic:17, 时钟之眼
+botania:cosmetic:18, 独角兽之角
+botania:cosmetic:19, 恶魔尖角
+botania:cosmetic:20, 十字头饰
+botania:cosmetic:21, 植物学家徽章
+botania:cosmetic:22, 远古面具
+botania:cosmetic:23, 怪异面具
+botania:cosmetic:24, 外星人天线
+botania:cosmetic:25, 红蓝眼镜
+botania:cosmetic:26, 橙色墨镜
+botania:cosmetic:27, 大鼻子面具
+botania:cosmetic:28, 浓眉毛
+botania:cosmetic:29, 盾牌
+botania:cosmetic:30, 小土豆面具
+botania:cosmetic:31, 任务人标志
+botania:cosmetic:32, Thinking Hand
+botania:swapring, item.swapRing.name
+botania:flowerbag, item.flowerBag.name
+botania:phantomink, item.phantomInk.name
+botania:poolminecart, item.poolMinecart.name
+botania:pinkinator, item.pinkinator.name
+botania:infinitefruit, item.infiniteFruit.name
+botania:kingkey, item.kingKey.name
+botania:flugeleye, item.flugelEye.name
+botania:thorring, item.thorRing.name
+botania:odinring, item.odinRing.name
+botania:lokiring, item.lokiRing.name
+botania:dice, item.dice.name
+botania:keepivy, item.keepIvy.name
+botania:blackholetalisman:0, 黑洞护符
+botania:recordgaia1, item.recordGaia1.name
+botania:recordgaia2, item.recordGaia2.name
+botania:temperancestone:0, 节制之石
+botania:incensestick, item.incenseStick.name
+botania:terraaxe, item.terraAxe.name
+botania:waterbowl, item.waterBowl.name
+botania:obediencestick, item.obedienceStick.name
+botania:cacophonium, item.cacophonium.name
+botania:slimebottle:0, 史莱姆罐子
+botania:starsword, item.starSword.name
+botania:exchangerod, item.exchangeRod.name
+botania:magnetringgreater, item.magnetRingGreater.name
+botania:thundersword, item.thunderSword.name
+botania:manaweavehelm, item.manaweaveHelm.name
+botania:manaweavechest, item.manaweaveChest.name
+botania:manaweavelegs, item.manaweaveLegs.name
+botania:manaweaveboots, item.manaweaveBoots.name
+botania:autocraftinghalo, item.autocraftingHalo.name
+botania:gaiahead, item.gaiaHead.name
+botania:sextant, item.sextant.name
+botania:speedupbelt, item.speedUpBelt.name
+botania:baublebox, item.baubleBox.name
+botania:dodgering, item.dodgeRing.name
+botania:invisibilitycloak, item.invisibilityCloak.name
+botania:cloudpendant, item.cloudPendant.name
+botania:supercloudpendant, item.superCloudPendant.name
+botania:thirdeye, item.thirdEye.name
+botania:astrolabe, item.astrolabe.name
+botania:goddesscharm, item.goddessCharm.name
 botania:flower:0, 白色神秘花
 botania:flower:1, 橙色神秘花
 botania:flower:2, 品红色神秘花
@@ -10719,343 +11127,6 @@ botania:shimmerwoodplanks0stairs, tile.shimmerwoodPlanks0Stairs.name
 botania:managlasspane, tile.manaGlassPane.name
 botania:elfglasspane, tile.elfGlassPane.name
 botania:bifrostpermpane, tile.bifrostPermPane.name
-botania:lexicon, item.lexicon.name
-botania:petal:0, 白色神秘花瓣
-botania:petal:1, 橙色神秘花瓣
-botania:petal:2, 品红色神秘花瓣
-botania:petal:3, 淡蓝色神秘花瓣
-botania:petal:4, 黄色神秘花瓣
-botania:petal:5, 黄绿色神秘花瓣
-botania:petal:6, 粉色神秘花瓣
-botania:petal:7, 灰色神秘花瓣
-botania:petal:8, 淡灰色神秘花瓣
-botania:petal:9, 青色神秘花瓣
-botania:petal:10, 紫色神秘花瓣
-botania:petal:11, 蓝色神秘花瓣
-botania:petal:12, 棕色神秘花瓣
-botania:petal:13, 绿色神秘花瓣
-botania:petal:14, 红色神秘花瓣
-botania:petal:15, 黑色神秘花瓣
-botania:dye:0, 白色花粉
-botania:dye:1, 橙色花粉
-botania:dye:2, 品红色花粉
-botania:dye:3, 淡蓝色花粉
-botania:dye:4, 黄色花粉
-botania:dye:5, 黄绿色花粉
-botania:dye:6, 粉色花粉
-botania:dye:7, 灰色花粉
-botania:dye:8, 淡灰色花粉
-botania:dye:9, 青色花粉
-botania:dye:10, 紫色花粉
-botania:dye:11, 蓝色花粉
-botania:dye:12, 棕色花粉
-botania:dye:13, 绿色花粉
-botania:dye:14, 红色花粉
-botania:dye:15, 黑色花粉
-botania:pestleandmortar, item.pestleAndMortar.name
-botania:twigwand:0, 森林法杖
-botania:twigwand:0, 森林法杖
-botania:twigwand:0, 森林法杖
-botania:twigwand:0, 森林法杖
-botania:twigwand:0, 森林法杖
-botania:twigwand:0, 森林法杖
-botania:twigwand:0, 森林法杖
-botania:twigwand:0, 森林法杖
-botania:twigwand:0, 森林法杖
-botania:twigwand:0, 森林法杖
-botania:twigwand:0, 森林法杖
-botania:twigwand:0, 森林法杖
-botania:twigwand:0, 森林法杖
-botania:twigwand:0, 森林法杖
-botania:twigwand:0, 森林法杖
-botania:twigwand:0, 森林法杖
-botania:manaresource:0, 魔力钢锭
-botania:manaresource:1, 魔力珍珠
-botania:manaresource:2, 魔力钻石
-botania:manaresource:3, 活木枝
-botania:manaresource:4, 泰拉钢锭
-botania:manaresource:5, 盖亚之魂
-botania:manaresource:6, 红石根
-botania:manaresource:7, 源质钢锭
-botania:manaresource:8, 精灵尘
-botania:manaresource:9, 龙石
-botania:manaresource:11, 合成占位符
-botania:manaresource:12, 红线
-botania:manaresource:13, 梦之木棍
-botania:manaresource:14, 盖亚魂锭
-botania:manaresource:15, 瓶装末地空气
-botania:manaresource:16, 蕴魔丝线
-botania:manaresource:17, 魔钢粒
-botania:manaresource:18, 泰拉钢粒
-botania:manaresource:19, 源质钢粒
-botania:manaresource:20, 活根
-botania:manaresource:21, 卵石
-botania:manaresource:22, 魔源布匹
-botania:manaresource:23, 魔力尘
-botania:lens:0, 魔力透镜
-botania:lens:1, 魔力透镜:速度
-botania:lens:2, 魔力透镜:强度
-botania:lens:3, 魔力透镜:阻力
-botania:lens:4, 魔力透镜:效率
-botania:lens:5, 魔力透镜:反射
-botania:lens:6, 魔力透镜:引力
-botania:lens:7, 魔力透镜:挖掘
-botania:lens:8, 魔力透镜:伤害
-botania:lens:9, 魔力透镜:虚化
-botania:lens:10, 魔力透镜:磁化
-botania:lens:11, 魔力透镜:爆炸
-botania:lens:12, 魔力透镜:推力
-botania:lens:13, 魔力透镜:重力
-botania:lens:14, 魔力透镜:涂色
-botania:lens:15, 魔力透镜:引燃
-botania:lens:16, 魔力透镜:力量
-botania:lens:17, 魔力透镜:闪光
-botania:lens:18, 魔力透镜:传送
-botania:lens:19, 魔力透镜:变向
-botania:lens:20, 魔力透镜:喜庆
-botania:lens:21, 魔力透镜:闪耀
-botania:lens:22, 魔力透镜:信使
-botania:lens:23, 魔力透镜:绊线
-botania:rune:0, 水之符文
-botania:rune:1, 火之符文
-botania:rune:2, 地之符文
-botania:rune:3, 风之符文
-botania:rune:4, 春之符文
-botania:rune:5, 夏之符文
-botania:rune:6, 秋之符文
-botania:rune:7, 冬之符文
-botania:rune:8, 魔力符文
-botania:rune:9, 欲望符文
-botania:rune:10, 暴食符文
-botania:rune:11, 贪婪符文
-botania:rune:12, 懒惰符文
-botania:rune:13, 暴怒符文
-botania:rune:14, 嫉妒符文
-botania:rune:15, 傲慢符文
-botania:manatablet, item.manaTablet.name
-botania:managun, item.manaGun.name
-botania:manacookie, item.manaCookie.name
-botania:fertilizer, item.fertilizer.name
-botania:grassseeds:0, 草地之种
-botania:grassseeds:1, 寒地之种
-botania:grassseeds:2, 菌丝孢子
-botania:grassseeds:3, 干草之种
-botania:grassseeds:4, 黄金草种
-botania:grassseeds:5, 鲜草之种
-botania:grassseeds:6, 焦土草种
-botania:grassseeds:7, 注魔草种
-botania:grassseeds:8, 异变草种
-botania:dirtrod, item.dirtRod.name
-botania:terraformrod, item.terraformRod.name
-botania:grasshorn:0, 狂野号角
-botania:grasshorn:1, 林冠号角
-botania:grasshorn:2, 雪原号角
-botania:manamirror, item.manaMirror.name
-botania:manasteelhelm, item.manasteelHelm.name
-botania:manasteelhelmreveal, item.manasteelHelmReveal.name
-botania:manasteelchest, item.manasteelChest.name
-botania:manasteellegs, item.manasteelLegs.name
-botania:manasteelboots, item.manasteelBoots.name
-botania:manasteelpick, item.manasteelPick.name
-botania:manasteelshovel, item.manasteelShovel.name
-botania:manasteelaxe, item.manasteelAxe.name
-botania:manasteelsword, item.manasteelSword.name
-botania:manasteelshears, item.manasteelShears.name
-botania:terrasteelhelm, item.terrasteelHelm.name
-botania:terrasteelhelmreveal, item.terrasteelHelmReveal.name
-botania:terrasteelchest, item.terrasteelChest.name
-botania:terrasteellegs, item.terrasteelLegs.name
-botania:terrasteelboots, item.terrasteelBoots.name
-botania:terrasword, item.terraSword.name
-botania:tinyplanet, item.tinyPlanet.name
-botania:manaring, item.manaRing.name
-botania:auraring, item.auraRing.name
-botania:manaringgreater, item.manaRingGreater.name
-botania:auraringgreater, item.auraRingGreater.name
-botania:travelbelt, item.travelBelt.name
-botania:knockbackbelt, item.knockbackBelt.name
-botania:icependant, item.icePendant.name
-botania:lavapendant, item.lavaPendant.name
-botania:magnetring, item.magnetRing.name
-botania:waterring, item.waterRing.name
-botania:miningring, item.miningRing.name
-botania:terrapick, item.terraPick.name
-botania:divacharm, item.divaCharm.name
-botania:flighttiara:0, 天翼族之冠
-botania:flighttiara:1, 天翼族之冠
-botania:flighttiara:2, 天翼族之冠
-botania:flighttiara:3, 天翼族之冠
-botania:flighttiara:4, 天翼族之冠
-botania:flighttiara:5, 天翼族之冠
-botania:flighttiara:6, 天翼族之冠
-botania:flighttiara:7, 天翼族之冠
-botania:flighttiara:8, 天翼族之冠
-botania:enderdagger, item.enderDagger.name
-botania:quartz:0, 烟熏石英
-botania:quartz:1, 魔力石英
-botania:quartz:2, 烈焰石英
-botania:quartz:3, 熏香石英
-botania:quartz:4, 红色石英
-botania:quartz:5, 精灵石英
-botania:quartz:6, 金黄石英
-botania:waterrod, item.waterRod.name
-botania:elementiumhelm, item.elementiumHelm.name
-botania:elementiumhelmreveal, item.elementiumHelmReveal.name
-botania:elementiumchest, item.elementiumChest.name
-botania:elementiumlegs, item.elementiumLegs.name
-botania:elementiumboots, item.elementiumBoots.name
-botania:elementiumpick, item.elementiumPick.name
-botania:elementiumshovel, item.elementiumShovel.name
-botania:elementiumaxe, item.elementiumAxe.name
-botania:elementiumsword, item.elementiumSword.name
-botania:elementiumshears, item.elementiumShears.name
-botania:openbucket, item.openBucket.name
-botania:spawnermover, item.spawnerMover.name
-botania:pixiering, item.pixieRing.name
-botania:supertravelbelt, item.superTravelBelt.name
-botania:rainbowrod, item.rainbowRod.name
-botania:tornadorod, item.tornadoRod.name
-botania:firerod, item.fireRod.name
-botania:vineball, item.vineBall.name
-botania:slingshot, item.slingshot.name
-botania:manabottle, item.manaBottle.name
-botania:laputashard:0, 拉普达碎片
-botania:laputashard:4, 拉普达碎片
-botania:laputashard:9, 拉普达碎片
-botania:laputashard:14, 拉普达碎片
-botania:laputashard:19, 拉普达碎片
-botania:virus:0, 僵尸病毒
-botania:virus:1, 骷髅病毒
-botania:reachring, item.reachRing.name
-botania:skydirtrod, item.skyDirtRod.name
-botania:itemfinder, item.itemFinder.name
-botania:superlavapendant, item.superLavaPendant.name
-botania:enderhand, item.enderHand.name
-botania:glasspick, item.glassPick.name
-botania:spark, item.spark.name
-botania:sparkupgrade:0, 火花升级:弥散
-botania:sparkupgrade:1, 火花升级:聚集
-botania:sparkupgrade:2, 火花升级:扩散
-botania:sparkupgrade:3, 火花升级:隔绝
-botania:diviningrod, item.diviningRod.name
-botania:gravityrod, item.gravityRod.name
-botania:manainkwell, item.manaInkwell.name
-botania:vial:0, 魔法玻璃小瓶
-botania:vial:1, 精灵玻璃烧瓶
-botania:brewvial, item.brewVial.name
-botania:brewflask, item.brewFlask.name
-botania:bloodpendant, item.bloodPendant.name
-botania:missilerod, item.missileRod.name
-botania:holycloak, item.holyCloak.name
-botania:unholycloak, item.unholyCloak.name
-botania:balancecloak, item.balanceCloak.name
-botania:craftinghalo, item.craftingHalo.name
-botania:blacklotus:0, 黑莲花
-botania:blacklotus:1, 暗黑莲花
-botania:monocle, item.monocle.name
-botania:clip, item.clip.name
-botania:cobblerod, item.cobbleRod.name
-botania:smeltrod, item.smeltRod.name
-botania:worldseed, item.worldSeed.name
-botania:spellcloth, item.spellCloth.name
-botania:thornchakram:0, 荆棘飞轮
-botania:thornchakram:1, 闪耀飞轮
-botania:overgrowthseed, item.overgrowthSeed.name
-botania:craftpattern:0, 合成模板#1: 1x1
-botania:craftpattern:1, 合成模板#2: 2x2
-botania:craftpattern:2, 合成模板#3: 1x2
-botania:craftpattern:3, 合成模板#4: 2x1
-botania:craftpattern:4, 合成模板#5: 1x3
-botania:craftpattern:5, 合成模板#6: 3x1
-botania:craftpattern:6, 合成模板#7: 2x3
-botania:craftpattern:7, 合成模板#8: 3x2
-botania:craftpattern:8, 合成模板#9: 圈形
-botania:ancientwill:0, 艾琳的意志
-botania:ancientwill:1, 达洛克的意志
-botania:ancientwill:2, 古赞的意志
-botania:ancientwill:3, 托拉格的意志
-botania:ancientwill:4, 威拉克的意志
-botania:ancientwill:5, 卡瑞的意志
-botania:corporeaspark:0, 多媒体火花
-botania:corporeaspark:1, 主媒体火花
-botania:livingwoodbow, item.livingwoodBow.name
-botania:crystalbow, item.crystalBow.name
-botania:cosmetic:0, 黑领结
-botania:cosmetic:1, 黑领带
-botania:cosmetic:2, 红眼镜
-botania:cosmetic:3, 蓬松围巾
-botania:cosmetic:4, 工程师护目镜
-botania:cosmetic:5, 眼罩
-botania:cosmetic:6, 中二眼罩
-botania:cosmetic:7, 红丝带
-botania:cosmetic:8, 粉花蕾
-botania:cosmetic:9, 斑点蝴蝶结
-botania:cosmetic:10, 蓝蝴蝶
-botania:cosmetic:11, 猫耳
-botania:cosmetic:12, 女巫别针
-botania:cosmetic:13, 恶魔尾巴
-botania:cosmetic:14, 神威之眼
-botania:cosmetic:15, 青蛙眼
-botania:cosmetic:16, 四叶草
-botania:cosmetic:17, 时钟之眼
-botania:cosmetic:18, 独角兽之角
-botania:cosmetic:19, 恶魔尖角
-botania:cosmetic:20, 十字头饰
-botania:cosmetic:21, 植物学家徽章
-botania:cosmetic:22, 远古面具
-botania:cosmetic:23, 怪异面具
-botania:cosmetic:24, 外星人天线
-botania:cosmetic:25, 红蓝眼镜
-botania:cosmetic:26, 橙色墨镜
-botania:cosmetic:27, 大鼻子面具
-botania:cosmetic:28, 浓眉毛
-botania:cosmetic:29, 盾牌
-botania:cosmetic:30, 小土豆面具
-botania:cosmetic:31, 任务人标志
-botania:cosmetic:32, Thinking Hand
-botania:swapring, item.swapRing.name
-botania:flowerbag, item.flowerBag.name
-botania:phantomink, item.phantomInk.name
-botania:poolminecart, item.poolMinecart.name
-botania:pinkinator, item.pinkinator.name
-botania:infinitefruit, item.infiniteFruit.name
-botania:kingkey, item.kingKey.name
-botania:flugeleye, item.flugelEye.name
-botania:thorring, item.thorRing.name
-botania:odinring, item.odinRing.name
-botania:lokiring, item.lokiRing.name
-botania:dice, item.dice.name
-botania:keepivy, item.keepIvy.name
-botania:blackholetalisman:0, 黑洞护符
-botania:recordgaia1, item.recordGaia1.name
-botania:recordgaia2, item.recordGaia2.name
-botania:temperancestone:0, 节制之石
-botania:incensestick, item.incenseStick.name
-botania:terraaxe, item.terraAxe.name
-botania:waterbowl, item.waterBowl.name
-botania:obediencestick, item.obedienceStick.name
-botania:cacophonium, item.cacophonium.name
-botania:slimebottle:0, 史莱姆罐子
-botania:starsword, item.starSword.name
-botania:exchangerod, item.exchangeRod.name
-botania:magnetringgreater, item.magnetRingGreater.name
-botania:thundersword, item.thunderSword.name
-botania:manaweavehelm, item.manaweaveHelm.name
-botania:manaweavechest, item.manaweaveChest.name
-botania:manaweavelegs, item.manaweaveLegs.name
-botania:manaweaveboots, item.manaweaveBoots.name
-botania:autocraftinghalo, item.autocraftingHalo.name
-botania:gaiahead, item.gaiaHead.name
-botania:sextant, item.sextant.name
-botania:speedupbelt, item.speedUpBelt.name
-botania:baublebox, item.baubleBox.name
-botania:dodgering, item.dodgeRing.name
-botania:invisibilitycloak, item.invisibilityCloak.name
-botania:cloudpendant, item.cloudPendant.name
-botania:supercloudpendant, item.superCloudPendant.name
-botania:thirdeye, item.thirdEye.name
-botania:astrolabe, item.astrolabe.name
-botania:goddesscharm, item.goddessCharm.name
 botania_applie:fluix_mana_pool, 福鲁伊克斯魔力池
 botania_applie:mana_storage_cell_1k, 1k-魔力存储元件
 botania_applie:mana_storage_cell_4k, 4k-魔力存储元件
@@ -11118,6 +11189,124 @@ botaniverse:morerune:0, 尼弗尔海姆符文
 botaniverse:morerune:1, 穆斯贝尔海姆符文
 botaniverse:morerune:2, 艾尔夫海姆符文
 botaniverse:morerune:3, 阿斯加德符文
+cogworkbridge:package_filter, 包裹过滤器
+cogworkbridge:shopping_list, 购物清单
+cogworkbridge:cardboard_package_12x12, 纸壳包裹
+cogworkbridge:cardboard_package_10x12, 纸壳包裹
+cogworkbridge:cardboard_package_10x8, 纸壳包裹
+cogworkbridge:cardboard_package_12x10, 纸壳包裹
+cogworkbridge:rare_creeper_package, 稀有包裹
+cogworkbridge:rare_darcy_package, 稀有包裹
+cogworkbridge:rare_evan_package, 稀有包裹
+cogworkbridge:rare_jinx_package, 稀有包裹
+cogworkbridge:rare_kryppers_package, 稀有包裹
+cogworkbridge:rare_simi_package, 稀有包裹
+cogworkbridge:rare_starlotte_package, 稀有包裹
+cogworkbridge:rare_thunder_package, 稀有包裹
+cogworkbridge:rare_up_package, 稀有包裹
+cogworkbridge:rare_vector_package, 稀有包裹
+cogworkbridge:empty_schematic, 空白蓝图
+cogworkbridge:schematic_and_quill, 蓝图与笔
+cogworkbridge:schematic, 蓝图
+cogworkbridge:super_glue, 强力胶
+cogworkbridge:potato_cannon, 土豆加农炮
+cogworkbridge:handheld_worldshaper, 创造模式世界塑形器
+cogworkbridge:crafting_blueprint, 合成蓝图
+cogworkbridge:cardboard_sword, 纸棍
+cogworkbridge:cardboard_helmet, 纸板头盔
+cogworkbridge:cardboard_chestplate, 纸板胸甲
+cogworkbridge:cardboard_leggings, 纸板护腿
+cogworkbridge:cardboard_boots, 纸板靴子
+cogworkbridge:copper_backtank, 铜背罐
+cogworkbridge:netherite_backtank, 下界合金背罐
+cogworkbridge:copper_diving_helmet, 潜水头盔
+cogworkbridge:netherite_diving_helmet, 下界合金潜水头盔
+cogworkbridge:copper_diving_boots, 潜水靴
+cogworkbridge:netherite_diving_boots, 下界合金潜水靴
+cogworkbridge:wrench, 扳手
+cogworkbridge:minecart_coupling, 矿车连轴器
+cogworkbridge:schedule, 列车时刻表
+cogworkbridge:minecart_contraption, 装配过的矿车
+cogworkbridge:chest_minecart_contraption, 装配过的运输矿车
+cogworkbridge:furnace_minecart_contraption, 装配过的动力矿车
+cogworkbridge:filter, 列表过滤器
+cogworkbridge:belt_connector, 传送带
+cogworkbridge:attribute_filter, 属性过滤器
+cogworkbridge:extendo_grip, 伸缩机械手
+cogworkbridge:goggles, 工程师护目镜
+cogworkbridge:sand_paper, 砂纸
+cogworkbridge:red_sand_paper, 红沙砂纸
+cogworkbridge:rose_quartz, 玫瑰石英
+cogworkbridge:polished_rose_quartz, 磨制玫瑰石英
+cogworkbridge:linked_controller, 无线红石遥控器
+cogworkbridge:wand_of_symmetry, 对称之杖
+cogworkbridge:tree_fertilizer, 树木肥料
+cogworkbridge:andesite_alloy, 安山合金
+cogworkbridge:iron_sheet, 铁板
+cogworkbridge:copper_sheet, 铜板
+cogworkbridge:brass_sheet, 黄铜板
+cogworkbridge:brass_ingot, 黄铜锭
+cogworkbridge:brass_nugget, 黄铜粒
+cogworkbridge:zinc_nugget, 锌粒
+cogworkbridge:zinc_ingot, 锌锭
+cogworkbridge:electron_tube, 电子管
+cogworkbridge:propeller, 螺旋桨
+cogworkbridge:brass_hand, 黄铜手
+cogworkbridge:transmitter, 发射器
+cogworkbridge:precision_mechanism, 精密构件
+cogworkbridge:incomplete_precision_mechanism, 未完成的精密构件
+cogworkbridge:incomplete_track, 未完成的列车轨道
+cogworkbridge:crushed_raw_gold, 粉碎金矿
+cogworkbridge:crushed_raw_osmium, 粉碎粗锇
+cogworkbridge:crushed_raw_platinum, 粉碎粗铂
+cogworkbridge:crushed_raw_silver, 粉碎粗银
+cogworkbridge:crushed_raw_tin, 粉碎粗锡
+cogworkbridge:crushed_raw_lead, 粉碎粗铅
+cogworkbridge:crushed_raw_quicksilver, 粉碎粗汞
+cogworkbridge:crushed_raw_aluminum, 粉碎粗铝
+cogworkbridge:crushed_raw_uranium, 粉碎粗铀
+cogworkbridge:crushed_raw_nickel, 粉碎粗镍
+cogworkbridge:crushed_raw_iron, 粉碎粗铁
+cogworkbridge:crushed_raw_copper, 粉碎粗铜
+cogworkbridge:crushed_raw_zinc, 粉碎粗锌
+cogworkbridge:copper_nugget, 铜粒
+cogworkbridge:wheat_flour, 小麦面粉
+cogworkbridge:dough, 面团
+cogworkbridge:cinder_flour, 余烬面粉
+cogworkbridge:powdered_obsidian, 黑曜石粉末
+cogworkbridge:unprocessed_obsidian_sheet, 未完成的黑曜石板
+cogworkbridge:sturdy_sheet, 坚固板
+cogworkbridge:experience_nugget, 经验颗粒
+cogworkbridge:bar_of_chocolate, 巧克力棒
+cogworkbridge:sweet_roll, 甜甜卷
+cogworkbridge:chocolate_glazed_berries, 巧克力包层浆果
+cogworkbridge:honeyed_apple, 蜜渍苹果
+cogworkbridge:builders_tea, 建筑工茶饮
+cogworkbridge:pulp, 纸浆
+cogworkbridge:cardboard, 纸板
+cogworkbridge:whisk, 搅拌器
+cogworkbridge:golden_sheet, 金片
+cogworkbridge:blaze_cake, 烈焰蛋糕
+cogworkbridge:blaze_cake_base, 烈焰蛋糕坯
+cogworkbridge:creative_blaze_cake, 创造烈焰蛋糕
+cogworkbridge:crafter_slot_cover, 动力合成器格子盖
+cogworkbridge:crushed_raw_amber, item.cogworkbridge.crushed_raw_amber.name
+cogworkbridge:crushed_raw_ardite, item.cogworkbridge.crushed_raw_ardite.name
+cogworkbridge:crushed_raw_astral_starmetal, item.cogworkbridge.crushed_raw_astral_starmetal.name
+cogworkbridge:crushed_raw_boron, item.cogworkbridge.crushed_raw_boron.name
+cogworkbridge:crushed_raw_cinnabar, item.cogworkbridge.crushed_raw_cinnabar.name
+cogworkbridge:crushed_raw_coal, item.cogworkbridge.crushed_raw_coal.name
+cogworkbridge:crushed_raw_cobalt, item.cogworkbridge.crushed_raw_cobalt.name
+cogworkbridge:crushed_raw_fluorite, item.cogworkbridge.crushed_raw_fluorite.name
+cogworkbridge:crushed_raw_gallium, item.cogworkbridge.crushed_raw_gallium.name
+cogworkbridge:crushed_raw_gravitonium, item.cogworkbridge.crushed_raw_gravitonium.name
+cogworkbridge:crushed_raw_iridium, item.cogworkbridge.crushed_raw_iridium.name
+cogworkbridge:crushed_raw_irradium, item.cogworkbridge.crushed_raw_irradium.name
+cogworkbridge:crushed_raw_lithium, item.cogworkbridge.crushed_raw_lithium.name
+cogworkbridge:crushed_raw_magnesium, item.cogworkbridge.crushed_raw_magnesium.name
+cogworkbridge:crushed_raw_mithril, item.cogworkbridge.crushed_raw_mithril.name
+cogworkbridge:crushed_raw_thorium, item.cogworkbridge.crushed_raw_thorium.name
+cogworkbridge:crushed_raw_zracohlium, item.cogworkbridge.crushed_raw_zracohlium.name
 cogworkbridge:honey_bucket, 蜂蜜桶
 cogworkbridge:chocolate_bucket, 巧克力桶
 cogworkbridge:track, 列车轨道
@@ -11722,124 +11911,6 @@ cogworkbridge:brass_ladder, 黄铜梯子
 cogworkbridge:brass_bars, 黄铜栏杆
 cogworkbridge:copper_ladder, 铜梯子
 cogworkbridge:copper_bars, 铜栏杆
-cogworkbridge:package_filter, 包裹过滤器
-cogworkbridge:shopping_list, 购物清单
-cogworkbridge:cardboard_package_12x12, 纸壳包裹
-cogworkbridge:cardboard_package_10x12, 纸壳包裹
-cogworkbridge:cardboard_package_10x8, 纸壳包裹
-cogworkbridge:cardboard_package_12x10, 纸壳包裹
-cogworkbridge:rare_creeper_package, 稀有包裹
-cogworkbridge:rare_darcy_package, 稀有包裹
-cogworkbridge:rare_evan_package, 稀有包裹
-cogworkbridge:rare_jinx_package, 稀有包裹
-cogworkbridge:rare_kryppers_package, 稀有包裹
-cogworkbridge:rare_simi_package, 稀有包裹
-cogworkbridge:rare_starlotte_package, 稀有包裹
-cogworkbridge:rare_thunder_package, 稀有包裹
-cogworkbridge:rare_up_package, 稀有包裹
-cogworkbridge:rare_vector_package, 稀有包裹
-cogworkbridge:empty_schematic, 空白蓝图
-cogworkbridge:schematic_and_quill, 蓝图与笔
-cogworkbridge:schematic, 蓝图
-cogworkbridge:super_glue, 强力胶
-cogworkbridge:potato_cannon, 土豆加农炮
-cogworkbridge:handheld_worldshaper, 创造模式世界塑形器
-cogworkbridge:crafting_blueprint, 合成蓝图
-cogworkbridge:cardboard_sword, 纸棍
-cogworkbridge:cardboard_helmet, 纸板头盔
-cogworkbridge:cardboard_chestplate, 纸板胸甲
-cogworkbridge:cardboard_leggings, 纸板护腿
-cogworkbridge:cardboard_boots, 纸板靴子
-cogworkbridge:copper_backtank, 铜背罐
-cogworkbridge:netherite_backtank, 下界合金背罐
-cogworkbridge:copper_diving_helmet, 潜水头盔
-cogworkbridge:netherite_diving_helmet, 下界合金潜水头盔
-cogworkbridge:copper_diving_boots, 潜水靴
-cogworkbridge:netherite_diving_boots, 下界合金潜水靴
-cogworkbridge:wrench, 扳手
-cogworkbridge:minecart_coupling, 矿车连轴器
-cogworkbridge:schedule, 列车时刻表
-cogworkbridge:minecart_contraption, 装配过的矿车
-cogworkbridge:chest_minecart_contraption, 装配过的运输矿车
-cogworkbridge:furnace_minecart_contraption, 装配过的动力矿车
-cogworkbridge:filter, 列表过滤器
-cogworkbridge:belt_connector, 传送带
-cogworkbridge:attribute_filter, 属性过滤器
-cogworkbridge:extendo_grip, 伸缩机械手
-cogworkbridge:goggles, 工程师护目镜
-cogworkbridge:sand_paper, 砂纸
-cogworkbridge:red_sand_paper, 红沙砂纸
-cogworkbridge:rose_quartz, 玫瑰石英
-cogworkbridge:polished_rose_quartz, 磨制玫瑰石英
-cogworkbridge:linked_controller, 无线红石遥控器
-cogworkbridge:wand_of_symmetry, 对称之杖
-cogworkbridge:tree_fertilizer, 树木肥料
-cogworkbridge:andesite_alloy, 安山合金
-cogworkbridge:iron_sheet, 铁板
-cogworkbridge:copper_sheet, 铜板
-cogworkbridge:brass_sheet, 黄铜板
-cogworkbridge:brass_ingot, 黄铜锭
-cogworkbridge:brass_nugget, 黄铜粒
-cogworkbridge:zinc_nugget, 锌粒
-cogworkbridge:zinc_ingot, 锌锭
-cogworkbridge:electron_tube, 电子管
-cogworkbridge:propeller, 螺旋桨
-cogworkbridge:brass_hand, 黄铜手
-cogworkbridge:transmitter, 发射器
-cogworkbridge:precision_mechanism, 精密构件
-cogworkbridge:incomplete_precision_mechanism, 未完成的精密构件
-cogworkbridge:incomplete_track, 未完成的列车轨道
-cogworkbridge:crushed_raw_gold, 粉碎金矿
-cogworkbridge:crushed_raw_osmium, 粉碎粗锇
-cogworkbridge:crushed_raw_platinum, 粉碎粗铂
-cogworkbridge:crushed_raw_silver, 粉碎粗银
-cogworkbridge:crushed_raw_tin, 粉碎粗锡
-cogworkbridge:crushed_raw_lead, 粉碎粗铅
-cogworkbridge:crushed_raw_quicksilver, 粉碎粗汞
-cogworkbridge:crushed_raw_aluminum, 粉碎粗铝
-cogworkbridge:crushed_raw_uranium, 粉碎粗铀
-cogworkbridge:crushed_raw_nickel, 粉碎粗镍
-cogworkbridge:crushed_raw_iron, 粉碎粗铁
-cogworkbridge:crushed_raw_copper, 粉碎粗铜
-cogworkbridge:crushed_raw_zinc, 粉碎粗锌
-cogworkbridge:copper_nugget, 铜粒
-cogworkbridge:wheat_flour, 小麦面粉
-cogworkbridge:dough, 面团
-cogworkbridge:cinder_flour, 余烬面粉
-cogworkbridge:powdered_obsidian, 黑曜石粉末
-cogworkbridge:unprocessed_obsidian_sheet, 未完成的黑曜石板
-cogworkbridge:sturdy_sheet, 坚固板
-cogworkbridge:experience_nugget, 经验颗粒
-cogworkbridge:bar_of_chocolate, 巧克力棒
-cogworkbridge:sweet_roll, 甜甜卷
-cogworkbridge:chocolate_glazed_berries, 巧克力包层浆果
-cogworkbridge:honeyed_apple, 蜜渍苹果
-cogworkbridge:builders_tea, 建筑工茶饮
-cogworkbridge:pulp, 纸浆
-cogworkbridge:cardboard, 纸板
-cogworkbridge:whisk, 搅拌器
-cogworkbridge:golden_sheet, 金片
-cogworkbridge:blaze_cake, 烈焰蛋糕
-cogworkbridge:blaze_cake_base, 烈焰蛋糕坯
-cogworkbridge:creative_blaze_cake, 创造烈焰蛋糕
-cogworkbridge:crafter_slot_cover, 动力合成器格子盖
-cogworkbridge:crushed_raw_amber, item.cogworkbridge.crushed_raw_amber.name
-cogworkbridge:crushed_raw_ardite, item.cogworkbridge.crushed_raw_ardite.name
-cogworkbridge:crushed_raw_astral_starmetal, item.cogworkbridge.crushed_raw_astral_starmetal.name
-cogworkbridge:crushed_raw_boron, item.cogworkbridge.crushed_raw_boron.name
-cogworkbridge:crushed_raw_cinnabar, item.cogworkbridge.crushed_raw_cinnabar.name
-cogworkbridge:crushed_raw_coal, item.cogworkbridge.crushed_raw_coal.name
-cogworkbridge:crushed_raw_cobalt, item.cogworkbridge.crushed_raw_cobalt.name
-cogworkbridge:crushed_raw_fluorite, item.cogworkbridge.crushed_raw_fluorite.name
-cogworkbridge:crushed_raw_gallium, item.cogworkbridge.crushed_raw_gallium.name
-cogworkbridge:crushed_raw_gravitonium, item.cogworkbridge.crushed_raw_gravitonium.name
-cogworkbridge:crushed_raw_iridium, item.cogworkbridge.crushed_raw_iridium.name
-cogworkbridge:crushed_raw_irradium, item.cogworkbridge.crushed_raw_irradium.name
-cogworkbridge:crushed_raw_lithium, item.cogworkbridge.crushed_raw_lithium.name
-cogworkbridge:crushed_raw_magnesium, item.cogworkbridge.crushed_raw_magnesium.name
-cogworkbridge:crushed_raw_mithril, item.cogworkbridge.crushed_raw_mithril.name
-cogworkbridge:crushed_raw_thorium, item.cogworkbridge.crushed_raw_thorium.name
-cogworkbridge:crushed_raw_zracohlium, item.cogworkbridge.crushed_raw_zracohlium.name
 twilightforest:naga_scale, 娜迦鳞片
 twilightforest:naga_chestplate, 娜迦胸甲
 twilightforest:naga_leggings, 娜迦护腿
@@ -12383,44 +12454,44 @@ tconstruct:slime_vine_purple_end:0, 紫色史莱姆藤蔓
 tconstruct:slime_vine_purple_mid:0, 紫色史莱姆藤蔓
 tconstruct:slime_vine_purple:0, 紫色史莱姆藤蔓
 tconstruct:pattern:0, 空白模具
-tconstruct:pattern:0, 磨制工具模具
-tconstruct:pattern:0, 铲头模具
-tconstruct:pattern:0, 宽斧刃模具
-tconstruct:pattern:0, 绑定结模具
-tconstruct:pattern:0, 开掘铲头模具
-tconstruct:pattern:0, 护甲夹板模具
-tconstruct:pattern:0, 坚韧绑定结模具
-tconstruct:pattern:0, 剑刃模具
-tconstruct:pattern:0, 碎片模具
-tconstruct:pattern:0, 锤头模具
-tconstruct:pattern:0, 园艺镰头模具
-tconstruct:pattern:0, 箭杆模具
-tconstruct:pattern:0, 抛光工具模具
-tconstruct:pattern:0, 牌板模具
-tconstruct:pattern:0, 镐头模具
-tconstruct:pattern:0, 弓弦模具
-tconstruct:pattern:0, 大板模具
-tconstruct:pattern:0, 弓臂模具
-tconstruct:pattern:0, 坚韧手柄模具
-tconstruct:pattern:0, 靴子基底模具
-tconstruct:pattern:0, 破片模具
-tconstruct:pattern:0, 刀刃模具
-tconstruct:pattern:0, 护甲板模具
-tconstruct:pattern:0, 胸甲基底模具
-tconstruct:pattern:0, 手柄模具
-tconstruct:pattern:0, 宽剑刃模具
-tconstruct:pattern:0, 十字柄模具
-tconstruct:pattern:0, 箭羽模具
 tconstruct:pattern:0, 箭头模具
-tconstruct:pattern:0, 护手模具
+tconstruct:pattern:0, 靴子基底模具
+tconstruct:pattern:0, 镐头模具
+tconstruct:pattern:0, 破片模具
 tconstruct:pattern:0, 盘模具
 tconstruct:pattern:0, 斧刃模具
-tconstruct:pattern:0, 镰刀头模具
-tconstruct:pattern:0, 宽护手模具
-tconstruct:pattern:0, 奇术焦镜模具
+tconstruct:pattern:0, 宽剑刃模具
+tconstruct:pattern:0, 铲头模具
+tconstruct:pattern:0, 弓弦模具
 tconstruct:pattern:0, 头盔基底模具
+tconstruct:pattern:0, 箭羽模具
 tconstruct:pattern:0, 小板模具
+tconstruct:pattern:0, 剑刃模具
+tconstruct:pattern:0, 大板模具
+tconstruct:pattern:0, 胸甲基底模具
+tconstruct:pattern:0, 碎片模具
+tconstruct:pattern:0, 坚韧手柄模具
 tconstruct:pattern:0, 护腿基底模具
+tconstruct:pattern:0, 园艺镰头模具
+tconstruct:pattern:0, 宽护手模具
+tconstruct:pattern:0, 宽斧刃模具
+tconstruct:pattern:0, 坚韧绑定结模具
+tconstruct:pattern:0, 绑定结模具
+tconstruct:pattern:0, 箭杆模具
+tconstruct:pattern:0, 护甲板模具
+tconstruct:pattern:0, 护甲夹板模具
+tconstruct:pattern:0, 手柄模具
+tconstruct:pattern:0, 锤头模具
+tconstruct:pattern:0, 弓臂模具
+tconstruct:pattern:0, 磨制工具模具
+tconstruct:pattern:0, 开掘铲头模具
+tconstruct:pattern:0, 十字柄模具
+tconstruct:pattern:0, 抛光工具模具
+tconstruct:pattern:0, 牌板模具
+tconstruct:pattern:0, 刀刃模具
+tconstruct:pattern:0, 护手模具
+tconstruct:pattern:0, 镰刀头模具
+tconstruct:pattern:0, 奇术焦镜模具
 tconstruct:shard:0, 熔融木 碎片
 tconstruct:shard:0, 黑暗木 碎片
 tconstruct:shard:0, 血木 碎片
@@ -17530,7 +17601,12 @@ tconstruct:tooltables:1, 模具加工台
 tconstruct:tooltables:1, 模具加工台
 tconstruct:tooltables:1, 模具加工台
 tconstruct:tooltables:1, 模具加工台
+tconstruct:tooltables:1, 模具加工台
 tconstruct:tooltables:4, 模具箱
+tconstruct:tooltables:2, 部件加工台
+tconstruct:tooltables:2, 部件加工台
+tconstruct:tooltables:2, 部件加工台
+tconstruct:tooltables:2, 部件加工台
 tconstruct:tooltables:2, 部件加工台
 tconstruct:tooltables:2, 部件加工台
 tconstruct:tooltables:2, 部件加工台
@@ -17798,84 +17874,84 @@ tconstruct:seared_stairs_road:0, 焦黑铺路石楼梯
 tconstruct:seared_stairs_tile:0, 焦黑瓷砖楼梯
 tconstruct:seared_stairs_creeper:0, 焦黑雕琢楼梯
 tconstruct:cast:0, 空白铸模
-tconstruct:cast:0, 磨制工具铸模
-tconstruct:cast:0, 铲头铸模
-tconstruct:cast:0, 宽斧刃铸模
-tconstruct:cast:0, 绑定结铸模
-tconstruct:cast:0, 开掘铲头铸模
-tconstruct:cast:0, 护甲夹板铸模
-tconstruct:cast:0, 坚韧绑定结铸模
-tconstruct:cast:0, 剑刃铸模
-tconstruct:cast:0, 碎片铸模
-tconstruct:cast:0, 锤头铸模
-tconstruct:cast:0, 园艺镰头铸模
-tconstruct:cast:0, 箭杆铸模
-tconstruct:cast:0, 抛光工具铸模
-tconstruct:cast:0, 牌板铸模
-tconstruct:cast:0, 镐头铸模
-tconstruct:cast:0, 大板铸模
-tconstruct:cast:0, 弓臂铸模
-tconstruct:cast:0, 坚韧手柄铸模
-tconstruct:cast:0, 靴子基底铸模
-tconstruct:cast:0, 破片铸模
-tconstruct:cast:0, 刀刃铸模
-tconstruct:cast:0, 护甲板铸模
-tconstruct:cast:0, 胸甲基底铸模
-tconstruct:cast:0, 手柄铸模
-tconstruct:cast:0, 宽剑刃铸模
-tconstruct:cast:0, 十字柄铸模
 tconstruct:cast:0, 箭头铸模
-tconstruct:cast:0, 护手铸模
+tconstruct:cast:0, 靴子基底铸模
+tconstruct:cast:0, 镐头铸模
+tconstruct:cast:0, 破片铸模
 tconstruct:cast:0, 盘铸模
 tconstruct:cast:0, 斧刃铸模
-tconstruct:cast:0, 镰刀头铸模
-tconstruct:cast:0, 宽护手铸模
-tconstruct:cast:0, 奇术焦镜铸模
+tconstruct:cast:0, 宽剑刃铸模
+tconstruct:cast:0, 铲头铸模
 tconstruct:cast:0, 头盔基底铸模
 tconstruct:cast:0, 小板铸模
+tconstruct:cast:0, 剑刃铸模
+tconstruct:cast:0, 大板铸模
+tconstruct:cast:0, 胸甲基底铸模
+tconstruct:cast:0, 碎片铸模
+tconstruct:cast:0, 坚韧手柄铸模
 tconstruct:cast:0, 护腿基底铸模
+tconstruct:cast:0, 园艺镰头铸模
+tconstruct:cast:0, 宽护手铸模
+tconstruct:cast:0, 宽斧刃铸模
+tconstruct:cast:0, 坚韧绑定结铸模
+tconstruct:cast:0, 绑定结铸模
+tconstruct:cast:0, 箭杆铸模
+tconstruct:cast:0, 护甲板铸模
+tconstruct:cast:0, 护甲夹板铸模
+tconstruct:cast:0, 手柄铸模
+tconstruct:cast:0, 锤头铸模
+tconstruct:cast:0, 弓臂铸模
+tconstruct:cast:0, 磨制工具铸模
+tconstruct:cast:0, 开掘铲头铸模
+tconstruct:cast:0, 十字柄铸模
+tconstruct:cast:0, 抛光工具铸模
+tconstruct:cast:0, 牌板铸模
+tconstruct:cast:0, 刀刃铸模
+tconstruct:cast:0, 护手铸模
+tconstruct:cast:0, 镰刀头铸模
+tconstruct:cast:0, 奇术焦镜铸模
 tconstruct:cast_custom:0, 锭铸模
 tconstruct:cast_custom:1, 粒铸模
 tconstruct:cast_custom:2, 宝石铸模
 tconstruct:cast_custom:3, 板铸模
 tconstruct:cast_custom:4, 齿轮铸模
 tconstruct:clay_cast:0, item.tconstruct.clay_cast.blank
-tconstruct:clay_cast:0, 磨制工具粘土铸模
-tconstruct:clay_cast:0, 铲头粘土铸模
-tconstruct:clay_cast:0, 宽斧刃粘土铸模
-tconstruct:clay_cast:0, 绑定结粘土铸模
-tconstruct:clay_cast:0, 开掘铲头粘土铸模
-tconstruct:clay_cast:0, 护甲夹板粘土铸模
-tconstruct:clay_cast:0, 坚韧绑定结粘土铸模
-tconstruct:clay_cast:0, 剑刃粘土铸模
-tconstruct:clay_cast:0, 碎片粘土铸模
-tconstruct:clay_cast:0, 锤头粘土铸模
-tconstruct:clay_cast:0, 园艺镰头粘土铸模
-tconstruct:clay_cast:0, 箭杆粘土铸模
-tconstruct:clay_cast:0, 抛光工具粘土铸模
-tconstruct:clay_cast:0, 牌板粘土铸模
-tconstruct:clay_cast:0, 镐头粘土铸模
-tconstruct:clay_cast:0, 大板粘土铸模
-tconstruct:clay_cast:0, 弓臂粘土铸模
-tconstruct:clay_cast:0, 坚韧手柄粘土铸模
-tconstruct:clay_cast:0, 靴子基底粘土铸模
-tconstruct:clay_cast:0, 破片粘土铸模
-tconstruct:clay_cast:0, 刀刃粘土铸模
-tconstruct:clay_cast:0, 护甲板粘土铸模
-tconstruct:clay_cast:0, 胸甲基底粘土铸模
-tconstruct:clay_cast:0, 手柄粘土铸模
-tconstruct:clay_cast:0, 宽剑刃粘土铸模
-tconstruct:clay_cast:0, 十字柄粘土铸模
 tconstruct:clay_cast:0, 箭头粘土铸模
-tconstruct:clay_cast:0, 护手粘土铸模
+tconstruct:clay_cast:0, 靴子基底粘土铸模
+tconstruct:clay_cast:0, 镐头粘土铸模
+tconstruct:clay_cast:0, 破片粘土铸模
 tconstruct:clay_cast:0, 盘粘土铸模
 tconstruct:clay_cast:0, 斧刃粘土铸模
-tconstruct:clay_cast:0, 镰刀头粘土铸模
-tconstruct:clay_cast:0, 宽护手粘土铸模
-tconstruct:clay_cast:0, 奇术焦镜粘土铸模
+tconstruct:clay_cast:0, 宽剑刃粘土铸模
+tconstruct:clay_cast:0, 铲头粘土铸模
 tconstruct:clay_cast:0, 头盔基底粘土铸模
 tconstruct:clay_cast:0, 小板粘土铸模
+tconstruct:clay_cast:0, 剑刃粘土铸模
+tconstruct:clay_cast:0, 大板粘土铸模
+tconstruct:clay_cast:0, 胸甲基底粘土铸模
+tconstruct:clay_cast:0, 碎片粘土铸模
+tconstruct:clay_cast:0, 坚韧手柄粘土铸模
 tconstruct:clay_cast:0, 护腿基底粘土铸模
+tconstruct:clay_cast:0, 园艺镰头粘土铸模
+tconstruct:clay_cast:0, 宽护手粘土铸模
+tconstruct:clay_cast:0, 宽斧刃粘土铸模
+tconstruct:clay_cast:0, 坚韧绑定结粘土铸模
+tconstruct:clay_cast:0, 绑定结粘土铸模
+tconstruct:clay_cast:0, 箭杆粘土铸模
+tconstruct:clay_cast:0, 护甲板粘土铸模
+tconstruct:clay_cast:0, 护甲夹板粘土铸模
+tconstruct:clay_cast:0, 手柄粘土铸模
+tconstruct:clay_cast:0, 锤头粘土铸模
+tconstruct:clay_cast:0, 弓臂粘土铸模
+tconstruct:clay_cast:0, 磨制工具粘土铸模
+tconstruct:clay_cast:0, 开掘铲头粘土铸模
+tconstruct:clay_cast:0, 十字柄粘土铸模
+tconstruct:clay_cast:0, 抛光工具粘土铸模
+tconstruct:clay_cast:0, 牌板粘土铸模
+tconstruct:clay_cast:0, 刀刃粘土铸模
+tconstruct:clay_cast:0, 护手粘土铸模
+tconstruct:clay_cast:0, 镰刀头粘土铸模
+tconstruct:clay_cast:0, 奇术焦镜粘土铸模
 tconstruct:stone_torch:0, 石柄火把
 tconstruct:stone_ladder:0, 石梯
 tconstruct:punji:0, 尖竹钉
@@ -19509,76 +19585,6 @@ conarm:armorforge:0, 盔甲装配台
 conarm:armorforge:0, 盔甲装配台
 conarm:armorforge:0, 盔甲装配台
 conarm:armorstation:0, 盔甲组装台
-deepmoblearning:polymer_clay, 聚合粘土
-deepmoblearning:data_model_blank, 空白数据模型
-deepmoblearning:deep_learner, 深度学习器
-deepmoblearning:creative_model_learner, 创造模式模型学习器
-deepmoblearning:soot_covered_redstone, 炭灰红石
-deepmoblearning:soot_covered_plate, 炭灰板材
-deepmoblearning:glitch_infused_ingot, 故障灌注锭
-deepmoblearning:glitch_fragment, 不稳定故障碎片
-deepmoblearning:glitch_heart, 损坏的故障心脏
-deepmoblearning:trial_key, 测试密钥
-deepmoblearning:glitch_infused_helmet, 故障灌注头盔
-deepmoblearning:glitch_infused_chestplate, 故障灌注胸甲
-deepmoblearning:glitch_infused_leggings, 故障灌注护腿
-deepmoblearning:glitch_infused_boots, 故障灌注靴子
-deepmoblearning:glitch_infused_sword, 故障灌注剑
-deepmoblearning:living_matter_overworldian, item.deepmoblearning.living_matter_overworldian.name
-deepmoblearning:living_matter_hellish, item.deepmoblearning.living_matter_hellish.name
-deepmoblearning:living_matter_extraterrestrial, item.deepmoblearning.living_matter_extraterrestrial.name
-deepmoblearning:living_matter_twilight, item.deepmoblearning.living_matter_twilight.name
-deepmoblearning:data_model_blaze, item.deepmoblearning.data_model_blaze.name
-deepmoblearning:data_model_creeper, item.deepmoblearning.data_model_creeper.name
-deepmoblearning:data_model_dragon, item.deepmoblearning.data_model_dragon.name
-deepmoblearning:data_model_enderman, item.deepmoblearning.data_model_enderman.name
-deepmoblearning:data_model_ghast, item.deepmoblearning.data_model_ghast.name
-deepmoblearning:data_model_guardian, item.deepmoblearning.data_model_guardian.name
-deepmoblearning:data_model_shulker, item.deepmoblearning.data_model_shulker.name
-deepmoblearning:data_model_skeleton, item.deepmoblearning.data_model_skeleton.name
-deepmoblearning:data_model_slime, item.deepmoblearning.data_model_slime.name
-deepmoblearning:data_model_spider, item.deepmoblearning.data_model_spider.name
-deepmoblearning:data_model_witch, item.deepmoblearning.data_model_witch.name
-deepmoblearning:data_model_wither, item.deepmoblearning.data_model_wither.name
-deepmoblearning:data_model_wither_skeleton, item.deepmoblearning.data_model_wither_skeleton.name
-deepmoblearning:data_model_zombie, item.deepmoblearning.data_model_zombie.name
-deepmoblearning:data_model_thermal_elemental, item.deepmoblearning.data_model_thermal_elemental.name
-deepmoblearning:data_model_twilight_forest, item.deepmoblearning.data_model_twilight_forest.name
-deepmoblearning:data_model_twilight_swamp, item.deepmoblearning.data_model_twilight_swamp.name
-deepmoblearning:data_model_twilight_glacier, item.deepmoblearning.data_model_twilight_glacier.name
-deepmoblearning:data_model_twilight_darkwood, item.deepmoblearning.data_model_twilight_darkwood.name
-deepmoblearning:data_model_tinker_slime, item.deepmoblearning.data_model_tinker_slime.name
-deepmoblearning:data_model_mo_android, item.deepmoblearning.data_model_mo_android.name
-deepmoblearning:data_model_guardianofgaia, item.deepmoblearning.data_model_guardianofgaia.name
-deepmoblearning:data_model_animals, item.deepmoblearning.data_model_animals.name
-deepmoblearning:pristine_matter_blaze, item.deepmoblearning.pristine_matter_blaze.name
-deepmoblearning:pristine_matter_creeper, item.deepmoblearning.pristine_matter_creeper.name
-deepmoblearning:pristine_matter_dragon, item.deepmoblearning.pristine_matter_dragon.name
-deepmoblearning:pristine_matter_enderman, item.deepmoblearning.pristine_matter_enderman.name
-deepmoblearning:pristine_matter_ghast, item.deepmoblearning.pristine_matter_ghast.name
-deepmoblearning:pristine_matter_guardian, item.deepmoblearning.pristine_matter_guardian.name
-deepmoblearning:pristine_matter_shulker, item.deepmoblearning.pristine_matter_shulker.name
-deepmoblearning:pristine_matter_skeleton, item.deepmoblearning.pristine_matter_skeleton.name
-deepmoblearning:pristine_matter_slime, item.deepmoblearning.pristine_matter_slime.name
-deepmoblearning:pristine_matter_spider, item.deepmoblearning.pristine_matter_spider.name
-deepmoblearning:pristine_matter_witch, item.deepmoblearning.pristine_matter_witch.name
-deepmoblearning:pristine_matter_wither, item.deepmoblearning.pristine_matter_wither.name
-deepmoblearning:pristine_matter_wither_skeleton, item.deepmoblearning.pristine_matter_wither_skeleton.name
-deepmoblearning:pristine_matter_zombie, item.deepmoblearning.pristine_matter_zombie.name
-deepmoblearning:pristine_matter_thermal_elemental, item.deepmoblearning.pristine_matter_thermal_elemental.name
-deepmoblearning:pristine_matter_twilight_forest, item.deepmoblearning.pristine_matter_twilight_forest.name
-deepmoblearning:pristine_matter_twilight_swamp, item.deepmoblearning.pristine_matter_twilight_swamp.name
-deepmoblearning:pristine_matter_twilight_glacier, item.deepmoblearning.pristine_matter_twilight_glacier.name
-deepmoblearning:pristine_matter_twilight_darkwood, item.deepmoblearning.pristine_matter_twilight_darkwood.name
-deepmoblearning:pristine_matter_tinker_slime, item.deepmoblearning.pristine_matter_tinker_slime.name
-deepmoblearning:pristine_matter_mo_android, item.deepmoblearning.pristine_matter_mo_android.name
-deepmoblearning:pristine_matter_guardianofgaia, item.deepmoblearning.pristine_matter_guardianofgaia.name
-deepmoblearning:pristine_matter_animals, item.deepmoblearning.pristine_matter_animals.name
-deepmoblearning:infused_ingot_block, 故障灌注块
-deepmoblearning:machine_casing, 炭灰板材机械外壳
-deepmoblearning:simulation_chamber, 模拟室
-deepmoblearning:extraction_chamber, 战利品制造机
-deepmoblearning:trial_keystone, 测试楔石
 energizexp:xpconv_basic, §a基础经验转换机
 energizexp:xpconv_advanced, §4高级经验转换机
 energizexp:xpconv_elite, §1精英经验转换机
@@ -19995,6 +20001,7 @@ farmersdelight:red_canvas_sign, 红色粗布告示牌
 farmersdelight:red_hanging_canvas_sign, 悬挂式红色粗布告示牌
 farmersdelight:black_canvas_sign, 黑色粗布告示牌
 farmersdelight:black_hanging_canvas_sign, 悬挂式黑色粗布告示牌
+farmersdelight:debug_pumpkin_pie, 南瓜派
 farmersdelight:tomato, 番茄
 farmersdelight:tomato_seeds, 番茄种子
 farmersdelight:cabbage_seeds, 卷心菜种子
@@ -20101,8 +20108,8 @@ immersivepetroleum:upgrades:2, 扩展油箱
 immersivepetroleum:upgrades:3, 机动船舵
 immersivepetroleum:upgrades:4, 应急桨
 immersivepetroleum:oil_can, 润滑油罐
-mekanism:electricbow, §b电动弓
-mekanism:canteen, §e水壶
+mekanism:electricbow, 电动弓
+mekanism:canteen, 餐壶
 mekanism:dust:0, 铁粉
 mekanism:dust:1, 金粉
 mekanism:dust:2, 锇粉
@@ -20129,34 +20136,34 @@ mekanism:nugget:5, 铜颗粒
 mekanism:nugget:6, 锡颗粒
 mekanism:nugget:7, 铅颗粒
 mekanism:nugget:8, 铀颗粒
-mekanism:energytablet, §e能量板
-mekanism:speedupgrade, §e速度升级
-mekanism:energyupgrade, §e能量升级
-mekanism:filterupgrade, §e过滤升级
-mekanism:mufflingupgrade, §e降噪升级
-mekanism:gasupgrade, §e气体升级
-mekanism:anchorupgrade, §e锚定升级
+mekanism:energytablet, 能量板
+mekanism:speedupgrade, 速度升级
+mekanism:energyupgrade, 能量升级
+mekanism:filterupgrade, 过滤升级
+mekanism:mufflingupgrade, 降噪升级
+mekanism:gasupgrade, 化学品升级
+mekanism:anchorupgrade, 锚升级
 mekanism:stonegeneratorupgrade, 造石机升级
 mekanism:comparatorupgrade, 比较器升级
-mekanism:robit, §b机器人
-mekanism:atomicdisassembler, §b原子分解机
-mekanism:enrichedalloy, §e灌注合金
-mekanism:reinforcedalloy, §b强化合金
-mekanism:atomicalloy, §d原子合金
-mekanism:cosmicalloy, §7宇宙合金
+mekanism:robit, 机器人
+mekanism:atomicdisassembler, 原子分解机
+mekanism:enrichedalloy, 富集合金
+mekanism:reinforcedalloy, 强化合金
+mekanism:atomicalloy, 原子合金
+mekanism:cosmicalloy, 宇宙合金
 mekanism:itemproxy, item.ItemProxy.name
-mekanism:controlcircuit:0, §a§a基础控制电路
-mekanism:controlcircuit:1, §4§c高级控制电路
-mekanism:controlcircuit:2, §1§9精英控制电路
-mekanism:controlcircuit:3, §5§5终极控制电路
-mekanism:controlcircuit:4, §e§8创造控制电路
+mekanism:controlcircuit:0, §a基础控制电路
+mekanism:controlcircuit:1, §4高级控制电路
+mekanism:controlcircuit:2, §1精英控制电路
+mekanism:controlcircuit:3, §5终极控制电路
+mekanism:controlcircuit:4, §e创造控制电路
 mekanism:enrichediron, 富集铁
-mekanism:compressedcarbon, 富集碳
-mekanism:compressedredstone, 富集红石
-mekanism:compresseddiamond, 富集钻石
-mekanism:compressedobsidian, 富集黑曜石
-mekanism:portableteleporter, §b便携传送器
-mekanism:teleportationcore, §b传送核心
+mekanism:compressedcarbon, 压缩碳
+mekanism:compressedredstone, 压缩红石
+mekanism:compresseddiamond, 压缩钻石
+mekanism:compressedobsidian, 压缩黑曜石
+mekanism:portableteleporter, 便携传送器
+mekanism:teleportationcore, 传送核心
 mekanism:clump:0, 铁碎块
 mekanism:clump:1, 金碎块
 mekanism:clump:2, 锇碎块
@@ -20173,13 +20180,13 @@ mekanism:dirtydust:4, 污浊的锡粉
 mekanism:dirtydust:5, 污浊的银粉
 mekanism:dirtydust:6, 污浊的铅粉
 mekanism:dirtydust:7, 污浊的铀粉
-mekanism:configurator, §b配置器
-mekanism:networkreader, §e网络读取器
+mekanism:configurator, 调整器
+mekanism:networkreader, 网络读取器
 mekanism:walkietalkie, 步话机
-mekanism:jetpack, §b喷气背包
-mekanism:dictionary, §e辞典
-mekanism:gasmask, §b潜水面罩
-mekanism:scubatank, §b潜水罐
+mekanism:jetpack, 喷射背包
+mekanism:dictionary, 辞典
+mekanism:gasmask, 燃气面具
+mekanism:scubatank, 潜水罐
 mekanism:balloon:0, §8黑色 气球
 mekanism:balloon:1, §c红色 气球
 mekanism:balloon:2, §2绿色 气球
@@ -20221,7 +20228,7 @@ mekanism:shard:4, 锡碎片
 mekanism:shard:5, 银碎片
 mekanism:shard:6, 铅碎片
 mekanism:shard:7, 铀碎片
-mekanism:electrolyticcore, §e电解核心
+mekanism:electrolyticcore, 电解核心
 mekanism:sawdust, 锯屑
 mekanism:salt, 盐
 mekanism:crystal:0, 铁晶体
@@ -20232,20 +20239,20 @@ mekanism:crystal:4, 锡晶体
 mekanism:crystal:5, 银晶体
 mekanism:crystal:6, 铅晶体
 mekanism:crystal:7, 铀晶体
-mekanism:freerunners, §b自由助跑器
-mekanism:armoredjetpack, §b装甲喷气背包
-mekanism:configurationcard, §e配置卡
+mekanism:freerunners, 自由助跑器
+mekanism:armoredjetpack, 装甲喷气背包
+mekanism:configurationcard, 配置卡
 mekanism:craftingformula, 合成配方
-mekanism:seismicreader, §e振动读取器
+mekanism:seismicreader, 地震读取器
 mekanism:substrate, 基片
 mekanism:biofuel, 生物燃料
-mekanism:flamethrower, §b火焰喷射器
-mekanism:gaugedropper, §e滴管
-mekanism:tierinstaller:0, §a§a基础工厂安装器
-mekanism:tierinstaller:1, §4§c高级工厂安装器
-mekanism:tierinstaller:2, §1§9精英工厂安装器
-mekanism:tierinstaller:3, §5§5终极工厂安装器
-mekanism:tierinstaller:4, §e§8创造工厂安装器
+mekanism:flamethrower, 喷火器
+mekanism:gaugedropper, 滴量器
+mekanism:tierinstaller:0, §a基础升级安装器
+mekanism:tierinstaller:1, §4高级升级安装器
+mekanism:tierinstaller:2, §1精英升级安装器
+mekanism:tierinstaller:3, §5终极升级安装器
+mekanism:tierinstaller:4, §e创造升级安装器
 mekanism:otherdust:0, 钻石粉
 mekanism:otherdust:1, 钢粉
 mekanism:otherdust:3, 硫磺粉
@@ -20256,7 +20263,7 @@ mekanism:otherdust:7, 氟石
 mekanism:otherdust:8, 木炭粉
 mekanism:cosmicmatter, 宇宙物质
 mekanism:scrap, 废料
-mekanism:scrapbox, §6废料盒
+mekanism:scrapbox, 废料盒
 mekanism:emptycrystals, 空晶体
 mekanism:fluoriteclump, 氟石
 mekanism:plutoniumpellet, 钚球
@@ -20347,14 +20354,14 @@ mekanism:basicblock:15, 热力蒸馏阀门
 mekanism:basicblock2:0, 热力蒸馏方块
 mekanism:basicblock2:1, 输导套管
 mekanism:basicblock2:2, 输导端口
-mekanism:basicblock2:3, §a基础输导元件
-mekanism:basicblock2:3, §c高级输导元件
-mekanism:basicblock2:3, §9精英输导元件
-mekanism:basicblock2:3, §5终极输导元件
-mekanism:basicblock2:4, §a基础输导供应器
-mekanism:basicblock2:4, §c高级输导供应器
-mekanism:basicblock2:4, §9精英输导供应器
-mekanism:basicblock2:4, §5终极输导供应器
+mekanism:basicblock2:3, 基础输导元件
+mekanism:basicblock2:3, 高级输导元件
+mekanism:basicblock2:3, 精英输导元件
+mekanism:basicblock2:3, 终极输导元件
+mekanism:basicblock2:4, 基础输导供应器
+mekanism:basicblock2:4, 高级输导供应器
+mekanism:basicblock2:4, 精英输导供应器
+mekanism:basicblock2:4, 终极输导供应器
 mekanism:basicblock2:5, 热导元件
 mekanism:basicblock2:6, 分压元件
 mekanism:basicblock2:7, 锅炉外壳
@@ -20375,7 +20382,7 @@ mekanism:machineblock:5, §a基础融合工厂
 mekanism:machineblock:5, §a基础提纯工厂
 mekanism:machineblock:5, §a基础压射工厂
 mekanism:machineblock:5, §a基础灌注工厂
-mekanism:machineblock:5, §a基础锯削工厂
+mekanism:machineblock:5, §a基础切割工厂
 mekanism:machineblock:5, §a基础冲压工厂
 mekanism:machineblock:5, §a基础压延工厂
 mekanism:machineblock:5, §a基础拉丝工厂
@@ -20394,7 +20401,7 @@ mekanism:machineblock:6, §4高级融合工厂
 mekanism:machineblock:6, §4高级提纯工厂
 mekanism:machineblock:6, §4高级压射工厂
 mekanism:machineblock:6, §4高级灌注工厂
-mekanism:machineblock:6, §4高级锯削工厂
+mekanism:machineblock:6, §4高级切割工厂
 mekanism:machineblock:6, §4高级冲压工厂
 mekanism:machineblock:6, §4高级压延工厂
 mekanism:machineblock:6, §4高级拉丝工厂
@@ -20413,7 +20420,7 @@ mekanism:machineblock:7, §1精英融合工厂
 mekanism:machineblock:7, §1精英提纯工厂
 mekanism:machineblock:7, §1精英压射工厂
 mekanism:machineblock:7, §1精英灌注工厂
-mekanism:machineblock:7, §1精英锯削工厂
+mekanism:machineblock:7, §1精英切割工厂
 mekanism:machineblock:7, §1精英冲压工厂
 mekanism:machineblock:7, §1精英压延工厂
 mekanism:machineblock:7, §1精英拉丝工厂
@@ -20425,13 +20432,13 @@ mekanism:machineblock:7, §1精英回收工厂
 mekanism:machineblock:7, §1精英加压工厂
 mekanism:machineblock:7, §1精英反质子工厂
 mekanism:machineblock:8, 冶金灌注机
-mekanism:machineblock:9, 提纯仓
-mekanism:machineblock:10, 电力熔炼炉
+mekanism:machineblock:9, 净化仓
+mekanism:machineblock:10, 充能冶炼炉
 mekanism:machineblock:11, 传送机
 mekanism:machineblock:12, 电动泵
 mekanism:machineblock:13, 私人箱子
 mekanism:machineblock:14, 充电台
-mekanism:machineblock:15, 物流分类机
+mekanism:machineblock:15, 物流整理机
 mekanism:machineblock2:0, 回旋式气液转换机
 mekanism:machineblock2:1, 化学氧化机
 mekanism:machineblock2:2, 化学灌注器
@@ -20441,14 +20448,14 @@ mekanism:machineblock2:5, 精密锯木机
 mekanism:machineblock2:6, 化学溶解室
 mekanism:machineblock2:7, 化学清洗机
 mekanism:machineblock2:8, 化学结晶器
-mekanism:machineblock2:9, 可控震源
+mekanism:machineblock2:9, 地震振动器
 mekanism:machineblock2:10, 加压反应室
 mekanism:machineblock2:11, §a基础液体储罐
 mekanism:machineblock2:11, §4高级液体储罐
 mekanism:machineblock2:11, §1精英液体储罐
 mekanism:machineblock2:11, §5终极液体储罐
 mekanism:machineblock2:11, §e创造液体储罐
-mekanism:machineblock2:12, 流体填充机
+mekanism:machineblock2:12, 流体装填机
 mekanism:machineblock2:13, 激光
 mekanism:machineblock2:14, 激光增幅器
 mekanism:machineblock2:15, 激光牵引光束
@@ -20467,7 +20474,7 @@ mekanism:machineblock3:7, §5终极融合工厂
 mekanism:machineblock3:7, §5终极提纯工厂
 mekanism:machineblock3:7, §5终极压射工厂
 mekanism:machineblock3:7, §5终极灌注工厂
-mekanism:machineblock3:7, §5终极锯削工厂
+mekanism:machineblock3:7, §5终极切割工厂
 mekanism:machineblock3:7, §5终极冲压工厂
 mekanism:machineblock3:7, §5终极压延工厂
 mekanism:machineblock3:7, §5终极拉丝工厂
@@ -20480,9 +20487,9 @@ mekanism:machineblock3:7, §5终极加压工厂
 mekanism:machineblock3:7, §5终极反质子工厂
 mekanism:machineblock3:9, 同位素离心机
 mekanism:machineblock3:10, 营养液化器
-mekanism:machineblock3:11, §d增压线圈§r[WIP]
+mekanism:machineblock3:11, 增压线圈(WIP)
 mekanism:machineblock3:12, 种植机
-mekanism:machineblock3:13, 反质子核合成器[WIP]
+mekanism:machineblock3:13, 反质子核合成器(WIP)
 mekanism:machineblock3:14, 环境化学品收集器(电动型)
 mekanism:oreblock:0, 锇矿石
 mekanism:oreblock:1, 铜矿石
@@ -20500,97 +20507,97 @@ mekanism:energycube:0, §5终极能量立方
 mekanism:energycube:0, §5终极能量立方
 mekanism:energycube:0, §e创造能量立方
 mekanism:energycube:0, §e创造能量立方
-mekanism:transmitter:0, §a§a基础通用线缆
-mekanism:transmitter:0, §4§c高级通用线缆
-mekanism:transmitter:0, §1§9精英通用线缆
-mekanism:transmitter:0, §5§5终极通用线缆
-mekanism:transmitter:1, §a§a基础机械管道
-mekanism:transmitter:1, §4§c高级机械管道
-mekanism:transmitter:1, §1§9精英机械管道
-mekanism:transmitter:1, §5§5终极机械管道
-mekanism:transmitter:2, §a§a基础加压管道
-mekanism:transmitter:2, §4§c高级加压管道
-mekanism:transmitter:2, §1§9精英加压管道
-mekanism:transmitter:2, §5§5终极加压管道
-mekanism:transmitter:3, §a§a基础物流管道
-mekanism:transmitter:3, §4§c高级物流管道
-mekanism:transmitter:3, §1§9精英物流管道
-mekanism:transmitter:3, §5§5终极物流管道
-mekanism:transmitter:4, 限流管道
-mekanism:transmitter:5, 转运管道
-mekanism:transmitter:6, §a§a基础热导线缆
-mekanism:transmitter:6, §4§c高级热导线缆
-mekanism:transmitter:6, §1§9精英热导线缆
-mekanism:transmitter:6, §5§5终极热导线缆
+mekanism:transmitter:0, §a基础通用线缆
+mekanism:transmitter:0, §4高级通用线缆
+mekanism:transmitter:0, §1精英通用线缆
+mekanism:transmitter:0, §5终极通用线缆
+mekanism:transmitter:1, §a基础机械管道
+mekanism:transmitter:1, §4高级机械管道
+mekanism:transmitter:1, §1精英机械管道
+mekanism:transmitter:1, §5终极机械管道
+mekanism:transmitter:2, §a基础加压管道
+mekanism:transmitter:2, §4高级加压管道
+mekanism:transmitter:2, §1精英加压管道
+mekanism:transmitter:2, §5终极加压管道
+mekanism:transmitter:3, §a基础物流管道
+mekanism:transmitter:3, §4高级物流管道
+mekanism:transmitter:3, §1精英物流管道
+mekanism:transmitter:3, §5终极物流管道
+mekanism:transmitter:4, 限制传送管道
+mekanism:transmitter:5, 转移传送管道
+mekanism:transmitter:6, §a基础热导线缆
+mekanism:transmitter:6, §4高级热导线缆
+mekanism:transmitter:6, §1精英热导线缆
+mekanism:transmitter:6, §5终极热导线缆
 mekanism:obsidiantnt, 黑曜石TNT
 mekanism:boundingblock, 绑定方块
-mekanism:gastank:0, §a基础化学品储罐
-mekanism:gastank:0, §4高级化学品储罐
-mekanism:gastank:0, §1精英化学品储罐
-mekanism:gastank:0, §5终极化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
-mekanism:gastank:0, §e创造化学品储罐
+mekanism:gastank:0, §a基础燃气储罐
+mekanism:gastank:0, §4高级燃气储罐
+mekanism:gastank:0, §1精英燃气储罐
+mekanism:gastank:0, §5终极燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
+mekanism:gastank:0, §e创造燃气储罐
 mekanism:cardboardbox, 纸箱
 mekanism:glowpanel:0, §8黑色 荧光板
 mekanism:glowpanel:1, §c红色 荧光板
@@ -20705,7 +20712,7 @@ mekanism:plasticfence:13, §d品红色 塑料栅栏
 mekanism:plasticfence:14, §6橙色 塑料栅栏
 mekanism:plasticfence:15, §f白色 塑料栅栏
 mekanism:saltblock, 盐块
-mekanism:basicblock3:0, §d超临界移相器外壳§r[WIP]
+mekanism:basicblock3:0, 超临界移相器外壳[WIP]
 mekanism:basicblock3:1, 裂变反应堆外壳[WIP]
 mekanism:basicblock3:2, 控制棒组件[WIP]
 mekanism:basicblock3:3, 裂变燃料组件[WIP]
@@ -20753,10 +20760,10 @@ mekanismgenerators:generator2:1, 裂变反应堆端口
 mekanismgenerators:generator2:2, 裂变燃料组件
 mekanismgenerators:generator2:3, 控制棒组件
 mekanismgenerators:generator2:4, 裂变反应堆逻辑适配器
-mekanismgenerators:reactor:0, 聚变堆控制器
-mekanismgenerators:reactor:1, 聚变堆框架
-mekanismgenerators:reactor:2, 聚变堆端口
-mekanismgenerators:reactor:3, 聚变堆逻辑适配器
+mekanismgenerators:reactor:0, 反应控制器
+mekanismgenerators:reactor:1, 反应堆框架
+mekanismgenerators:reactor:2, 反应堆端口
+mekanismgenerators:reactor:3, 反应逻辑适配器
 mekanismgenerators:reactorglass:0, 强化玻璃
 mekanismgenerators:reactorglass:1, 激光聚焦矩阵
 mekanismmultiblockmachine:gas_adsorption_fractionation_module, 化学品清理模块
@@ -20770,9 +20777,6 @@ mekanismmultiblockmachine:largechemicalwasher, 大型化学清洗机
 mekanismmultiblockmachine:largewindgenerator, 大型风力发电机
 mekanismmultiblockmachine:largegasgenerator, 大型燃气发电机
 mekanismmultiblockmachine:largesolarneutronactivator, 大型太阳能中子活化器
-thaumicenergistics:infusion_provider, 源质供应器
-thaumicenergistics:arcane_assembler, 奥术装配器
-thaumicenergistics:essentia_interface, 源质接口
 thaumicenergistics:essentia_cell_1k, 1k-ME源质存储元件
 thaumicenergistics:essentia_cell_4k, 4k-ME源质存储元件
 thaumicenergistics:essentia_cell_16k, 16k-ME源质存储元件
@@ -20796,6 +20800,9 @@ thaumicenergistics:upgrade_arcane, 奥术合成升级
 thaumicenergistics:knowledge_core, 知识核心
 thaumicenergistics:blank_knowledge_core, 空白知识核心
 thaumicenergistics:dummy_aspect, item.thaumicenergistics.dummy_aspect.name
+thaumicenergistics:infusion_provider, 源质供应器
+thaumicenergistics:arcane_assembler, 奥术装配器
+thaumicenergistics:essentia_interface, 源质接口
 thaumicaugmentation:vis_regenerator, 灵气再生器
 thaumicaugmentation:warded_chest, 守护箱子
 thaumicaugmentation:temporary_light, 秘术辉光
@@ -20907,6 +20914,7 @@ thaumicaugmentation:rift_jar:0, 奥术强化罐子
 thaumicaugmentation:rift_jar:0, 缸中裂隙
 thaumicaugmentation:impetus_mirror:0, 元动之镜
 thaumicaugmentation:impetus_linker:0, 元动谐振器
+thaumicaugmentation:biome_selector:0, 群系核心
 thaumicaugmentation:biome_selector:0, 群系核心
 thaumicaugmentation:biome_selector:0, 群系核心
 thaumicaugmentation:biome_selector:0, 群系核心
@@ -21351,47 +21359,6 @@ xnet:antenna_dish, 天线盘
 arcane_core:xpconv_ultimate, §5终极经验转换机
 arcane_core:atuo_scribing_tools, 自动笔与墨
 arcane_core:bituminous_coal, 烟煤
-arcane_core:compute_chassis, 算力机箱
-arcane_core:compute_memory, 1k 算力内存条
-arcane_core:compute_gpu, 1k GPU 加速卡
-arcane_core:compute_motherboard, 1k 算力主板
-arcane_core:compute_heatsink, 基础级算力散热器
-arcane_core:compute_air_duct, 基础级机箱风道
-arcane_core:compute_memory_4k, 4k 算力内存条
-arcane_core:compute_gpu_4k, 4k GPU 加速卡
-arcane_core:compute_motherboard_4k, 4k 算力主板
-arcane_core:compute_heatsink_4k, 高级算力散热器
-arcane_core:compute_air_duct_4k, 高级机箱风道
-arcane_core:compute_memory_16k, 16k 算力内存条
-arcane_core:compute_gpu_16k, 16k GPU 加速卡
-arcane_core:compute_motherboard_16k, 16k 算力主板
-arcane_core:compute_heatsink_16k, 精英算力散热器
-arcane_core:compute_air_duct_16k, 精英机箱风道
-arcane_core:compute_memory_64k, 64k 算力内存条
-arcane_core:compute_gpu_64k, 64k GPU 加速卡
-arcane_core:compute_motherboard_64k, 64k 算力主板
-arcane_core:compute_heatsink_64k, 终极算力散热器
-arcane_core:compute_air_duct_64k, 终极机箱风道
-arcane_core:compute_memory_256k, 256k 算力内存条
-arcane_core:compute_gpu_256k, 256k GPU 加速卡
-arcane_core:compute_motherboard_256k, 256k 算力主板
-arcane_core:compute_heatsink_256k, 绝对算力散热器
-arcane_core:compute_air_duct_256k, 绝对机箱风道
-arcane_core:compute_memory_1024k, 1024k 算力内存条
-arcane_core:compute_gpu_1024k, 1024k GPU 加速卡
-arcane_core:compute_motherboard_1024k, 1024k 算力主板
-arcane_core:compute_heatsink_1024k, 至尊算力散热器
-arcane_core:compute_air_duct_1024k, 至尊机箱风道
-arcane_core:compute_memory_4096k, 4096k 算力内存条
-arcane_core:compute_gpu_4096k, 4096k GPU 加速卡
-arcane_core:compute_motherboard_4096k, 4096k 算力主板
-arcane_core:compute_heatsink_4096k, 寰宇支配算力散热器
-arcane_core:compute_air_duct_4096k, 寰宇支配机箱风道
-arcane_core:compute_memory_16384k, 16384k 算力内存条
-arcane_core:compute_gpu_16384k, 16384k GPU 加速卡
-arcane_core:compute_motherboard_16384k, 16384k 算力主板
-arcane_core:compute_heatsink_16384k, 悖论无限算力散热器
-arcane_core:compute_air_duct_16384k, 悖论无限机箱风道
 arcane_core:augment_auxiliary_reception_coil_1, 升级: 增强接受线圈
 arcane_core:augment_auxiliary_reception_coil_2, 升级: 主要接受线圈
 arcane_core:augment_auxiliary_reception_coil_3, 升级: 完美接受线圈
@@ -21617,6 +21584,20 @@ aiotbotania:manasteelhoe, 魔钢锹
 aiotbotania:manasteelaiot, 魔钢全能工具
 aiotbotania:elementiumhoe, 源质锄
 aiotbotania:elementiumaiot, 源质全能工具
+extrabotany:pedestal, tile.pedestal.name
+extrabotany:blockorichalcos, tile.blockorichalcos.name
+extrabotany:manabarrel, tile.manabarrel.name
+extrabotany:cocoondesire, tile.cocoondesire.name
+extrabotany:managenerator, tile.managenerator.name
+extrabotany:manaliquefaction, tile.manaliquefaction.name
+extrabotany:fluidedmana, 液态魔力
+extrabotany:elfjar, tile.elfjar.name
+extrabotany:trophy, tile.trophy.name
+extrabotany:quantummanabuffer, tile.quantummanabuffer.name
+extrabotany:dimensioncatalyst, tile.dimensioncatalyst.name
+extrabotany:blockshadowium, tile.blockshadowium.name
+extrabotany:blockphotonium, tile.blockphotonium.name
+extrabotany:chargepad, tile.chargepad.name
 extrabotany:manareader, item.manareader.name
 extrabotany:spiritfuel, item.spiritfuel.name
 extrabotany:nightmarefuel, item.nightmarefuel.name
@@ -21736,25 +21717,12 @@ extrabotany:magicfinger, item.magicfinger.name
 extrabotany:silenteternity, item.silenteternity.name
 extrabotany:specialbag, item.specialbag.name
 extrabotany:firstfractal, item.firstfractal.name
-extrabotany:pedestal, tile.pedestal.name
-extrabotany:blockorichalcos, tile.blockorichalcos.name
-extrabotany:manabarrel, tile.manabarrel.name
-extrabotany:cocoondesire, tile.cocoondesire.name
-extrabotany:managenerator, tile.managenerator.name
-extrabotany:manaliquefaction, tile.manaliquefaction.name
-extrabotany:fluidedmana, 液态魔力
-extrabotany:elfjar, tile.elfjar.name
-extrabotany:trophy, tile.trophy.name
-extrabotany:quantummanabuffer, tile.quantummanabuffer.name
-extrabotany:dimensioncatalyst, tile.dimensioncatalyst.name
-extrabotany:blockshadowium, tile.blockshadowium.name
-extrabotany:blockphotonium, tile.blockphotonium.name
-extrabotany:chargepad, tile.chargepad.name
 akashictome:tome, item.tome.name
 akashic_goggles:goggles, 阿卡夏护目镜
 ae2bettermagnetcard:bmc_upgrade:0, 范围卡
 ae2bettermagnetcard:bmc_upgrade:1, 高级范围卡
 botaniccheater:botanic_cheater, 植物魔法自动补给器
+clipboard:clipboard, 剪贴板
 cookingforblockheads:cooking_table, 烹饪桌
 cookingforblockheads:oven, 烤箱
 cookingforblockheads:fridge, 冰箱
@@ -21778,6 +21746,76 @@ cookingforblockheads:ice_unit, 冷却单元
 cookingforblockheads:preservation_chamber, 保鲜室
 crafter:crafter, 合成器
 crossbows:crossbow, 弩
+deepmoblearning:polymer_clay, 聚合粘土
+deepmoblearning:data_model_blank, 空白数据模型
+deepmoblearning:deep_learner, 深度学习器
+deepmoblearning:creative_model_learner, 创造模式模型学习器
+deepmoblearning:soot_covered_redstone, 炭灰红石
+deepmoblearning:soot_covered_plate, 炭灰板材
+deepmoblearning:glitch_infused_ingot, 故障灌注锭
+deepmoblearning:glitch_fragment, 不稳定故障碎片
+deepmoblearning:glitch_heart, 损坏的故障心脏
+deepmoblearning:trial_key, 测试密钥
+deepmoblearning:glitch_infused_helmet, 故障灌注头盔
+deepmoblearning:glitch_infused_chestplate, 故障灌注胸甲
+deepmoblearning:glitch_infused_leggings, 故障灌注护腿
+deepmoblearning:glitch_infused_boots, 故障灌注靴子
+deepmoblearning:glitch_infused_sword, 故障灌注剑
+deepmoblearning:living_matter_overworldian, item.deepmoblearning.living_matter_overworldian.name
+deepmoblearning:living_matter_hellish, item.deepmoblearning.living_matter_hellish.name
+deepmoblearning:living_matter_extraterrestrial, item.deepmoblearning.living_matter_extraterrestrial.name
+deepmoblearning:living_matter_twilight, item.deepmoblearning.living_matter_twilight.name
+deepmoblearning:data_model_blaze, item.deepmoblearning.data_model_blaze.name
+deepmoblearning:data_model_creeper, item.deepmoblearning.data_model_creeper.name
+deepmoblearning:data_model_dragon, item.deepmoblearning.data_model_dragon.name
+deepmoblearning:data_model_enderman, item.deepmoblearning.data_model_enderman.name
+deepmoblearning:data_model_ghast, item.deepmoblearning.data_model_ghast.name
+deepmoblearning:data_model_guardian, item.deepmoblearning.data_model_guardian.name
+deepmoblearning:data_model_shulker, item.deepmoblearning.data_model_shulker.name
+deepmoblearning:data_model_skeleton, item.deepmoblearning.data_model_skeleton.name
+deepmoblearning:data_model_slime, item.deepmoblearning.data_model_slime.name
+deepmoblearning:data_model_spider, item.deepmoblearning.data_model_spider.name
+deepmoblearning:data_model_witch, item.deepmoblearning.data_model_witch.name
+deepmoblearning:data_model_wither, item.deepmoblearning.data_model_wither.name
+deepmoblearning:data_model_wither_skeleton, item.deepmoblearning.data_model_wither_skeleton.name
+deepmoblearning:data_model_zombie, item.deepmoblearning.data_model_zombie.name
+deepmoblearning:data_model_thermal_elemental, item.deepmoblearning.data_model_thermal_elemental.name
+deepmoblearning:data_model_twilight_forest, item.deepmoblearning.data_model_twilight_forest.name
+deepmoblearning:data_model_twilight_swamp, item.deepmoblearning.data_model_twilight_swamp.name
+deepmoblearning:data_model_twilight_glacier, item.deepmoblearning.data_model_twilight_glacier.name
+deepmoblearning:data_model_twilight_darkwood, item.deepmoblearning.data_model_twilight_darkwood.name
+deepmoblearning:data_model_tinker_slime, item.deepmoblearning.data_model_tinker_slime.name
+deepmoblearning:data_model_mo_android, item.deepmoblearning.data_model_mo_android.name
+deepmoblearning:data_model_guardianofgaia, item.deepmoblearning.data_model_guardianofgaia.name
+deepmoblearning:data_model_animals, item.deepmoblearning.data_model_animals.name
+deepmoblearning:pristine_matter_blaze, item.deepmoblearning.pristine_matter_blaze.name
+deepmoblearning:pristine_matter_creeper, item.deepmoblearning.pristine_matter_creeper.name
+deepmoblearning:pristine_matter_dragon, item.deepmoblearning.pristine_matter_dragon.name
+deepmoblearning:pristine_matter_enderman, item.deepmoblearning.pristine_matter_enderman.name
+deepmoblearning:pristine_matter_ghast, item.deepmoblearning.pristine_matter_ghast.name
+deepmoblearning:pristine_matter_guardian, item.deepmoblearning.pristine_matter_guardian.name
+deepmoblearning:pristine_matter_shulker, item.deepmoblearning.pristine_matter_shulker.name
+deepmoblearning:pristine_matter_skeleton, item.deepmoblearning.pristine_matter_skeleton.name
+deepmoblearning:pristine_matter_slime, item.deepmoblearning.pristine_matter_slime.name
+deepmoblearning:pristine_matter_spider, item.deepmoblearning.pristine_matter_spider.name
+deepmoblearning:pristine_matter_witch, item.deepmoblearning.pristine_matter_witch.name
+deepmoblearning:pristine_matter_wither, item.deepmoblearning.pristine_matter_wither.name
+deepmoblearning:pristine_matter_wither_skeleton, item.deepmoblearning.pristine_matter_wither_skeleton.name
+deepmoblearning:pristine_matter_zombie, item.deepmoblearning.pristine_matter_zombie.name
+deepmoblearning:pristine_matter_thermal_elemental, item.deepmoblearning.pristine_matter_thermal_elemental.name
+deepmoblearning:pristine_matter_twilight_forest, item.deepmoblearning.pristine_matter_twilight_forest.name
+deepmoblearning:pristine_matter_twilight_swamp, item.deepmoblearning.pristine_matter_twilight_swamp.name
+deepmoblearning:pristine_matter_twilight_glacier, item.deepmoblearning.pristine_matter_twilight_glacier.name
+deepmoblearning:pristine_matter_twilight_darkwood, item.deepmoblearning.pristine_matter_twilight_darkwood.name
+deepmoblearning:pristine_matter_tinker_slime, item.deepmoblearning.pristine_matter_tinker_slime.name
+deepmoblearning:pristine_matter_mo_android, item.deepmoblearning.pristine_matter_mo_android.name
+deepmoblearning:pristine_matter_guardianofgaia, item.deepmoblearning.pristine_matter_guardianofgaia.name
+deepmoblearning:pristine_matter_animals, item.deepmoblearning.pristine_matter_animals.name
+deepmoblearning:infused_ingot_block, 故障灌注块
+deepmoblearning:machine_casing, 炭灰板材机械外壳
+deepmoblearning:simulation_chamber, 模拟室
+deepmoblearning:extraction_chamber, 战利品制造机
+deepmoblearning:trial_keystone, 测试楔石
 demagnetize:demagnetizer, 消磁器
 demagnetize:demagnetizer_advanced, 高级消磁器
 dungpipe:dung_pipe, Dung Pipe
@@ -22568,94 +22606,6 @@ forgotten_relics:thunderpeal, 霹雳咒书
 forgotten_relics:edict_of_banishment, 炼狱放逐咒书
 forgotten_relics:void_grimoire, 深渊之魔书
 forgotten_relics:discord_ring, item.discord_ring.name
-thaumicwonders:inspiration_engine, 灵感引擎
-thaumicwonders:vis_capacitor, 魔力收容器
-thaumicwonders:primordial_siphon, 元始虹吸器
-thaumicwonders:void_beacon, 虚空信标
-thaumicwonders:portal_anchor, 传送锚
-thaumicwonders:infusion_claw, 注魔爪
-thaumicwonders:coalescence_matrix, 聚合矩阵
-thaumicwonders:meteorb, 气象之球
-thaumicwonders:ore_diviner, 矿石探测器
-thaumicwonders:catalyzation_chamber, 催化室
-thaumicwonders:placeholder_arcane_stone, 催化室
-thaumicwonders:alkahest_vat, 万能溶剂之锅
-thaumicwonders:flux_distiller, 咒波蒸馏器
-thaumicwonders:creative_essentia_jar, 创造模式源质罐子
-thaumicwonders:coalescence_matrix_precursor, 聚合矩阵
-thaumicwonders:oblivion_essentia_jar, 湮灭源质罐子
-thaumicwonders:essentia_enchanter, 渗透附魔台
-thaumicwonders:portal_generator, 传送门生成器
-thaumicwonders:madness_engine, 疯狂引擎
-thaumicwonders:hexamite, 乌洛魔品
-thaumicwonders:everburning_urn, 永燃之瓮
-thaumicwonders:arcane_pillar, 奥术之柱
-thaumicwonders:dimensional_ripper, 维度撕裂器
-thaumicwonders:meaty_orb, 肉质之球
-thaumicwonders:placeholder_obsidian, 催化室
-thaumicwonders:flux_capacitor, 咒波收容器
-thaumicwonders:bone_bow, 充能骨弓
-thaumicwonders:primal_arrow:0, 风之箭
-thaumicwonders:primal_arrow:1, 地之箭
-thaumicwonders:primal_arrow:2, 火之箭
-thaumicwonders:primal_arrow:3, 水之箭
-thaumicwonders:primal_arrow:4, 秩序之箭
-thaumicwonders:primal_arrow:5, 熵之箭
-thaumicwonders:primal_destroyer, 元始毁灭者
-thaumicwonders:flying_carpet, 飞毯
-thaumicwonders:disjunction_cloth, 祛魔之布
-thaumicwonders:portal_linker, 传送门链接器
-thaumicwonders:structure_diviner, 建筑探测器
-thaumicwonders:timewinder, 扭时之钟
-thaumicwonders:shimmerleaf_seed, 水银花种球茎
-thaumicwonders:cinderpearl_seed, 烈焰草种茎柄
-thaumicwonders:vishroom_spore, 纤毛菇孢子丛
-thaumicwonders:warp_ring, 学徒净化指环
-thaumicwonders:night_vision_goggles, 夜视护目镜
-thaumicwonders:cleansing_charm, 净化护符
-thaumicwonders:void_fortress_helm, 扭曲要塞兜鍪
-thaumicwonders:void_fortress_chest, 扭曲要塞胸铠
-thaumicwonders:void_fortress_legs, 扭曲要塞护胫
-thaumicwonders:voidcaller_helm, 虚空呼唤者头盔
-thaumicwonders:voidcaller_chest, 虚空呼唤者法袍
-thaumicwonders:voidcaller_legs, 虚空呼唤者护腿
-thaumicwonders:void_walker_boots, 虚空行者靴子
-thaumicwonders:panacea:0, 万灵果
-thaumicwonders:panacea:1, 附魔万灵果
-thaumicwonders:lethe_water, 遗忘之水
-thaumicwonders:sharing_tome, 共享知识之书
-thaumicwonders:primordial_grain, 元始晶粒
-thaumicwonders:alchemist_stone, 炼金师之石
-thaumicwonders:transmuter_stone, 嬗变师之石
-thaumicwonders:alienist_stone, 异学家之石
-thaumicwonders:eldritch_cluster:0, 邪术铁矿簇
-thaumicwonders:eldritch_cluster:1, 邪术金矿簇
-thaumicwonders:eldritch_cluster:2, 邪术铜矿簇
-thaumicwonders:eldritch_cluster:3, 邪术锡矿簇
-thaumicwonders:eldritch_cluster:4, 邪术银矿簇
-thaumicwonders:eldritch_cluster:5, 邪术铅矿簇
-thaumicwonders:eldritch_cluster:6, 邪术朱砂矿簇
-thaumicwonders:eldritch_cluster:7, 邪术石英矿簇
-thaumicwonders:eldritch_cluster:8, 邪术虚空矿簇
-toilet_logistics:drain_valve, 泄水阀
-toilet_logistics:extraction_pipe, 抽粪管
-toilet_logistics:toilet_white, 白色马桶
-toilet_logistics:toilet_orange, 橙色马桶
-toilet_logistics:toilet_magenta, 品红色马桶
-toilet_logistics:toilet_light_blue, 淡蓝色马桶
-toilet_logistics:toilet_yellow, 黄色马桶
-toilet_logistics:toilet_lime, 黄绿色马桶
-toilet_logistics:toilet_pink, 粉红色马桶
-toilet_logistics:toilet_gray, 灰色马桶
-toilet_logistics:toilet_silver, 淡灰色马桶
-toilet_logistics:toilet_cyan, 青色马桶
-toilet_logistics:toilet_purple, 紫色马桶
-toilet_logistics:toilet_blue, 蓝色马桶
-toilet_logistics:toilet_brown, 棕色马桶
-toilet_logistics:toilet_green, 绿色马桶
-toilet_logistics:toilet_red, 红色马桶
-toilet_logistics:toilet_black, 黑色马桶
-toilet_logistics:toilet_plunger, 马桶搋子
 modularmachinery:itemblueprint, 机械蓝图
 modularmachinery:itemmodularium, 模块化合金锭
 modularmachinery:itemconstructtool, 建造选择工具
@@ -22746,10 +22696,10 @@ modularmachinery:refineryhelp_factory_controller, 中子液
 modularmachinery:refineryhelp_controller, 中子液
 modularmachinery:excavatorhelp_factory_controller, 中子液
 modularmachinery:excavatorhelp_controller, 中子液
-modularmachinery:astralsorceryblockaltar3_factory_controller, 中子液
-modularmachinery:astralsorceryblockaltar3_controller, 中子液
 modularmachinery:astralsorceryblockritualpedestal_controllerpro_factory_controller, 中子液
 modularmachinery:astralsorceryblockritualpedestal_controllerpro_controller, 中子液
+modularmachinery:astralsorceryblockaltar3_factory_controller, 中子液
+modularmachinery:astralsorceryblockaltar3_controller, 中子液
 modularmachinery:astralsorceryblockaltar4_factory_controller, 中子液
 modularmachinery:astralsorceryblockaltar4_controller, 中子液
 modularmachinery:astralsorceryblockaltar1_factory_controller, 中子液
@@ -22764,12 +22714,12 @@ modularmachinery:alloykilnhelp_factory_controller, 中子液
 modularmachinery:alloykilnhelp_controller, 中子液
 modularmachinery:astralsorceryblockattunementaltar_factory_controller, 中子液
 modularmachinery:astralsorceryblockattunementaltar_controller, 中子液
-modularmachinery:astralsorceryblockritualpedestal_factory_controller, 中子液
-modularmachinery:astralsorceryblockritualpedestal_controller, 中子液
-modularmachinery:dieselgeneratorhelp_factory_controller, 中子液
-modularmachinery:dieselgeneratorhelp_controller, 中子液
 modularmachinery:crusherhelp_factory_controller, 中子液
 modularmachinery:crusherhelp_controller, 中子液
+modularmachinery:dieselgeneratorhelp_factory_controller, 中子液
+modularmachinery:dieselgeneratorhelp_controller, 中子液
+modularmachinery:astralsorceryblockritualpedestal_factory_controller, 中子液
+modularmachinery:astralsorceryblockritualpedestal_controller, 中子液
 modularmachinery:cokeovenhelp_factory_controller, 中子液
 modularmachinery:cokeovenhelp_controller, 中子液
 modularmachinery:distillationtowerhelp_factory_controller, 中子液
@@ -22782,10 +22732,10 @@ modularmachinery:industrialfermenterhelp_factory_controller, 中子液
 modularmachinery:industrialfermenterhelp_controller, 中子液
 modularmachinery:astralsorceryblockstarlightinfuser_factory_controller, 中子液
 modularmachinery:astralsorceryblockstarlightinfuser_controller, 中子液
-modularmachinery:pumpjackhelp_factory_controller, 中子液
-modularmachinery:pumpjackhelp_controller, 中子液
 modularmachinery:arcfurnacehelp_factory_controller, 中子液
 modularmachinery:arcfurnacehelp_controller, 中子液
+modularmachinery:pumpjackhelp_factory_controller, 中子液
+modularmachinery:pumpjackhelp_controller, 中子液
 modularmachinery:crushing_wheels:0, 粉碎轮
 gugu-utils:lensoverclocking, 魔力透镜： 超频
 gugu-utils:lenstransform, 魔力透镜： 转变
@@ -23271,7 +23221,13 @@ ecoaeextension:ecalculator_cell_64m, §9ECO - §bCE4 §b闪存晶阵
 ecoaeextension:ecalculator_cell_1024m, §9ECO - §6CE6 §b闪存晶阵
 ecoaeextension:ecalculator_cell_16384m, §9ECO - §5CE9 §b闪存晶阵
 omniwand:wand, 全能魔杖
+phantoms:phantom_membrane, 幻翼膜
 plonk:placed_items, Placed Items
+raids:ominous_bottle:0, Ominous Bottle
+raids:ominous_bottle:1, Ominous Bottle
+raids:ominous_bottle:2, Ominous Bottle
+raids:ominous_bottle:3, Ominous Bottle
+raids:ominous_bottle:4, Ominous Bottle
 forbiddenmagicre:morph_shovel, 避役铲
 forbiddenmagicre:morph_sword, 避役剑
 forbiddenmagicre:morph_pick, 避役稿
@@ -23293,44 +23249,44 @@ forbiddenmagicre:gluttony_shard, 暴食碎片
 forbiddenmagicre:taint_fruit, 腐化果实
 forbiddenmagicre:taint_charcoal, 六重煤炭
 forbiddenmagicre:mob_crystal:0, 空白留影水晶
-forbiddenmagicre:mob_crystal:0, entity.EntityEldritchGuardian.name 留影水晶
+forbiddenmagicre:mob_crystal:0, 僵尸 留影水晶
+forbiddenmagicre:mob_crystal:0, 牛 留影水晶
+forbiddenmagicre:mob_crystal:0, entity.Ocelot.name 留影水晶
+forbiddenmagicre:mob_crystal:0, entity.EntityPech.name 留影水晶
+forbiddenmagicre:mob_crystal:0, 末影人 留影水晶
+forbiddenmagicre:mob_crystal:0, 苦力怕 留影水晶
+forbiddenmagicre:mob_crystal:0, 史莱姆 留影水晶
+forbiddenmagicre:mob_crystal:0, entity.tainted.EntityTaintCrawler.name 留影水晶
+forbiddenmagicre:mob_crystal:0, entity.EntityInhabitedZombie.name 留影水晶
+forbiddenmagicre:mob_crystal:0, 猪 留影水晶
+forbiddenmagicre:mob_crystal:0, entity.Mooshroom.name 留影水晶
 forbiddenmagicre:mob_crystal:0, 僵尸猪灵 留影水晶
 forbiddenmagicre:mob_crystal:0, 蜘蛛 留影水晶
-forbiddenmagicre:mob_crystal:0, 烈焰人 留影水晶
-forbiddenmagicre:mob_crystal:0, entity.MagmaCube.name 留影水晶
 forbiddenmagicre:mob_crystal:0, entity.EntityEldritchCrab.name 留影水晶
-forbiddenmagicre:mob_crystal:0, entity.EntityWisp.name 留影水晶
-forbiddenmagicre:mob_crystal:0, entity.cult.EntityCultistCleric.name 留影水晶
-forbiddenmagicre:mob_crystal:0, 羊 留影水晶
-forbiddenmagicre:mob_crystal:0, 蝙蝠 留影水晶
-forbiddenmagicre:mob_crystal:0, 苦力怕 留影水晶
-forbiddenmagicre:mob_crystal:0, 恶魂 留影水晶
-forbiddenmagicre:mob_crystal:0, 史莱姆 留影水晶
-forbiddenmagicre:mob_crystal:0, entity.EntityGiantBrainyZombie.name 留影水晶
-forbiddenmagicre:mob_crystal:0, entity.tainted.EntityTaintCrawler.name 留影水晶
-forbiddenmagicre:mob_crystal:0, entity.tainted.EntityTaintSwarm.name 留影水晶
-forbiddenmagicre:mob_crystal:0, 洞穴蜘蛛 留影水晶
-forbiddenmagicre:mob_crystal:0, 骷髅 留影水晶
-forbiddenmagicre:mob_crystal:0, 鱿鱼 留影水晶
-forbiddenmagicre:mob_crystal:0, entity.Ocelot.name 留影水晶
-forbiddenmagicre:mob_crystal:0, 鸡 留影水晶
-forbiddenmagicre:mob_crystal:0, entity.EntityFireBat.name 留影水晶
-forbiddenmagicre:mob_crystal:0, entity.Mooshroom.name 留影水晶
-forbiddenmagicre:mob_crystal:0, 村民 留影水晶
-forbiddenmagicre:mob_crystal:0, entity.EntityInhabitedZombie.name 留影水晶
-forbiddenmagicre:mob_crystal:0, entity.EntityPech.name 留影水晶
-forbiddenmagicre:mob_crystal:0, entity.cult.EntityCultistKnight.name 留影水晶
-forbiddenmagicre:mob_crystal:0, 女巫 留影水晶
-forbiddenmagicre:mob_crystal:0, entity.EntityThaumicSlime.name 留影水晶
-forbiddenmagicre:mob_crystal:0, 僵尸 留影水晶
-forbiddenmagicre:mob_crystal:0, 狼 留影水晶
-forbiddenmagicre:mob_crystal:0, 末影人 留影水晶
-forbiddenmagicre:mob_crystal:0, 牛 留影水晶
-forbiddenmagicre:mob_crystal:0, entity.EntityBrainyZombie.name 留影水晶
-forbiddenmagicre:mob_crystal:0, 猪 留影水晶
-forbiddenmagicre:mob_crystal:0, 蠹虫 留影水晶
 forbiddenmagicre:mob_crystal:0, 马 留影水晶
+forbiddenmagicre:mob_crystal:0, 洞穴蜘蛛 留影水晶
+forbiddenmagicre:mob_crystal:0, 女巫 留影水晶
+forbiddenmagicre:mob_crystal:0, 狼 留影水晶
+forbiddenmagicre:mob_crystal:0, entity.EntityThaumicSlime.name 留影水晶
+forbiddenmagicre:mob_crystal:0, entity.tainted.EntityTaintSwarm.name 留影水晶
+forbiddenmagicre:mob_crystal:0, 鱿鱼 留影水晶
+forbiddenmagicre:mob_crystal:0, 骷髅 留影水晶
+forbiddenmagicre:mob_crystal:0, 蠹虫 留影水晶
+forbiddenmagicre:mob_crystal:0, entity.MagmaCube.name 留影水晶
+forbiddenmagicre:mob_crystal:0, entity.cult.EntityCultistCleric.name 留影水晶
+forbiddenmagicre:mob_crystal:0, 烈焰人 留影水晶
+forbiddenmagicre:mob_crystal:0, entity.EntityBrainyZombie.name 留影水晶
+forbiddenmagicre:mob_crystal:0, 鸡 留影水晶
+forbiddenmagicre:mob_crystal:0, entity.cult.EntityCultistKnight.name 留影水晶
 forbiddenmagicre:mob_crystal:0, 凋灵骷髅 留影水晶
+forbiddenmagicre:mob_crystal:0, 羊 留影水晶
+forbiddenmagicre:mob_crystal:0, 村民 留影水晶
+forbiddenmagicre:mob_crystal:0, entity.EntityGiantBrainyZombie.name 留影水晶
+forbiddenmagicre:mob_crystal:0, entity.EntityEldritchGuardian.name 留影水晶
+forbiddenmagicre:mob_crystal:0, entity.EntityFireBat.name 留影水晶
+forbiddenmagicre:mob_crystal:0, 恶魂 留影水晶
+forbiddenmagicre:mob_crystal:0, entity.EntityWisp.name 留影水晶
+forbiddenmagicre:mob_crystal:0, 蝙蝠 留影水晶
 forbiddenmagicre:dragon_slayer, 屠龙者之剑
 forbiddenmagicre:purifying_shovel, 净化铲
 forbiddenmagicre:ring_nutrition, 滋养指环
@@ -23346,221 +23302,6 @@ forbiddenmagicre:tainted_brick, 腐化石砖
 forbiddenmagicre:taint_planks, 腐化木板
 forbiddenmagicre:wrath_cage, 暴怒之笼
 forbiddenmagicre:netherstar_block, 下界之星方块
-resourcefulbees:bee_pottery_sherd, 蜜蜂纹样陶片
-resourcefulbees:honeycomb_pottery_sherd, 蜜脾纹样陶片
-resourcefulbees:bee_box, 蜂盒
-resourcefulbees:bee_box_temp, 遗失的蜂盒
-resourcefulbees:waxed_pickaxe, 蜡制镐
-resourcefulbees:waxed_axe, 蜡制斧
-resourcefulbees:waxed_hoe, 蜡制锄
-resourcefulbees:waxed_shovel, 蜡制锹
-resourcefulbees:waxed_sword, 蜡制剑
-resourcefulbees:honey_pot, 蜂蜜壶
-resourcefulbees:honey_dipper, 蜂蜜棒棒
-resourcefulbees:honey_glass, §6蜂蜜玻璃（蜜蜂）
-resourcefulbees:honey_glass_player, §6蜂蜜玻璃（玩家）
-resourcefulbees:waxed_shelf, 蜡木搁板
-resourcefulbees:bee_locator, 蜜蜂定位器
-resourcefulbees:solidification_chamber, 凝固室
-resourcefulbees:beekeeper_helmet, 养蜂人头盔
-resourcefulbees:beekeeper_chestplate, 养蜂人胸甲
-resourcefulbees:beekeeper_leggings, 养蜂人护腿
-resourcefulbees:beekeeper_boots, 养蜂人靴子
-resourcefulbees:honey_generator, 蜂蜜发电机
-resourcefulbees:honey_cap_upgrade, 蜂蜜容量升级（开发中）
-resourcefulbees:energy_cap_upgrade, 能量容量升级（开发中）
-resourcefulbees:energy_xfer_upgrade, 能量传输升级（开发中）
-resourcefulbees:energy_fill_upgrade, 能量转换升级（开发中）
-resourcefulbees:centrifuge, 离心机
-resourcefulbees:centrifuge_crank, 离心机曲柄
-resourcefulbees:flow_hive, 流蜜蜂箱
-resourcefulbees:catnip_honeycomb, 猫薄荷蜜脾
-resourcefulbees:catnip_honeycomb_block, 猫薄荷蜜脾块
-resourcefulbees:starry_honeycomb, 星光蜜脾
-resourcefulbees:starry_honeycomb_block, 星光蜜脾块
-resourcefulbees:beeper_honeycomb, 哔哔蜜脾
-resourcefulbees:beeper_honeycomb_block, 哔哔蜜脾块
-resourcefulbees:coal_honeycomb, 煤炭蜜脾
-resourcefulbees:coal_honeycomb_block, 煤炭蜜脾块
-resourcefulbees:diamond_honeycomb, 钻石蜜脾
-resourcefulbees:diamond_honeycomb_block, 钻石蜜脾块
-resourcefulbees:dragon_honeycomb, 龙蜜脾
-resourcefulbees:dragon_honeycomb_block, 龙蜜脾块
-resourcefulbees:emerald_honeycomb, 绿宝石蜜脾
-resourcefulbees:emerald_honeycomb_block, 绿宝石蜜脾块
-resourcefulbees:ender_honeycomb, 末影蜜脾
-resourcefulbees:ender_honeycomb_block, 末影蜜脾块
-resourcefulbees:gold_honeycomb, 金蜜脾
-resourcefulbees:gold_honeycomb_block, 金蜜脾块
-resourcefulbees:iron_honeycomb, 铁蜜脾
-resourcefulbees:iron_honeycomb_block, 铁蜜脾块
-resourcefulbees:lapis_honeycomb, 青金石蜜脾
-resourcefulbees:lapis_honeycomb_block, 青金石蜜脾块
-resourcefulbees:netherite_honeycomb, 下界合金蜜脾
-resourcefulbees:netherite_honeycomb_block, 下界合金蜜脾块
-resourcefulbees:nether_quartz_honeycomb, 下界石英蜜脾
-resourcefulbees:nether_quartz_honeycomb_block, 下界石英蜜脾块
-resourcefulbees:redstone_honeycomb, 红石蜜脾
-resourcefulbees:redstone_honeycomb_block, 红石蜜脾块
-resourcefulbees:rgbee_honeycomb, RGBee蜜脾
-resourcefulbees:rgbee_honeycomb_block, RGBee蜜脾块
-resourcefulbees:skeleton_honeycomb, 骷髅蜜脾
-resourcefulbees:skeleton_honeycomb_block, 骷髅蜜脾块
-resourcefulbees:slimy_honeycomb, 史莱姆蜜脾
-resourcefulbees:slimy_honeycomb_block, 史莱姆蜜脾块
-resourcefulbees:wither_honeycomb, 凋灵蜜脾
-resourcefulbees:wither_honeycomb_block, 凋灵蜜脾块
-resourcefulbees:zombee_honeycomb, 僵尸蜜脾
-resourcefulbees:zombee_honeycomb_block, 僵尸蜜脾块
-resourcefulbees:oreo_cookie, 史诗奥利奥
-resourcefulbees:strawbeerry_milkshake, 草莓奶昔
-resourcefulbees:nest/acacia/1, 1 级金合欢木蜂巢
-resourcefulbees:nest/acacia/2, 2 级金合欢木蜂巢
-resourcefulbees:nest/acacia/3, 3 级金合欢木蜂巢
-resourcefulbees:nest/acacia/4, 4 级金合欢木蜂巢
-resourcefulbees:nest/birch/1, 1 级白桦木蜂巢
-resourcefulbees:nest/birch/2, 2 级白桦木蜂巢
-resourcefulbees:nest/birch/3, 3 级白桦木蜂巢
-resourcefulbees:nest/birch/4, 4 级白桦木蜂巢
-resourcefulbees:nest/brown_mushroom/1, 1 级棕色蘑菇蜂巢
-resourcefulbees:nest/brown_mushroom/2, 2 级棕色蘑菇蜂巢
-resourcefulbees:nest/brown_mushroom/3, 3 级棕色蘑菇蜂巢
-resourcefulbees:nest/brown_mushroom/4, 4 级棕色蘑菇蜂巢
-resourcefulbees:nest/chorus/1, 1 级紫颂蜂巢
-resourcefulbees:nest/chorus/2, 2 级紫颂蜂巢
-resourcefulbees:nest/chorus/3, 3 级紫颂蜂巢
-resourcefulbees:nest/chorus/4, 4 级紫颂蜂巢
-resourcefulbees:nest/crimson/1, 1 级绯红木蜂巢
-resourcefulbees:nest/crimson/2, 2 级绯红木蜂巢
-resourcefulbees:nest/crimson/3, 3 级绯红木蜂巢
-resourcefulbees:nest/crimson/4, 4 级绯红木蜂巢
-resourcefulbees:nest/crimson_nylium/1, 1 级绯红菌岩蜂巢
-resourcefulbees:nest/crimson_nylium/2, 2 级绯红菌岩蜂巢
-resourcefulbees:nest/crimson_nylium/3, 3 级绯红菌岩蜂巢
-resourcefulbees:nest/crimson_nylium/4, 4 级绯红菌岩蜂巢
-resourcefulbees:nest/dark_oak/1, 1 级深色橡木蜂巢
-resourcefulbees:nest/dark_oak/2, 2 级深色橡木蜂巢
-resourcefulbees:nest/dark_oak/3, 3 级深色橡木蜂巢
-resourcefulbees:nest/dark_oak/4, 4 级深色橡木蜂巢
-resourcefulbees:nest/grass/1, 1 级草方块蜂巢
-resourcefulbees:nest/grass/2, 2 级草方块蜂巢
-resourcefulbees:nest/grass/3, 3 级草方块蜂巢
-resourcefulbees:nest/grass/4, 4 级草方块蜂巢
-resourcefulbees:nest/jungle/1, 1 级丛林木蜂巢
-resourcefulbees:nest/jungle/2, 2 级丛林木蜂巢
-resourcefulbees:nest/jungle/3, 3 级丛林木蜂巢
-resourcefulbees:nest/jungle/4, 4 级丛林木蜂巢
-resourcefulbees:nest/netherrack/1, 1 级下界岩蜂巢
-resourcefulbees:nest/netherrack/2, 2 级下界岩蜂巢
-resourcefulbees:nest/netherrack/3, 3 级下界岩蜂巢
-resourcefulbees:nest/netherrack/4, 4 级下界岩蜂巢
-resourcefulbees:nest/oak/1, 1 级橡木蜂巢
-resourcefulbees:nest/oak/2, 2 级橡木蜂巢
-resourcefulbees:nest/oak/3, 3 级橡木蜂巢
-resourcefulbees:nest/oak/4, 4 级橡木蜂巢
-resourcefulbees:nest/prismarine/1, 1 级海晶石蜂巢
-resourcefulbees:nest/prismarine/2, 2 级海晶石蜂巢
-resourcefulbees:nest/prismarine/3, 3 级海晶石蜂巢
-resourcefulbees:nest/prismarine/4, 4 级海晶石蜂巢
-resourcefulbees:nest/red_mushroom/1, 1 级红色蘑菇蜂巢
-resourcefulbees:nest/red_mushroom/2, 2 级红色蘑菇蜂巢
-resourcefulbees:nest/red_mushroom/3, 3 级红色蘑菇蜂巢
-resourcefulbees:nest/red_mushroom/4, 4 级红色蘑菇蜂巢
-resourcefulbees:nest/spruce/1, 1 级云杉木蜂巢
-resourcefulbees:nest/spruce/2, 2 级云杉木蜂巢
-resourcefulbees:nest/spruce/3, 3 级云杉木蜂巢
-resourcefulbees:nest/spruce/4, 4 级云杉木蜂巢
-resourcefulbees:nest/warped/1, 1 级诡异木蜂巢
-resourcefulbees:nest/warped/2, 2 级诡异木蜂巢
-resourcefulbees:nest/warped/3, 3 级诡异木蜂巢
-resourcefulbees:nest/warped/4, 4 级诡异木蜂巢
-resourcefulbees:nest/warped_nylium/1, 1 级诡异菌岩蜂巢
-resourcefulbees:nest/warped_nylium/2, 2 级诡异菌岩蜂巢
-resourcefulbees:nest/warped_nylium/3, 3 级诡异菌岩蜂巢
-resourcefulbees:nest/warped_nylium/4, 4 级诡异菌岩蜂巢
-resourcefulbees:nest/wither/1, 1 级凋零蜂巢
-resourcefulbees:nest/wither/2, 2 级凋零蜂巢
-resourcefulbees:nest/wither/3, 3 级凋零蜂巢
-resourcefulbees:nest/wither/4, 4 级凋零蜂巢
-resourcefulbees:t2_nest_upgrade, 2 级蜂巢升级件
-resourcefulbees:t3_nest_upgrade, 3 级蜂巢升级件
-resourcefulbees:t4_nest_upgrade, 4 级蜂巢升级件
-resourcefulbees:apiary/1, 1 级蜂场
-resourcefulbees:apiary/2, 2 级蜂场
-resourcefulbees:apiary/3, 3 级蜂场
-resourcefulbees:apiary/4, 4 级蜂场
-resourcefulbees:apiary_pollen_upgrade, 蜂场花粉升级
-resourcefulbees:pollen, 花粉 - [未完成]
-resourcefulbees:gold_rose_bush, 金玫瑰丛
-resourcefulbees:wax, 蜂蜡
-resourcefulbees:wax_block, 蜂蜡块
-resourcefulbees:waxed_planks, 蜡木板
-resourcefulbees:trimmed_waxed_planks, 修边蜡木板
-resourcefulbees:waxed_machine_block, 蜡木机械方块
-resourcefulbees:waxed_stairs, 蜡木楼梯
-resourcefulbees:waxed_slab, 蜡木台阶
-resourcefulbees:waxed_log, 蜡木原木
-resourcefulbees:stripped_waxed_log, 去皮蜡木原木
-resourcefulbees:waxed_fence, 蜡木栅栏
-resourcefulbees:waxed_fence_gate, 蜡木栅栏门
-resourcefulbees:waxed_door, 蜡木门
-resourcefulbees:waxed_button, 蜡木按钮
-resourcefulbees:waxed_pressure_plate, 蜡木压力板
-resourcefulbees:waxed_trapdoor, 蜡木活板门
-resourcefulbees:waxed_sign, 蜡木告示牌
-resourcefulbees:waxed_hanging_sign, 蜡木悬挂式告示牌
-resourcefulbees:honey_bucket, 蜂蜜桶
-resourcefulbees:catnip_honey_bucket, 猫薄荷蜂蜜桶
-resourcefulbees:catnip_honey_bottle, 猫薄荷蜂蜜瓶
-resourcefulbees:catnip_honey_block, 猫薄荷蜂蜜块
-resourcefulbees:starry_honey_bucket, 星光蜂蜜桶
-resourcefulbees:starry_honey_bottle, 星光蜂蜜瓶
-resourcefulbees:starry_honey_block, 星光蜂蜜块
-resourcefulbees:rainbow_honey_bucket, 彩虹蜂蜜桶
-resourcefulbees:rainbow_honey_bottle, 彩虹蜂蜜瓶
-resourcefulbees:rainbow_honey_block, 彩虹蜂蜜块
-resourcefulbees:scraper, 刮刀
-resourcefulbees:smoker, 烟熏器
-resourcefulbees:beepedia, 蜜蜂百科
-resourcefulbees:beepedia_creative, 创造模式蜜蜂百科
-resourcefulbees:colony_controller, 蜂群控制器
-resourcefulbees:colony_radius_upgrade, 蜂群范围升级
-resourcefulbees:colony_route_upgrade, 蜂群路线数量升级
-resourcefulbees:colony_bee_upgrade, 蜂群蜜蜂数量升级
-resourcefulbees:ender_beecon, 末影蜂标
-resourcefulbees:kitten_bee_spawn_egg, 小猫蜜蜂刷怪蛋
-resourcefulbees:oreo_bee_spawn_egg, 奥利奥蜜蜂刷怪蛋
-resourcefulbees:starry_bee_spawn_egg, 星光蜜蜂刷怪蛋
-resourcefulbees:yeti_bee_spawn_egg, 雪怪蜜蜂刷怪蛋
-resourcefulbees:abbee_bee_spawn_egg, AbBee蜜蜂刷怪蛋
-resourcefulbees:beeper_bee_spawn_egg, 哔哔蜜蜂刷怪蛋
-resourcefulbees:brown_mushroom_bee_spawn_egg, 棕色蘑菇蜜蜂刷怪蛋
-resourcefulbees:coal_bee_spawn_egg, 煤炭蜜蜂刷怪蛋
-resourcefulbees:courier_bee_spawn_egg, 信使蜂刷怪蛋
-resourcefulbees:crimson_fungus_bee_spawn_egg, 绯红菌蜜蜂刷怪蛋
-resourcefulbees:diamond_bee_spawn_egg, 钻石蜜蜂刷怪蛋
-resourcefulbees:dragon_bee_spawn_egg, 龙蜜蜂刷怪蛋
-resourcefulbees:dungeon_bee_spawn_egg, 地牢蜜蜂刷怪蛋
-resourcefulbees:emerald_bee_spawn_egg, 绿宝石蜜蜂刷怪蛋
-resourcefulbees:ender_bee_spawn_egg, 末影蜜蜂刷怪蛋
-resourcefulbees:gold_bee_spawn_egg, 金蜜蜂刷怪蛋
-resourcefulbees:icy_bee_spawn_egg, 冰蜜蜂刷怪蛋
-resourcefulbees:iron_bee_spawn_egg, 铁蜜蜂刷怪蛋
-resourcefulbees:lapis_bee_spawn_egg, 青金石蜜蜂刷怪蛋
-resourcefulbees:netherite_bee_spawn_egg, 下界合金蜜蜂刷怪蛋
-resourcefulbees:nether_quartz_bee_spawn_egg, 下界石英蜜蜂刷怪蛋
-resourcefulbees:pigman_bee_spawn_egg, 猪灵蜜蜂刷怪蛋
-resourcefulbees:redstone_bee_spawn_egg, 红石蜜蜂刷怪蛋
-resourcefulbees:red_mushroom_bee_spawn_egg, 红色蘑菇蜜蜂刷怪蛋
-resourcefulbees:rgbee_bee_spawn_egg, RGBee刷怪蛋
-resourcefulbees:skeleton_bee_spawn_egg, 骷髅蜜蜂刷怪蛋
-resourcefulbees:slimy_bee_spawn_egg, 史莱姆蜜蜂刷怪蛋
-resourcefulbees:warped_fungus_bee_spawn_egg, 诡异菌蜜蜂刷怪蛋
-resourcefulbees:wither_bee_spawn_egg, 凋灵蜜蜂刷怪蛋
-resourcefulbees:zombee_bee_spawn_egg, 僵尸蜜蜂刷怪蛋
-resourcefulbees:breeder, 蜜蜂培育器
-resourcefulbees:breed_time_upgrade, 培育时间升级
-resourcefulbees:bee_jar, 蜂罐
 shrunkgateway:private_gateway, 私人天辉星门
 shrunkgateway:resonance_gateway, 共振天辉星门
 shrunkgateway:shrunkgateway, 微缩天辉星门
@@ -23680,6 +23421,21 @@ tfstorage:tf_chest:0, TF 箱子 (小)
 tfstorage:tf_chest:1, TF 箱子 (正常)
 tfstorage:tf_chest:2, TF 箱子 (大)
 tfstorage:tf_chest:3, TF 箱子 (超大)
+thaumictinkerer:funnel, 要素漏斗
+thaumictinkerer:dissimulation, 伪装方块
+thaumictinkerer:transvector_interface, 矢量变换接口
+thaumictinkerer:transvector_dislocator, 矢量转位仪
+thaumictinkerer:repairer, 奥法修复台
+thaumictinkerer:magnet, 奥术念力磁铁
+thaumictinkerer:mob_magnet, 奥术生物磁铁
+thaumictinkerer:osmotic_enchanter, 渗透附魔台
+thaumictinkerer:enchantment_pillar, 蕴魔柱
+thaumictinkerer:animation_tablet, 活化工作台
+thaumictinkerer:black_quartz_block, 烟黑石英块
+thaumictinkerer:summoner, 死灵祭坛
+thaumictinkerer:ichor_block, 灵液块
+thaumictinkerer:bedrock_portal, 基岩世界传送门
+thaumictinkerer:warp_gate, 仙域之门
 thaumictinkerer:share_book, 知识共享之书
 thaumictinkerer:black_quartz, 烟黑石英
 thaumictinkerer:cleaning_talisman, 防身护身符
@@ -23728,22 +23484,95 @@ thaumictinkerer:infused_terra_fruit, Imbued Grain
 thaumictinkerer:infused_aer_fruit, Imbued Grain
 thaumictinkerer:infused_aqua_fruit, Imbued Grain
 thaumictinkerer:infused_ignis_fruit, Imbued Grain
-thaumictinkerer:funnel, 要素漏斗
-thaumictinkerer:dissimulation, 伪装方块
-thaumictinkerer:transvector_interface, 矢量变换接口
-thaumictinkerer:transvector_dislocator, 矢量转位仪
-thaumictinkerer:repairer, 奥法修复台
-thaumictinkerer:magnet, 奥术念力磁铁
-thaumictinkerer:mob_magnet, 奥术生物磁铁
-thaumictinkerer:osmotic_enchanter, 渗透附魔台
-thaumictinkerer:enchantment_pillar, 蕴魔柱
-thaumictinkerer:animation_tablet, 活化工作台
-thaumictinkerer:black_quartz_block, 烟黑石英块
-thaumictinkerer:summoner, 死灵祭坛
-thaumictinkerer:ichor_block, 灵液块
-thaumictinkerer:bedrock_portal, 基岩世界传送门
-thaumictinkerer:warp_gate, 仙域之门
+thaumicwonders:placeholder_arcane_stone, 催化室
+thaumicwonders:catalyzation_chamber, 催化室
+thaumicwonders:creative_essentia_jar, 创造模式源质罐子
+thaumicwonders:portal_generator, 传送门生成器
+thaumicwonders:everburning_urn, 永燃之瓮
+thaumicwonders:vis_capacitor, 魔力收容器
+thaumicwonders:flux_capacitor, 咒波收容器
+thaumicwonders:flux_distiller, 咒波蒸馏器
+thaumicwonders:portal_anchor, 传送锚
+thaumicwonders:coalescence_matrix, 聚合矩阵
+thaumicwonders:ore_diviner, 矿石探测器
+thaumicwonders:inspiration_engine, 灵感引擎
+thaumicwonders:void_beacon, 虚空信标
+thaumicwonders:placeholder_obsidian, 催化室
+thaumicwonders:meaty_orb, 肉质之球
+thaumicwonders:hexamite, 乌洛魔品
+thaumicwonders:alkahest_vat, 万能溶剂之锅
+thaumicwonders:essentia_enchanter, 渗透附魔台
+thaumicwonders:primordial_siphon, 元始虹吸器
+thaumicwonders:infusion_claw, 注魔爪
+thaumicwonders:meteorb, 气象之球
+thaumicwonders:madness_engine, 疯狂引擎
+thaumicwonders:dimensional_ripper, 维度撕裂器
+thaumicwonders:arcane_pillar, 奥术之柱
+thaumicwonders:oblivion_essentia_jar, 湮灭源质罐子
+thaumicwonders:coalescence_matrix_precursor, 聚合矩阵
+thaumicwonders:bone_bow, 充能骨弓
+thaumicwonders:primal_arrow:0, 风之箭
+thaumicwonders:primal_arrow:1, 地之箭
+thaumicwonders:primal_arrow:2, 火之箭
+thaumicwonders:primal_arrow:3, 水之箭
+thaumicwonders:primal_arrow:4, 秩序之箭
+thaumicwonders:primal_arrow:5, 熵之箭
+thaumicwonders:primal_destroyer, 元始毁灭者
+thaumicwonders:flying_carpet, 飞毯
+thaumicwonders:disjunction_cloth, 祛魔之布
+thaumicwonders:portal_linker, 传送门链接器
+thaumicwonders:structure_diviner, 建筑探测器
+thaumicwonders:timewinder, 扭时之钟
+thaumicwonders:shimmerleaf_seed, 水银花种球茎
+thaumicwonders:cinderpearl_seed, 烈焰草种茎柄
+thaumicwonders:vishroom_spore, 纤毛菇孢子丛
+thaumicwonders:warp_ring, 学徒净化指环
+thaumicwonders:night_vision_goggles, 夜视护目镜
+thaumicwonders:cleansing_charm, 净化护符
+thaumicwonders:void_fortress_helm, 扭曲要塞兜鍪
+thaumicwonders:void_fortress_chest, 扭曲要塞胸铠
+thaumicwonders:void_fortress_legs, 扭曲要塞护胫
+thaumicwonders:voidcaller_helm, 虚空呼唤者头盔
+thaumicwonders:voidcaller_chest, 虚空呼唤者法袍
+thaumicwonders:voidcaller_legs, 虚空呼唤者护腿
+thaumicwonders:void_walker_boots, 虚空行者靴子
+thaumicwonders:panacea:0, 万灵果
+thaumicwonders:panacea:1, 附魔万灵果
+thaumicwonders:lethe_water, 遗忘之水
+thaumicwonders:sharing_tome, 共享知识之书
+thaumicwonders:primordial_grain, 元始晶粒
+thaumicwonders:alchemist_stone, 炼金师之石
+thaumicwonders:transmuter_stone, 嬗变师之石
+thaumicwonders:alienist_stone, 异学家之石
+thaumicwonders:eldritch_cluster:0, 邪术铁矿簇
+thaumicwonders:eldritch_cluster:1, 邪术金矿簇
+thaumicwonders:eldritch_cluster:2, 邪术铜矿簇
+thaumicwonders:eldritch_cluster:3, 邪术锡矿簇
+thaumicwonders:eldritch_cluster:4, 邪术银矿簇
+thaumicwonders:eldritch_cluster:5, 邪术铅矿簇
+thaumicwonders:eldritch_cluster:6, 邪术朱砂矿簇
+thaumicwonders:eldritch_cluster:7, 邪术石英矿簇
+thaumicwonders:eldritch_cluster:8, 邪术虚空矿簇
 timeless_ivy:regenivy, 永恒常春藤
+toilet_logistics:drain_valve, 泄水阀
+toilet_logistics:extraction_pipe, 抽粪管
+toilet_logistics:toilet_white, 白色马桶
+toilet_logistics:toilet_orange, 橙色马桶
+toilet_logistics:toilet_magenta, 品红色马桶
+toilet_logistics:toilet_light_blue, 淡蓝色马桶
+toilet_logistics:toilet_yellow, 黄色马桶
+toilet_logistics:toilet_lime, 黄绿色马桶
+toilet_logistics:toilet_pink, 粉红色马桶
+toilet_logistics:toilet_gray, 灰色马桶
+toilet_logistics:toilet_silver, 淡灰色马桶
+toilet_logistics:toilet_cyan, 青色马桶
+toilet_logistics:toilet_purple, 紫色马桶
+toilet_logistics:toilet_blue, 蓝色马桶
+toilet_logistics:toilet_brown, 棕色马桶
+toilet_logistics:toilet_green, 绿色马桶
+toilet_logistics:toilet_red, 红色马桶
+toilet_logistics:toilet_black, 黑色马桶
+toilet_logistics:toilet_plunger, 马桶搋子
 toolbelt:belt, 工具皮带
 toolbelt:pouch, 皮带袋
 torchmaster:mega_torch:0, 巨型火把
@@ -25026,7 +24855,6 @@ contenttweaker:material_part:75, 污浊的辐金粉
 contenttweaker:material_part:76, 污浊的重力鎓粉
 contenttweaker:material_part:77, 污浊的镭粉
 contenttweaker:material_part:78, 朱砂粉
-patchouli:guide_book, 咒术笔记
 nae2:material:0, ME虚空存储组件
 nae2:material:1, §c256k§r-ME存储组件
 nae2:material:2, §61024k§r-ME存储组件
@@ -25071,6 +24899,7 @@ nae2:coprocessor_16x, §d16x§r并行处理单元
 nae2:coprocessor_64x, §964x§r并行处理单元
 nae2:exposer, ME存储公开器
 mcjtylib_ng:multipart, tile.mcjtylib_ng.multipart.name
+patchouli:guide_book, 咒术笔记
 mekeng:gas_interface, ME化学品接口
 mekeng:dummy_gas, 虚拟化学品
 mekeng:gas_core_1k, §61k§r-ME化学品存储组件
@@ -25338,6 +25167,24 @@ environmentaltech:nano_cont_personal_4, 四级个人纳米机器人信标
 environmentaltech:nano_cont_personal_5, 五级个人纳米机器人信标
 environmentaltech:nano_cont_personal_6, 六级个人纳米机器人信标
 extendedae:infinity_cell, ME无限 %s 单元
+infinite_upgrade_card:infinite_upgrade, 无限升级
+infinite_upgrade_card:super_infinite_upgrade, 超高级无限升级
+infinite_upgrade_card:infinite_factory_installer, 无限工厂安装器
+threng:material:0, 福鲁伊克斯钢锭
+threng:material:1, 含碳福鲁伊克斯复合物
+threng:material:2, 福鲁伊克斯镀层铁锭
+threng:material:3, 煤粉
+threng:material:4, 福鲁伊克斯逻辑单元
+threng:material:5, 共振水晶
+threng:material:6, 大规模并行处理器
+threng:material:7, 推测核心(1x)
+threng:material:8, 推测核心(2x)
+threng:material:9, 推测核心(4x)
+threng:material:10, 推测核心(8x)
+threng:material:11, 推测核心(16x)
+threng:material:12, 推测核心(32x)
+threng:material:13, 推测核心(64x)
+threng:material:14, 推测处理器
 tconevo:material:0, 聚合矩阵
 tconevo:material:1, 粉色史莱姆晶体
 tconevo:material:2, 启封之板
@@ -25381,21 +25228,6 @@ threng:big_assembler:2, 大型分子装配室控制器
 threng:big_assembler:3, 大型分子装配室样板核心
 threng:big_assembler:4, 大型分子装配室处理核心
 threng:big_assembler:5, 大型分子装配室IO端口
-threng:material:0, 福鲁伊克斯钢锭
-threng:material:1, 含碳福鲁伊克斯复合物
-threng:material:2, 福鲁伊克斯镀层铁锭
-threng:material:3, 煤粉
-threng:material:4, 福鲁伊克斯逻辑单元
-threng:material:5, 共振水晶
-threng:material:6, 大规模并行处理器
-threng:material:7, 推测核心(1x)
-threng:material:8, 推测核心(2x)
-threng:material:9, 推测核心(4x)
-threng:material:10, 推测核心(8x)
-threng:material:11, 推测核心(16x)
-threng:material:12, 推测核心(32x)
-threng:material:13, 推测核心(64x)
-threng:material:14, 推测处理器
 tconevo:mana_giver, 内部物品
 tconevo:part_arcane_focus:0, 圆石 奇术焦镜
 tconevo:part_arcane_focus:0, 银 奇术焦镜
@@ -25448,9 +25280,6 @@ tconevo:part_arcane_focus:0, 铂 奇术焦镜
 tconevo:part_arcane_focus:0, 流明 奇术焦镜
 tconevo:part_arcane_focus:0, 末影 奇术焦镜
 tconevo:tool_sceptre, 法杖
-infinite_upgrade_card:infinite_upgrade, 无限升级
-infinite_upgrade_card:super_infinite_upgrade, 超高级无限升级
-infinite_upgrade_card:infinite_factory_installer, 无限工厂安装器
 modularmachineryaddons:blockradiationproviderinput, 辐射输入仓
 modularmachineryaddons:blockradiationprovideroutput, 辐射输出仓
 modularmachineryaddons:blockscrubberproviderinput, 洗涤仓

@@ -19,11 +19,11 @@
 			id: "extendedae:infinity_cell",
 			tag: {
 				r: {
-					Req: 0L,
-					Damage: 7s,
-					id: "mekanism:otherdust",
-					Count: 1,
 					Cnt: 1L,
+					Count: 1,
+					id: "mekanism:otherdust",
+					Damage: 7s,
+					Req: 0L,
 					Craft: 0b
 				},
 				t: "i"

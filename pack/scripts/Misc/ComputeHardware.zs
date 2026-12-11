@@ -1,3 +1,5 @@
+#modloaded arcane_core appliedenergistics2 thermalfoundation mekanism mekanism_extras nuclearcraft
+
 import crafttweaker.item.IItemStack;
 
 val memory as IItemStack[] = [
