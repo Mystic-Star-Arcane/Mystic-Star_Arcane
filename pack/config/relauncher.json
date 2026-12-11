@@ -3,7 +3,7 @@
   "latestVersion": "0.7.19-alpha",
   "targetJavaVersion": 0,
   "javaPath": "C:\\Program Files\\Java\\jdk-25.0.3\\bin\\javaw.exe",
-  "args": "-XX:+UseCompactObjectHeaders",
+  "args": "-XX:+UseCompactObjectHeaders ",
   "autoSetup": false,
   "enableRelauncher": true,
   "fetchUpdates": true,
@@ -11,4 +11,3 @@
   "clearJavaProvisionFolder": false,
   "darkMode": false
 }
-// -javaagent:agents/cleanroom-turbo.jar 如果可用就填入args参数。
