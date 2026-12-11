@@ -1,0 +1,16 @@
+item.arcane_core.compute_heatsink.name=基础级算力散热器
+item.arcane_core.compute_air_duct.name=基础级机箱风道
+item.arcane_core.compute_heatsink_4k.name=高级算力散热器
+item.arcane_core.compute_air_duct_4k.name=高级机箱风道
+item.arcane_core.compute_heatsink_16k.name=精英算力散热器
+item.arcane_core.compute_air_duct_16k.name=精英机箱风道
+item.arcane_core.compute_heatsink_64k.name=终极算力散热器
+item.arcane_core.compute_air_duct_64k.name=终极机箱风道
+item.arcane_core.compute_heatsink_256k.name=绝对算力散热器
+item.arcane_core.compute_air_duct_256k.name=绝对机箱风道
+item.arcane_core.compute_heatsink_1024k.name=至尊算力散热器
+item.arcane_core.compute_air_duct_1024k.name=至尊机箱风道
+item.arcane_core.compute_heatsink_4096k.name=寰宇支配算力散热器
+item.arcane_core.compute_air_duct_4096k.name=寰宇支配机箱风道
+item.arcane_core.compute_heatsink_16384k.name=悖论无限算力散热器
+item.arcane_core.compute_air_duct_16384k.name=悖论无限机箱风道

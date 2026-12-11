@@ -18,7 +18,7 @@ hash = "420355a1d0a8a3008fc38ab7cd84e12dc7ec945eb0eaacbecc554d8f808230e5"
 
 [[files]]
 file = "config/AppliedEnergistics2/CustomRecipes.cfg"
-hash = "50609fb9dbe4a0bd618327aa2052f06e1adfe5b7366722561d09c79471d916ff"
+hash = "20708ceab3923ebf446d4be499beec3b6a5476609fb01223cfa68dc1730d7a15"
 
 [[files]]
 file = "config/AppliedEnergistics2/Facades.cfg"
@@ -26,11 +26,11 @@ hash = "661cd844fe44c188c95368174e115681b69d63f5b6f62a676bb9331860599ebb"
 
 [[files]]
 file = "config/AppliedEnergistics2/VersionChecker.cfg"
-hash = "cdc052106c57f17d0704a67724cc298364f31801c7c3af504fd362b3d8ca1ef0"
+hash = "b6213af49ef2146b838e4300381a5a1700b1173a390d2c9eed755cfdedfd38fb"
 
 [[files]]
 file = "config/AppliedEnergistics2/items.csv"
-hash = "adf0c2e8597e46231d642a7d0ea16ebf9c5476a3f6b1236e12f7d91f5e9261b1"
+hash = "0f6f012232c3e76d9dcfe3b8be8f127c245ab9a091bc1cf508f9ce5476797982"
 
 [[files]]
 file = "config/BambooDecor.cfg"
@@ -50,11 +50,11 @@ hash = "4a8d6a3a0012959913c2288df340320e7e8aee245b81a90586cb001be701a4ff"
 
 [[files]]
 file = "config/IC2.ini"
-hash = "3612bef937220bfc704d1d07991a39e0a07e2a525f0fe4c7dfb7de4744b08534"
+hash = "f076e7ba3f4a77a3397319c745c642bd2cf0d4c113b1b6474516677a3156f563"
 
 [[files]]
 file = "config/InvTweaks.cfg"
-hash = "cb2ddd192ed713ca14794827cdb46fe15508af7b9c219f5ca20ed44d004b5297"
+hash = "dc83997db71bc6e950bb1201a65ed38347c009b1c6a697a0a5e829adac0d827f"
 
 [[files]]
 file = "config/InvTweaksRules.txt"
@@ -66,7 +66,15 @@ hash = "5dbafa1e67c70c79660a4da7a663fabfda69724ec352f79d5d4ab5e0323368e8"
 
 [[files]]
 file = "config/JustEnoughCharacters.cfg"
-hash = "2a7d54f1365a9c540fc3c92b2edf3cec3b234b2fc29fbcc9e59a04770f167f38"
+hash = "ac15661360b9ee5dc0ec7c5078328136155ee9776ba3658e58354eb50475ff19"
+
+[[files]]
+file = "config/LagGoggles-client.cfg"
+hash = "ee9bc21498b3982037da4d406d2ffca7491d4c45c92ac64c7c9ab1e89aee452d"
+
+[[files]]
+file = "config/LagGoggles-server.cfg"
+hash = "2baa7ea424ffafef3563bb00b0e29f3dc5707237e09ba671a820029efc75f72e"
 
 [[files]]
 file = "config/MekanismMixinHelp/Mods/ExtraBotanyMixin.cfg"
@@ -74,7 +82,7 @@ hash = "15defa2231405161af2e424e6fc1713d79557b02d581eadd2d336c3b4ef0bd8c"
 
 [[files]]
 file = "config/Mob Drops/Mob Drops.cfg"
-hash = "2e18df7e0d9b56ca433d7beb1f75b81ba145312d96a726e2a2890854c5331872"
+hash = "956c7f8595b9fd8e9719e6a767cd98e707e5756d43f95316366dc600242c2865"
 
 [[files]]
 file = "config/MoreOverlays.cfg"
@@ -126,7 +134,7 @@ hash = "909f0e51b2344ddc30c8d5b49c78786045077b62726f64956592e090c1ddba89"
 
 [[files]]
 file = "config/ZenUtils.cfg"
-hash = "73ea69380692c42863b3bff7108dc3982a172f332c26ee612fb0fd1471aa7305"
+hash = "ab14ac8052eefdc5bbd875737ff3d929a6f2f627a600b85a530c1f378099cd3f"
 
 [[files]]
 file = "config/acronym/base/General.cfg"
@@ -1042,7 +1050,7 @@ hash = "7947a6f9f1ee1611cc52e1bf88bec915253676cbb07e3661079474997cef3c64"
 
 [[files]]
 file = "config/farmers_future_delight.cfg"
-hash = "33cd6325502485469c4c9c2224cd2d9460e8d1f826c5681efe5569ca9edf23e4"
+hash = "809c3ddd3ed518e5f08ff9d4955b49eb79502f5e06b4ab378409dc82f5c45e21"
 
 [[files]]
 file = "config/farmers_future_delight/client-options.cfg"
@@ -1209,6 +1217,14 @@ file = "config/farmers_future_delight/trades/wandering_trader.json"
 hash = "1d0fe0a45d0caeb0d2d541f6cf9c5a8ee6d5379b4f4beaa110bf7836635bb541"
 
 [[files]]
+file = "config/farmers_future_delight/workstations/_example_armor_trims.json"
+hash = "97fdbd13c390dab96d2dfaf093b384997060c9554ad2e4346091d9763aa8169d"
+
+[[files]]
+file = "config/farmers_future_delight/workstations/_example_armor_trims.zs"
+hash = "4ce302c3561e0c997368347bbd04c54cf79d466c59e851053b2e5df12223f8d5"
+
+[[files]]
 file = "config/farmers_future_delight/workstations/_example_composting.json"
 hash = "c3890af1a1b9604e197c951166c8e2b1b4003addc0f2fc728ae407f1b0a0bde3"
 
@@ -1227,6 +1243,10 @@ hash = "ad6aabbfafd8e471247304978b2f0d2ea7952b8dc1606fc81ec2eef31f90e4e2"
 [[files]]
 file = "config/farmers_future_delight/workstations/_example_workstations_simple.zs"
 hash = "d513df0d8f827fa840999d4c5bae72414e1e8b5b97567d666d6401a97af641c4"
+
+[[files]]
+file = "config/farmers_future_delight/workstations/armor_trims.json"
+hash = "bf8142ec35f7858cc585e84a5cdeb3c94749ee4ecb39c06328846bf72fa39c4b"
 
 [[files]]
 file = "config/farmers_future_delight/workstations/composting.json"
@@ -5334,7 +5354,7 @@ hash = "bc67475a11100901add903f39b4b4e9610d2f3bed5532565548f13f986f4afb1"
 
 [[files]]
 file = "config/gemma/gemma.cfg"
-hash = "7863cb26ca0811cbc5cb9ad0ff9358af8bb3732549bdb830afaedfd517cedcf6"
+hash = "6f3d9f51c42c6128212a0da911263e0a32a29bbad42559a1f4827b11a91d9434"
 
 [[files]]
 file = "config/gemma/server-data.cfg"
@@ -5882,7 +5902,7 @@ hash = "bcee94944c4c2331387ece2f39afaad322cd0074885b439e7092ff98a0c0b722"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "8139fc18c64d33b3e5021b357acfce68d48179391d9c1c6b372c16a9d9d03404"
+hash = "353467c3cafe1b89d287b401afff38946df059d8f14062f895681405bf1b0ea1"
 
 [[files]]
 file = "config/particleculling.cfg"
@@ -6002,7 +6022,7 @@ hash = "1156b4f064c014d9a8dcaa8c3ea5ca70e5aa773a92961520140c7df337d88a74"
 
 [[files]]
 file = "config/relauncher.json"
-hash = "d890ce1e21ba153e218fc0cf8787531575e05d8003a8e335aae541825003b6d5"
+hash = "249957b893402d74f47d576367a3f36351204434854b3895214f0eebbef288f1"
 
 [[files]]
 file = "config/rftools/rftools.cfg"
@@ -6110,7 +6130,7 @@ hash = "b25295006846c2e58b8f24b1d6a5bb0ca6c22bf2e926a592ead0911e402a8c83"
 
 [[files]]
 file = "config/teamreborn/configData.nbt"
-hash = "f891e462d3891ee9f7a71415207df5e5c9d6fca9351aabae40fc279d87a781ec"
+hash = "4a401e424d122b6ef71bd89cf48b8440f079fbdb90c21576f9d7507bd0016bac"
 
 [[files]]
 file = "config/teamreborn/reborncore/client.cfg"
@@ -6258,7 +6278,7 @@ hash = "521e8d70aab1ddc5de3df5a94884cc1691ae6cd3a6f65c6b6969e2aba523fa2f"
 
 [[files]]
 file = "config/unidict/UniDict.cfg"
-hash = "75d051c2d98d513c84e35d791fac7bce1ee9ac68a17ce36b57e5667cc0a97455"
+hash = "93d066d2e42b35839304672cbf185b4a018471fc99be1fc1c2d01dca64fadd70"
 
 [[files]]
 file = "config/unidict/jsonFormatGuide.txt"
@@ -6266,7 +6286,7 @@ hash = "6d09626fae7a11ff0f91afe5e168a6a8a89b53a38c111f57b5fb6f43a53f2d70"
 
 [[files]]
 file = "config/unidict/specificEntrySorting.json"
-hash = "6a898a1e1b4b6e3c742186ab69e763138b6b899c95bf3cf8208eef54a7f52ad8"
+hash = "92c23e15e04c1a5604a7055076eaf39ad32d3327ba65616ea29fe777d0df7f3b"
 
 [[files]]
 file = "config/valkyrielib/main.cfg"
@@ -8110,6 +8130,14 @@ hash = "1174175f376ecb7d4f42c29823c341f41ea13a629a5f44d03f32aacc61b47198"
 [[files]]
 file = "resources/appliedenergistics2/lang/zh_cn.lang"
 hash = "d4d9d1150a0011ce7efe8c47dad41c1f8024f73e2d372987df7728f81c9903cd"
+
+[[files]]
+file = "resources/arcane_core/lang/en_us.lang"
+hash = "ed5be924361a74437eb7651c686e0798cb435d9e8ebbfb1b91a8f319c1398497"
+
+[[files]]
+file = "resources/arcane_core/lang/zh_cn.lang"
+hash = "df3ea271dc047c639a0373e77c1f8be05672db60ded3295b995644711fb6fc7a"
 
 [[files]]
 file = "resources/astralsorcery/lang/zh_cn.lang"
@@ -11277,7 +11305,7 @@ hash = "facd7b86f486f6eec875e11460f4d621bb6dbcd8b253206e7c5411fac85f4801"
 
 [[files]]
 file = "scripts/Botania/RuneAltar.zs"
-hash = "07442424b60e1a239bc1d2fcd74212a9c87d85f025b66c1ea9bd9d8ea9b0bfab"
+hash = "61fd45105162ec887843c4ce2cb4c8cec45215f52c10d2cb64847ef7d7da8618"
 
 [[files]]
 file = "scripts/Botania/ZenUtilsManaPool.zs"
@@ -11294,6 +11322,10 @@ hash = "682be0ec41580015b9192478cc03c70b812f5d978df9c629dab61fabd4d7eefc"
 [[files]]
 file = "scripts/Cogworkbridge/Deploying.zs"
 hash = "e2aafcf94081fa4954cdfee31f916a67623ddf2b182ebf0eb85e0ed6db81c3d7"
+
+[[files]]
+file = "scripts/Cogworkbridge/Import_Crushing_Recipes.zs"
+hash = "3613a373827ae6cc0d5a26c0c9cdb159e2f5637410836b2860660157fcd24924"
 
 [[files]]
 file = "scripts/Cogworkbridge/Mixer.zs"
@@ -11326,6 +11358,10 @@ hash = "6fc87394877b7fa29debda8b479617c12cc8a42f52eb0e09f739cfc5e7c1f861"
 [[files]]
 file = "scripts/ContentTweaker/repice.zs"
 hash = "4d8197af0579993813f7505cddd6cde3502e313a69f60ea2ba45e20c2e0cb750"
+
+[[files]]
+file = "scripts/DeepMobLearning/ModelCrushing.zs"
+hash = "7c9d4ad6f0d26205f231fbc2d3fd8053bae8d8d03678e3aed07b10c70d6a79c0"
 
 [[files]]
 file = "scripts/DeepMobLearning/clearNBT.zs"
@@ -11509,7 +11545,7 @@ hash = "07dd8eaa90332de4a36615c21fe2de42b56bda40dcdb0be785a7cf270563c836"
 
 [[files]]
 file = "scripts/Misc/Auto/AtuoGear.zs"
-hash = "f70bf0d68e01bc46ddb9b339f7d7aa3d12ca48361455e06e52f5c704056ed4ea"
+hash = "82977a80bc6c185aecfbc50386812b39e5dffe3e9c2b64638f48e434ccdafe8b"
 
 [[files]]
 file = "scripts/Misc/Auto/rawOre.zs"
@@ -11518,6 +11554,10 @@ hash = "2b9c7c742e85ff487d257cc0e9cacc787cfd9205ecf1642b5648d9c87327a5cc"
 [[files]]
 file = "scripts/Misc/Auto/rawOreMelting.zs"
 hash = "0c6dcb2c7fcdc87683c1a237452e18ff66da409c94cc5857fc23932dde9c546c"
+
+[[files]]
+file = "scripts/Misc/ComputeHardware.zs"
+hash = "7b6a78ca8860005d66c939cc3dff6dc3c7796f3dd042113d8d12450b68bbef84"
 
 [[files]]
 file = "scripts/Misc/Dropt.zs"
@@ -11537,7 +11577,7 @@ hash = "5439b1ceebd7a01deea7008231bc739ad775ef2944cb3f5d3d1e854dd3d5eb0e"
 
 [[files]]
 file = "scripts/Misc/Remove.zs"
-hash = "c668fd5dedb11494c162591bedc4e9cda89f566814fab5c3b5be8a090c382e92"
+hash = "012a71cc38754ab45cdbe579232d018b7f235fc6c60c290c81ae678673967112"
 
 [[files]]
 file = "scripts/Misc/Tooptips.zs"
@@ -11545,7 +11585,7 @@ hash = "3f0d51b843bfeed9e1fd076c95d3c4dcbedda70119b0418e8330dc8cccdffc59"
 
 [[files]]
 file = "scripts/Misc/Tweaker.zs"
-hash = "09c589ffe81a9d09f856ea11012357ce8dd83554cd79a040c2d9368e7739c9aa"
+hash = "3b45ae08e98360eb34635e20b0e69bcb4334c51838c010da868595a5da849d63"
 
 [[files]]
 file = "scripts/Misc/Undisappear.zs"
@@ -11597,7 +11637,7 @@ hash = "c28c2d8374f1e97259ff68d084b64ed7cf78826bcfcbb64d2fc090e42089e897"
 
 [[files]]
 file = "scripts/NuclearCraft/NC-AlloyFurnace.zs"
-hash = "2fa663566d5c980bf07793f6e16366d5aee234d801ac330585a0e6af2ef65563"
+hash = "ccf7f7ac335b33fdaea0a0b13c292ae836eb6d5127b355f24543f56c71e14101"
 
 [[files]]
 file = "scripts/NuclearCraft/NC-FuelReprocessor.zs"

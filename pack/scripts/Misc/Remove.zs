@@ -394,6 +394,7 @@ val recipeItems as IItemStack[] = [
     <mythicbotany:aura_ring_greatest>,
     <advanced_solar_panels:crafting:3>,
     <tconstruct:soil>,
+    <opencomputers:cable>,
 ];
 
 for recipeItem in recipeItems {

@@ -1,10 +1,21 @@
 import crafttweaker.item.IItemStack;
+import crafttweaker.oredict.IOreDictEntry;
 
 // 定义工具
 val hammer = <immersiveengineering:tool>;
 val screwdriver = <contenttweaker:engineers_screwdriver:*>.transformDamage();
 val solderingIron = <contenttweaker:electric_soldering_iron:*>.transformDamage();
 val wireCutters = <immersiveengineering:tool:1>;
+
+// CRT 创建配方时，矿辞列表可能还未经过 UniDict 排序。
+function preferredMetal(entry as IOreDictEntry) as IItemStack {
+    for item in entry.items {
+        if (item.definition.id.startsWith("thermalfoundation:")) {
+            return item;
+        }
+    }
+    return entry.firstItem;
+}
 
 // ===== 1. 木齿轮（只用木棍 + 螺丝刀） =====
 var woodStick = <ore:stickWood>;
@@ -42,21 +53,21 @@ if (!diamondMaterial.empty) {
 
 // ===== 3. 金属齿轮（锤子 + 螺丝刀 + 电烙铁 + 线钳） =====
 for ench in oreDict.entries {
-    var oreName = ench.name;
-    var gearItem = ench.firstItem;
-    if (oreName.startsWith("gear")) {
-        var suffix = oreName.substring("gear".length);
+    val oreName = ench.name;
+    if (oreName.startsWith("gear") && !ench.empty) {
+        val suffix = oreName.substring("gear".length);
         // 跳过已经手动处理的
         if (suffix == "Wood" || suffix == "Stone" || suffix == "Emerald" || suffix == "Diamond") {
             continue;
         }
         // 查找对应的锭（如 ingotIron）
-        var ingot = oreDict.get("ingot" + suffix);
+        val ingot = oreDict.get("ingot" + suffix);
         if (!ingot.empty) {
-            recipes.addShaped(gearItem, [
-                [hammer, ingot.firstItem, null],
-                [ingot.firstItem, screwdriver, ingot.firstItem],
-                [solderingIron, ingot.firstItem, wireCutters]
+            val metal = preferredMetal(ingot);
+            recipes.addShaped(preferredMetal(ench), [
+                [hammer, metal, null],
+                [metal, screwdriver, metal],
+                [solderingIron, metal, wireCutters]
             ]);
         }
     }
