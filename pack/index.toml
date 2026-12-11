@@ -6686,7 +6686,7 @@ hash = "9f5c28c0433a874ee3c415e4faf4cfa83bfead27a68456f6f67750c88b177083"
 
 [[files]]
 file = "mods/Gemma-1.12.2-2.0.0.jar"
-hash = "1109eae9fb6546d902b4f694d7cf642a9afcc4cb4ebd362614e340b1cdbf5383"
+hash = "b913f2b714c29f756111afcf92ab7a55bcb32ea430e1630434fa8f3ab07cfe75"
 
 [[files]]
 file = "mods/MoreAvaritiaMc1.12.2-0.7.jar"
@@ -6699,6 +6699,10 @@ hash = "c6c0bf0a3869c8f780296589aa5010d07ced5fa9524e1f584028a3e82bb03e2e"
 [[files]]
 file = "mods/ProbeZS-1.18.8.jar"
 hash = "fb700f2c9c38e388360a26d6f4a6b6b5db630c60b7304b8dbe4cf9ed9a320e1e"
+
+[[files]]
+file = "mods/ResourcefulBees-Vintage-Forge-1.12.2-r98.jar"
+hash = "a200c190fa49235b8098895354c477ec5e5cb87eefddbc580b6514a402efd556"
 
 [[files]]
 file = "mods/SuperSolarPanels-1.2.1.jar"
@@ -6779,7 +6783,7 @@ metafile = true
 
 [[files]]
 file = "mods/ae2-utilix.pw.toml"
-hash = "15576001c0da7f319c4564c4cdbe163874268428c4e0f84911c53aa94fa5e99f"
+hash = "efc67d882af55d8c2a35033b599c91c0938d509b3dc84d53d17b23c9b5b87cdd"
 metafile = true
 
 [[files]]
@@ -6828,7 +6832,7 @@ metafile = true
 
 [[files]]
 file = "mods/arcane_core-1.0.0.jar"
-hash = "84332bc88a3ee01f03d315e7df7f45db8a0f3b47eee70cf3c0cfb62ae2f622d4"
+hash = "f0f82f25078567d9eaae67d36e78fff5a1b13873cae52ee63457d7e60e0d5040"
 
 [[files]]
 file = "mods/armory-expansion.pw.toml"
@@ -6986,8 +6990,8 @@ hash = "197949c14af1c110c380e62e1cbd735fcb46927a95e6b9d6bc8435646632870d"
 metafile = true
 
 [[files]]
-file = "mods/cogworkbridge-0.1.0-alpha.jar"
-hash = "07af2f87dafcf620a711ddc10a67bfcc85bebcfe38663c9854955fcb5879043f"
+file = "mods/cogworkbridge-forge-0.1.0-alpha.jar"
+hash = "c55bd5d0350ac77805b283ce52cdf210bb37d0827bc76d00f2ef8325409d5edc"
 
 [[files]]
 file = "mods/collective.pw.toml"
@@ -7126,12 +7130,12 @@ metafile = true
 
 [[files]]
 file = "mods/farmers-delight-legacy.pw.toml"
-hash = "25a0858d4c1bb5b64e7d89914e93214c8615a340fd4f2761834fdaa0e139efe2"
+hash = "b9ba7738ccaa5769db8373a50e3e16570e18460cc9ada94e5d7936c6263cf185"
 metafile = true
 
 [[files]]
 file = "mods/farmers-future-delight.pw.toml"
-hash = "e67c929af22f8f800d3355e9c8e92fafe14598c4408f0d1b8ac6cb08431dc2e8"
+hash = "5b16668a1d1e1028a76da586608e2626e9e45fdb7c48c4984e6598b3996970e5"
 metafile = true
 
 [[files]]
@@ -7205,6 +7209,10 @@ hash = "4e87ea91ac584b6c91dbac23bd05db9be1a848e47dda3524224bb189f4fe5b10"
 metafile = true
 
 [[files]]
+file = "mods/gemma-addon-1.12.2-1.0.0.jar"
+hash = "fe075668e8afb30464520bf600c08e9115d6a51d3af2d46e76d99840ca9f8c2c"
+
+[[files]]
 file = "mods/groovyscript.pw.toml"
 hash = "bba0815c63da654cac9de85d5eed98f314501eecc62b7d70af91bb847157b9c7"
 metafile = true
@@ -7215,7 +7223,7 @@ hash = "2da5be6f4ba3f082808c36d6ea1da06cfd7bb0ebc15164ab9a8e59201d9f0e61"
 
 [[files]]
 file = "mods/had-enough-items.pw.toml"
-hash = "7cb48ad01a08022f156398575f39a40a66c92e0bac247f34f33d4dd466218621"
+hash = "fa6a5f12cf7134a5968b7fcd334b36f4cbacdb85295ec1a2a2652f694b0ffdb4"
 metafile = true
 
 [[files]]
@@ -7271,6 +7279,10 @@ metafile = true
 file = "mods/item-filters.pw.toml"
 hash = "34d15131bc2ade2772fc98488400018f26b8e2ad38dee94c0d98890bb29e6c9e"
 metafile = true
+
+[[files]]
+file = "mods/laggoggles-0.1.2.jar"
+hash = "bc1c40c371acb787c0d3d2ff42344fb92d91c49162b9afda2c9c016febc491ef"
 
 [[files]]
 file = "mods/lazy-ae2-patch.pw.toml"
@@ -7389,7 +7401,7 @@ metafile = true
 
 [[files]]
 file = "mods/mythicbotany-legacy.pw.toml"
-hash = "ff73574400216162ee55ad6e1f101f8a2d07f64e1a1f5178cdd249d4fa4f51b7"
+hash = "22c53a1fd862f535cc39c68157b058b5ba12fbf79841726a777180e4bc829f1d"
 metafile = true
 
 [[files]]
@@ -7453,7 +7465,7 @@ metafile = true
 
 [[files]]
 file = "mods/packagedbotania.pw.toml"
-hash = "8b73d4b704724ac40ed3e279854ef5fff5903d6bb563fc370545c82734c5e5c1"
+hash = "4f8e1efdb649b5f0fce3b520283079989f7658b19a54de41a8add8d548a4cc10"
 metafile = true
 
 [[files]]
@@ -7503,7 +7515,7 @@ metafile = true
 
 [[files]]
 file = "mods/random-complement.pw.toml"
-hash = "a864135f569deb74afcc4fc38c7d7220ff56ee55ed50990fb8e509e29e64f2d0"
+hash = "8aa08b27d8adcbfe99475352d74cf071c80af6502d481227355c4c89d48c5380"
 metafile = true
 
 [[files]]
@@ -7687,12 +7699,12 @@ metafile = true
 
 [[files]]
 file = "mods/thaumic-wonders-unofficial.pw.toml"
-hash = "986877227dc3d31ce5fb0fe6c8bf13a83a5cfa8fb2085a0b7f7e584f84374ec8"
+hash = "4e8bb469070b5546574d3f1332147e3d95c59a0ee688c99449b1d0cc4cf245e7"
 metafile = true
 
 [[files]]
 file = "mods/thaumicapi.pw.toml"
-hash = "8d5a33c6eeb4e6ae1083fb0e78e0646de4e48f9b1ba8ff6229739beaa8928607"
+hash = "2e8c8c1221f35785c7081715f46cfb93fa0332dfbdb40f8817f504ffe2be12ac"
 metafile = true
 
 [[files]]
