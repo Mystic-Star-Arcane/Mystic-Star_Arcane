@@ -40,12 +40,14 @@ jobs:
       - name: Merge local submods
         run: |
           if [ -d mods/submods ]; then
-            if [ -d mods/submods/client ]; then
-              find mods/submods/client -maxdepth 1 -type f -print0 | xargs -0 -r -I {} mv "{}" mods/
-              rmdir mods/submods/client || true
-            fi
-            find mods/submods -maxdepth 1 -type f -print0 | xargs -0 -r -I {} mv "{}" mods/
-            rmdir mods/submods || true
+            find mods/submods -type f -iname '*.jar' -print0 | while IFS= read -r -d '' jar; do
+              target="mods/${jar##*/}"
+              if [ -e "$target" ]; then
+                echo "Duplicate bundled mod: $target" >&2
+                exit 1
+              fi
+              mv -- "$jar" "$target"
+            done
           fi
 
       - name: Export CurseForge pack

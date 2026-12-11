@@ -1,27 +1,34 @@
 # Mystic Star Arcane
 
-整合包源码位于 minecraft/，使用 Packwiz 管理，当前版本为 0.1.0-dev，Minecraft 1.12.2 / Forge 14.23.5.2860。
+整合包源码位于 `minecraft/`，使用 Packwiz 管理，当前版本为 0.1.0-dev，Minecraft 1.12.2 / Forge 14.23.5.2860。
 
-未映射到 CurseForge 的本地模组放在 minecraft/mods/submods/client/。GitHub Actions 在导出前会将其合并到 mods/，再生成 CurseForge 格式的整合包。
+推送 `dev` 分支中 `minecraft/` 的变更会触发客户端构建。GitHub Actions 会合并 `minecraft/mods/submods/` 里的本地 JAR 并生成 CurseForge 包；Artifact 保留 4 天，亦可在 `dev` 分支手动构建。
 
-推送 dev 分支中 minecraft/ 的变更会触发构建。工作流上传解压后的 CurseForge 包 Artifact，保留 4 天；也可以在 GitHub Actions 中手动运行该工作流，但只会在 dev 分支构建。
+手动导出时，把 `minecraft/mods/submods/` 下的 JAR 临时合并到 `minecraft/mods/`，在 `minecraft/` 运行 `packwiz curseforge export`。导出后将 JAR 移回，并运行 `packwiz refresh`。
 
-GitHub Actions 会自动合并本地模组并导出。手动导出时，需要先把 minecraft/mods/submods/client/ 中的文件临时移到 minecraft/mods/，再在 minecraft/ 目录执行 packwiz curseforge export；导出后将文件移回，并再次运行 packwiz refresh。
+## 同步游戏与 dev
 
-minecraft/.packwizignore 与仓库 .gitignore 会排除不参与发布的本地目录和文件。
+- **双向同步并发布：**退出游戏后，双击游戏实例目录里的 `SyncToPackwiz.cmd`。脚本先拉取 `origin/dev`，把队友修改更新到游戏，再把游戏改动同步到 Packwiz，提交 `dev`，生成并推送 `Server`。
+- **只拉取到游戏：**在游戏实例目录打开 PowerShell，运行 `.\SyncToPackwiz.cmd -PullOnly`。此模式无需 `tools/server/`，也不会提交或推送你的游戏改动。直接在仓库里运行 `git pull` 只会更新仓库；用这个命令才能同时更新游戏目录。
 
-退出游戏后双击实例目录里的 `SyncToPackwiz.cmd`。脚本先拉取 `origin/dev`，再同步配置、脚本和资源，刷新 Packwiz 索引并提交 `dev`。脚本用同一个提交在本机生成服务端，然后一起推送 `dev` 和 `Server`。客户端整合包变更时，GitHub Actions 会导出 CurseForge 包。`Server` 分支更新时，GitHub Actions 会上传服务端 Artifact，保留 14 天。
+同步范围包括 `mods/` 中启用的 JAR、配置、脚本、资源包和其他整合包文件。新增或换版的 JAR 会先用 Packwiz 检测是否匹配 CurseForge 的精确版本；匹配时保存 `.pw.toml`，其余可随包分发的 JAR 保存到 `minecraft/mods/submods/client/`。拉取时会下载并校验锁定版本，将仓库里的本地 JAR 也放进游戏的 `mods/`。
 
-服务端构建工具保存在本机的 `tools/server/`，其中 `exclude.toml` 管理服务端的模组和配置排除清单。构建需要 Python 3.11 或更高版本和 Packwiz。下载和开服步骤见 `Server` 分支的 README。
+已同步过的文件可以从任一端删除，另一端会同步删除。首次同步时，实例中原本没有的文件不会被当作本地删除；用 `-PullOnly` 可以把这些文件补到游戏里。如果确认要删除仓库里未安装过的模组，可删除对应 `.pw.toml` 或 `submods/` 中的 JAR 后再同步。已禁用的 JAR 不会作为新模组发布。
 
-## 多人协作同步
+`fancymenu_setups`、`shaderpacks`、OpenComputers 的三个本机 DLL、`mods/memory_repo`、`mods/1.12.2`、Create 的 `.jar.meta`、存档、日志和 Cleanroom 的用户目录仍不参与同步。
 
-运行一键发布的人需要自己的 `dev` 工作副本、游戏实例和本地 `tools/server/` 构建工具。若是第一次使用此脚本的实例，从 Packwiz 仓库根目录执行下列命令，把 `<commit>` 换成游戏文件对应的 `dev` 提交。配置后继续使用原来的 `SyncToPackwiz.cmd`。
+### 首次设置与多人协作
+
+需要 Git、Python 3.11 以上和 Packwiz。第一次使用时，在游戏实例目录运行以下命令，把 `<commit>` 换成**这份游戏实例所基于的 `dev` 提交**。成功后，脚本会记住该实例的同步基准；以后无需重复传入。
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tools\SyncToPackwiz.ps1 -SourceRoot "<游戏实例目录>" -BaseRevision "<commit>"
+.\SyncToPackwiz.cmd -PullOnly -BaseRevision "<commit>"
 ```
 
-同步时，只有远程修改过的文件会更新到游戏目录，本人的编辑随后同步到整合包。如果两边把同一个文件改成了不同内容，脚本列出冲突并停止提交和推送。先备份自己的修改，把冲突路径对齐到已拉取的 `minecraft/`（远程删除的文件也需在游戏目录移除），再运行同步。之后可在这个版本上重新加回自己的修改。
+如果两边把同一个文件或模组改成了不同内容，同步会列出冲突并停止。先备份自己的修改，再决定保留哪一份。如果锁定版本的 JAR 无法自动下载，按提示补齐那个精确版本再重试。
 
-开始前请提交或暂存 Packwiz 仓库中的未提交改动。如果本地和远程 `dev` 已各自提交、历史分叉，先在 Git 中整合后重试。发布前会再次检查远程提交；如果队友抢先推送，现有本地提交会保留。`Server` 由脚本生成，协作修改请提交到 `dev` 或各自的工作分支。
+如果本地与远程 `dev` 已分别提交、历史分叉，先在 Git 中整合后重试。发布前会再次检查远程提交；如果队友抢先推送，本地提交会保留。
+
+### 服务端
+
+发布需要本机的 `tools/server/`，该目录不纳入 `dev`。其中 `exclude.toml` 管理服务端要排除的模组和配置；纯客户端本地 JAR 加入整合包时需更新该本地清单。`Server` 分支由脚本生成，其 Artifact 保留 14 天。下载和开服步骤见 `Server` 分支的 README。
