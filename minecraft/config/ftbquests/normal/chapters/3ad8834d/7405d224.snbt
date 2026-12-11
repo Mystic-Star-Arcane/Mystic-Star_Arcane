@@ -15,11 +15,11 @@
 			id: "extendedae:infinity_cell",
 			tag: {
 				r: {
-					Cnt: 1L,
-					Count: 1,
-					id: "thermalfoundation:material",
-					Damage: 771s,
 					Req: 0L,
+					Damage: 771s,
+					id: "thermalfoundation:material",
+					Count: 1,
+					Cnt: 1L,
 					Craft: 0b
 				},
 				t: "i"

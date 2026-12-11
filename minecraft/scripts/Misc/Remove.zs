@@ -395,7 +395,6 @@ val recipeItems as IItemStack[] = [
     <advanced_solar_panels:crafting:3>,
     <tconstruct:soil>,
     <opencomputers:cable>,
-    <deepmoblearning:polymer_clay>,
 ];
 
 for recipeItem in recipeItems {

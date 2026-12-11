@@ -1059,14 +1059,6 @@ recipes.addShaped(<opencomputers:cable>,[
     [<minecraft:gold_nugget>,<minecraft:redstone>,<minecraft:gold_nugget>],
     [<ic2:crafting>,<contenttweaker:fiberglass>,<ic2:crafting>]
 ]);
-
-//聚合粘土
-recipes.addShaped(<deepmoblearning:polymer_clay> * 32,[
-    [<ore:dyeCyan>,<minecraft:netherbrick>,<ore:dyeCyan>],
-    [<ore:dyeLightBlue>,<minecraft:brick>,<ore:dyeLightBlue>],
-    [<ore:dyeCyan>,<minecraft:netherbrick>,<ore:dyeCyan>]
-]);
-
 /*
 //
 recipes.addShaped(,[
