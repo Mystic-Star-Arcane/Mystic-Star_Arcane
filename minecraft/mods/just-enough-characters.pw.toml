@@ -1,13 +1,13 @@
 name = "Just Enough Characters"
-filename = "jecharacters-1.12.0-3.7.4.jar"
+filename = "jecharacters-1.12.0-3.7.5-srg.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "8d8234996d4007fee4b92facae9dec8ef7535589"
+hash = "90224b7d4ca686cdff5e469baef083acdec63c4f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9163752
+file-id = 10117047
 project-id = 250702

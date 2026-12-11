@@ -1,13 +1,13 @@
 name = "PackagedBotania"
-filename = "PackagedBotania-1.8.jar"
+filename = "PackagedBotania-1.9.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "2cca2246bc700854958eb2e38768d0b71e19b735"
+hash = "538615b798486a058df9d678e2e1db1df2d8b1ab"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9432747
+file-id = 10077934
 project-id = 1545665

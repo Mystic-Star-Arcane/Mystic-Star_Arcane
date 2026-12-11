@@ -1,13 +1,13 @@
 name = "RandomComplement"
-filename = "random_complement-1.9.11.jar"
+filename = "random_complement-1.9.12.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "b4c955f76b56c964c1b6e64334822ccd971cc4c8"
+hash = "d1e8848c5a721130c4face1840373b109430df09"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9735437
+file-id = 10152110
 project-id = 1198138

@@ -1,13 +1,13 @@
 name = "MythicBotany: Legacy"
-filename = "mythicbotany_legacy-1.0.6.jar"
+filename = "mythicbotany_legacy-1.0.7.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "a766e44bbb021ea0f431414d5d7fc8906b88fee0"
+hash = "712a6f42ccfca33143149b65c9f17dd5bd42b31a"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9772790
+file-id = 10186729
 project-id = 1671395
