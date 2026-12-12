@@ -22,7 +22,7 @@ hash = "420355a1d0a8a3008fc38ab7cd84e12dc7ec945eb0eaacbecc554d8f808230e5"
 
 [[files]]
 file = "config/AppliedEnergistics2/CustomRecipes.cfg"
-hash = "6d0cc0335023c1e66491a86f96b5f2182a5c47a1a19f16598db137bbaab8b47e"
+hash = "8e8ffde489e9295dd8bf9168b1a9f71adec08224dbfccef6d125884f2e3c0ed0"
 
 [[files]]
 file = "config/AppliedEnergistics2/Facades.cfg"
@@ -34,7 +34,7 @@ hash = "a5487a9e2265de792c3d855305df52f0544fd46a49585bb4d1aa48291f6f14fa"
 
 [[files]]
 file = "config/AppliedEnergistics2/items.csv"
-hash = "598148c195715ded2619bebd0ce5cf546b06769c35baeeec99ea95d7541fb37b"
+hash = "001ef457010e417dc898dd1b53c0c01f57bcddb0fdc33ba2862c29760d790f53"
 
 [[files]]
 file = "config/BambooDecor.cfg"
@@ -70,7 +70,7 @@ hash = "5dbafa1e67c70c79660a4da7a663fabfda69724ec352f79d5d4ab5e0323368e8"
 
 [[files]]
 file = "config/JustEnoughCharacters.cfg"
-hash = "2a7d54f1365a9c540fc3c92b2edf3cec3b234b2fc29fbcc9e59a04770f167f38"
+hash = "ac15661360b9ee5dc0ec7c5078328136155ee9776ba3658e58354eb50475ff19"
 
 [[files]]
 file = "config/LagGoggles-client.cfg"
@@ -86,7 +86,7 @@ hash = "15defa2231405161af2e424e6fc1713d79557b02d581eadd2d336c3b4ef0bd8c"
 
 [[files]]
 file = "config/Mob Drops/Mob Drops.cfg"
-hash = "9e5dcfaf9df9e06e9c6eb56763006117c7f410221f836f3a870b45977c68b52d"
+hash = "0fdcbeb5d5152b1e4fd2c92ba8d43c11b3aa4f5a980d6be2abe6097814a85301"
 
 [[files]]
 file = "config/MoreOverlays.cfg"
@@ -394,7 +394,7 @@ hash = "6b07d912612fa348a3765283d9373a1a5b3459f2ac4721f56bdd0a0c0e8a4c94"
 
 [[files]]
 file = "config/astralsorcery/amulet_enchantments.cfg"
-hash = "05b191d9786f2d1b977eeb893dd9b646eb63cee6859e146945e689929d05c772"
+hash = "993fec4a1e2c96b5338705111cec314bca20a07dc6269e01c5eb1ed0bb9e201a"
 
 [[files]]
 file = "config/astralsorcery/fluid_rarities.cfg"
@@ -1142,7 +1142,7 @@ hash = "7947a6f9f1ee1611cc52e1bf88bec915253676cbb07e3661079474997cef3c64"
 
 [[files]]
 file = "config/farmers_future_delight.cfg"
-hash = "530e2febcd7cdcd133ff2e13eb3d8373ba00641e7e541f680b8633551878f3c4"
+hash = "809c3ddd3ed518e5f08ff9d4955b49eb79502f5e06b4ab378409dc82f5c45e21"
 
 [[files]]
 file = "config/farmers_future_delight/client-options.cfg"
@@ -5450,7 +5450,7 @@ hash = "bc67475a11100901add903f39b4b4e9610d2f3bed5532565548f13f986f4afb1"
 
 [[files]]
 file = "config/gemma/gemma.cfg"
-hash = "49f950cfd1ad1a761ff9cddad48025ae5eb8089cff60cb13dfd2e6abe61e1613"
+hash = "6f3d9f51c42c6128212a0da911263e0a32a29bbad42559a1f4827b11a91d9434"
 
 [[files]]
 file = "config/gemma/server-data.cfg"
@@ -6033,10 +6033,6 @@ file = "config/patchouli.cfg"
 hash = "e655961a30436fbe4c36caa1f3cc919ab4c2c5313e21e91cf8f9971cf9889237"
 
 [[files]]
-file = "config/phantoms.cfg"
-hash = "2fa89f956bb1f6c61240b0bff5da986a3768e791b1e95b918c75ac2a51da145e"
-
-[[files]]
 file = "config/pickupnotifier.cfg"
 hash = "513bda857945ca222782a6a76e1ceda47c7a45da49f4aaaaaffa7754617708e4"
 
@@ -6047,82 +6043,6 @@ hash = "2ecac4d983edced49ddbd34050f0eeaba277a4af1b98e219349335d54a50d435"
 [[files]]
 file = "config/probezs.cfg"
 hash = "7f5a5454eecfa39504a48834123185a607740ef38316d93526abadf372c68667"
-
-[[files]]
-file = "config/raids/client.cfg"
-hash = "af622b93e08999ca5def3f6491056b9be5d5ac5edab5b254e24460d3251ddc6a"
-
-[[files]]
-file = "config/raids/entities.cfg"
-hash = "336affa688cffd66e43ad96626cdda90fec4e1f5b93d74b264befdb64e173764"
-
-[[files]]
-file = "config/raids/integration.cfg"
-hash = "9de95d7e6bdc1ce586ad02c5e9c9d613c36e0485c836095b2d0693b2d205710f"
-
-[[files]]
-file = "config/raids/mansions.cfg"
-hash = "b87e3356bf3d6dfc4886bd19ae3b3da8342a6ca3d246259e3c4a3b990bc55907"
-
-[[files]]
-file = "config/raids/outposts.cfg"
-hash = "e9b1c0fa8c1e7264ad7a5e774aee2ae90b34990b47febb21afa3832cc62e6523"
-
-[[files]]
-file = "config/raids/patrols.cfg"
-hash = "474472d50a90bfc92063319d63734c8392d8118dc5c2fc3e744e414771fce718"
-
-[[files]]
-file = "config/raids/pillager_outpost/features/cage_allays.nbt"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
-file = "config/raids/pillager_outpost/features/cage_empty.nbt"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
-file = "config/raids/pillager_outpost/features/cage_golem.nbt"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
-file = "config/raids/pillager_outpost/features/logs.nbt"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
-file = "config/raids/pillager_outpost/features/targets.nbt"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
-file = "config/raids/pillager_outpost/features/tent.nbt"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
-file = "config/raids/pillager_outpost/features/tent_pumpkins.nbt"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
-file = "config/raids/pillager_outpost/watchtower.nbt"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
-file = "config/raids/pillager_outpost/watchtower_overgrown.nbt"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
-file = "config/raids/raid_tables/advanced.json"
-hash = "f2f0dc00aecd23719bd0d15937f9906e511101434f338f66c9a581ed5c641c3b"
-
-[[files]]
-file = "config/raids/raid_tables/default.json"
-hash = "6fb4ce67a48b7200845beb16b71c540bbed00935689f62326b06f80f68f83747"
-
-[[files]]
-file = "config/raids/raids.cfg"
-hash = "6374c9cb309bedab36e7f7a1a4c407916f25662f936b14eb94fcede651be9b4c"
-
-[[files]]
-file = "config/raids/villager_gifts.json"
-hash = "404fd71ddaaf9f83ed8f8bc17f90111caa69212dfbe8961a1f48102f4e9f2c6a"
 
 [[files]]
 file = "config/random_complement.cfg"
@@ -6405,10 +6325,6 @@ file = "config/shaders.properties"
 hash = "a26cf134632ce39e10a8374632b3587d57111bd81f88573b38a1768b3fd784bc"
 
 [[files]]
-file = "config/shadowfacts/ShadowMC.cfg"
-hash = "a134af8daa6a57ff915e7ddca5b132e54d16e1332b96aa57226622aabf298b81"
-
-[[files]]
 file = "config/simplevoidworld.cfg"
 hash = "4bbb210e109afb01f2111803d83e87ba7a2847fde4fa0295a406db2cedd653e0"
 
@@ -6427,14 +6343,6 @@ hash = "b1edebb5991ae3bde55a8857e8b1348449c26fc90a7d5721c3aa1024466f0daa"
 [[files]]
 file = "config/stellar_core.cfg"
 hash = "2ac05db73f6baacf169c93bb23c87d120f5cd42231efcc7dcbc7ff5cbfed586b"
-
-[[files]]
-file = "config/sui_ke/cherry/Cherry.cfg"
-hash = "4986a0c8ffa462c8930d69099e284a7cd99261383320aa1d1bf1ba72ee96d061"
-
-[[files]]
-file = "config/sui_ke/cherry/treasure.cfg"
-hash = "4ab6c79a2bc2aba27c958e68ced3fa2f5051ab0ca49b4865e8c5aa0a9fb38a2c"
 
 [[files]]
 file = "config/super_solar_panels.cfg"
@@ -6510,7 +6418,7 @@ hash = "b25295006846c2e58b8f24b1d6a5bb0ca6c22bf2e926a592ead0911e402a8c83"
 
 [[files]]
 file = "config/teamreborn/configData.nbt"
-hash = "4a401e424d122b6ef71bd89cf48b8440f079fbdb90c21576f9d7507bd0016bac"
+hash = "f891e462d3891ee9f7a71415207df5e5c9d6fca9351aabae40fc279d87a781ec"
 
 [[files]]
 file = "config/teamreborn/reborncore/client.cfg"
@@ -6940,11 +6848,6 @@ hash = "d3f0cddb15ab002b461e35bee1268bfab2031d31bd356dc47f3823b5a4e0fe1f"
 metafile = true
 
 [[files]]
-file = "mods/annotations-okhttp.pw.toml"
-hash = "7e5b1ab104f7bb4c7ae1b5ee510578335267badf858030f1a21a453c9911a897"
-metafile = true
-
-[[files]]
 file = "mods/applecore.pw.toml"
 hash = "840faece1c6e2411435603e97b90e6e7d2e939cd1f0faecd251c6a95d06b7ea4"
 metafile = true
@@ -7065,11 +6968,6 @@ hash = "4a4a11c7e055f482ddb4ac09a7b689ace339c40f37533758fbb16bd299d7ce90"
 metafile = true
 
 [[files]]
-file = "mods/betterchunkculling.pw.toml"
-hash = "fcd3b6cd039b5c834ea49c1d67fb8d28f9572bf332187593dceec193e8a622c8"
-metafile = true
-
-[[files]]
 file = "mods/bookshelf.pw.toml"
 hash = "9b29f8c649940c076771dae2b5de364eaa3b44d65a5f993bdc3482623c82e9b8"
 metafile = true
@@ -7105,11 +7003,6 @@ hash = "e5073f38d9cf6753c0c4cbc5fe4e1915850b13f9621ec72cc9eaf923f2e17047"
 metafile = true
 
 [[files]]
-file = "mods/cherry-on-1-12-2.pw.toml"
-hash = "15309bd43fc827178e8c153e8349ea7c3a121736b53c04561c027186887d6d0d"
-metafile = true
-
-[[files]]
 file = "mods/chibi.pw.toml"
 hash = "ab1fd25e7e5566892c35e5abd816640e3e946eefa02ea1234165f13d199ddfcf"
 metafile = true
@@ -7117,11 +7010,6 @@ metafile = true
 [[files]]
 file = "mods/cleanroom-relauncher.pw.toml"
 hash = "db1d085663ae0cdbb00e369b753fea078c0af9d22c88252482dce3c781775efd"
-metafile = true
-
-[[files]]
-file = "mods/clipboard.pw.toml"
-hash = "caeb9f8341f298f576c0b443dde51302ed347aedcc1aa60d2509667d68bbcc11"
 metafile = true
 
 [[files]]
@@ -7337,11 +7225,6 @@ metafile = true
 [[files]]
 file = "mods/flux-networks.pw.toml"
 hash = "a9fa720cb799b8a70ad7411c16c8c61b87883fffba58117ecd3e7976f18c4f40"
-metafile = true
-
-[[files]]
-file = "mods/forceasciifont.pw.toml"
-hash = "b2ac75ddf4a39ed01850af3f8ecc577e7e84766bc9756ed41a9b41d93b9f93c5"
 metafile = true
 
 [[files]]
@@ -7575,11 +7458,6 @@ hash = "61223d38ebe4fa770cc5c32dd8edd15649dbe7cd40968372ac183ce2c02af724"
 metafile = true
 
 [[files]]
-file = "mods/mixin-booter.pw.toml"
-hash = "5484d462b4a0a9c2d1fe8a9b68ea83bdee8a04e8b837fbae628187b4a123afac"
-metafile = true
-
-[[files]]
 file = "mods/mob-drops.pw.toml"
 hash = "5d4e3936805ef07e44d21b697694df86f10b7fc2a72b2a570ca4674ddf03b502"
 metafile = true
@@ -7740,11 +7618,6 @@ hash = "bf3ab3065a3d3cbf04b5632a6088c9db9381c54c2149c8713748dde1b5859472"
 metafile = true
 
 [[files]]
-file = "mods/phantoms.pw.toml"
-hash = "003c5b3e966b5393e808ae6c3861d0ec0c6afa9d83e861222131c784881f2cd9"
-metafile = true
-
-[[files]]
 file = "mods/pick-up-notifier.pw.toml"
 hash = "f41635a60847db0c1d55791500eb63972555c209f5f587d64a447e5ad869d9b9"
 metafile = true
@@ -7757,11 +7630,6 @@ metafile = true
 [[files]]
 file = "mods/polymorph-legacy.pw.toml"
 hash = "972afcdfa67e4af0c1ff7075ef33b9758dc726d36cab3cb88ccb7a7f4a4f667d"
-metafile = true
-
-[[files]]
-file = "mods/raids-backport.pw.toml"
-hash = "43fc07b5ee8d41c6ad5a22dee5df55f8860a81df99afb2c47e869bb1131f9a33"
 metafile = true
 
 [[files]]
@@ -7832,11 +7700,6 @@ metafile = true
 [[files]]
 file = "mods/scalar-legacy.pw.toml"
 hash = "c1fb189ad08a9630c596e8609f90f2a7f7a19eb6a0bfdbb4841bd7c6a477e4fc"
-metafile = true
-
-[[files]]
-file = "mods/shadowmc.pw.toml"
-hash = "19a2d18171e56ec3710c33375150817aaac62701c3369311517a42e4b03726a3"
 metafile = true
 
 [[files]]
@@ -7977,11 +7840,6 @@ metafile = true
 [[files]]
 file = "mods/thaumicapi.pw.toml"
 hash = "2e8c8c1221f35785c7081715f46cfb93fa0332dfbdb40f8817f504ffe2be12ac"
-metafile = true
-
-[[files]]
-file = "mods/the-indonian-war.pw.toml"
-hash = "f8547d69faddfe0f1794d73be0929dd0b0a5ed127e0fbeeaeecdd2489ecb810f"
 metafile = true
 
 [[files]]
@@ -8811,10 +8669,6 @@ hash = "0f87d6b835e6d5e8bcc7737647b6b780abc102dc7b8d219bab2f32d12276772e"
 [[files]]
 file = "resources/cellterminal/lang/zh_cn.lang"
 hash = "9f68dffcd2202376e3a01ebe22d1a9c7913b0587152d48eae079f5964318d0cb"
-
-[[files]]
-file = "resources/clipboard/lang/zh_cn.lang"
-hash = "ebdb3d36d89d0f5c136cbcd7e655cae4f2d8cda514d8ebbc51b1bca2024400a6"
 
 [[files]]
 file = "resources/cofh/lang/zh_cn.lang"
