@@ -22,7 +22,7 @@ hash = "420355a1d0a8a3008fc38ab7cd84e12dc7ec945eb0eaacbecc554d8f808230e5"
 
 [[files]]
 file = "config/AppliedEnergistics2/CustomRecipes.cfg"
-hash = "8e8ffde489e9295dd8bf9168b1a9f71adec08224dbfccef6d125884f2e3c0ed0"
+hash = "ad7197b35876d64fab43e15b78b621fb8d89e718c6aa1af6fcf324adea6d3699"
 
 [[files]]
 file = "config/AppliedEnergistics2/Facades.cfg"
@@ -34,11 +34,7 @@ hash = "a5487a9e2265de792c3d855305df52f0544fd46a49585bb4d1aa48291f6f14fa"
 
 [[files]]
 file = "config/AppliedEnergistics2/items.csv"
-hash = "001ef457010e417dc898dd1b53c0c01f57bcddb0fdc33ba2862c29760d790f53"
-
-[[files]]
-file = "config/BambooDecor.cfg"
-hash = "b5e4fe08c2594fb26fd46f80fbf06840e1a2038c490a2460b76c36deca1a1469"
+hash = "52b78d65ab6cb28ca57b08cc430a864c259f943fd34a32585143f830418a328a"
 
 [[files]]
 file = "config/BetterBuildersWandsFix.cfg"
@@ -5518,7 +5514,7 @@ hash = "c02564feb8e91b7b424afe5da1441128384afd8f42e6ec47281c88b3093cb8dd"
 
 [[files]]
 file = "config/jei/jei.cfg"
-hash = "b97ee83e8f0416bafc896992004a3227d09343f04a6bef02ac934ceb451ad05c"
+hash = "b04622d98a3a926599260d92cbe7c71adf4d5a6fec26a8f0353eb21946701369"
 
 [[files]]
 file = "config/jei/searchColors.cfg"
@@ -5526,7 +5522,7 @@ hash = "37063325efc43a8396530587822ee5aa1a0f7cba31bbf77f66d6c7042e8cc8ea"
 
 [[files]]
 file = "config/jei/worldSettings.cfg"
-hash = "c5b01a1c1858d7cc351a2421b5b58daabc187d96cc3f9b1442d50d8a763061c5"
+hash = "eee5c8bfde0ade4a2b40f1d7729c518a4030d4db4beb7a2e83163927af9b001d"
 
 [[files]]
 file = "config/jeibees.cfg"
@@ -6418,7 +6414,7 @@ hash = "b25295006846c2e58b8f24b1d6a5bb0ca6c22bf2e926a592ead0911e402a8c83"
 
 [[files]]
 file = "config/teamreborn/configData.nbt"
-hash = "f891e462d3891ee9f7a71415207df5e5c9d6fca9351aabae40fc279d87a781ec"
+hash = "4a401e424d122b6ef71bd89cf48b8440f079fbdb90c21576f9d7507bd0016bac"
 
 [[files]]
 file = "config/teamreborn/reborncore/client.cfg"
@@ -6910,11 +6906,6 @@ metafile = true
 [[files]]
 file = "mods/avaritia-1-10.pw.toml"
 hash = "6f23d45fe071155dd4f3014e7b9f4af7b1336bfbe1c34f8aa23343cc80be3cf2"
-metafile = true
-
-[[files]]
-file = "mods/bamboodecor.pw.toml"
-hash = "d6b724792a39e4e860f2832e8d090e78a96ee27e1f88e4925f4ec3120fae1801"
 metafile = true
 
 [[files]]
@@ -7524,7 +7515,7 @@ metafile = true
 
 [[files]]
 file = "mods/mythicbotany-legacy.pw.toml"
-hash = "22c53a1fd862f535cc39c68157b058b5ba12fbf79841726a777180e4bc829f1d"
+hash = "0fb271516680ec8455b18a6dc1965a906461e7e7dac5c765dec4b0ae82dbcf6e"
 metafile = true
 
 [[files]]
@@ -11656,7 +11647,7 @@ hash = "7ebe903e82be468d534fe7a6ddcc81107b7fef7c7f49255b739079d74149442c"
 
 [[files]]
 file = "scripts/AppliedEnergistics2/AE2-Inscriber.zs"
-hash = "67eb3bdec75a5121feecbadfa245e5b06073441d09603df192e4afddd2b6b090"
+hash = "eafec40c314c6fbeae59c3a3c37486ae2170c9cd45676edbac2b8744a204b40c"
 
 [[files]]
 file = "scripts/AppliedEnergistics2/AE2Utilix/CrystalGrowthChamber.zs"
@@ -11808,7 +11799,7 @@ hash = "08d3539c3141d9eab44197848330192809e488df1ec8ee0e4ceafa8ac562b456"
 
 [[files]]
 file = "scripts/FromTheFuture/farmers_delight_recipes.zs"
-hash = "cb7662a08efc23ab96c0ce31ab07b3496394c5c06f0bc35ff61fa097a7ad4f34"
+hash = "c564da72c12131c1b5496395ca9fcafcee38a754b8963351ffb8567e3e03a399"
 
 [[files]]
 file = "scripts/FromTheFuture/smithing_table.zs"
@@ -12008,7 +11999,7 @@ hash = "3f0d51b843bfeed9e1fd076c95d3c4dcbedda70119b0418e8330dc8cccdffc59"
 
 [[files]]
 file = "scripts/Misc/Tweaker.zs"
-hash = "3b45ae08e98360eb34635e20b0e69bcb4334c51838c010da868595a5da849d63"
+hash = "a44ae7afc324a712b43aa5da645e4528fe7d1a86de660236fd39b515775539eb"
 
 [[files]]
 file = "scripts/Misc/Undisappear.zs"
