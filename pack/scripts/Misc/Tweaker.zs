@@ -658,10 +658,10 @@ recipes.addShaped(<ae2stuff:wireless_hub:15>*8,[[<ae2stuff:wireless_hub:*>,<ae2s
 recipes.addShaped(<ae2stuff:wireless_hub:16>*8,[[<ae2stuff:wireless_hub:*>,<ae2stuff:wireless_hub:*>,<ae2stuff:wireless_hub:*>],[<ae2stuff:wireless_hub:*>,<ore:dyeBlack>,<ae2stuff:wireless_hub:*>],[<ae2stuff:wireless_hub:*>,<ae2stuff:wireless_hub:*>,<ae2stuff:wireless_hub:*>]]);
 
 //樱花木橱柜
-recipes.addShaped(<farmersdelight:cherry_cabinet>,[[<farmers_future_delight:cherry_planks>,<farmers_future_delight:cherry_planks>,<farmers_future_delight:cherry_planks>],[<farmers_future_delight:cherry_trapdoor>,null,<farmers_future_delight:cherry_trapdoor>],[<farmers_future_delight:cherry_planks>,<farmers_future_delight:cherry_planks>,<farmers_future_delight:cherry_planks>]]);
+recipes.addShaped(<farmersdelight:cherry_cabinet>,[[<farmers_future_delight:cherry_slab>,<farmers_future_delight:cherry_slab>,<farmers_future_delight:cherry_slab>],[<farmers_future_delight:cherry_trapdoor>,null,<farmers_future_delight:cherry_trapdoor>],[<farmers_future_delight:cherry_slab>,<farmers_future_delight:cherry_slab>,<farmers_future_delight:cherry_slab>]]);
 
 //竹橱柜
-recipes.addShaped(<farmersdelight:bamboo_cabinet>,[[<bamboodecor:bamboo_planks>,<bamboodecor:bamboo_planks>,<bamboodecor:bamboo_planks>],[<bamboodecor:bamboo_trapdoor>,null,<bamboodecor:bamboo_trapdoor>],[<bamboodecor:bamboo_planks>,<bamboodecor:bamboo_planks>,<bamboodecor:bamboo_planks>]]);
+recipes.addShaped(<farmersdelight:bamboo_cabinet>,[[<farmers_future_delight:bamboo_slab>,<farmers_future_delight:bamboo_slab>,<farmers_future_delight:bamboo_slab>],[<farmers_future_delight:bamboo_trapdoor>,null,<farmers_future_delight:bamboo_trapdoor>],[<farmers_future_delight:bamboo_slab>,<farmers_future_delight:bamboo_slab>,<farmers_future_delight:bamboo_slab>]]);
 
 //悬挂式粗布告示牌
 recipes.addShaped(<farmersdelight:hanging_canvas_sign>,[[<farmers_future_delight:iron_chain>,null,<farmers_future_delight:iron_chain>],[<ore:plankWood>,<farmersdelight:canvas>,<ore:plankWood>],[<ore:plankWood>,<farmersdelight:canvas>,<ore:plankWood>]]);
@@ -1059,6 +1059,14 @@ recipes.addShaped(<opencomputers:cable>,[
     [<minecraft:gold_nugget>,<minecraft:redstone>,<minecraft:gold_nugget>],
     [<ic2:crafting>,<contenttweaker:fiberglass>,<ic2:crafting>]
 ]);
+
+//红树木橱柜
+recipes.addShaped(<farmersdelight:mangrove_cabinet>,[
+    [<farmers_future_delight:mangrove_slab>,<farmers_future_delight:mangrove_slab>,<farmers_future_delight:mangrove_slab>],
+    [<farmers_future_delight:mangrove_trapdoor>,null,<farmers_future_delight:mangrove_trapdoor>],
+    [<farmers_future_delight:mangrove_slab>,<farmers_future_delight:mangrove_slab>,<farmers_future_delight:mangrove_slab>]
+]);
+
 /*
 //
 recipes.addShaped(,[

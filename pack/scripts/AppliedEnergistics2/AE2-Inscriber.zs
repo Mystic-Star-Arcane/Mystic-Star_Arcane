@@ -35,7 +35,7 @@ Inscriber.addRecipe(<redstonearsenal:material:128>, <redstonearsenal:material:32
 
 //未成形的焦黑砖
 Inscriber.addRecipe(<contenttweaker:unshaped_seared_brick>*4, <tconstruct:soil>, true, <minecraft:trapdoor>);
-Inscriber.addRecipe(<contenttweaker:unshaped_seared_brick>*5, <tconstruct:soil>, true, <bamboodecor:bamboo_trapdoor>);
+Inscriber.addRecipe(<contenttweaker:unshaped_seared_brick>*5, <tconstruct:soil>, true, <farmers_future_delight:bamboo_trapdoor>);
 Inscriber.addRecipe(<contenttweaker:unshaped_seared_brick>*9, <tconstruct:soil>, true, <farmers_future_delight:cherry_trapdoor>);
 Inscriber.addRecipe(<contenttweaker:unshaped_seared_brick>*3, <tconstruct:soil>, true, <farmers_future_delight:crimson_trapdoor>);
 Inscriber.addRecipe(<contenttweaker:unshaped_seared_brick>*3, <tconstruct:soil>, true, <farmers_future_delight:warped_trapdoor>);
