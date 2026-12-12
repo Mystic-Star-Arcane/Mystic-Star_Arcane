@@ -21,20 +21,12 @@ file = "config/AppliedEnergistics2/AppliedEnergistics2.cfg"
 hash = "420355a1d0a8a3008fc38ab7cd84e12dc7ec945eb0eaacbecc554d8f808230e5"
 
 [[files]]
-file = "config/AppliedEnergistics2/CustomRecipes.cfg"
-hash = "ad7197b35876d64fab43e15b78b621fb8d89e718c6aa1af6fcf324adea6d3699"
-
-[[files]]
 file = "config/AppliedEnergistics2/Facades.cfg"
 hash = "661cd844fe44c188c95368174e115681b69d63f5b6f62a676bb9331860599ebb"
 
 [[files]]
 file = "config/AppliedEnergistics2/VersionChecker.cfg"
 hash = "a5487a9e2265de792c3d855305df52f0544fd46a49585bb4d1aa48291f6f14fa"
-
-[[files]]
-file = "config/AppliedEnergistics2/items.csv"
-hash = "52b78d65ab6cb28ca57b08cc430a864c259f943fd34a32585143f830418a328a"
 
 [[files]]
 file = "config/BetterBuildersWandsFix.cfg"
@@ -5513,16 +5505,8 @@ file = "config/jei/itemBlacklist.cfg"
 hash = "c02564feb8e91b7b424afe5da1441128384afd8f42e6ec47281c88b3093cb8dd"
 
 [[files]]
-file = "config/jei/jei.cfg"
-hash = "b04622d98a3a926599260d92cbe7c71adf4d5a6fec26a8f0353eb21946701369"
-
-[[files]]
 file = "config/jei/searchColors.cfg"
 hash = "37063325efc43a8396530587822ee5aa1a0f7cba31bbf77f66d6c7042e8cc8ea"
-
-[[files]]
-file = "config/jei/worldSettings.cfg"
-hash = "eee5c8bfde0ade4a2b40f1d7729c518a4030d4db4beb7a2e83163927af9b001d"
 
 [[files]]
 file = "config/jeibees.cfg"
@@ -6411,10 +6395,6 @@ hash = "3dea13875b813a5d441939476487acd424b6fac4c4eaf1ea7e0abed756a5f0ae"
 [[files]]
 file = "config/tconstruct.cfg"
 hash = "b25295006846c2e58b8f24b1d6a5bb0ca6c22bf2e926a592ead0911e402a8c83"
-
-[[files]]
-file = "config/teamreborn/configData.nbt"
-hash = "4a401e424d122b6ef71bd89cf48b8440f079fbdb90c21576f9d7507bd0016bac"
 
 [[files]]
 file = "config/teamreborn/reborncore/client.cfg"

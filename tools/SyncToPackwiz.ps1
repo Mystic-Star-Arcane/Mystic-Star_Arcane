@@ -1,34 +1,53 @@
-[CmdletBinding(DefaultParameterSetName = 'Sync')]
+[CmdletBinding()]
 param(
-    [Parameter(Mandatory = $true, ParameterSetName = 'Sync')]
     [string] $SourceRoot,
 
-    [Parameter(ParameterSetName = 'Sync')]
     [string] $BaseRevision,
 
-    [Parameter(ParameterSetName = 'Sync')]
     [switch] $PullOnly,
 
-    [Parameter(Mandatory = $true, ParameterSetName = 'Publish')]
+    [switch] $PushOnly,
+
     [switch] $PublishOnly
 )
 
 $ErrorActionPreference = 'Stop'
+$utf8 = [Text.UTF8Encoding]::new($false)
+try {
+    [Console]::InputEncoding = $utf8
+    [Console]::OutputEncoding = $utf8
+    $OutputEncoding = $utf8
+} catch {
+    # Older hosts may not expose configurable console encodings.  The CMD
+    # launcher still switches the code page before invoking PowerShell.
+}
+$env:PYTHONUTF8 = '1'
+$modeCount = @($PullOnly.IsPresent, $PushOnly.IsPresent, $PublishOnly.IsPresent) | Where-Object { $_ }
+$modeCount = @($modeCount).Count
+if ($modeCount -ne 1) {
+    throw 'Choose exactly one mode: -PullOnly, -PushOnly, or -PublishOnly.'
+}
+$isPull = $PullOnly.IsPresent
+$isPush = $PushOnly.IsPresent
+$isPublish = $PublishOnly.IsPresent
 $repoRoot = Split-Path -Parent $PSScriptRoot
 $packRoot = Join-Path $repoRoot 'minecraft'
 if (-not (Test-Path -LiteralPath (Join-Path $packRoot 'pack.toml') -PathType Leaf)) {
     throw "Packwiz project not found: $packRoot"
 }
-if (-not $PublishOnly -and -not (Test-Path -LiteralPath $SourceRoot -PathType Container)) {
+if (-not $isPublish -and [string]::IsNullOrWhiteSpace($SourceRoot)) {
+    throw 'SourceRoot is required for Pull and Push modes.'
+}
+if (-not $isPublish -and -not (Test-Path -LiteralPath $SourceRoot -PathType Container)) {
     throw "Game instance directory not found: $SourceRoot"
 }
-if (-not $PublishOnly -and -not $PullOnly -and -not (Test-Path -LiteralPath (Join-Path $SourceRoot 'mods') -PathType Container)) {
+if ($isPush -and -not (Test-Path -LiteralPath (Join-Path $SourceRoot 'mods') -PathType Container)) {
     throw "Expected instance mods directory not found: $SourceRoot"
 }
 
 $serverBuilder = Join-Path $PSScriptRoot 'server\build.py'
-if (-not $PullOnly -and -not (Test-Path -LiteralPath $serverBuilder -PathType Leaf)) {
-    throw "Local server builder not found: $serverBuilder - use -PullOnly to update the game without publishing."
+if (($isPush -or $isPublish) -and -not (Test-Path -LiteralPath $serverBuilder -PathType Leaf)) {
+    throw "Local server builder not found: $serverBuilder - Pull mode does not require server generation."
 }
 $python = Get-Command python.exe -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1
 if (-not $python) { throw 'Python 3.11 or newer is required to sync the Packwiz project.' }
@@ -78,19 +97,118 @@ function Update-RemoteBranches {
     if ($LASTEXITCODE -ne 0) { throw 'Could not fetch origin. Check the network or Git proxy and retry.' }
 }
 
-function Test-GeneratedPackHashOnly([string[]] $Patch) {
-    if (-not $Patch) { return $true }
-    $edits = @($Patch | Where-Object { $_ -cmatch '^[+-](?![+-])' })
-    return $edits.Count -eq 2 -and $edits[0] -cmatch '^-hash = "[0-9a-f]{64}"$' -and $edits[1] -cmatch '^\+hash = "[0-9a-f]{64}"$'
+function Get-PendingPackPaths {
+    $tracked = @(& git -C $repoRoot -c core.quotePath=false diff --name-only HEAD -- minecraft)
+    if ($LASTEXITCODE -ne 0) { throw 'Could not list local Packwiz changes.' }
+    $untracked = @(& git -C $repoRoot -c core.quotePath=false ls-files --others --exclude-standard -- minecraft)
+    if ($LASTEXITCODE -ne 0) { throw 'Could not list untracked Packwiz files.' }
+    @($tracked + $untracked) |
+        Where-Object { $_ -and $_ -like 'minecraft/*' } |
+        Sort-Object -Unique
 }
 
-function Clear-GeneratedIndexBackup([string] $Backup) {
-    $latest = & git -C $repoRoot rev-parse --verify --quiet refs/stash
-    if ($LASTEXITCODE -eq 0 -and $latest -eq $Backup) {
-        & git -C $repoRoot stash drop --quiet 'stash@{0}'
-        if ($LASTEXITCODE -eq 0) { return }
+function New-PendingPackSnapshot([string[]] $Paths) {
+    if (-not $Paths) { return $null }
+    $root = Join-Path ([IO.Path]::GetTempPath()) ('msa-pack-local-' + [guid]::NewGuid().ToString('N'))
+    $null = New-Item -ItemType Directory -Path $root
+    $items = @()
+    foreach ($gitPath in $Paths) {
+        $relative = $gitPath.Substring('minecraft/'.Length)
+        $source = Join-Path $packRoot ($relative -replace '/', '\')
+        $tracked = $false
+        $null = & git -C $repoRoot ls-files --error-unmatch -- $gitPath 2>$null
+        if ($LASTEXITCODE -eq 0) { $tracked = $true }
+        $exists = Test-Path -LiteralPath $source -PathType Leaf
+        $snapshotPath = Join-Path $root ($relative -replace '/', '\')
+        if ($exists) {
+            $parent = Split-Path -Parent $snapshotPath
+            $null = New-Item -ItemType Directory -Path $parent -Force
+            Copy-Item -LiteralPath $source -Destination $snapshotPath -Force
+        }
+        $status = (@(& git -C $repoRoot status --porcelain=v1 -- $gitPath) -join ' ').Trim()
+        $items += [pscustomobject]@{
+            GitPath = $gitPath
+            Relative = $relative
+            Source = $source
+            Snapshot = $snapshotPath
+            Tracked = $tracked
+            Exists = $exists
+            Status = $status
+            Decision = 'local'
+        }
     }
-    Write-Warning "The Packwiz index backup was kept: $Backup"
+    [pscustomobject]@{ Root = $root; Items = $items }
+}
+
+function Prepare-PendingPackSnapshot($Snapshot) {
+    if (-not $Snapshot) { return }
+    & git -C $repoRoot restore --source=HEAD --staged --worktree -- minecraft
+    if ($LASTEXITCODE -ne 0) { throw 'Could not temporarily clear local Packwiz changes.' }
+    foreach ($item in $Snapshot.Items) {
+        if (-not $item.Tracked -and $item.Exists -and (Test-Path -LiteralPath $item.Source -PathType Leaf)) {
+            Remove-Item -LiteralPath $item.Source -Force
+        }
+    }
+}
+
+function Ask-PendingPackConflict($Item) {
+    Write-Host "`n检测到 Packwiz 未提交冲突：$($Item.Relative)"
+    Write-Host "本地状态：$($Item.Status)"
+    Write-Host 'Y = 使用远程版本（放弃此文件的未提交内容）'
+    Write-Host 'N = 保留本地版本（继续保留此文件的未提交内容）'
+    while ($true) {
+        $answer = (Read-Host '请输入 Y 或 N').Trim().ToUpperInvariant()
+        if ($answer -eq 'Y') { return 'remote' }
+        if ($answer -eq 'N') { return 'local' }
+        Write-Host '请输入 Y 或 N。'
+    }
+}
+
+function Resolve-PendingPackConflicts($Snapshot, [string] $Base, [string] $Target) {
+    if (-not $Snapshot) { return }
+    foreach ($item in $Snapshot.Items) {
+        & git -C $repoRoot diff --quiet $Base $Target -- $item.GitPath
+        if ($LASTEXITCODE -eq 0) {
+            $item.Decision = 'local'
+            continue
+        }
+        if ($LASTEXITCODE -ne 1) { throw "Could not compare the remote Packwiz change: $($item.Relative)" }
+        $item.Decision = Ask-PendingPackConflict $item
+    }
+    foreach ($item in $Snapshot.Items) {
+        if ($item.Decision -ne 'local') { continue }
+        $destination = $item.Source
+        if ($item.Exists) {
+            $parent = Split-Path -Parent $destination
+            $null = New-Item -ItemType Directory -Path $parent -Force
+            Copy-Item -LiteralPath $item.Snapshot -Destination $destination -Force
+        } elseif (Test-Path -LiteralPath $destination -PathType Leaf) {
+            Remove-Item -LiteralPath $destination -Force
+        }
+    }
+}
+
+function Restore-PendingPackSnapshot($Snapshot) {
+    if (-not $Snapshot) { return }
+    foreach ($item in $Snapshot.Items) {
+        $destination = $item.Source
+        if ($item.Exists) {
+            $parent = Split-Path -Parent $destination
+            $null = New-Item -ItemType Directory -Path $parent -Force
+            Copy-Item -LiteralPath $item.Snapshot -Destination $destination -Force
+        } elseif (Test-Path -LiteralPath $destination -PathType Leaf) {
+            Remove-Item -LiteralPath $destination -Force
+        }
+    }
+}
+
+function Remove-PendingPackSnapshot($Snapshot) {
+    if (-not $Snapshot -or -not (Test-Path -LiteralPath $Snapshot.Root)) { return }
+    $resolvedRoot = (Resolve-Path -LiteralPath $Snapshot.Root).ProviderPath
+    $resolvedTemp = (Resolve-Path -LiteralPath ([IO.Path]::GetTempPath())).ProviderPath.TrimEnd('\') + '\'
+    if ($resolvedRoot.StartsWith($resolvedTemp, [StringComparison]::OrdinalIgnoreCase)) {
+        Remove-Item -LiteralPath $resolvedRoot -Recurse -Force
+    }
 }
 
 try {
@@ -98,21 +216,30 @@ try {
 } catch [IO.IOException] {
     throw 'A Packwiz sync is already running.'
 }
-$generatedBackup = $null
 $nextState = $null
+$pendingPackSnapshot = $null
+$pendingPackResolved = $false
 try {
     $pending = & git -C $repoRoot status --porcelain
     if ($LASTEXITCODE -ne 0) { throw 'Could not check the Packwiz checkout.' }
-    if ($pending -and $PublishOnly) { throw 'PublishOnly uses the committed pack. Commit or set aside changes before publishing.' }
+    $pendingPackPaths = @(Get-PendingPackPaths)
+    if ($pendingPackPaths -and $isPublish) {
+        throw 'PublishOnly uses the committed Packwiz project. Commit or set aside local minecraft changes first.'
+    }
     if ($pending) {
         $unmerged = & git -C $repoRoot ls-files --unmerged
         if ($LASTEXITCODE -ne 0) { throw 'Could not check for Git conflicts.' }
         if ($unmerged) { throw 'Resolve the Git conflicts before syncing.' }
-
+        if ($isPublish) { throw 'PublishOnly uses the committed pack. Commit or set aside changes before publishing.' }
+        Write-Warning 'The checkout has local changes outside minecraft/. Git will keep them unless a remote change overlaps.'
+    }
+    if ($pendingPackPaths) {
+        $pendingPackSnapshot = New-PendingPackSnapshot $pendingPackPaths
+        Prepare-PendingPackSnapshot $pendingPackSnapshot
     }
 
     $baseFile = $null
-    if (-not $PublishOnly) {
+    if (-not $isPublish) {
         $SourceRoot = (Resolve-Path -LiteralPath $SourceRoot).ProviderPath
         $sha = [Security.Cryptography.SHA256]::Create()
         try {
@@ -135,81 +262,44 @@ try {
 
     }
 
-    Write-Host 'Pulling the latest dev changes'
+    Write-Host 'Fetching the latest dev changes'
     Update-RemoteBranches
     $remoteDev = & git -C $repoRoot rev-parse --verify refs/remotes/origin/dev
     if ($LASTEXITCODE -ne 0) { throw 'The origin/dev branch was not found.' }
-    if (-not $PublishOnly) {
+    if (-not $isPublish) {
         $base = & git -C $repoRoot rev-parse --verify --end-of-options "${BaseRevision}^{commit}"
         if ($LASTEXITCODE -ne 0) { throw 'Cannot read the instance base commit. Pass -BaseRevision with the correct dev commit.' }
     }
-    if ($pending -and -not $PullOnly) {
-        $beforePull = & git -C $repoRoot rev-parse HEAD
-        if ($LASTEXITCODE -ne 0) { throw 'Could not read the local dev commit.' }
-        & git -C $repoRoot merge-base --is-ancestor $beforePull $remoteDev
-        if ($LASTEXITCODE -gt 1) { throw 'Could not compare local and remote dev history.' }
-        if ($LASTEXITCODE -eq 0 -and $beforePull -ne $remoteDev) {
-            # Packwiz regenerates these after merging. Keep a backup so a real
-            # conflict can restore both the staged and the unstaged index edits.
-            $generated = @('minecraft/index.toml')
-            $manifestDiff = @('diff', '--no-ext-diff', '--no-textconv', '--no-color', '--unified=0')
-            $manifest = 'minecraft/pack.toml'
-            $worktreePatch = & git -C $repoRoot @manifestDiff HEAD -- $manifest
-            if ($LASTEXITCODE -ne 0) { throw 'Could not check the working copy of pack.toml.' }
-            $stagedPatch = & git -C $repoRoot @manifestDiff --cached HEAD -- $manifest
-            if ($LASTEXITCODE -ne 0) { throw 'Could not check the staged pack.toml.' }
-            if ((Test-GeneratedPackHashOnly $worktreePatch) -and (Test-GeneratedPackHashOnly $stagedPatch)) {
-                $generated += $manifest
-            }
-            $generatedChanges = & git -C $repoRoot status --porcelain -- @generated
-            if ($LASTEXITCODE -ne 0) { throw 'Could not check for generated Packwiz index edits.' }
-            if ($generatedChanges) {
-                if ($generatedChanges | Where-Object { $_ -cnotmatch '^( M|M |MM) ' }) {
-                    throw 'The generated Packwiz files were added or removed. Restore or commit those files before pulling.'
-                }
-                $backupMessage = 'Packwiz index before pulling dev ' + [guid]::NewGuid().ToString('N')
-                & git -C $repoRoot stash push --quiet -m $backupMessage -- @generated
-                if ($LASTEXITCODE -ne 0) { throw 'Could not save a backup of the generated Packwiz index.' }
-                $generatedBackup = & git -C $repoRoot stash list --format=%H --fixed-strings "--grep=$backupMessage"
-                if ($LASTEXITCODE -ne 0 -or -not $generatedBackup) { throw 'Could not locate the Packwiz index backup in git stash.' }
-            }
-        }
-    }
     & git -C $repoRoot merge --ff-only --no-autostash $remoteDev
     if ($LASTEXITCODE -ne 0) {
-        if ($generatedBackup) {
-            $afterPull = & git -C $repoRoot rev-parse HEAD
-            if ($LASTEXITCODE -eq 0 -and $afterPull -eq $beforePull) {
-                # The stash also records other staged files. Restore only the paths
-                # we set aside, using the index and worktree snapshots separately.
-                & git -C $repoRoot restore "--source=${generatedBackup}^2" --staged -- @generated
-                $stagedRestored = $LASTEXITCODE -eq 0
-                & git -C $repoRoot restore "--source=$generatedBackup" --worktree -- @generated
-                if ($stagedRestored -and $LASTEXITCODE -eq 0) {
-                    Clear-GeneratedIndexBackup $generatedBackup
-                    $generatedBackup = $null
-                }
-            }
-        }
         throw "Could not fast-forward dev from origin/dev. Resolve the Git error shown above and retry. Nothing was pushed."
     }
 
-    if (-not $PublishOnly) {
+    if ($pendingPackSnapshot) {
+        Resolve-PendingPackConflicts $pendingPackSnapshot $BaseRevision $remoteDev
+    }
+
+    $remoteAdvanced = $false
+    if (-not $isPublish) {
         $pulled = $remoteDev
-        if (-not $PullOnly) {
+        if ($isPush) {
             $pulled = & git -C $repoRoot rev-parse HEAD
             if ($LASTEXITCODE -ne 0) { throw 'Could not read the pulled dev commit.' }
+            $remoteAdvanced = $remoteDev -ne $base
         }
         & git -C $repoRoot merge-base --is-ancestor $base $pulled
         if ($LASTEXITCODE -ne 0) { throw 'The instance base is not in the dev history. Supply the dev commit this instance was based on.' }
         $updateGame = Join-Path $PSScriptRoot 'UpdateGameFromDev.py'
         $options = @()
-        if ($PullOnly) { $options += '--pull-only' }
-        Write-Host "Synchronizing pack files and mods for $SourceRoot"
+        if ($isPull) { $options += '--pull-only' }
+        if ($isPush) { $options += '--push-only' }
+        $modeLabel = if ($isPull) { 'remote pack to game' } else { 'game changes to Packwiz' }
+        Write-Host "Synchronizing $modeLabel for $SourceRoot"
         & $python.Source $updateGame $repoRoot $SourceRoot $base $pulled --packwiz $packwizExe --state $stateFile --next-state $nextState @options
         if ($LASTEXITCODE -ne 0) { throw 'Could not synchronize the game and dev. No files were committed or pushed.' }
-        if ($PullOnly) {
+        if ($isPull) {
             Save-SyncState $pulled
+            $pendingPackResolved = $true
             Write-Host 'Game updated from dev. Nothing was pushed.'
             return
         }
@@ -229,23 +319,34 @@ try {
         & git -C $repoRoot add --renormalize -- minecraft
         if ($LASTEXITCODE -ne 0) { throw 'Could not recheck tracked Packwiz file contents.' }
         & git -C $repoRoot diff --cached --quiet -- minecraft
-        if ($LASTEXITCODE -eq 1) {
+        $packStageExit = $LASTEXITCODE
+        if ($packStageExit -eq 1) {
             & git -C $repoRoot commit --only -m 'Sync Mystic Star Arcane pack from the game instance' -- minecraft
             if ($LASTEXITCODE -ne 0) { throw 'Could not commit the Packwiz files.' }
-        } elseif ($LASTEXITCODE -ne 0) {
+        } elseif ($packStageExit -ne 0) {
             throw 'Could not check whether the Packwiz files changed.'
         } else {
-            Write-Host 'No Packwiz changes to commit.'
-        }
-        if ($generatedBackup) {
-            Clear-GeneratedIndexBackup $generatedBackup
-            $generatedBackup = $null
+            $revision = & git -C $repoRoot rev-parse HEAD
+            if ($LASTEXITCODE -ne 0) { throw 'Could not read the dev commit.' }
+            if ($baseFile -and -not ($isPush -and $remoteAdvanced)) {
+                Save-SyncState $revision
+            }
+            $pendingPackResolved = $true
+            Write-Host '没有需要提交或推送的更改。'
+            return
         }
     }
 
     $revision = & git -C $repoRoot rev-parse HEAD
     if ($LASTEXITCODE -ne 0) { throw 'Could not read the dev commit.' }
-    if ($baseFile) { Save-SyncState $revision }
+    if ($baseFile) {
+        if (-not ($isPush -and $remoteAdvanced)) {
+            Save-SyncState $revision
+        } else {
+            if ($nextState -and [IO.File]::Exists($nextState)) { [IO.File]::Delete($nextState) }
+            Write-Host 'Remote dev changed during this Push. The game was not hydrated from those remote files; run PullFromPackwiz before the next Push.'
+        }
+    }
     $trackedTools = & git -C $repoRoot ls-tree --name-only $revision -- tools/server
     if ($LASTEXITCODE -ne 0 -or $trackedTools) { throw 'The dev commit must exclude the local tools/server directory.' }
 
@@ -301,6 +402,7 @@ try {
         Write-Host 'Pushing dev and Server to origin'
         & git -C $repoRoot @pushOptions push --atomic origin "${revision}:refs/heads/dev" "${serverCommit}:refs/heads/Server"
         if ($LASTEXITCODE -ne 0) { throw 'Push failed. The local dev commit is saved. Run the sync again after resolving the Git error above.' }
+        $pendingPackResolved = $true
         Write-Host 'Push complete.'
     } finally {
         $resolvedBuildRoot = (Resolve-Path -LiteralPath $buildRoot).ProviderPath
@@ -310,6 +412,15 @@ try {
     }
 } finally {
     if ($nextState -and [IO.File]::Exists($nextState)) { [IO.File]::Delete($nextState) }
-    if ($generatedBackup) { Write-Warning "The previous Packwiz index is backed up in git stash: $generatedBackup" }
+    if ($pendingPackSnapshot) {
+        if (-not $pendingPackResolved) {
+            try {
+                Restore-PendingPackSnapshot $pendingPackSnapshot
+            } catch {
+                Write-Warning "恢复本地 Packwiz 未提交文件失败：$($_.Exception.Message)"
+            }
+        }
+        Remove-PendingPackSnapshot $pendingPackSnapshot
+    }
     $syncLock.Dispose()
 }

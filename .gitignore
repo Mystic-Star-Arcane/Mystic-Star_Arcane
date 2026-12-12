@@ -28,3 +28,4 @@ Thumbs.db
 /minecraft/mods/*create-1.21.1-6.0.10.jar.meta
 
 /tools/server/
+/tools/__pycache__/

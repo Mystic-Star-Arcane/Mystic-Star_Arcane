@@ -21,6 +21,15 @@ import zipfile
 GAME_DIRS = {"agents", "config", "fontfiles", "groovy", "patchouli_books", "resourcepacks", "resources", "scripts"}
 EXCLUDED_CONFIG = {"cleanroom_load_timings.dat", "customloadingscreen_timings.nbt", "relauncher.json",
                    "stellarcore_*_cache_*.dat", "tconstruct_oredictcache.dat"}
+# These configuration files are intentionally local-only.  They are removed
+# from the Packwiz project and must not be re-added by a later Push.
+EXCLUDED_CONFIG_PATHS = {
+    "appliedenergistics2/customrecipes.cfg",
+    "appliedenergistics2/items.csv",
+    "jei/jei.cfg",
+    "jei/worldsettings.cfg",
+    "teamreborn/configdata.nbt",
+}
 # These specific fields are rewritten by the game or contain a player's current search text.
 PROPERTIES_STAMP = rb"(?m)^#(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun) [A-Za-z]{3} \d{2} \d{2}:\d{2}:\d{2} [^\r\n ]+ \d{4}(?:\r?\n|$)"
 VOLATILE_CONFIG = {
@@ -95,8 +104,11 @@ def pack_file(name):
     if (root in EXCLUDED_ROOT or root.startswith((".", "opencomputersmod-1.8.9a-"))
             or name.casefold().rsplit("/", 1)[-1] in {".ds_store", "thumbs.db"}):
         return False
-    if root == "config" and any(fnmatchcase(tail.rsplit("/", 1)[-1], p) for p in EXCLUDED_CONFIG):
-        return False
+    if root == "config":
+        config_name = tail.casefold()
+        filename = config_name.rsplit("/", 1)[-1]
+        if config_name in EXCLUDED_CONFIG_PATHS or any(fnmatchcase(filename, p.casefold()) for p in EXCLUDED_CONFIG):
+            return False
     if root != "mods":
         return True
     if tail.endswith(".pw.toml") and "/" not in tail:
@@ -476,6 +488,31 @@ class Sync:
         finally:
             staged.unlink(missing_ok=True)
 
+    @staticmethod
+    def conflict_version(entry):
+        if entry is None:
+            return "不存在"
+        if entry.game.startswith(MODS):
+            return mod_version(entry)
+        return f"{entry.game} ({entry.algorithm}:{entry.digest[:12]})"
+
+    def ask_conflict(self, before, actual, after):
+        """Ask which side wins one conflict and return True for the remote side."""
+        print("\n检测到同步冲突：", flush=True)
+        print(f"  基准：{self.conflict_version(before)}", flush=True)
+        print(f"  本地：{self.conflict_version(actual)}", flush=True)
+        print(f"  远程：{self.conflict_version(after)}", flush=True)
+        print("  Y = 使用远程版本", flush=True)
+        print("  N = 保留本地版本", flush=True)
+        while True:
+            try:
+                answer = input("请输入 Y 或 N：").strip().upper()
+            except EOFError as error:
+                raise ValueError("无法读取冲突选择。请在可交互的命令窗口中运行同步脚本。") from error
+            if answer in {"Y", "N"}:
+                return answer == "Y"
+            print("请输入 Y 或 N。", flush=True)
+
     def run(self):
         committed_base = self.git_tree(self.args.base)
         committed_target = committed_base if self.args.base == self.args.target else self.git_tree(self.args.target)
@@ -501,6 +538,11 @@ class Sync:
 
         for key in sorted(base.keys() | target.keys() | local.keys()):
             before, after, disk = base.get(key), target.get(key), local.get(key)
+            if self.args.push_only and not disk and unobserved(key, before):
+                # A first Push must not interpret files the instance has never
+                # observed as deletions, and it must never hydrate them from
+                # the remote pack.
+                continue
             if not disk and unobserved(key, before):
                 # An instance that has never seen this file cannot have deleted it.
                 # Fill required files in both modes, even when dev did not change them.
@@ -511,25 +553,50 @@ class Sync:
                         pull.append((None, after))
                 continue
             actual = disk.entry if disk else None
+            if self.args.push_only:
+                # Push mode treats the game instance as the only source of
+                # changes.  Remote edits already present in the Packwiz
+                # worktree are left there and are never copied back into the
+                # game.  A remote edit conflicts only when the game changed
+                # the same entry to a different payload.
+                if payload(actual) == payload(before) or payload(actual) == payload(after):
+                    continue
+                if payload(after) == payload(before):
+                    push.append((after, actual))
+                elif before is None and after is not None and actual is None:
+                    # A remote-only addition is not a local deletion: this
+                    # instance has not pulled that file yet.
+                    continue
+                else:
+                    conflicts.append((before, actual, after, disk))
+                continue
             if payload(actual) == payload(after):
                 continue
             if payload(actual) == payload(before):
                 pull.append((disk, after))
             elif payload(after) == payload(before):
                 if self.args.pull_only:
-                    kept.append((after, actual))
+                    kept.append((before, after, actual))
                 else:
                     push.append((after, actual))
             else:
-                files = {entry.game for entry in (before, after, actual) if entry}
-                if any(name.startswith(MODS) for name in files):
-                    conflicts.append(f"mod (base / game / dev): {mod_version(before)} / {mod_version(actual)} / {mod_version(after)}")
-                else:
-                    conflicts.append(" / ".join(sorted(files)))
+                conflicts.append((before, actual, after, disk))
 
-        if conflicts:
-            raise ValueError("Both the game and dev changed these files:\n  " + "\n  ".join(conflicts)
-                             + "\nReconcile your copy with the pulled pack and retry. No game or pack files were written.")
+        for before, actual, after, disk in conflicts:
+            use_remote = self.ask_conflict(before, actual, after)
+            if self.args.pull_only:
+                if use_remote:
+                    pull.append((disk, after))
+                else:
+                    kept.append((before, after, actual))
+            elif self.args.push_only:
+                if use_remote:
+                    # Push mode never writes remote files back to the game.
+                    # Keeping the remote side leaves the game change
+                    # unpublished for the user to reconcile later.
+                    kept.append((before, after, actual))
+                else:
+                    push.append((after, actual))
 
         self.preflight(workspace, pull, push)
         downloads = self.download([incoming for _, incoming in pull if incoming and incoming.metadata])
@@ -570,12 +637,14 @@ class Sync:
                 old_path.unlink()
             if (incoming or disk.entry).game.startswith(MODS):
                 print(f"Update game mod: {mod_version(disk.entry if disk else None)} -> {mod_version(incoming)}")
-        print(f"Game files updated: {len(pull)}. Game changes copied to Packwiz: {len(push)}.")
+        print(f"游戏文件已更新：{len(pull)}；写入 Packwiz：{len(push)}。", flush=True)
         if kept:
-            for before, actual in kept:
-                if (actual or before).game.startswith(MODS):
-                    print(f"Local mod change kept: {mod_version(before)} -> {mod_version(actual)}")
-            print(f"Local changes kept without publishing: {len(kept)}.")
+            print(f"按选择保留的变更：{len(kept)} 项。", flush=True)
+        if not pull and not push:
+            if kept:
+                print("没有需要写入的更改；已按选择保留现有内容。", flush=True)
+            else:
+                print("没有检测到任何需要同步的更改。", flush=True)
         self.args.next_state.write_text(json.dumps({"revision": self.args.target, "omitted": sorted(omitted)}),
                                         encoding="utf-8")
 
@@ -661,17 +730,23 @@ def main():
     parser.add_argument("--state", required=True, type=Path)
     parser.add_argument("--next-state", required=True, type=Path)
     parser.add_argument("--pull-only", action="store_true")
+    parser.add_argument("--push-only", action="store_true")
     args = parser.parse_args()
     try:
         with tempfile.TemporaryDirectory(prefix="packwiz-sync-") as temp:
             Sync(args, Path(temp).resolve(strict=True)).run()
     except (OSError, ValueError, KeyError, subprocess.SubprocessError, zipfile.BadZipFile) as error:
-        print(f"Packwiz sync stopped: {error}", file=sys.stderr)
+        print(f"同步已停止：{error}", file=sys.stderr)
         return 1
     return 0
 
 
 if __name__ == "__main__":
-    sys.stdout.reconfigure(errors="backslashreplace")
-    sys.stderr.reconfigure(errors="backslashreplace")
+    # The CMD launchers switch the console to UTF-8.  Reconfigure all three
+    # streams so Chinese prompts and answers work in Windows PowerShell/cmd.
+    for stream in (sys.stdin, sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except (AttributeError, ValueError):
+            pass
     sys.exit(main())
