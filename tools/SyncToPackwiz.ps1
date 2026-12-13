@@ -395,7 +395,7 @@ try {
         }
         $serverCommit = $serverParent
         if ($serverTree -ne $previousTree) {
-            $serverCommit = & git -C $repoRoot commit-tree $serverTree @parents -m "Generate server pack from dev $($revision.Substring(0, 12))"
+            $serverCommit = & git -C $repoRoot commit-tree $serverTree @parents -m "根据 dev 提交 $($revision.Substring(0, 12)) 生成服务端整合包"
             if ($LASTEXITCODE -ne 0) { throw '无法提交生成的服务端整合包。' }
         }
 
