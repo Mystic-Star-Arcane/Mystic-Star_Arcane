@@ -5926,7 +5926,7 @@ hash = "6e549c74420ef1329f44185a3d4ffbe1ef8e9b0e66c798e515bf43f7e34b0442"
 
 [[files]]
 file = "config/omniwand.cfg"
-hash = "7cb4ab1e4745bbbfd23c592fe861a76bb7d0d206ae8025fe4ccdfc02adf3beda"
+hash = "bec5553a8373090a844d4b9023b2f125071321f14fab6e742974b7ac22fac8a2"
 
 [[files]]
 file = "config/opencomputers/default.recipes"
@@ -11975,7 +11975,7 @@ hash = "012a71cc38754ab45cdbe579232d018b7f235fc6c60c290c81ae678673967112"
 
 [[files]]
 file = "scripts/Misc/Tooptips.zs"
-hash = "3f0d51b843bfeed9e1fd076c95d3c4dcbedda70119b0418e8330dc8cccdffc59"
+hash = "3b6b5caed8df196ce7a5c7741c2b72872670ad20379f30e5e6186824a2334de1"
 
 [[files]]
 file = "scripts/Misc/Tweaker.zs"

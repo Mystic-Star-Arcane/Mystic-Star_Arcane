@@ -191,7 +191,9 @@ val wand as IItemStack[] =[
     <contenttweaker:void_teleporter>,
     <mekanism_advanced_configuration_card:advanced_configuration_card>,
     <cogworkbridge:wrench>,
-    <toilet_logistics:toilet_plunger>
+    <toilet_logistics:toilet_plunger>,
+    <resourcefulbees:beepedia>,
+    <resourcefulbees:beepedia_creative>,
 
 ];
 
@@ -398,6 +400,8 @@ for item in ae2Parts128 {
 <contenttweaker:ultimate_compressedobsidian>.addTooltip("§5提供 720 单位黑曜石灌注");
 
 <arcane_core:atuo_scribing_tools:*>.addTooltip("消耗耐久自动获得研究点");
+
+<opencomputers:cable>.addTooltip("可以连接算力设备");
 //---------------------------------------------------------------ban---------------------------------------------------------------
     //已禁用
 val yjy as IItemStack[] = [
