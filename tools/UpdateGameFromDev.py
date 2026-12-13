@@ -1,4 +1,4 @@
-"""Synchronize the Packwiz release files and a local Minecraft instance."""
+"""同步 Packwiz 发布文件与本地 Minecraft 游戏实例。"""
 
 import argparse
 from dataclasses import dataclass, replace
@@ -76,10 +76,10 @@ def safe_path(root, name):
     if any(not p or p in {".", ".."} or p.endswith((" ", "."))
            or re.search(r'[\x00-\x1f\\:<>"|?*]', p)
            or re.fullmatch(r"(?i:CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])(?:\..*)?", p) for p in parts):
-        raise ValueError(f"Unsafe pack path: {name!r}")
+        raise ValueError(f"Packwiz 路径不安全：{name!r}")
     path = root.joinpath(*parts)
     if path.is_symlink() or path.resolve() != path:
-        raise ValueError(f"Cannot sync through a link: {path}")
+        raise ValueError(f"不能通过链接同步文件：{path}")
     return path
 
 
@@ -122,7 +122,7 @@ def put_once(entries, key, entry):
         before = entries[key]
         left = before.path.name if isinstance(before, Installed) else before.game
         right = entry.path.name if isinstance(entry, Installed) else entry.game
-        raise ValueError(f"Duplicate pack or game entry: {left} / {right}")
+        raise ValueError(f"Packwiz 与游戏中存在重复条目：{left} / {right}")
     entries[key] = entry
 
 
@@ -157,7 +157,7 @@ class Sync:
 
     def hash_file(self, path, algorithms):
         if not path.is_file() or path.is_symlink() or path.resolve() != path:
-            raise ValueError(f"Expected a regular file: {path}")
+            raise ValueError(f"需要普通文件：{path}")
         stats = path.stat()
         cached = self.hashes.setdefault((path, stats.st_size, stats.st_mtime_ns), {})
         wanted = {}
@@ -212,12 +212,12 @@ class Sync:
         mod = tomllib.loads(data.decode("utf-8-sig"))
         filename = mod["filename"]
         if not filename.casefold().endswith(".jar") or "/" in filename:
-            raise ValueError(f"Expected a JAR filename in {name}: {filename!r}")
+            raise ValueError(f"{name} 中的 JAR 文件名无效：{filename!r}")
         download = mod["download"]
         algorithm, digest = download["hash-format"].lower(), download["hash"].lower()
         check = hashlib.new(algorithm)
         if not re.fullmatch(rf"[0-9a-f]{{{check.digest_size * 2}}}", digest):
-            raise ValueError(f"Invalid {algorithm} hash in {name}")
+            raise ValueError(f"{name} 中的 {algorithm} 哈希值无效")
         key = "pin:" + name.casefold()
         for site in ("curseforge", "modrinth", "github"):
             project = mod.get("update", {}).get(site, {}).get("project-id")
@@ -236,7 +236,7 @@ class Sync:
             name = raw_name.decode("utf-8").removeprefix("minecraft/")
             if pack_file(name):
                 if mode not in {"100644", "100755"}:
-                    raise ValueError(f"Cannot sync a non-regular pack file: {name}")
+                    raise ValueError(f"不能同步非普通 Packwiz 文件：{name}")
                 entries[name] = oid
         pins = [oid for name, oid in entries.items() if name.startswith(MODS) and name.endswith(".pw.toml")]
         pin_data = {}
@@ -310,7 +310,7 @@ class Sync:
                     continue
                 name = entry.game.casefold()
                 if name in names:
-                    raise ValueError(f"Two pack mods have the same filename: {entry.game}")
+                    raise ValueError(f"两个 Packwiz 模组使用了相同文件名：{entry.game}")
                 names.add(name)
                 by_name.setdefault(name, {})[key] = entry
                 by_content.setdefault((entry.algorithm, entry.digest), {}).setdefault(key, []).append(entry)
@@ -321,7 +321,7 @@ class Sync:
         if self.args.pull_only and not mod_dir.exists():
             return
         if not mod_dir.is_dir():
-            raise ValueError(f"Game mods directory not found: {mod_dir}")
+            raise ValueError(f"找不到游戏 mods 目录：{mod_dir}")
         unknown = []
         for path in sorted(mod_dir.iterdir()):
             name = path.name.casefold()
@@ -338,7 +338,7 @@ class Sync:
                      for key, candidates in identities.items()}
             matches = {key: candidates for key, candidates in exact.items() if candidates} or identities
             if len(matches) > 1:
-                raise ValueError(f"Cannot match this JAR to a single pack mod: {path.name}")
+                raise ValueError(f"无法将此 JAR 唯一匹配到 Packwiz 模组：{path.name}")
             if matches:
                 key, candidates = next(iter(matches.items()))
                 entry = target[key] if target.get(key) in candidates else candidates[0]
@@ -354,7 +354,7 @@ class Sync:
             raw_ancestor = next((e for e in (target.get(key), base.get(key)) if e and not e.metadata), None)
             if disabled:
                 if expected or raw_ancestor:
-                    raise ValueError(f"Disabled JAR differs from the pack: {path.name}. Enable or reconcile it before syncing.")
+                    raise ValueError(f"已禁用的 JAR 与 Packwiz 不一致：{path.name}。请先启用它或处理差异，再同步。")
                 continue
             if raw_ancestor:
                 # Keep the existing storage folder; use the new filename for renamed versions.
@@ -373,7 +373,7 @@ class Sync:
                     key, entry = discovered[path]
                 if expected and key not in expected:
                     if path in discovered or len(expected) != 1:
-                        raise ValueError(f"Cannot tell which pack mod {path.name} replaces.")
+                        raise ValueError(f"无法判断 {path.name} 要替换哪个 Packwiz 模组。")
                     key = next(iter(expected))
                 put_once(result, key, Installed(entry, path))
 
@@ -391,7 +391,7 @@ class Sync:
         folder = self.mod_workspace("detect")
         for _, _, path, _ in unknown:
             shutil.copyfile(path, folder / "mods" / path.name)
-        print(f"Checking {len(unknown)} new or replaced JARs against CurseForge...", flush=True)
+        print(f"正在使用 CurseForge 检查 {len(unknown)} 个新增或替换的 JAR……", flush=True)
         command = [self.args.packwiz, "curseforge", "detect", "--yes"]
         detection = subprocess.run(command, cwd=folder, timeout=300, stdin=subprocess.DEVNULL,
                                    stdout=subprocess.PIPE, stderr=subprocess.STDOUT, encoding="utf-8", errors="replace")
@@ -401,7 +401,7 @@ class Sync:
         no_matches = ("Successfully matched 0 files" in detection.stdout
                       and "invalid response status: 400 Bad Request" in detection.stdout)
         if no_matches:
-            print("No matching CurseForge files. Keeping these JARs as local mods.", flush=True)
+            print("没有匹配到 CurseForge 文件；这些 JAR 将保留为本地模组。", flush=True)
         else:
             print(detection.stdout.rstrip(), flush=True)
             detection.check_returncode()
@@ -416,11 +416,11 @@ class Sync:
             candidates = [p for _, _, p, _ in unknown
                           if self.hash_file(p, [entry.algorithm])[entry.algorithm] == entry.digest]
             if len(candidates) != 1 or candidates[0] in discovered:
-                raise ValueError(f"CurseForge detection did not identify one exact JAR for {entry.game}")
+                raise ValueError(f"CurseForge 检测没有为 {entry.game} 找到唯一且精确的 JAR")
             discovered[candidates[0]] = (key, entry)
         for _, _, path, _ in unknown:
             if path not in discovered and not (folder / "mods" / path.name).exists():
-                raise ValueError(f"CurseForge detection did not keep an exact pin for {path.name}. Keep only one version per mod.")
+                raise ValueError(f"CurseForge 检测没有为 {path.name} 保留精确下载项；每个模组只能保留一个版本。")
         return discovered
 
     def packwiz(self, folder, *args):
@@ -429,7 +429,7 @@ class Sync:
     def download(self, entries):
         if not entries:
             return {}
-        print(f"Downloading {len(entries)} pinned mod JARs...", flush=True)
+        print(f"正在下载 {len(entries)} 个已固定版本的模组 JAR……", flush=True)
         folder = self.mod_workspace("download")
         for i, entry in enumerate(entries):
             (folder / "mods" / f"{i}.pw.toml").write_bytes(self.data(entry.source))
@@ -437,8 +437,8 @@ class Sync:
         try:
             self.packwiz(folder, "modrinth", "export", "--yes", "--restrictDomains=false", "-o", str(archive))
         except subprocess.CalledProcessError as error:
-            raise ValueError("Packwiz could not download the pinned mods. If it listed manual downloads above, "
-                             "place those exact JARs in the game's mods folder and retry.") from error
+            raise ValueError("Packwiz 无法下载已固定版本的模组。如果上方列出了手动下载地址，"
+                             "请将对应的精确 JAR 放入游戏的 mods 目录后重试。") from error
         files = {}
         with zipfile.ZipFile(archive) as exported:
             names = set(exported.namelist())
@@ -461,8 +461,8 @@ class Sync:
                         if self.hash_file(file, [entry.algorithm])[entry.algorithm] == entry.digest:
                             break
                 if not file.exists() or self.hash_file(file, [entry.algorithm])[entry.algorithm] != entry.digest:
-                    raise ValueError(f"Could not download the exact pinned JAR: {entry.game}. "
-                                     "Download that version manually to the game instance and retry.")
+                    raise ValueError(f"无法下载精确的固定版本 JAR：{entry.game}。"
+                                     "请将该版本手动下载到游戏实例后重试。")
                 files[entry.game.casefold()] = file
         return files
 
@@ -605,12 +605,12 @@ class Sync:
         self.hashes.clear()
         for disk, _ in pull:
             if disk and self.hash_file(disk.path, [disk.entry.algorithm])[disk.entry.algorithm] != disk.entry.digest:
-                raise ValueError(f"Game file changed while syncing: {disk.path}")
+                raise ValueError(f"同步期间游戏文件发生变化：{disk.path}")
         for old, new in push:
             for entry in (old, new):
                 if entry and isinstance(entry.source, Path) and not entry.metadata:
                     if self.hash_file(entry.source, [entry.algorithm])[entry.algorithm] != entry.digest:
-                        raise ValueError(f"Source file changed while syncing: {entry.source}")
+                        raise ValueError(f"同步期间源文件发生变化：{entry.source}")
         retained = {new.pack.casefold() for _, new in push if new}
         for old, new in push:
             if new:
@@ -618,9 +618,9 @@ class Sync:
             if old and old.pack.casefold() not in retained:
                 safe_path(self.pack, old.pack).unlink()
             if (new or old).game.startswith(MODS):
-                print(f"Copy mod to Packwiz: {mod_version(old)} -> {mod_version(new)}")
+                print(f"复制模组到 Packwiz：{mod_version(old)} -> {mod_version(new)}")
             else:
-                print(f"{'Copy file to' if new else 'Remove file from'} Packwiz: {(new or old).pack}")
+                print(f"{'复制文件到' if new else '从 Packwiz 删除文件'}：{(new or old).pack}")
         for disk, incoming in pull:
             old_path = disk.path if disk else None
             if incoming:
@@ -636,7 +636,7 @@ class Sync:
             if old_path:
                 old_path.unlink()
             if (incoming or disk.entry).game.startswith(MODS):
-                print(f"Update game mod: {mod_version(disk.entry if disk else None)} -> {mod_version(incoming)}")
+                print(f"更新游戏模组：{mod_version(disk.entry if disk else None)} -> {mod_version(incoming)}")
         print(f"游戏文件已更新：{len(pull)}；写入 Packwiz：{len(push)}。", flush=True)
         if kept:
             print(f"按选择保留的变更：{len(kept)} 项。", flush=True)
@@ -659,12 +659,12 @@ class Sync:
         for _, new in push:
             if new:
                 if new.pack.casefold() in pack_names or new.game.startswith(MODS) and name_key(new) in pack_mods:
-                    raise ValueError(f"This game change would overwrite another pack file: {new.pack}")
+                    raise ValueError(f"这项游戏更改会覆盖另一个 Packwiz 文件：{new.pack}")
                 safe_path(self.pack, new.pack)
                 if new.game.startswith(MODS):
                     pack_mods[name_key(new)] = new
                     if not new.metadata and new.source.stat().st_size > 100 * 1024 * 1024:
-                        raise ValueError(f"{new.game} exceeds GitHub's limit for bundled JARs. Use a Packwiz download pin.")
+                        raise ValueError(f"{new.game} 超过 GitHub 对内置 JAR 的大小限制；请改用 Packwiz 下载项。")
                 pack_names[new.pack.casefold()] = new
                 new_paths.append("minecraft/" + new.pack)
         if new_paths:
@@ -674,15 +674,15 @@ class Sync:
                 ignored.check_returncode()
             if ignored.stdout:
                 names = ignored.stdout.decode("utf-8").rstrip("\0").replace("\0", "\n  ")
-                raise ValueError(f"Git ignores these game files; move them out of the release folders or adjust the ignore rules:\n  {names}")
+                raise ValueError(f"Git 忽略了以下游戏文件；请将它们移出发布目录，或调整忽略规则：\n  {names}")
         for disk, incoming in pull:
             if incoming:
                 path = safe_path(self.instance, incoming.game)
                 if path.exists() and (not disk or path != disk.path):
-                    raise ValueError(f"An existing game file blocks the incoming update: {incoming.game}")
+                    raise ValueError(f"现有游戏文件阻止了更新：{incoming.game}")
                 if path.with_name(path.name + ".disabled").is_file() and (
                         not disk or path.with_name(path.name + ".disabled") != disk.path):
-                    raise ValueError(f"An existing disabled game file blocks the incoming update: {incoming.game}")
+                    raise ValueError(f"现有的已禁用游戏文件阻止了更新：{incoming.game}")
 
 
 def align_names(base, target):
@@ -713,7 +713,7 @@ def name_key(entry):
 
 
 def mod_version(entry):
-    return f"{entry.game} ({entry.algorithm}:{entry.digest[:12]})" if entry else "absent"
+    return f"{entry.game} ({entry.algorithm}:{entry.digest[:12]})" if entry else "不存在"
 
 
 def payload(entry):

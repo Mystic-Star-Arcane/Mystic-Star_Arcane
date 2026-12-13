@@ -1,4 +1,4 @@
-[CmdletBinding()]
+﻿[CmdletBinding()]
 param(
     [Parameter(Mandatory = $true)]
     [string] $SourceRoot,
@@ -9,7 +9,7 @@ param(
 $ErrorActionPreference = 'Stop'
 $core = Join-Path $PSScriptRoot 'SyncToPackwiz.ps1'
 if (-not (Test-Path -LiteralPath $core -PathType Leaf)) {
-    throw "Packwiz sync core not found: $core"
+    throw "找不到 Packwiz 同步核心脚本：$core"
 }
 
 $args = @{

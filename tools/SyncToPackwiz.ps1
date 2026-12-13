@@ -1,4 +1,4 @@
-[CmdletBinding()]
+﻿[CmdletBinding()]
 param(
     [string] $SourceRoot,
 
@@ -25,7 +25,7 @@ $env:PYTHONUTF8 = '1'
 $modeCount = @($PullOnly.IsPresent, $PushOnly.IsPresent, $PublishOnly.IsPresent) | Where-Object { $_ }
 $modeCount = @($modeCount).Count
 if ($modeCount -ne 1) {
-    throw 'Choose exactly one mode: -PullOnly, -PushOnly, or -PublishOnly.'
+    throw '请选择且只能选择一种模式：-PullOnly、-PushOnly 或 -PublishOnly。'
 }
 $isPull = $PullOnly.IsPresent
 $isPush = $PushOnly.IsPresent
@@ -33,24 +33,24 @@ $isPublish = $PublishOnly.IsPresent
 $repoRoot = Split-Path -Parent $PSScriptRoot
 $packRoot = Join-Path $repoRoot 'minecraft'
 if (-not (Test-Path -LiteralPath (Join-Path $packRoot 'pack.toml') -PathType Leaf)) {
-    throw "Packwiz project not found: $packRoot"
+    throw "找不到 Packwiz 项目：$packRoot"
 }
 if (-not $isPublish -and [string]::IsNullOrWhiteSpace($SourceRoot)) {
-    throw 'SourceRoot is required for Pull and Push modes.'
+    throw '拉取和推送模式必须提供游戏目录。'
 }
 if (-not $isPublish -and -not (Test-Path -LiteralPath $SourceRoot -PathType Container)) {
-    throw "Game instance directory not found: $SourceRoot"
+    throw "找不到游戏实例目录：$SourceRoot"
 }
 if ($isPush -and -not (Test-Path -LiteralPath (Join-Path $SourceRoot 'mods') -PathType Container)) {
-    throw "Expected instance mods directory not found: $SourceRoot"
+    throw "找不到游戏实例的 mods 目录：$SourceRoot"
 }
 
 $serverBuilder = Join-Path $PSScriptRoot 'server\build.py'
 if (($isPush -or $isPublish) -and -not (Test-Path -LiteralPath $serverBuilder -PathType Leaf)) {
-    throw "Local server builder not found: $serverBuilder - Pull mode does not require server generation."
+    throw "找不到本地服务端构建脚本：$serverBuilder。拉取模式不需要生成服务端。"
 }
 $python = Get-Command python.exe -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1
-if (-not $python) { throw 'Python 3.11 or newer is required to sync the Packwiz project.' }
+if (-not $python) { throw '同步 Packwiz 项目需要 Python 3.11 或更高版本。' }
 
 $packwiz = Get-Command packwiz -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1
 $packwizExe = if ($packwiz) { $packwiz.Source } else {
@@ -61,14 +61,14 @@ $packwizExe = if ($packwiz) { $packwiz.Source } else {
     )
     $candidates | Where-Object { Test-Path -LiteralPath $_ -PathType Leaf } | Select-Object -First 1
 }
-if (-not $packwizExe) { throw 'Packwiz was not found. Install it or add it to PATH.' }
+if (-not $packwizExe) { throw '找不到 packwiz.exe。请安装 Packwiz，或将其加入 PATH。' }
 
 $repoBranch = & git -C $repoRoot branch --show-current
-if ($LASTEXITCODE -ne 0 -or $repoBranch -ne 'dev') { throw 'The Packwiz repository must be on the dev branch.' }
+if ($LASTEXITCODE -ne 0 -or $repoBranch -ne 'dev') { throw 'Packwiz 仓库必须位于 dev 分支。' }
 $remote = & git -C $repoRoot remote get-url --push origin
-if ($LASTEXITCODE -ne 0) { throw 'Set the origin remote before publishing.' }
+if ($LASTEXITCODE -ne 0) { throw '请先设置 origin 远程仓库。' }
 $gitDir = & git -C $repoRoot rev-parse --absolute-git-dir
-if ($LASTEXITCODE -ne 0) { throw 'Could not locate the Git directory.' }
+if ($LASTEXITCODE -ne 0) { throw '无法定位 Git 目录。' }
 
 $pushOptions = @('-c', 'http.lowSpeedLimit=1', '-c', 'http.lowSpeedTime=30')
 if ($remote -match '^https?://' -and -not ($env:HTTPS_PROXY -or $env:HTTP_PROXY -or $env:ALL_PROXY)) {
@@ -94,14 +94,14 @@ function Save-SyncState([string] $Revision) {
 
 function Update-RemoteBranches {
     & git -C $repoRoot @pushOptions fetch --no-tags --prune origin
-    if ($LASTEXITCODE -ne 0) { throw 'Could not fetch origin. Check the network or Git proxy and retry.' }
+    if ($LASTEXITCODE -ne 0) { throw '无法拉取 origin。请检查网络或 Git 代理后重试。' }
 }
 
 function Get-PendingPackPaths {
     $tracked = @(& git -C $repoRoot -c core.quotePath=false diff --name-only HEAD -- minecraft)
-    if ($LASTEXITCODE -ne 0) { throw 'Could not list local Packwiz changes.' }
+    if ($LASTEXITCODE -ne 0) { throw '无法列出本地 Packwiz 更改。' }
     $untracked = @(& git -C $repoRoot -c core.quotePath=false ls-files --others --exclude-standard -- minecraft)
-    if ($LASTEXITCODE -ne 0) { throw 'Could not list untracked Packwiz files.' }
+    if ($LASTEXITCODE -ne 0) { throw '无法列出未跟踪的 Packwiz 文件。' }
     @($tracked + $untracked) |
         Where-Object { $_ -and $_ -like 'minecraft/*' } |
         Sort-Object -Unique
@@ -143,7 +143,7 @@ function New-PendingPackSnapshot([string[]] $Paths) {
 function Prepare-PendingPackSnapshot($Snapshot) {
     if (-not $Snapshot) { return }
     & git -C $repoRoot restore --source=HEAD --staged --worktree -- minecraft
-    if ($LASTEXITCODE -ne 0) { throw 'Could not temporarily clear local Packwiz changes.' }
+    if ($LASTEXITCODE -ne 0) { throw '无法暂时清理本地 Packwiz 更改。' }
     foreach ($item in $Snapshot.Items) {
         if (-not $item.Tracked -and $item.Exists -and (Test-Path -LiteralPath $item.Source -PathType Leaf)) {
             Remove-Item -LiteralPath $item.Source -Force
@@ -172,7 +172,7 @@ function Resolve-PendingPackConflicts($Snapshot, [string] $Base, [string] $Targe
             $item.Decision = 'local'
             continue
         }
-        if ($LASTEXITCODE -ne 1) { throw "Could not compare the remote Packwiz change: $($item.Relative)" }
+        if ($LASTEXITCODE -ne 1) { throw "无法比较远程 Packwiz 更改：$($item.Relative)" }
         $item.Decision = Ask-PendingPackConflict $item
     }
     foreach ($item in $Snapshot.Items) {
@@ -214,24 +214,24 @@ function Remove-PendingPackSnapshot($Snapshot) {
 try {
     $syncLock = [IO.File]::Open((Join-Path $gitDir 'sync-to-packwiz.lock'), 'OpenOrCreate', 'ReadWrite', 'None')
 } catch [IO.IOException] {
-    throw 'A Packwiz sync is already running.'
+    throw '已有一个 Packwiz 同步任务正在运行。'
 }
 $nextState = $null
 $pendingPackSnapshot = $null
 $pendingPackResolved = $false
 try {
     $pending = & git -C $repoRoot status --porcelain
-    if ($LASTEXITCODE -ne 0) { throw 'Could not check the Packwiz checkout.' }
+    if ($LASTEXITCODE -ne 0) { throw '无法检查 Packwiz 工作区。' }
     $pendingPackPaths = @(Get-PendingPackPaths)
     if ($pendingPackPaths -and $isPublish) {
-        throw 'PublishOnly uses the committed Packwiz project. Commit or set aside local minecraft changes first.'
+        throw '发布模式只使用已提交的 Packwiz 项目。请先提交或暂存本地 minecraft 更改。'
     }
     if ($pending) {
         $unmerged = & git -C $repoRoot ls-files --unmerged
-        if ($LASTEXITCODE -ne 0) { throw 'Could not check for Git conflicts.' }
-        if ($unmerged) { throw 'Resolve the Git conflicts before syncing.' }
-        if ($isPublish) { throw 'PublishOnly uses the committed pack. Commit or set aside changes before publishing.' }
-        Write-Warning 'The checkout has local changes outside minecraft/. Git will keep them unless a remote change overlaps.'
+        if ($LASTEXITCODE -ne 0) { throw '无法检查 Git 冲突。' }
+        if ($unmerged) { throw '请先解决 Git 冲突，再进行同步。' }
+        if ($isPublish) { throw '发布模式只使用已提交的整合包。请先提交或暂存更改。' }
+        Write-Warning '工作区在 minecraft/ 之外存在本地更改；除非与远程更改重叠，否则 Git 会保留它们。'
     }
     if ($pendingPackPaths) {
         $pendingPackSnapshot = New-PendingPackSnapshot $pendingPackPaths
@@ -257,22 +257,22 @@ try {
             $BaseRevision = [IO.File]::ReadAllText($baseFile).Trim()
         }
         if (-not $BaseRevision) {
-            throw 'This instance has no sync base. See README.md and set -BaseRevision to the dev commit this instance was based on.'
+            throw '此游戏实例没有同步基准。请查看 README.md，并将 -BaseRevision 设置为该实例所基于的 dev 提交。'
         }
 
     }
 
-    Write-Host 'Fetching the latest dev changes'
+    Write-Host '正在拉取远程 dev 的最新更改……'
     Update-RemoteBranches
     $remoteDev = & git -C $repoRoot rev-parse --verify refs/remotes/origin/dev
-    if ($LASTEXITCODE -ne 0) { throw 'The origin/dev branch was not found.' }
+    if ($LASTEXITCODE -ne 0) { throw '找不到远程 origin/dev 分支。' }
     if (-not $isPublish) {
         $base = & git -C $repoRoot rev-parse --verify --end-of-options "${BaseRevision}^{commit}"
-        if ($LASTEXITCODE -ne 0) { throw 'Cannot read the instance base commit. Pass -BaseRevision with the correct dev commit.' }
+        if ($LASTEXITCODE -ne 0) { throw '无法读取游戏实例的基准提交。请使用 -BaseRevision 传入正确的 dev 提交。' }
     }
     & git -C $repoRoot merge --ff-only --no-autostash $remoteDev
     if ($LASTEXITCODE -ne 0) {
-        throw "Could not fast-forward dev from origin/dev. Resolve the Git error shown above and retry. Nothing was pushed."
+        throw '无法将 dev 快进到 origin/dev。请先处理上方的 Git 错误后重试；本次没有推送任何内容。'
     }
 
     if ($pendingPackSnapshot) {
@@ -284,50 +284,50 @@ try {
         $pulled = $remoteDev
         if ($isPush) {
             $pulled = & git -C $repoRoot rev-parse HEAD
-            if ($LASTEXITCODE -ne 0) { throw 'Could not read the pulled dev commit.' }
+            if ($LASTEXITCODE -ne 0) { throw '无法读取拉取到的 dev 提交。' }
             $remoteAdvanced = $remoteDev -ne $base
         }
         & git -C $repoRoot merge-base --is-ancestor $base $pulled
-        if ($LASTEXITCODE -ne 0) { throw 'The instance base is not in the dev history. Supply the dev commit this instance was based on.' }
+        if ($LASTEXITCODE -ne 0) { throw '游戏实例的基准提交不在 dev 历史中。请提供该实例实际基于的 dev 提交。' }
         $updateGame = Join-Path $PSScriptRoot 'UpdateGameFromDev.py'
         $options = @()
         if ($isPull) { $options += '--pull-only' }
         if ($isPush) { $options += '--push-only' }
-        $modeLabel = if ($isPull) { 'remote pack to game' } else { 'game changes to Packwiz' }
-        Write-Host "Synchronizing $modeLabel for $SourceRoot"
+        $modeLabel = if ($isPull) { '远程 Packwiz 到游戏' } else { '游戏到 Packwiz' }
+        Write-Host "正在同步：$modeLabel；游戏目录：$SourceRoot"
         & $python.Source $updateGame $repoRoot $SourceRoot $base $pulled --packwiz $packwizExe --state $stateFile --next-state $nextState @options
-        if ($LASTEXITCODE -ne 0) { throw 'Could not synchronize the game and dev. No files were committed or pushed.' }
+        if ($LASTEXITCODE -ne 0) { throw '无法同步游戏与 dev；本次没有提交或推送任何内容。' }
         if ($isPull) {
             Save-SyncState $pulled
             $pendingPackResolved = $true
-            Write-Host 'Game updated from dev. Nothing was pushed.'
+            Write-Host '游戏已从 dev 更新；本次没有推送内容。'
             return
         }
 
-        Write-Host 'Refreshing the Packwiz index and committing the pack'
+        Write-Host '正在刷新 Packwiz 索引并提交整合包……'
         Push-Location -LiteralPath $packRoot
         try {
             & $packwizExe refresh --build
-            if ($LASTEXITCODE -ne 0) { throw "Packwiz refresh failed (exit code $LASTEXITCODE)." }
+            if ($LASTEXITCODE -ne 0) { throw "Packwiz 刷新失败（退出代码：$LASTEXITCODE）。" }
         } finally {
             Pop-Location
         }
         & git -C $repoRoot add -A -- minecraft
-        if ($LASTEXITCODE -ne 0) { throw 'Could not stage the Packwiz files.' }
+        if ($LASTEXITCODE -ne 0) { throw '无法暂存 Packwiz 文件。' }
         # After staging new and deleted paths, re-read tracked contents even when
         # an editor preserved the size and mtime or the index marked them unchanged.
         & git -C $repoRoot add --renormalize -- minecraft
-        if ($LASTEXITCODE -ne 0) { throw 'Could not recheck tracked Packwiz file contents.' }
+        if ($LASTEXITCODE -ne 0) { throw '无法重新检查已跟踪的 Packwiz 文件内容。' }
         & git -C $repoRoot diff --cached --quiet -- minecraft
         $packStageExit = $LASTEXITCODE
         if ($packStageExit -eq 1) {
             & git -C $repoRoot commit --only -m 'Sync Mystic Star Arcane pack from the game instance' -- minecraft
-            if ($LASTEXITCODE -ne 0) { throw 'Could not commit the Packwiz files.' }
+            if ($LASTEXITCODE -ne 0) { throw '无法提交 Packwiz 文件。' }
         } elseif ($packStageExit -ne 0) {
-            throw 'Could not check whether the Packwiz files changed.'
+            throw '无法检查 Packwiz 文件是否发生更改。'
         } else {
             $revision = & git -C $repoRoot rev-parse HEAD
-            if ($LASTEXITCODE -ne 0) { throw 'Could not read the dev commit.' }
+            if ($LASTEXITCODE -ne 0) { throw '无法读取 dev 提交。' }
             if ($baseFile -and -not ($isPush -and $remoteAdvanced)) {
                 Save-SyncState $revision
             }
@@ -338,19 +338,19 @@ try {
     }
 
     $revision = & git -C $repoRoot rev-parse HEAD
-    if ($LASTEXITCODE -ne 0) { throw 'Could not read the dev commit.' }
+    if ($LASTEXITCODE -ne 0) { throw '无法读取 dev 提交。' }
     if ($baseFile) {
         if (-not ($isPush -and $remoteAdvanced)) {
             Save-SyncState $revision
         } else {
             if ($nextState -and [IO.File]::Exists($nextState)) { [IO.File]::Delete($nextState) }
-            Write-Host 'Remote dev changed during this Push. The game was not hydrated from those remote files; run PullFromPackwiz before the next Push.'
+            Write-Host '推送期间远程 dev 发生了变化；本次没有把远程文件写入游戏。下一次推送前请先运行 PullFromPackwiz。'
         }
     }
     $trackedTools = & git -C $repoRoot ls-tree --name-only $revision -- tools/server
-    if ($LASTEXITCODE -ne 0 -or $trackedTools) { throw 'The dev commit must exclude the local tools/server directory.' }
+    if ($LASTEXITCODE -ne 0 -or $trackedTools) { throw 'dev 提交不能包含本地 tools/server 目录。' }
 
-    Write-Host "Building Server from dev $revision"
+    Write-Host "正在根据 dev 提交 $revision 构建服务端……"
     $tempRoot = (Resolve-Path -LiteralPath ([IO.Path]::GetTempPath())).ProviderPath
     $buildRoot = (New-Item -ItemType Directory -Path (Join-Path $tempRoot ('msa-' + [guid]::NewGuid().ToString('N')))).FullName
     try {
@@ -358,27 +358,27 @@ try {
         $snapshot = Join-Path $buildRoot 'dev'
         $serverPack = Join-Path $buildRoot 'server'
         & git -C $repoRoot archive --format=zip "--output=$archive" $revision minecraft .github/workflows/server_build.yml
-        if ($LASTEXITCODE -ne 0) { throw 'Could not export the committed dev pack.' }
+        if ($LASTEXITCODE -ne 0) { throw '无法导出已提交的 dev 整合包。' }
         & $python.Source -m zipfile -e $archive $snapshot
-        if ($LASTEXITCODE -ne 0) { throw 'Could not extract the committed dev pack.' }
+        if ($LASTEXITCODE -ne 0) { throw '无法解压已提交的 dev 整合包。' }
         & $python.Source $serverBuilder (Join-Path $snapshot 'minecraft') $serverPack --packwiz $packwizExe --revision $revision
-        if ($LASTEXITCODE -ne 0) { throw 'Could not build the Server pack.' }
+        if ($LASTEXITCODE -ne 0) { throw '无法构建服务端整合包。' }
         Copy-Item -LiteralPath (Join-Path $snapshot '.github') -Destination (Join-Path $serverPack '.github') -Recurse
 
         Update-RemoteBranches
         & git -C $repoRoot merge-base --is-ancestor refs/remotes/origin/dev $revision
         if ($LASTEXITCODE -ne 0) {
-            throw 'The remote dev advanced during sync or could not be verified. The local dev commit is saved. Integrate origin/dev and retry.'
+            throw '同步期间远程 dev 已前进，或无法完成校验。本地 dev 提交已保存，请先整合 origin/dev 后重试。'
         }
         $serverParent = & git -C $repoRoot rev-parse --verify --quiet refs/remotes/origin/Server
-        if ($LASTEXITCODE -ne 0 -and $LASTEXITCODE -ne 1) { throw 'Could not read the Server branch tip.' }
+        if ($LASTEXITCODE -ne 0 -and $LASTEXITCODE -ne 1) { throw '无法读取 Server 分支的最新提交。' }
         $parents = @()
         $previousTree = $null
         if ($serverParent) {
             & git -C $repoRoot cat-file -e "${serverParent}:BUILD.txt"
-            if ($LASTEXITCODE -ne 0) { throw 'The remote Server branch does not contain a generated pack.' }
+            if ($LASTEXITCODE -ne 0) { throw '远程 Server 分支不包含已生成的服务端整合包。' }
             $previousTree = & git -C $repoRoot rev-parse "${serverParent}^{tree}"
-            if ($LASTEXITCODE -ne 0) { throw 'Could not read the previous Server tree.' }
+            if ($LASTEXITCODE -ne 0) { throw '无法读取之前的 Server 文件树。' }
             $parents = @('-p', $serverParent)
         }
 
@@ -387,23 +387,23 @@ try {
         $env:GIT_INDEX_FILE = Join-Path $buildRoot 'server.index'
         try {
             & git -C $serverPack "--git-dir=$gitDir" "--work-tree=$serverPack" add --all --force
-            if ($LASTEXITCODE -ne 0) { throw 'Could not stage the generated Server pack.' }
+            if ($LASTEXITCODE -ne 0) { throw '无法暂存生成的服务端整合包。' }
             $serverTree = & git -C $repoRoot write-tree
-            if ($LASTEXITCODE -ne 0) { throw 'Could not write the generated Server tree.' }
+            if ($LASTEXITCODE -ne 0) { throw '无法写入生成的 Server 文件树。' }
         } finally {
             $env:GIT_INDEX_FILE = $previousIndex
         }
         $serverCommit = $serverParent
         if ($serverTree -ne $previousTree) {
             $serverCommit = & git -C $repoRoot commit-tree $serverTree @parents -m "Generate server pack from dev $($revision.Substring(0, 12))"
-            if ($LASTEXITCODE -ne 0) { throw 'Could not commit the generated Server pack.' }
+            if ($LASTEXITCODE -ne 0) { throw '无法提交生成的服务端整合包。' }
         }
 
-        Write-Host 'Pushing dev and Server to origin'
+        Write-Host '正在将 dev 和 Server 推送到 origin……'
         & git -C $repoRoot @pushOptions push --atomic origin "${revision}:refs/heads/dev" "${serverCommit}:refs/heads/Server"
-        if ($LASTEXITCODE -ne 0) { throw 'Push failed. The local dev commit is saved. Run the sync again after resolving the Git error above.' }
+        if ($LASTEXITCODE -ne 0) { throw '推送失败。本地 dev 提交已保存；请处理上方的 Git 错误后重新运行同步。' }
         $pendingPackResolved = $true
-        Write-Host 'Push complete.'
+        Write-Host '推送完成。'
     } finally {
         $resolvedBuildRoot = (Resolve-Path -LiteralPath $buildRoot).ProviderPath
         if ($resolvedBuildRoot -eq $buildRoot -and (Split-Path -Parent $resolvedBuildRoot) -eq $tempRoot) {
