@@ -18,7 +18,7 @@ from urllib.request import urlopen
 import zipfile
 
 
-GAME_DIRS = {"agents", "config", "fontfiles", "groovy", "patchouli_books", "resourcepacks", "resources", "scripts"}
+GAME_DIRS = {"agents", "config", "groovy", "neofontrender", "patchouli_books", "resourcepacks", "resources", "scripts"}
 EXCLUDED_CONFIG = {"cleanroom_load_timings.dat", "customloadingscreen_timings.nbt", "relauncher.json",
                    "stellarcore_*_cache_*.dat", "tconstruct_oredictcache.dat"}
 # These configuration files are intentionally local-only.  They are removed
@@ -40,7 +40,7 @@ VOLATILE_CONFIG = {
         "invtweaks.cfg", "lookatit.properties", "packetfixer.properties", "splash.properties",
     )},
 }
-EXCLUDED_ROOT = {".cleanroom", "cache", "crash-reports", "fancymenu_setups", "index.toml", "libraries", "local",
+EXCLUDED_ROOT = {".cleanroom", "cache", "crash-reports", "fancymenu_setups", "fontfiles", "index.toml", "libraries", "local",
                  "logs", "pack.toml", "pcl", "saves", "screenshots", "shaderpacks", "unzipped", "versions"}
 MODS = "mods/"
 LOCAL_JAR_HASH = "sha256"

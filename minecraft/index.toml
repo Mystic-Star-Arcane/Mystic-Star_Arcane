@@ -6689,10 +6689,6 @@ file = "config/xray/block_store.json"
 hash = "ec52cf363376a2b29625ee29eef61ca5b8f597cdc34a61f3320dcf09395cfd68"
 
 [[files]]
-file = "fontfiles/SourceHanSansSC-Regular-2.otf"
-hash = "84bbd4ace91d327b3ad1a581c688196278a4e41308520176f419180064e4af2b"
-
-[[files]]
 file = "groovy/postInit/fucktocrafttweaker.groovy"
 hash = "f8f53b496cfe8bb4286278d42d42feed480d8acf0074e92571902757728f4baf"
 
@@ -7972,6 +7968,10 @@ metafile = true
 file = "mods/znet.pw.toml"
 hash = "df6bb1492e23b683f8567b94897580b61132636bae236a580d37c10829bc063b"
 metafile = true
+
+[[files]]
+file = "neofontrender/fonts/SourceHanSansSC-Regular-2.otf"
+hash = "84bbd4ace91d327b3ad1a581c688196278a4e41308520176f419180064e4af2b"
 
 [[files]]
 file = "resourcepacks/Modernity-MekanismExtras-repaired.zip"

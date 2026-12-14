@@ -12,7 +12,7 @@
 - **把游戏变更推送到远程：**退出游戏后，双击 `PushToPackwiz.cmd`。它会先获取并快进合并远程 `dev`，但不会把远程文件写回游戏；随后只读取游戏目录的变更，更新 Packwiz、提交 `dev`、生成并推送 `Server`。如果远程同一文件也发生了不同修改，脚本会在窗口中逐项询问保留远程还是本地版本。
 - 原来的 `SyncToPackwiz.cmd` 仍保留作兼容入口；不带参数时等同于 `PushToPackwiz.cmd`，带 `-PullOnly` 时等同于 `PullFromPackwiz.cmd`。
 
-同步 `config/`（游戏实例的 `relauncher.json` 除外）、`mods/`、`resources/`、`scripts/`、`groovy/`、`fontfiles/`、`agents/`，也继续同步资源包等原有发行内容。整合包自带的 Relauncher 初始配置保留；同步不会覆盖实例内的这份文件。
+同步 `config/`（游戏实例的 `relauncher.json` 除外）、`mods/`、`resources/`、`scripts/`、`groovy/`、`neofontrender/`、`agents/`，也继续同步资源包等原有发行内容。整合包自带的 Relauncher 初始配置保留；同步不会覆盖实例内的这份文件。
 
 本地 JAR 按完整文件的 SHA-256 比较，同名、同大小、同修改时间的换版也会被发现。CurseForge 模组通过 `.pw.toml` 锁定精确版本并校验下载。新模组会尝试匹配 CurseForge；可随包分发的本地 JAR 存放在 `minecraft/mods/submods/client/`，拉取后放入游戏的 `mods/`。控制台会列出变化的模组及它们的哈希。
 
