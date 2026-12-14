@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "agents/cleanroom-turbo.jar"
-hash = "bfa4c4996ab14f41712b17531008258012f110f501a19b4e717452771f0ad295"
+hash = "ed7d70e71b8e8cac602682bb992270475f28c0c6b8bd2133c1139636655370d2"
 
 [[files]]
 file = "config/AE2Stuff/overrides/recipes.cfg"
@@ -158,7 +158,7 @@ hash = "6dbeaef4200242c761dae69ea51495778792a70eadb0957375d7cd07652a3858"
 
 [[files]]
 file = "config/actinium-options.json"
-hash = "d659e9cd18a7f082ed8d53091dc0d843fef745fec969e93d8857a0c44a686c39"
+hash = "23175a6b1d5e21957587eaedf7a099508c1adb1f8999a86e37c154c7d56f0875"
 
 [[files]]
 file = "config/activity.json"
@@ -5841,6 +5841,10 @@ file = "config/modularrouters.cfg"
 hash = "eee0cf38b5792aefafd41bd60eed757af43319cffd2effadc9267ff490ebbe52"
 
 [[files]]
+file = "config/modularui.toml"
+hash = "51820fa05990c96418e1d3c0de1b9cff4dc6abad4f0349134967748d00a12fc4"
+
+[[files]]
 file = "config/moreavaritia.cfg"
 hash = "187113d94b6b3e0951b63d3c8ef05535a882381a6a7c0ee74b889f7e14fa729f"
 
@@ -5871,6 +5875,14 @@ hash = "f42a15c5b290c71585731474392fb6eba92a109c26a36dd2a39d9be8916baf8f"
 [[files]]
 file = "config/naturescompass.cfg"
 hash = "28e572c7e27e276012f39ed1ff90a4b90ab85dbc0760e550883a10facbf974ef"
+
+[[files]]
+file = "config/neofontrender-mixins.toml"
+hash = "97405b043d66124d8e82ef5a0c27e7fc08bf2c1fb1745d54bef62f9788b35d7e"
+
+[[files]]
+file = "config/neofontrender.toml"
+hash = "8c5ba73056309fc5e5fe1548310ea02e1c65595b7d5354d8083650a76feb1cb6"
 
 [[files]]
 file = "config/nether_api/ambience.json"
@@ -6318,11 +6330,11 @@ hash = "e4d32a6342d005692e8060260559a7f3ca10fb897bb0949c6f18777bbcb1f386"
 
 [[files]]
 file = "config/splash.properties"
-hash = "b1edebb5991ae3bde55a8857e8b1348449c26fc90a7d5721c3aa1024466f0daa"
+hash = "3d39c4d35eb302b4227bb9acb66c5e7821e6a53468ae6a3a13bab4940d2a319d"
 
 [[files]]
 file = "config/stellar_core.cfg"
-hash = "2ac05db73f6baacf169c93bb23c87d120f5cd42231efcc7dcbc7ff5cbfed586b"
+hash = "a370c32aa4fc4d65e4c63fcc18fcbcba2f5adc074de1fd1a119a8618ea872e52"
 
 [[files]]
 file = "config/super_solar_panels.cfg"
@@ -6706,7 +6718,7 @@ hash = "ebe38489b79032206aa9fe40e0e95d76758c6062c793f32c8afad3c2e3b1efad"
 
 [[files]]
 file = "mods/actinium-1-12-2-optimization.pw.toml"
-hash = "d3ac965a7e478a3039f2e4f726880493cd6c93f4e2be62885b4af9d8eb044858"
+hash = "3a11333ae35022eb0ccf5040e2e7ac27fa2b9ff723c2d250e4c2450779412e5a"
 metafile = true
 
 [[files]]
@@ -7170,11 +7182,6 @@ hash = "b9ba7738ccaa5769db8373a50e3e16570e18460cc9ada94e5d7936c6263cf185"
 metafile = true
 
 [[files]]
-file = "mods/farmers-future-delight.pw.toml"
-hash = "5b16668a1d1e1028a76da586608e2626e9e45fdb7c48c4984e6598b3996970e5"
-metafile = true
-
-[[files]]
 file = "mods/faster-ladder-climbing.pw.toml"
 hash = "2412145ac3688d33a36efc242c766ea7f598761ef1672c2629541b332f4a78c6"
 metafile = true
@@ -7450,6 +7457,11 @@ hash = "c117e92082d0dc6c1a47a2aa1e141bde7c11d25b41e2fadafc48e16e8afd1930"
 metafile = true
 
 [[files]]
+file = "mods/modularui-uf.pw.toml"
+hash = "e8916f65af94dd83e51c2b6c89298f4bcc5a37cabe1eadde4eda48536c023602"
+metafile = true
+
+[[files]]
 file = "mods/more-avaritia.pw.toml"
 hash = "da214e7338f35296e50b53bddf872c1fd653a8b0691ad8af7700744fb54033ec"
 metafile = true
@@ -7655,6 +7667,11 @@ hash = "5b23fff02027846cadc887ffe26fce12a4e20bdee2cc0c06732897a44f364357"
 metafile = true
 
 [[files]]
+file = "mods/revo-font.pw.toml"
+hash = "a3db69a74f99f9ffe32c8c3912d0dad84b9e506cfe4e8cad1b7a713ec3b1e3b9"
+metafile = true
+
+[[files]]
 file = "mods/rftools.pw.toml"
 hash = "57b7614b66288b49d00c60b29f3997676353229262a60bbb3a0ae5f60ab34f2b"
 metafile = true
@@ -7682,11 +7699,6 @@ metafile = true
 [[files]]
 file = "mods/smart-spawn.pw.toml"
 hash = "e43e03619411dc50daf2085a6c220b9113520ff096aca9afefa4a2433913afaf"
-metafile = true
-
-[[files]]
-file = "mods/smooth-font.pw.toml"
-hash = "141a24db12cf5167dd2446d7d68c49ddf238ff6c48d588cd14440af5b42a5787"
 metafile = true
 
 [[files]]
@@ -7806,7 +7818,7 @@ metafile = true
 
 [[files]]
 file = "mods/thaumicapi.pw.toml"
-hash = "2e8c8c1221f35785c7081715f46cfb93fa0332dfbdb40f8817f504ffe2be12ac"
+hash = "083d428b3c14659c3435a88f95c52dea2312a0f30b2a5356e86f64570a56b302"
 metafile = true
 
 [[files]]
@@ -7972,6 +7984,14 @@ metafile = true
 [[files]]
 file = "neofontrender/fonts/SourceHanSansSC-Regular-2.otf"
 hash = "84bbd4ace91d327b3ad1a581c688196278a4e41308520176f419180064e4af2b"
+
+[[files]]
+file = "resourcepacks/Actinium-Connected-Textures.zip"
+hash = "868262b539983a246222027af46cfdd5509fa2e3b7f9bbbd0f17088ed79d5d7e"
+
+[[files]]
+file = "resourcepacks/Actinium-Glass-Pane-Culling-Fix.zip"
+hash = "b6cb5f16a5eae2073fd2792f7cb19c424a6a8d983de181b97c6c28cb89615b12"
 
 [[files]]
 file = "resourcepacks/Modernity-MekanismExtras-repaired.zip"

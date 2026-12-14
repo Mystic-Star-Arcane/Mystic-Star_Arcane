@@ -3,11 +3,14 @@
   "quality": {
     "weather_quality": "DEFAULT",
     "leaves_quality": "DEFAULT",
+    "mipmap_generation": "CELERITAS",
     "enable_vignette": true,
     "circular_fog": false,
     "dynamic_fov": true,
     "use_quad_normals_for_shading_v2": true,
     "chunk_fade_in_duration": 400,
+    "use_rgss_texture_filtering": false,
+    "terrain_anisotropy": 1,
     "legacy_biome_blend_radius": 7,
     "gui_block_supersampling": "OFF",
     "use_biome_color_noise": true,
@@ -19,6 +22,7 @@
     "glint_world": true
   },
   "advanced": {
+    "ignore_framebuffer_errors": false,
     "render_backend_sdl_gpu": false,
     "render_backend_driver": "",
     "gl_version": 0,
@@ -37,6 +41,7 @@
     "use_instanced_weather": true,
     "cpu_render_ahead_limit": 3,
     "multi_draw_mode": "DIRECT",
+    "reuse_indirect_terrain_buffers": true,
     "streaming_upload_strategy": "MAP_BUFFER_RANGE"
   },
   "performance": {
@@ -47,6 +52,7 @@
     "use_entity_culling": true,
     "use_fog_occlusion": true,
     "use_block_face_culling": true,
+    "use_hidden_fluid_culling": true,
     "use_compact_vertex_format": false,
     "translucency_mode": "FAST",
     "block_entities_before_translucent_terrain": true,
@@ -59,6 +65,9 @@
     "deferred_block_ids": [],
     "enable_entity_batching": true,
     "enable_cube_instancing": true,
+    "enable_gpu_cube_data": false,
+    "enable_gpu_shadow_projection": false,
+    "enable_model_face_culling": false,
     "enable_entity_texture_atlas": true,
     "enable_entity_shadow_replay": false,
     "entity_shadow_replay_excluded_classes": [
@@ -77,16 +86,29 @@
     "has_seen_donation_prompt": false
   },
   "debug": {
-    "enable_production_diagnostics": true,
-    "enable_entity_render_diagnostics": false,
-    "enable_render_inventory": false,
+    "scene_capture": false,
+    "scene_capture_kind": "ANY",
+    "scene_capture_filter": "",
+    "scene_capture_state": true,
+    "scene_capture_changes": true,
+    "scene_capture_stacks": true,
+    "scene_capture_resources": true,
+    "scene_capture_pixels": false,
+    "profiler_tracy": false,
+    "profiler_jvm_metrics": false,
+    "profiler_tracy_gpu": false,
+    "render_doc": false,
+    "render_doc_vulkan_layer": false,
+    "render_doc_path": "",
+    "jfr_recording": false,
+    "jfr_history_seconds": 120,
+    "jfr_history_mi_b": 256,
+    "enable_crash_recording": false,
+    "auto_enter_recent_world": false,
+    "benchmark_warmup_seconds": 30,
+    "benchmark_duration_seconds": 0,
     "ignore_framebuffer_errors": false,
-    "enable_actinium_gl_debug": false,
     "enable_lwjgl_debug": false,
-    "enable_pbr_debug": false,
-    "enable_cloud_control_debug": false,
-    "enable_actinium_perf_debug": false,
-    "enable_actinium_gpu_perf_debug": false,
     "enable_frame_gl_error_check": false,
     "enable_post_render_gl_error_check": false,
     "disable_error_checks": false,
@@ -102,6 +124,7 @@
     "enabled": false,
     "unfocused_fps_limit": 10,
     "idle_fps_limit": 30,
+    "gui_world_fps_limit": 15,
     "idle_timeout_minutes": 5,
     "limit_menu_frame_rate": true,
     "unfocused_volume": 100,
@@ -114,5 +137,20 @@
     "rows": [
       "fps"
     ]
+  },
+  "resource_packs": {
+    "connected_textures": true,
+    "natural_textures": true,
+    "ctm_mod_textures": true,
+    "ctm_connect_inside": false,
+    "emissive": true,
+    "cit": true,
+    "custom_colors": true,
+    "random_entities": true,
+    "custom_sky": true,
+    "extended_textures": true,
+    "custom_guis": true,
+    "custom_entity_models": true,
+    "continuity_options_imported": false
   }
 }
