@@ -309,6 +309,10 @@ file = "config/arcane_core/general.cfg"
 hash = "4a6b53a6d76a69ae315507cd6fe4d2bfb771158d690d0653e0d0beb755312e36"
 
 [[files]]
+file = "config/arcane_core/loading.properties"
+hash = "fae5e08c4595d3ab577af9af142aca4519da25e3facc4fdee55298fb5cca9413"
+
+[[files]]
 file = "config/armoryexpansion.cfg"
 hash = "cc2853be5e8b8164bdf72497f261a397d5e2c2a1a03de6a7599ec6cce52fe119"
 
@@ -673,22 +677,6 @@ file = "config/crossbows.cfg"
 hash = "fc59425ca83a43ea892198bdd73957c48e3d7fcd0193fe196b39aa2ecbbb01ab"
 
 [[files]]
-file = "config/ctm.cfg"
-hash = "7ddf0e7cd4bb1dc03e6201ab78a7f73f0e7ac2cbbdb615c44fa72df5db63ca89"
-
-[[files]]
-file = "config/customloadingscreen.cfg"
-hash = "73852f9d26022c0ab2d9aa296af5a0581cb6cec8b11728bab9e3c5e120634879"
-
-[[files]]
-file = "config/customloadingscreen/example.json"
-hash = "a347a1090de0ccc6373ba2e476938cabb0574edd70f585605da04c74fb74818e"
-
-[[files]]
-file = "config/customloadingscreen_tips.txt"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-
-[[files]]
 file = "config/dcMainMenu/help.txt"
 hash = "19ab6dd1c432f7d27e32f7c5aa7ee05babce6e3d3e3ced4e8f78d690bb558ac0"
 
@@ -985,6 +973,10 @@ file = "config/extremesoundmuffler.cfg"
 hash = "b6defaa4a986a45ce24783795e77b46bfd5c432c31c763ebb1ba28f9cc0dba1e"
 
 [[files]]
+file = "config/fancymenu/animations/mystic_star_mineshaft/animation.properties"
+hash = "b8f7c1aefc6c0507080037c6f3fdc5df055bcfbc9650c2254845a8cc9cea2a5c"
+
+[[files]]
 file = "config/fancymenu/config.txt"
 hash = "9a24f0726676008108fdd7086dc8cbc30b9f21efb729659cde5cd9cb47ffedce"
 
@@ -994,7 +986,7 @@ hash = "81f27b27bc7088e2a090de0ec7b99bd0e31355d2e80248bdbd0a4668747d5868"
 
 [[files]]
 file = "config/fancymenu/customization/111.txt"
-hash = "c5f2c45e7e7649e6a65302a20755e8ee83a755d3aa3111bc9c2c10caf83dfe47"
+hash = "c4e2d089b29adf7c300acb45c82abb17c35ce400e55b810796f8db2bc7fc7ebc"
 
 [[files]]
 file = "config/fancymenu/locals/de_de.local"
@@ -6330,7 +6322,7 @@ hash = "e4d32a6342d005692e8060260559a7f3ca10fb897bb0949c6f18777bbcb1f386"
 
 [[files]]
 file = "config/splash.properties"
-hash = "3d39c4d35eb302b4227bb9acb66c5e7821e6a53468ae6a3a13bab4940d2a319d"
+hash = "064838efacfa3bf6d26ed9cac96021b61a4d22516e44d53268e9d5dd76ae5660"
 
 [[files]]
 file = "config/stellar_core.cfg"
@@ -6922,11 +6914,6 @@ hash = "f7c821287bcb460b7cd51438d4f08c818beb1070d687a0460ce5c5279941bad2"
 metafile = true
 
 [[files]]
-file = "mods/better-loading-screen.pw.toml"
-hash = "3abd6a8dfce1bc884331585d55c6e73c40d6a04d46ad0b8c54c44a099173c42a"
-metafile = true
-
-[[files]]
 file = "mods/better-meteorite.pw.toml"
 hash = "2c7d8d56f07eae416190cae4521de89ae566a55e0b815574a282f59125e55fb1"
 metafile = true
@@ -7069,11 +7056,6 @@ metafile = true
 [[files]]
 file = "mods/crossbows-backport.pw.toml"
 hash = "41751576058ce6013a5690d7ef331bed332b97ad3444f6ce0aee41da9451cd1c"
-metafile = true
-
-[[files]]
-file = "mods/ctm.pw.toml"
-hash = "430820ab4fc97024a7c5c188555c57e6fa22f33fe3d5f98d2a75254a0bd07633"
 metafile = true
 
 [[files]]
@@ -8006,6 +7988,22 @@ file = "resources/TTT/fxzk.png"
 hash = "2dd52c9fd276d4b68a35ecfc81bdd86413e1c47a87a43162414d9bd9cb4ee580"
 
 [[files]]
+file = "resources/TTT/hover-half.png"
+hash = "a90e287aa86034e987a2eaf690056abd4a37642866e57fc8558860c9a23d99da"
+
+[[files]]
+file = "resources/TTT/hover-wide.png"
+hash = "73930072ee44422c4c0ba91b0c033b0acaa75753b33db165f3ad34f3ff0f14b9"
+
+[[files]]
+file = "resources/TTT/normal-half.png"
+hash = "dad6d988f7a67e6e8cd4eff4db71b3e8283847909be0f8e26fc75c3d4b73f8c8"
+
+[[files]]
+file = "resources/TTT/normal-wide.png"
+hash = "962a4c328f1461859abce575cd2e651f77fce3d38cf2380ed8fc4ad51fd33c0c"
+
+[[files]]
 file = "resources/TTT/xzk.png"
 hash = "976e0b979417e7739179b2247854c80dc8d57982ef4813a2278d35ee69d37303"
 
@@ -8546,6 +8544,134 @@ file = "resources/appliedenergistics2/lang/zh_cn.lang"
 hash = "d4d9d1150a0011ce7efe8c47dad41c1f8024f73e2d372987df7728f81c9903cd"
 
 [[files]]
+file = "resources/arcane_core/frames_main/mineshaft/000.png"
+hash = "89ff498b712b481171a44edad82a2ef8b3752ca3513d5039c6c25a7f072fd514"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/001.png"
+hash = "eeb6ab7504b05cf691b11edbbc72bfc79feebe874c2b18598ec1a778b9f1d63f"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/002.png"
+hash = "d3e39b72b9dc688e882bd61feb68c51828afc12bc6b081a1832a6db37420cd59"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/003.png"
+hash = "2c266d2a4aafe23778d51f5d66582060f635b091f212cbc98e6c0081a0301ebf"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/004.png"
+hash = "752cf9107a790982833a78c58171f5875f4b2e0af50b717ce38dda1eac8dd06b"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/005.png"
+hash = "58bd92ff9506cb60034a0abc3f115f834361016d39f8dbe5e3bc2b2c57b0f341"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/006.png"
+hash = "2a716382d889e3b329bcd836c6ec81bcaf386645c52ff56942e6940722e86235"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/007.png"
+hash = "9dac3e932b2f8d53173185b7667a58d8d6b139ff56e12e59704eb31e3c271cb2"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/008.png"
+hash = "2b49d609e8b88efdf699252d7b5d248998f8b50eb93bb506d9381a6276e73dbc"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/009.png"
+hash = "08ea4a53e533388101f792997608668c1550caff91675a6d47b9b05f487e9830"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/010.png"
+hash = "244eb8f3c8c0c47b418214dbabb8926b54efe6e65095f684ff4d6ca2f7dc1135"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/011.png"
+hash = "e102d59af40f687d256b7e284436cf039cef9c3c4d4eec4177ef6fc4f50530f5"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/012.png"
+hash = "760909a1fdd926e3ab7dbe2a77107ece4856427af94575008ef61244fc04f4d0"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/013.png"
+hash = "c3e7b1ccf9d0f8c72550318f2378e1fad93a9b5cdabaf284a8726982dc4df6a3"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/014.png"
+hash = "4b86873c651310adae35e89ffea6b7762cb82bbb771ca89ece163b238dfee129"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/015.png"
+hash = "fbfdf887f27d3bfd3b32189c3500f02be843c771bfe8a324fa743c4b6c70084d"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/016.png"
+hash = "8e58475bef23581673ed8af551cd3e2d2763c7ebb7f2ab9dd2644fa250dc5f28"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/017.png"
+hash = "19064ab7b7b389cf0bfbc5c59be21ad7ae5b92018e11f6eb8991caa646a8bd92"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/018.png"
+hash = "12eb53c5bdcf0fc5ce349a5ce908f6445e68d4713ecbd29630907487f7c7b919"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/019.png"
+hash = "21ed8ba1cb0729f95a94e57bcbc4657757fcfa4f6ab68267011c1588c0aefc3a"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/020.png"
+hash = "b8bd65d46e958f66538b82b8b9cc9510b2dff11cfd5aa4ec535023199ad6a40e"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/021.png"
+hash = "c86c4057f3025c84c28112edacd011d778dcbac54d64c04137331d450dcad2f0"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/022.png"
+hash = "3a42116b5db7c78f6ae1a8b84be518cb8f19b24766d794930ee0130484cd9a03"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/023.png"
+hash = "4cd192650ce3da531283997c2a7b46b33ce13d292f5c2b06d6d866313751ed2d"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/024.png"
+hash = "a2959ddae8030a3966fcdd335560817f661943cef337a1190bd8651fe108efbb"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/025.png"
+hash = "5851327c7f5fe6013c0379e7cacad732bd55d7e32f60eda522dd29bdacc7fa93"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/026.png"
+hash = "91bf70148de562a5ff481ddc4a1f190abd8b05b8f26177ab1fb15285575ebd34"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/027.png"
+hash = "1ffa9647fc03b06f54c1b6e7381b46b8b9d8e87f83cfbb1d2bba87fe31394ab1"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/028.png"
+hash = "ae24e9401da9ce6713e1cb75fe02b9c7205b748d2faccffb843bc674f6b58f43"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/029.png"
+hash = "b04861587e5e798cb4c42d1fb590aa4b7a6bb346ee9698f3228aeb228d7e4bf1"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/030.png"
+hash = "6c2a19c30dae0ed0da62abc3d6dd87a271cd178de75da29830118a2c963a08b6"
+
+[[files]]
+file = "resources/arcane_core/frames_main/mineshaft/031.png"
+hash = "0c606d9f11a24fd1c0b913cb3d8a57b3299d44be1614f18e15ed7817ce191715"
+
+[[files]]
 file = "resources/arcane_core/lang/en_us.lang"
 hash = "ed5be924361a74437eb7651c686e0798cb435d9e8ebbfb1b91a8f319c1398497"
 
@@ -8648,14 +8774,6 @@ hash = "f9f795f43e38a81daba345111c5ed04dca0f2d86ebbfe9135e9411469101819e"
 [[files]]
 file = "resources/botaniverse/lang/zh_cn.lang"
 hash = "041bcf4a04fb971ef5c6dd89aca4c4a750baf27ce0a9b43a03deef55b1a58638"
-
-[[files]]
-file = "resources/cavesnotcliffs/lang/en_us.lang"
-hash = "86af9331eb12bcc392f0d073baa02c5659dcf839f2ddb0f998302a9065101d1c"
-
-[[files]]
-file = "resources/cavesnotcliffs/lang/zh_cn.lang"
-hash = "0f87d6b835e6d5e8bcc7737647b6b780abc102dc7b8d219bab2f32d12276772e"
 
 [[files]]
 file = "resources/cellterminal/lang/zh_cn.lang"
@@ -10738,78 +10856,6 @@ file = "resources/crafter/lang/zh_cn.lang"
 hash = "806f663ca47c703e8ff9f405ef9d71d87270f569d37427d6e2d5a5e5ad3b9a7f"
 
 [[files]]
-file = "resources/crossbows/lang/zh_cn.lang"
-hash = "4f3991d3ed6c45d0856398830466b9e1171017d37a85d7f2cb4b7c8cfe46380c"
-
-[[files]]
-file = "resources/customloadingscreen/config/nt/custom.json"
-hash = "d1de10f80c5b9640febb5bab43ef8b7d051dcac5652772c3b23dc4ebc0cf60d0"
-
-[[files]]
-file = "resources/customloadingscreen/font/ascii.png"
-hash = "fce4bdfb3883570ec29bcde15dada00cef2d9041429de32b657d8daa2d06ff83"
-
-[[files]]
-file = "resources/customloadingscreen/image/nt/bj.json"
-hash = "4fee795431797a481480709954180da2bf65d4ed72e9214c596a7b9ff96fe283"
-
-[[files]]
-file = "resources/customloadingscreen/image/nt/bj.png"
-hash = "da3107afc023021e5152e5f3e0358129db3bb1c98b8eb6fe07afe8de915c7491"
-
-[[files]]
-file = "resources/customloadingscreen/image/nt/jdt_bar.json"
-hash = "45ceffcfb8528ddb8e4089ebbcc2e065c8450c617189f0fca7ff156dcb713df6"
-
-[[files]]
-file = "resources/customloadingscreen/image/nt/jdt_bar.png"
-hash = "8fc1c8b7fa0bc0e49e8d078d8a9b19ed65586a64778e91a3c75cba4d147fa932"
-
-[[files]]
-file = "resources/customloadingscreen/image/nt/jdt_base.json"
-hash = "961b859f5f75b03d8195e365df4262485fffb0cd4ec2aa6c23442b527e79f72d"
-
-[[files]]
-file = "resources/customloadingscreen/image/nt/jdt_base.png"
-hash = "f00192b94727ea5ab7e85df0a0dfe26ce08683150c918c27ecbb9280ba17ac76"
-
-[[files]]
-file = "resources/customloadingscreen/image/nt/jdtbfb.json"
-hash = "f20ee4fff1f562b4f95faacd373f8f0ce245e0c142d3badec9a02a31d7061b28"
-
-[[files]]
-file = "resources/customloadingscreen/image/nt/logo.json"
-hash = "d2aa334fb5991b8d669f714e21b4148e91599e689c5c0f475c0ac20af5246730"
-
-[[files]]
-file = "resources/customloadingscreen/image/nt/logo.png"
-hash = "ebe38489b79032206aa9fe40e0e95d76758c6062c793f32c8afad3c2e3b1efad"
-
-[[files]]
-file = "resources/customloadingscreen/image/nt/memory_bar.json"
-hash = "21074348f34c9bab332200623a5d22e11f43f392d4a4de03ba36bea4bafd2d2b"
-
-[[files]]
-file = "resources/customloadingscreen/image/nt/memory_bar.png"
-hash = "9fea3b4ac123bfa31d3f4ef6d2bbc8c54e68d0e234433d343722dc61a168ba53"
-
-[[files]]
-file = "resources/customloadingscreen/image/nt/memory_base.json"
-hash = "d3af301970212e52f7e4806d67929a42c553bf07db139a1ae368e70a8234c4c3"
-
-[[files]]
-file = "resources/customloadingscreen/image/nt/memory_base.png"
-hash = "a8eec11fbb9c208ccc83ac7b9f8051a72dbd9d5bcd9b1dc1e67a5caaedb829cb"
-
-[[files]]
-file = "resources/customloadingscreen/image/nt/ncxs.json"
-hash = "d0cad7ffbb07a58171988ff3b2043a38276aefd04e7bdf9e8f93f9b4479968bc"
-
-[[files]]
-file = "resources/customloadingscreen/image/nt/time_passed_text.json"
-hash = "099894a8d77623563c9a6561db70f6d4310c13c9f7d1590e1b91e1609771f5b6"
-
-[[files]]
 file = "resources/demagnetize/lang/zh_cn.lang"
 hash = "f9327ee8a7cfc6b6ac351abc6b40be1d0dd080f24d0633642adf983c51ce4ecd"
 
@@ -11026,10 +11072,6 @@ file = "resources/farmers_future_delight/textures/item/raw_uranium.png"
 hash = "221b7e1089d4afb4203e2a3610f7d0349f903d5050c05482f1353b77f88ce526"
 
 [[files]]
-file = "resources/filcabref/lang/zh_cn.lang"
-hash = "b29a1865a58e826ae7079407de09d45de695b28958aa364788f5e9230b78d151"
-
-[[files]]
 file = "resources/flux_applied/lang/en_us.lang"
 hash = "39140ee9933d443ae06953371b766bdc7d5ddd282d5c6cbcf00c38fb9b917f7d"
 
@@ -11184,30 +11226,6 @@ hash = "f9eaa3aac4ec789488b323755b362e085d1cfaae03ca744fbb86681b256d720f"
 [[files]]
 file = "resources/minecraft/texts/splashes.txt"
 hash = "4c9a3493cf1d9374bccfd2b853e9e2a20fe3b9834b092a49d4777deb850e6d81"
-
-[[files]]
-file = "resources/minecraft/textures/gui/title/background/panorama_0.png"
-hash = "3482713b03493756559ffbf7b6964e7752c61482ad83d0f6ff3c3785380b6dc3"
-
-[[files]]
-file = "resources/minecraft/textures/gui/title/background/panorama_1.png"
-hash = "308e48160e62129bb3a75ce36e2bc14c354ed5685502393e8d01c8edccaa1057"
-
-[[files]]
-file = "resources/minecraft/textures/gui/title/background/panorama_2.png"
-hash = "67e009b1492ead4ddbc94634aa3e84aa20ef768e9af4cfb7a07e1ba312d231cd"
-
-[[files]]
-file = "resources/minecraft/textures/gui/title/background/panorama_3.png"
-hash = "235f4d99481d0889ea60d34d4f71d3eeeba140123a4fc5ab03b06cab30ebc528"
-
-[[files]]
-file = "resources/minecraft/textures/gui/title/background/panorama_4.png"
-hash = "996795e9a97978b3de475afa20d78d8017db99372418be49f22b9b1bb21f5c0a"
-
-[[files]]
-file = "resources/minecraft/textures/gui/title/background/panorama_5.png"
-hash = "679f524fa05f47a67901222ff13e314a1ddf4ce489b9a77cdd503555986747d7"
 
 [[files]]
 file = "resources/modularmachinery/blockstates/alloykilnhelp_controller.json"
@@ -11528,10 +11546,6 @@ hash = "232cbf1daab3077b4654d3e62ea0eb5ec54c17b839eb8aa967c487e47f2cc0f9"
 [[files]]
 file = "resources/nuclearcraft/textures/blocks/bin.png"
 hash = "480db5e72c90f07f4d4ccfe3d8dfc22112d210ea291a7b4aa24c339ece4b3fd2"
-
-[[files]]
-file = "resources/osv/lang/zh_cn.lang"
-hash = "e672ba360583129911c4258f42184932850ac1c656fe43ceff9fe0980688a920"
 
 [[files]]
 file = "resources/pack.mcmeta"

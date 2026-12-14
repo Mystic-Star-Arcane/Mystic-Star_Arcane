@@ -9,12 +9,13 @@ customization-meta {
 }
 
 customization {
-  name = name_of_your_panorama
-  action = setbackgroundpanorama
+  name = mystic_star_mineshaft
+  action = animatebackground
+  restart_on_load = false
 }
 
 customization {
-  keepaspectratio = false
+  keepaspectratio = true
   action = backgroundoptions
 }
 
@@ -25,10 +26,10 @@ customization {
 
 customization {
   identifier = %id=400322%
-  orientation = mid-centered
-  x = -69
+  orientation = mid-left
+  x = 32
   action = movebutton
-  y = -8
+  y = -16
 }
 
 customization {
@@ -43,16 +44,16 @@ customization {
   loopbackgroundanimations = true
   restartbackgroundanimations = true
   action = setbuttontexture
-  backgroundhovered = resources/TTT/xzk.png
-  backgroundnormal = resources/TTT/fxzk.png
+  backgroundhovered = resources/TTT/hover-wide.png
+  backgroundnormal = resources/TTT/normal-wide.png
 }
 
 customization {
   identifier = %id=400382%
-  orientation = mid-centered
-  x = -69
+  orientation = mid-left
+  x = 32
   action = movebutton
-  y = 15
+  y = 36
 }
 
 customization {
@@ -67,21 +68,21 @@ customization {
   loopbackgroundanimations = true
   restartbackgroundanimations = true
   action = setbuttontexture
-  backgroundhovered = resources/TTT/xzk.png
-  backgroundnormal = resources/TTT/fxzk.png
+  backgroundhovered = resources/TTT/hover-half.png
+  backgroundnormal = resources/TTT/normal-half.png
 }
 
 customization {
   identifier = %id=502382%
-  orientation = mid-centered
-  x = -69
+  orientation = mid-left
+  x = 102
   action = movebutton
-  y = 38
+  y = 36
 }
 
 customization {
   identifier = %id=502382%
-  width = 138
+  width = 68
   action = resizebutton
   height = 20
 }
@@ -91,16 +92,16 @@ customization {
   loopbackgroundanimations = true
   restartbackgroundanimations = true
   action = setbuttontexture
-  backgroundhovered = resources/TTT/xzk.png
-  backgroundnormal = resources/TTT/fxzk.png
+  backgroundhovered = resources/TTT/hover-half.png
+  backgroundnormal = resources/TTT/normal-half.png
 }
 
 customization {
   identifier = %id=376382%
-  orientation = mid-centered
-  x = -91
+  orientation = mid-left
+  x = 10
   action = movebutton
-  y = 15
+  y = 36
 }
 
 customization {
@@ -127,10 +128,10 @@ customization {
 
 customization {
   identifier = %id=400298%
-  orientation = mid-centered
-  x = -69
+  orientation = mid-left
+  x = 32
   action = movebutton
-  y = -31
+  y = -40
 }
 
 customization {
@@ -145,21 +146,21 @@ customization {
   loopbackgroundanimations = true
   restartbackgroundanimations = true
   action = setbuttontexture
-  backgroundhovered = resources/TTT/xzk.png
-  backgroundnormal = resources/TTT/fxzk.png
+  backgroundhovered = resources/TTT/hover-wide.png
+  backgroundnormal = resources/TTT/normal-wide.png
 }
 
 customization {
   identifier = %id=400346%
-  orientation = mid-centered
-  x = 1
+  orientation = mid-left
+  x = 32
   action = movebutton
-  y = 15
+  y = 8
 }
 
 customization {
   identifier = %id=400346%
-  width = 68
+  width = 138
   action = resizebutton
   height = 20
 }
@@ -169,26 +170,11 @@ customization {
   loopbackgroundanimations = true
   restartbackgroundanimations = true
   action = setbuttontexture
-  backgroundhovered = resources/TTT/xzk.png
-  backgroundnormal = resources/TTT/fxzk.png
+  backgroundhovered = resources/TTT/hover-wide.png
+  backgroundnormal = resources/TTT/normal-wide.png
 }
 
 customization {
   identifier = %id=502346%
   action = hidebutton
 }
-
-customization {
-  showname = true
-  orientation = mid-centered
-  crouching = false
-  x = 107
-  slim = false
-  actionid = 7fb6e813-0f5b-436d-8173-10fd6b9fa91e1763993440402
-  action = addentity
-  y = 38
-  scale = 30
-  playername = %playername%
-  parrot = false
-}
-
