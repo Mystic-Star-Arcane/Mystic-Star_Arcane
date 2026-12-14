@@ -154,7 +154,7 @@ hash = "6dbeaef4200242c761dae69ea51495778792a70eadb0957375d7cd07652a3858"
 
 [[files]]
 file = "config/actinium-options.json"
-hash = "d659e9cd18a7f082ed8d53091dc0d843fef745fec969e93d8857a0c44a686c39"
+hash = "23175a6b1d5e21957587eaedf7a099508c1adb1f8999a86e37c154c7d56f0875"
 
 [[files]]
 file = "config/advanced_botany.cfg"
@@ -5737,6 +5737,10 @@ file = "config/modularrouters.cfg"
 hash = "eee0cf38b5792aefafd41bd60eed757af43319cffd2effadc9267ff490ebbe52"
 
 [[files]]
+file = "config/modularui.toml"
+hash = "51820fa05990c96418e1d3c0de1b9cff4dc6abad4f0349134967748d00a12fc4"
+
+[[files]]
 file = "config/moreavaritia.cfg"
 hash = "187113d94b6b3e0951b63d3c8ef05535a882381a6a7c0ee74b889f7e14fa729f"
 
@@ -5767,6 +5771,14 @@ hash = "f42a15c5b290c71585731474392fb6eba92a109c26a36dd2a39d9be8916baf8f"
 [[files]]
 file = "config/naturescompass.cfg"
 hash = "28e572c7e27e276012f39ed1ff90a4b90ab85dbc0760e550883a10facbf974ef"
+
+[[files]]
+file = "config/neofontrender-mixins.toml"
+hash = "97405b043d66124d8e82ef5a0c27e7fc08bf2c1fb1745d54bef62f9788b35d7e"
+
+[[files]]
+file = "config/neofontrender.toml"
+hash = "8c5ba73056309fc5e5fe1548310ea02e1c65595b7d5354d8083650a76feb1cb6"
 
 [[files]]
 file = "config/nether_api/ambience.json"
@@ -6206,7 +6218,7 @@ hash = "4bbb210e109afb01f2111803d83e87ba7a2847fde4fa0295a406db2cedd653e0"
 
 [[files]]
 file = "config/stellar_core.cfg"
-hash = "2ac05db73f6baacf169c93bb23c87d120f5cd42231efcc7dcbc7ff5cbfed586b"
+hash = "a370c32aa4fc4d65e4c63fcc18fcbcba2f5adc074de1fd1a119a8618ea872e52"
 
 [[files]]
 file = "config/super_solar_panels.cfg"
@@ -7011,9 +7023,8 @@ hash = "b9ba7738ccaa5769db8373a50e3e16570e18460cc9ada94e5d7936c6263cf185"
 metafile = true
 
 [[files]]
-file = "mods/farmers-future-delight.pw.toml"
-hash = "5b16668a1d1e1028a76da586608e2626e9e45fdb7c48c4984e6598b3996970e5"
-metafile = true
+file = "mods/farmers-future-delight-1.7.4.jar"
+hash = "692cfd2b295112813455889a3232cab852961b51625807362ab40d9954375750"
 
 [[files]]
 file = "mods/faster-ladder-climbing.pw.toml"
@@ -7247,6 +7258,11 @@ hash = "c117e92082d0dc6c1a47a2aa1e141bde7c11d25b41e2fadafc48e16e8afd1930"
 metafile = true
 
 [[files]]
+file = "mods/modularui-uf.pw.toml"
+hash = "e8916f65af94dd83e51c2b6c89298f4bcc5a37cabe1eadde4eda48536c023602"
+metafile = true
+
+[[files]]
 file = "mods/more-avaritia.pw.toml"
 hash = "da214e7338f35296e50b53bddf872c1fd653a8b0691ad8af7700744fb54033ec"
 metafile = true
@@ -7426,6 +7442,11 @@ hash = "eed0de6ae84f0658996977aa1d83559a159d8cc472825c427f8acde245c9bf3e"
 metafile = true
 
 [[files]]
+file = "mods/revo-font.pw.toml"
+hash = "a3db69a74f99f9ffe32c8c3912d0dad84b9e506cfe4e8cad1b7a713ec3b1e3b9"
+metafile = true
+
+[[files]]
 file = "mods/rftools.pw.toml"
 hash = "57b7614b66288b49d00c60b29f3997676353229262a60bbb3a0ae5f60ab34f2b"
 metafile = true
@@ -7561,7 +7582,7 @@ metafile = true
 
 [[files]]
 file = "mods/thaumicapi.pw.toml"
-hash = "2e8c8c1221f35785c7081715f46cfb93fa0332dfbdb40f8817f504ffe2be12ac"
+hash = "083d428b3c14659c3435a88f95c52dea2312a0f30b2a5356e86f64570a56b302"
 metafile = true
 
 [[files]]

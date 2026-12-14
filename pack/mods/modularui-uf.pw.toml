@@ -1,0 +1,13 @@
+name = "ModularUI UF"
+filename = "modularui-3.3.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "37cf953dba6eb7d3dc4a0d00282b43c35b457c6d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10158675
+project-id = 1663175
