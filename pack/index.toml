@@ -6885,10 +6885,6 @@ file = "mods/ProbeZS-1.18.8.jar"
 hash = "fb700f2c9c38e388360a26d6f4a6b6b5db630c60b7304b8dbe4cf9ed9a320e1e"
 
 [[files]]
-file = "mods/ResourcefulBeesVintage-0.1.2.jar"
-hash = "009b42c20fd27d8f2f307d09268b51a4ef5bd9be8c67b21f07c501cf7550ada5"
-
-[[files]]
 file = "mods/SuperSolarPanels-1.2.1.jar"
 hash = "5cc9f20f4128dcaa3347ac57cff96245b85b37f578662206454c53691789da5c"
 
@@ -7307,8 +7303,9 @@ hash = "b9ba7738ccaa5769db8373a50e3e16570e18460cc9ada94e5d7936c6263cf185"
 metafile = true
 
 [[files]]
-file = "mods/farmers-future-delight-1.7.4.jar"
-hash = "65c2f44a1494c29bc3816667083ff0ca94ec3ce8bd0f167c2309a2d6d5d720eb"
+file = "mods/farmers-future-delight.pw.toml"
+hash = "5b16668a1d1e1028a76da586608e2626e9e45fdb7c48c4984e6598b3996970e5"
+metafile = true
 
 [[files]]
 file = "mods/faster-ladder-climbing.pw.toml"
@@ -7453,8 +7450,9 @@ hash = "34d15131bc2ade2772fc98488400018f26b8e2ad38dee94c0d98890bb29e6c9e"
 metafile = true
 
 [[files]]
-file = "mods/laggoggles-0.1.2.jar"
-hash = "bc1c40c371acb787c0d3d2ff42344fb92d91c49162b9afda2c9c016febc491ef"
+file = "mods/laggoggles-reborn.pw.toml"
+hash = "7c7398cc15481313feff09569de00e755d7e1172654930646e0273a6d1d2b906"
+metafile = true
 
 [[files]]
 file = "mods/lazy-ae2-patch.pw.toml"
@@ -7723,6 +7721,11 @@ metafile = true
 [[files]]
 file = "mods/reid.pw.toml"
 hash = "eed0de6ae84f0658996977aa1d83559a159d8cc472825c427f8acde245c9bf3e"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-bees-vintage.pw.toml"
+hash = "6424ce5a824e4c447c5d7936effb56d95493288d18683f872d7fdf135e49c58c"
 metafile = true
 
 [[files]]

@@ -1,0 +1,13 @@
+name = "LagGoggles Reborn"
+filename = "laggoggles-0.1.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1943f6b3ece27a199feb8e5b74f574e7aa61cc6c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10188620
+project-id = 1860213
