@@ -139,18 +139,18 @@
     ]
   },
   "resource_packs": {
-    "connected_textures": true,
-    "natural_textures": true,
-    "ctm_mod_textures": true,
+    "connected_textures": false,
+    "natural_textures": false,
+    "ctm_mod_textures": false,
     "ctm_connect_inside": false,
-    "emissive": true,
-    "cit": true,
-    "custom_colors": true,
-    "random_entities": true,
-    "custom_sky": true,
-    "extended_textures": true,
-    "custom_guis": true,
-    "custom_entity_models": true,
+    "emissive": false,
+    "cit": false,
+    "custom_colors": false,
+    "random_entities": false,
+    "custom_sky": false,
+    "extended_textures": false,
+    "custom_guis": false,
+    "custom_entity_models": false,
     "continuity_options_imported": false
   }
 }

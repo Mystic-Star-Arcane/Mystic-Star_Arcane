@@ -70,7 +70,7 @@ hash = "15defa2231405161af2e424e6fc1713d79557b02d581eadd2d336c3b4ef0bd8c"
 
 [[files]]
 file = "config/Mob Drops/Mob Drops.cfg"
-hash = "0fdcbeb5d5152b1e4fd2c92ba8d43c11b3aa4f5a980d6be2abe6097814a85301"
+hash = "395ac6cff1ff979518812700e3a30007e1a9d5f25bb9ea85259e0e11a45250ab"
 
 [[files]]
 file = "config/MoreOverlays.cfg"
@@ -154,7 +154,7 @@ hash = "6dbeaef4200242c761dae69ea51495778792a70eadb0957375d7cd07652a3858"
 
 [[files]]
 file = "config/actinium-options.json"
-hash = "23175a6b1d5e21957587eaedf7a099508c1adb1f8999a86e37c154c7d56f0875"
+hash = "1c3919d57616c8f4ce8cd82f208dce9909ec8c2fb921d5380b8230eb40df2d7b"
 
 [[files]]
 file = "config/advanced_botany.cfg"
@@ -182,15 +182,15 @@ hash = "c80e884c4f4da231df4ae0c77eb37cf78a29683d76e1b771c622010bc0070f14"
 
 [[files]]
 file = "config/ae2_meteorite_addon/budding.json"
-hash = "197cf84dfe58791b3728eeba534d99d360bc99a7bc36df3a5db0be73419843c2"
+hash = "11101191bbbddb72523b6c688138a40c0c2fe12919a985047a2614a9e26442f8"
 
 [[files]]
 file = "config/ae2_meteorite_addon/degenerate.json"
-hash = "8e59a80e7ea647b13003e39c161d28dda7fa4182c1079f51c861219c1f784939"
+hash = "bfca689a012cfa9f74673d77a22979713562c089d5b3187da7f60263715df40a"
 
 [[files]]
 file = "config/ae2_meteorite_addon/drop.json"
-hash = "cd3df87c0202122654583623fce54121f847bdd7011d7b8071252ee6d9b8c43c"
+hash = "7b0f2f99daf0b5326d69b16af2a6e27e0f59bf35340400ebc02b7a062ed62784"
 
 [[files]]
 file = "config/ae2_meteorite_addon/fix.json"
@@ -198,7 +198,7 @@ hash = "8b8d9fa561dfc4c81c2b4c75b178dd77930fc1b726335324c45125daa447c4b5"
 
 [[files]]
 file = "config/ae2_meteorite_addon/spawn.json"
-hash = "a4f42939a3056b721e044046210295e48f1e1c59d83396244292377a40cdd0f3"
+hash = "a2a042cd698c898faaf62f89cfc040b87991f4bb3473b8770dbe1cb862268a37"
 
 [[files]]
 file = "config/ae2_quick_calculation.cfg"
@@ -6113,6 +6113,118 @@ file = "config/resourcefulbees/bees/courier.json"
 hash = "53a9c1172b2716b18d2c9616fc9c52c9afd29f09e04413c871bd7e4f315264f6"
 
 [[files]]
+file = "config/resourcefulbees/bees/mystic/aluminum.json"
+hash = "7a81bac9e319954acb06bf2b4062079b9f79692fd4fd8d636450c00c996c92d8"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/andesite_alloy.json"
+hash = "49f04c04025d3a29adae7c7881d416295fd2337a37bcfd0e1fdd0163e4244ca7"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/brass.json"
+hash = "e485caa62d7acdc27967864a16c8e9063f7e233eb76a149b27eb5dd427f435bf"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/copper.json"
+hash = "3488565905542eebc999c5a5b246539a825326de94e2bd56e670500c8516ead2"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/fiery.json"
+hash = "518debb2af7473647df0a36521e9f9d1c3e91f0332787b63fdfac5bada73ff25"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/glowstone.json"
+hash = "581c35f9992196beb6bc876df8763dbe9b3e9dbf45f67c7a5213a9c0470d6760"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/infinity.json"
+hash = "72eebf3fb05b1f8ac22b0a042ee96018f77bc945b97c97059a7c098c4820df0e"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/iridium.json"
+hash = "0c7f32b8c8beabe392d251fd0462fb420f2977882fff2e88007f2fb7fb5bf0a4"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/ironwood.json"
+hash = "7d6a2aa1e4f34c999b56662fe1dc5013362778fd51184a92abf1ee57235a9cc4"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/irradium.json"
+hash = "33b5b8ffd4702885e0c78abf6c6bbcf801da290d8a2271f220ac8e329d2c50d6"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/knightmetal.json"
+hash = "4da29cce7f78f26a2aa24202f177f5a4f780de5154c746ea72c49ad925a6c272"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/lead.json"
+hash = "071e096720a42a4f1d10e1dee542a075972a876fe893a5b135ec897caf5b5757"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/mithril.json"
+hash = "b758155b5a87a7000d540cf150a71e4ba91e5df52eff26b68c2f1adac30243ce"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/neutronium.json"
+hash = "4fa80cbe6e7fb2175976601198c5f033b0d297b7a3a1f9140fa7903bf80ea4a3"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/nickel.json"
+hash = "89c5a3cf6ba9f5c3bbb43c6fcac3c004098ef3086a64cabb5774bb5c4e38ca57"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/obsidian.json"
+hash = "3b8e26e75faa8ff92cb5be347fbebc0da9ed26879dd3d4cd14b6e8c9dda7f009"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/osmium.json"
+hash = "0345aa02b65c1d577027b0bef1ba9f59ecf437874f8e08eeec2e59d43fd07e06"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/platinum.json"
+hash = "27652133c2790bc8e2b88fd40cbd062118d18f803a03e71a80fd271fdb0f0f65"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/refined_glowstone.json"
+hash = "3389f7931f25f2570e09ef022e3802ce7da04f7316050c73f9d6add45e1bd16d"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/refined_obsidian.json"
+hash = "6df4448b28645b02948f6d68dfe5522188be1c1e13252b1a5ad0b3b4e36cb372"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/silver.json"
+hash = "4fc3ab372f4a68af49baf1b36edca66b01a1d7e32e6d9ae0e23aac98d1b355a5"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/starlight.json"
+hash = "59fc6dafc64278f595b43f3f3234ff0d8f35ee8f2639d1a38d721c95621a76aa"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/steeleaf.json"
+hash = "cfee3b639502e2b2cbac61a9ca449a2d60c22d8f3379d2371656e6e4b7e3de56"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/tin.json"
+hash = "fbd6939390ca45aa6db9713a624195986ab6a25cbcf36dfda1f1843b8ccb3ea3"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/uranium.json"
+hash = "764ff8e28e16152a5bde9518ba40e152cf8553eec41cf9920973209e56dbdc99"
+
+[[files]]
+file = "config/resourcefulbees/bees/mystic/void_metal.json"
+hash = "7d5ff52863440fa93d36dae115c0f3273f48777ab246acd79a807352f85fb45c"
+
+[[files]]
+file = "config/resourcefulbees/crafttweaker/definitions/recipes.json"
+hash = "2771c8fdb5880e88b85166feb86fb609f43fe4c7811e8f552d0da106e8ce9135"
+
+[[files]]
+file = "config/resourcefulbees/crafttweaker/removed/recipes.json"
+hash = "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+
+[[files]]
 file = "config/resourcefulbees/ender_beecon.cfg"
 hash = "0c969ba241031609db8d06978d9c2f129e220698acf38a61da615f3e738a0db3"
 
@@ -6187,6 +6299,182 @@ hash = "fe7806f282c20ba763b4465ece6ec49796e6ecf254c9fc7aad37262153a0f9b8"
 [[files]]
 file = "config/resourcefulbees/honeycombs/lapis.json"
 hash = "ebfc072ebd1ecb241c905071daed97d6809ac9c655a7e60bc20fd5e645767a40"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/aluminum.json"
+hash = "46f5cd6b69e7cb6c215a9f3d00d963df85f970bebf899ad7e6a581029ddf953b"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/andesite_alloy.json"
+hash = "9eac6c198802771af5f1330608ac3c12e09675cc74ef716a18b43ced54744dd7"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/brass.json"
+hash = "4a2a2ba8bf94aed58dbb9fe9744bcb505afe33e851c4ebc33d5e3c990b6c2a9d"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/copper.json"
+hash = "b6c1cbc9bb0f0cf45af60893925d845580908ff584265a27b466ec2ba2ec09cb"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/fiery.json"
+hash = "ab317225a8943697a2fd50ee369a41705bb65125dac30127d9edf41bd2259560"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/glowstone.json"
+hash = "fbbbb8ba6b44e90f5d82e608d1dc0e29bb5c80901b564f1aa847cffe50efdf1a"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/infinity.json"
+hash = "dab583745a38172aa92f300568ea68e0fb976e14fc52d0b012d8d972885360de"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/iridium.json"
+hash = "041ce84480cb3a1a42c68ead043c09912c6be9f7f97fb9e02bf1d02039296a21"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/ironwood.json"
+hash = "9623d1c9e4824dd994453616abcf6082415070e2af93b192481ca2bc6aa6a8f2"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/irradium.json"
+hash = "a5b2ddadb29a8f740738ad88a20a15f7694bdf72c42f5672f0ed54f75e8ed506"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/knightmetal.json"
+hash = "4165d03b69d7f5dcbbc2b05af2ec51a943a827d4bf04d0757b6dc4e34893e946"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/lead.json"
+hash = "b4427cdb1ea87f044a6a4341948afece97ad89b278004223afeaacb86a6fc6a4"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/mithril.json"
+hash = "3c197dfc0cd47f5041e68a76d19204b246d7adb4b8ed246c34bf71c808b62b33"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/neutronium.json"
+hash = "541a99f27846cb895b73e678089098c175f81865c6d00c84c949e00c730c4b77"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/nickel.json"
+hash = "4ae539f1367152a3da063f606a71a46ebe9b5b6c470c1d6c048835e13de78542"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/obsidian.json"
+hash = "addf2bacca33b8574fe3434c9daa4b7d892d2d6a3f276bfed4e04a3318ca0991"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/osmium.json"
+hash = "7a248484a8a6c87f4bb90dd7805556f2019f5b0d4881a499aba67ae14dc06383"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/platinum.json"
+hash = "bd03e1ff592bd26c8918a2fefd489e4388658045cbc8ecea8bd6d043145bf5bb"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/refined_glowstone.json"
+hash = "02ec5c2e3e1bfde6164cb38277a5c045d229037c08bc44621b560ee141223c7a"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/refined_obsidian.json"
+hash = "18f28490c6c3a4c211c029208bb684a74d902599f8d2511ad5a44d2d7b868e53"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/silver.json"
+hash = "47ac4429488c1d0f7cac05aea5a55828098355ba90be0602f450be39d98ee5f2"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/starlight.json"
+hash = "3b7a48f7d1814c416d355531bac8bdafd0f459a425bf21091b394313f14f7ac1"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/steeleaf.json"
+hash = "f3a9a3080f81c3dc2af4296f827ada0f7faa10cb569a643ba248ebf9d8610640"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/tin.json"
+hash = "c831af82ca1b1c24540ef24e4452e4ea5d9ad57277ac4db17e7a5bd2eff14e3b"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/uranium.json"
+hash = "a266a5355d1fdd183014b45bb13dc03bfff4e513ddcafb1cc9226c8be3514d5f"
+
+[[files]]
+file = "config/resourcefulbees/honeycombs/mystic/void_metal.json"
+hash = "507bf0544d91687cb671d363f98a52eef1c9b01be4af8c892faed78e28881084"
+
+[[files]]
+file = "config/resourcefulbees/pack/data/mystic_star/neoforge/biome_modifier/mystic_aluminum.json"
+hash = "ada6f2ada2b9d0bb6714881edf86ee537bb7e527f6306c650e390a55730bc408"
+
+[[files]]
+file = "config/resourcefulbees/pack/data/mystic_star/neoforge/biome_modifier/mystic_copper.json"
+hash = "eaee6cbb9ca182a35aad0b4ebc0f8b10237fd574c6331392641881db9c39815f"
+
+[[files]]
+file = "config/resourcefulbees/pack/data/mystic_star/neoforge/biome_modifier/mystic_fiery.json"
+hash = "ffb5b9ebb58b7436abaa3e693e30d671d9fb092d39a482d4458601a1dac5c9f8"
+
+[[files]]
+file = "config/resourcefulbees/pack/data/mystic_star/neoforge/biome_modifier/mystic_glowstone.json"
+hash = "95cc7b2e1e99183d67a737f49043c3d1ad6ef2ec19ed1af556972f7a1d27ec71"
+
+[[files]]
+file = "config/resourcefulbees/pack/data/mystic_star/neoforge/biome_modifier/mystic_iridium.json"
+hash = "6ac70639354acdd5f027cd534ff15438e7579e8a155104afb58f3d1fee048007"
+
+[[files]]
+file = "config/resourcefulbees/pack/data/mystic_star/neoforge/biome_modifier/mystic_ironwood.json"
+hash = "f8c362ed76d374317bcd585922854eb5808254cf74a92bddfd84a41c014a4799"
+
+[[files]]
+file = "config/resourcefulbees/pack/data/mystic_star/neoforge/biome_modifier/mystic_irradium.json"
+hash = "4bc2ebc216f01bb1dedc24ed1e59a4429c024f27c138e8f97c290678c7d011bd"
+
+[[files]]
+file = "config/resourcefulbees/pack/data/mystic_star/neoforge/biome_modifier/mystic_knightmetal.json"
+hash = "1d140f0042dc7387690fb676dada266050a7d486b5a6595f86887217852676bb"
+
+[[files]]
+file = "config/resourcefulbees/pack/data/mystic_star/neoforge/biome_modifier/mystic_lead.json"
+hash = "0b9747cf46ee85e28787eb29c00d3f25d130fd62c4506ae4c6d4f21795204f8d"
+
+[[files]]
+file = "config/resourcefulbees/pack/data/mystic_star/neoforge/biome_modifier/mystic_mithril.json"
+hash = "2b1372c27c3f21c6ccc3534a330ff99234d3e2c96110edce7fcbce206fab3d93"
+
+[[files]]
+file = "config/resourcefulbees/pack/data/mystic_star/neoforge/biome_modifier/mystic_nickel.json"
+hash = "94d4b512f499d6239ad4bf646389d021e7370adc13b0d1fd3c76f308bcdf4760"
+
+[[files]]
+file = "config/resourcefulbees/pack/data/mystic_star/neoforge/biome_modifier/mystic_obsidian.json"
+hash = "504465ed760c4db4ce4e5a3d60b589b62c5eb8cd77c4fd4007933bda3317fed8"
+
+[[files]]
+file = "config/resourcefulbees/pack/data/mystic_star/neoforge/biome_modifier/mystic_osmium.json"
+hash = "20543072ce34f79e95d5fab6be1ccb8ad077ecdd15334b484e2775362faf7ec5"
+
+[[files]]
+file = "config/resourcefulbees/pack/data/mystic_star/neoforge/biome_modifier/mystic_platinum.json"
+hash = "2cdb4ec9611a4181502fc41ec5d34897b09639ad9da5a52e978cd41ae08878c3"
+
+[[files]]
+file = "config/resourcefulbees/pack/data/mystic_star/neoforge/biome_modifier/mystic_silver.json"
+hash = "767092589a3a82e8ad63c750ae77299f34964996af194544633c46d9cb2a7779"
+
+[[files]]
+file = "config/resourcefulbees/pack/data/mystic_star/neoforge/biome_modifier/mystic_steeleaf.json"
+hash = "2271f69242deabdfca6508bf7cc63c7ae66a4f282f783bb93cd0cacfcc536cb6"
+
+[[files]]
+file = "config/resourcefulbees/pack/data/mystic_star/neoforge/biome_modifier/mystic_tin.json"
+hash = "5e598e91a8f01f8f39810fb63ea2e3db5bd98a32cc20ff60d74de99ba966e819"
+
+[[files]]
+file = "config/resourcefulbees/pack/data/mystic_star/neoforge/biome_modifier/mystic_uranium.json"
+hash = "842ab8e1dff937b4e1ce0d363aac4bf8069b10d334674f45c7234e783742a14e"
 
 [[files]]
 file = "config/resourcefulbees/worldgen.cfg"
@@ -6418,7 +6706,7 @@ hash = "1e2e471d0ce2e8505f04337edc681ba4a23764b773a11f0d14371933714c9af1"
 
 [[files]]
 file = "config/twilightforest.cfg"
-hash = "1a9e70ff02d1877c204ea44e4fa8ee268aa6c69d255d5ec13e539926a1de428b"
+hash = "d74cd3ebd102faec7a85e1e3369ea4397047e8921e1042b21f7cfb3ac266403b"
 
 [[files]]
 file = "config/unidict/IntegrationModule.cfg"
@@ -6597,8 +6885,8 @@ file = "mods/ProbeZS-1.18.8.jar"
 hash = "fb700f2c9c38e388360a26d6f4a6b6b5db630c60b7304b8dbe4cf9ed9a320e1e"
 
 [[files]]
-file = "mods/ResourcefulBeesVintage-0.1.0.jar"
-hash = "faf42e208921517ef91c11cadec8edf3e5c4a8f9269efd28a7da62d97f69aca5"
+file = "mods/ResourcefulBeesVintage-0.1.2.jar"
+hash = "009b42c20fd27d8f2f307d09268b51a4ef5bd9be8c67b21f07c501cf7550ada5"
 
 [[files]]
 file = "mods/SuperSolarPanels-1.2.1.jar"
@@ -6728,7 +7016,7 @@ metafile = true
 
 [[files]]
 file = "mods/arcane_core-1.0.0.jar"
-hash = "64105926335ffb29a61283b5f6c918796d79c0d87eb5ef0c8e7418071f223a81"
+hash = "8f68e171c6585d001774e7ff98bde5bc84efa5c6eb3bd1502f9aa1d2a3f5f0a1"
 
 [[files]]
 file = "mods/armory-expansion.pw.toml"
@@ -7020,7 +7308,7 @@ metafile = true
 
 [[files]]
 file = "mods/farmers-future-delight-1.7.4.jar"
-hash = "692cfd2b295112813455889a3232cab852961b51625807362ab40d9954375750"
+hash = "65c2f44a1494c29bc3816667083ff0ca94ec3ce8bd0f167c2309a2d6d5d720eb"
 
 [[files]]
 file = "mods/faster-ladder-climbing.pw.toml"
@@ -7582,8 +7870,8 @@ hash = "083d428b3c14659c3435a88f95c52dea2312a0f30b2a5356e86f64570a56b302"
 metafile = true
 
 [[files]]
-file = "mods/the-twilight-forest.pw.toml"
-hash = "7af0b8a8e634eab7ecd9e6401ce3c71d6ec1c2c5dae078dee5a526898f88c72c"
+file = "mods/the-twilight-forest-deforestation-edition.pw.toml"
+hash = "a690b73717d287b0af1087391a519f49ec415ac82d13992b6eabcef76f4e4e3e"
 metafile = true
 
 [[files]]
@@ -7766,6 +8054,10 @@ file = "resources/ae2_meteorite_addon/blockstates/budding_liquid_quartz.json"
 hash = "1c5dd229ee53f07a9528d566465fb616f1d3cd82a3a380ced31998baeece66b2"
 
 [[files]]
+file = "resources/ae2_meteorite_addon/blockstates/budding_magic_crystal.json"
+hash = "7d0f8f0c2ac99677f13f80d3c10fe8f692651148bae74cd03793c8ad158fe0ab"
+
+[[files]]
 file = "resources/ae2_meteorite_addon/blockstates/budding_mana_quartz.json"
 hash = "92cdb648536692c987ea6c748c49c68db853bda22273de1b345324ae65e0c40b"
 
@@ -7818,6 +8110,22 @@ file = "resources/ae2_meteorite_addon/blockstates/liquid_quartz_bud_3.json"
 hash = "afa47445ad36aa12941536971ea99b38023fad0a90e805c576fbc1ccc803285e"
 
 [[files]]
+file = "resources/ae2_meteorite_addon/blockstates/magic_crystal_bud_0.json"
+hash = "5fdf21f8fcac94764045dcd18b63bf9efcfe6497b666830b0a23b18ca69d44c3"
+
+[[files]]
+file = "resources/ae2_meteorite_addon/blockstates/magic_crystal_bud_1.json"
+hash = "7e7ca123630371f8254636f50832d882077292179a1b2c314fbe0e0a87a7ee95"
+
+[[files]]
+file = "resources/ae2_meteorite_addon/blockstates/magic_crystal_bud_2.json"
+hash = "eca49b74f7926da917c4f62a482198d8d016274b056d844a1b9f9f8ce82a11ed"
+
+[[files]]
+file = "resources/ae2_meteorite_addon/blockstates/magic_crystal_bud_3.json"
+hash = "21e6d32873795a116b7691243bb100a675f736533c40f2a7322cae690078863c"
+
+[[files]]
 file = "resources/ae2_meteorite_addon/blockstates/mana_quartz_bud_0.json"
 hash = "564fe861915a7fb07f5db74d46a1ae47773fd472900c77974d7f5d2461c85913"
 
@@ -7835,11 +8143,11 @@ hash = "aa53e3011f9a5504c070b193b95efc46c4affc14c19263f16fdac1c0b2df7a36"
 
 [[files]]
 file = "resources/ae2_meteorite_addon/lang/en_us.lang"
-hash = "3b24b8b213e1b304406e9af5a7813453faaba39d9f09240f037629b902ee346d"
+hash = "7195c30eedb02ba730179f1ae81c4363d6c5bb3364b29eb4fde81685d8e01047"
 
 [[files]]
 file = "resources/ae2_meteorite_addon/lang/zh_cn.lang"
-hash = "6eaecc795ccb77f6c377cbecc70a2d59efc8fc5dab59789b98830ce660dc25d7"
+hash = "eed7fc4ba459623ca6f7907f1e7985feca150d1644e7e07bd2f9b4350baabe43"
 
 [[files]]
 file = "resources/ae2_meteorite_addon/models/block/budding_chemical_quartz_0.json"
@@ -7888,6 +8196,22 @@ hash = "fde8e193bcffd8feaff40951a582ea67b03d8de054c26c49934764bc1cc30a90"
 [[files]]
 file = "resources/ae2_meteorite_addon/models/block/budding_liquid_quartz_3.json"
 hash = "1b052bd77cd751e151ea8e9f90d57e96a8b9c5e427caf4079eeee6c8bd644037"
+
+[[files]]
+file = "resources/ae2_meteorite_addon/models/block/budding_magic_crystal_0.json"
+hash = "f57ab21ab0a0c27665cd3d12e5a9e0d5b8bd25fc862f721163e9467a204493b2"
+
+[[files]]
+file = "resources/ae2_meteorite_addon/models/block/budding_magic_crystal_1.json"
+hash = "44c3dacf8aecaae82ff9f6b02c1be671d71bc4dce41aad1113240ad045a840ca"
+
+[[files]]
+file = "resources/ae2_meteorite_addon/models/block/budding_magic_crystal_2.json"
+hash = "4e952e1735d6575ab40d3002569f2ee0635f69818c202ce7838719ca37ccdf16"
+
+[[files]]
+file = "resources/ae2_meteorite_addon/models/block/budding_magic_crystal_3.json"
+hash = "6190dc7c2fed976b455f9bf38b9549cbfd1411e7b6e5ba16e5194f6329e65dc4"
 
 [[files]]
 file = "resources/ae2_meteorite_addon/models/block/budding_mana_quartz_0.json"
@@ -7952,6 +8276,22 @@ hash = "c9cba9bbae732c811c9fe96afd73bd1a3afd61873fffddcb4d9b276b3d0f0b90"
 [[files]]
 file = "resources/ae2_meteorite_addon/models/block/liquid_quartz_bud_3.json"
 hash = "64cf6879b98c184cbe9c1b6d3fc7c9644f20cb77386cbe7c4bcee38eaf2b43e4"
+
+[[files]]
+file = "resources/ae2_meteorite_addon/models/block/magic_crystal_bud_0.json"
+hash = "c04859b5badb6b6785a4c4e41b0e9a95ab4e07a25b18777916bc148f3af057a7"
+
+[[files]]
+file = "resources/ae2_meteorite_addon/models/block/magic_crystal_bud_1.json"
+hash = "de5b9f6d82077f7c962ed91870054987d3ca07a46ed66aac6ead1375ca07d16a"
+
+[[files]]
+file = "resources/ae2_meteorite_addon/models/block/magic_crystal_bud_2.json"
+hash = "2f7e1d5995b62470b17a5ee19de384701a014c0ef67b5d50a021966feeb55e69"
+
+[[files]]
+file = "resources/ae2_meteorite_addon/models/block/magic_crystal_bud_3.json"
+hash = "571cda419e4350bb9e62280bbee3c35047e2787f1db4c0733e4868549af9397a"
 
 [[files]]
 file = "resources/ae2_meteorite_addon/models/block/mana_quartz_bud_0.json"
@@ -8050,6 +8390,10 @@ file = "resources/ae2_meteorite_addon/textures/blocks/chipped_budding_liquid_qua
 hash = "555eb9141349aa2a66b69d2c059d22c3a5262e5cef1eb1d0cb0ae7e2aa7cd4d4"
 
 [[files]]
+file = "resources/ae2_meteorite_addon/textures/blocks/chipped_budding_magic_crystal.png"
+hash = "9171a24b14fac6f49ae17c15f07e04a333444ff8ce692dab95f7866dce78777f"
+
+[[files]]
 file = "resources/ae2_meteorite_addon/textures/blocks/chipped_budding_mana_quartz.png"
 hash = "68df17850357e76f5490c119382904d2c3b69e6f7a26e01db9b03389624e8e59"
 
@@ -8064,6 +8408,10 @@ hash = "207d187628b75b474fe15ad1b8c6cf17cd5a44688e1fe879479f65f06bf846c6"
 [[files]]
 file = "resources/ae2_meteorite_addon/textures/blocks/damaged_budding_liquid_quartz.png"
 hash = "6f4f745dc2d3c1194a1e499e54796b9ab2dd6f00e52381c9765639197f3c6f62"
+
+[[files]]
+file = "resources/ae2_meteorite_addon/textures/blocks/damaged_budding_magic_crystal.png"
+hash = "bcb3bad8cab215335b13cf40000b23e92eab8407451c6b8b7583a0f1c6d0902d"
 
 [[files]]
 file = "resources/ae2_meteorite_addon/textures/blocks/damaged_budding_mana_quartz.png"
@@ -8082,6 +8430,10 @@ file = "resources/ae2_meteorite_addon/textures/blocks/flawed_budding_liquid_quar
 hash = "c39bd1c065120ab463c6a523b6d74c3ca653a69385a72a3ede7c135c8bd3e9f3"
 
 [[files]]
+file = "resources/ae2_meteorite_addon/textures/blocks/flawed_budding_magic_crystal.png"
+hash = "92314cd369c9e9eeadb562e0bdb3572cc89fc0fbd1fb27dbf8be5493a6a9a6ce"
+
+[[files]]
 file = "resources/ae2_meteorite_addon/textures/blocks/flawed_budding_mana_quartz.png"
 hash = "c291da0540b0f27f17aaf0b910a9e9c217e38c7a951b3bc2f6eefbbfa00c5386"
 
@@ -8096,6 +8448,10 @@ hash = "ef4cb238f0270e1284ee2c51252f270e4dcaec9f0466b42f2ec111dba9c06c70"
 [[files]]
 file = "resources/ae2_meteorite_addon/textures/blocks/flawless_budding_liquid_quartz.png"
 hash = "dc377353cd404a5666e8806019a150eb5914eab822b7458f55a6002a4d5dddec"
+
+[[files]]
+file = "resources/ae2_meteorite_addon/textures/blocks/flawless_budding_magic_crystal.png"
+hash = "0a73a14d8ed0a0d6881abc2f262d1fc2f5ba347dd3e0938e74fb0b8633b68cd2"
 
 [[files]]
 file = "resources/ae2_meteorite_addon/textures/blocks/flawless_budding_mana_quartz.png"
@@ -8118,12 +8474,20 @@ file = "resources/ae2_meteorite_addon/textures/blocks/large_liquid_quartz_bud.pn
 hash = "77b825b939de83dd294951411057d691b9317e8d46832640e07a70a13b227fb3"
 
 [[files]]
+file = "resources/ae2_meteorite_addon/textures/blocks/large_magic_crystal_bud.png"
+hash = "fe8f3cd3ebd48a9927c3c3eabf3885ada33e08ce7273877ed28573960771d759"
+
+[[files]]
 file = "resources/ae2_meteorite_addon/textures/blocks/large_mana_quartz_bud.png"
 hash = "dadb4f1f097e24fb887e614ecaa86e202feda8826facbf42a23cd05844de84bc"
 
 [[files]]
 file = "resources/ae2_meteorite_addon/textures/blocks/liquid_quartz_cluster.png"
 hash = "091da3d25f23c9ebe52f29af1fcbf0db8d65f6a5fdfcb3aa9b664d3fd2f124b2"
+
+[[files]]
+file = "resources/ae2_meteorite_addon/textures/blocks/magic_crystal_cluster.png"
+hash = "9c00741b76e7463b7ffaf8933dc8e1fc7e8642a581eef57417ebe5e7bf873700"
 
 [[files]]
 file = "resources/ae2_meteorite_addon/textures/blocks/mana_quartz_cluster.png"
@@ -8142,6 +8506,10 @@ file = "resources/ae2_meteorite_addon/textures/blocks/medium_liquid_quartz_bud.p
 hash = "25f1b99a4706341400eef89bd01beba042fce59fb8e6259f1fa9046ea5aa91b6"
 
 [[files]]
+file = "resources/ae2_meteorite_addon/textures/blocks/medium_magic_crystal_bud.png"
+hash = "6f3174cc2ca46131abf18a4b3d7093a2f03406481327dc710b440c4518002341"
+
+[[files]]
 file = "resources/ae2_meteorite_addon/textures/blocks/medium_mana_quartz_bud.png"
 hash = "9388dda7da5c5782573b01b87c9d89a97bae0dbab5511fbccc23b92d133468c9"
 
@@ -8156,6 +8524,10 @@ hash = "1db053756a89c1e64f2190fddd390372cc1ffa31f86f574726fa730609280bc1"
 [[files]]
 file = "resources/ae2_meteorite_addon/textures/blocks/small_liquid_quartz_bud.png"
 hash = "4e45e7238bcd58d8199c96c58a89aee38b5fcc735dd594b44ac6a652b77798bc"
+
+[[files]]
+file = "resources/ae2_meteorite_addon/textures/blocks/small_magic_crystal_bud.png"
+hash = "6d01da65236b298fced46faa518c19059cbea31dea95296497d15eb2db32830b"
 
 [[files]]
 file = "resources/ae2_meteorite_addon/textures/blocks/small_mana_quartz_bud.png"
@@ -11318,6 +11690,330 @@ file = "resources/randomthings/lang/zh_cn.lang"
 hash = "377cd45c786ffaffb8dfeb1232e0b3f26d82e6360a31d494527b605308301444"
 
 [[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_aluminum.geo.json"
+hash = "996a4b687765b88a2d73d157b80c6f56b2ca3024d9d264da63a05dca9fb2e957"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_andesite_alloy.geo.json"
+hash = "4073c982ffbc37005677c13b3c7703e345d29375b86a6e1e3a0ae4040574f8b2"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_brass.geo.json"
+hash = "41c3adfb92339a965761e42226af203709bdecb0f4bc86c907e632d47d1ecd41"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_copper.geo.json"
+hash = "952ae57ea1ee013c01f53e19310e61a5a62da018ffc91acbbbad5330bf655587"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_fiery.geo.json"
+hash = "400ecd7c6ca94af0b95917ea7d76b0b4b934c2d4ada876fe76a68f719199f24e"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_glowstone.geo.json"
+hash = "3a8d71e757d482d9c20f2042fd29c87e66e1cd80c0dae414143ba2fe0c338ee3"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_infinity.geo.json"
+hash = "e4d5948ffb48642f2d5e2f2eb888ed783a5570d192762f11f19f71f356674d8e"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_iridium.geo.json"
+hash = "7bdb81f5d4c80989bdcef9887b84b65b8150100add1c519afdeb39c270bbbf90"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_ironwood.geo.json"
+hash = "40cc4762ed977cb964ea7125c7473666b0d04fbd4420f96670f065fd3e736b4f"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_irradium.geo.json"
+hash = "8345a830f4f57b0cba9fc86c88d2d9c91e3c3f5f37d03563b73907965f7101e5"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_knightmetal.geo.json"
+hash = "d5f306885b4a66bf5db8a10c7adfc47995fada27c574efe2b7b5ecac4a85d2a6"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_lead.geo.json"
+hash = "add2173a842e3710181f8455c9d3ff3742cbb3f19f39eb4acfec9eaeed3be70f"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_mithril.geo.json"
+hash = "e72a6b76bbf215ed20a0a4876772f662177f0c70d17ca5c27e64fe40a9791251"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_neutronium.geo.json"
+hash = "ca0e350b3254c8ef1e560c945faa5433a6c537344df1b4a914d7180da6637416"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_nickel.geo.json"
+hash = "e058e8f451ce710493191ee5d8afd4999100884ae65fe80ebf32886fff0cd36e"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_obsidian.geo.json"
+hash = "6cb6776e280078e31751eab20a46ee289310065970ed6ce6b3290d86c18cc4ca"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_osmium.geo.json"
+hash = "f8b45dcaec801ab90883fcec4360debaf22da344bc6137dedf60ce3fa81dd558"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_platinum.geo.json"
+hash = "b426c42cf6e45dbbec221b1e24afdf1bcdb664d14583d75b21e6911b99452357"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_refined_glowstone.geo.json"
+hash = "5515e271ce2923799c222d8f4312ca8eb9e8b76fae980770bf23edcb5189e968"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_refined_obsidian.geo.json"
+hash = "ab54d3493ddeb56d41b9657a7e8ede01a9aa3ca4561fcbdca91961f3a0807fbc"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_silver.geo.json"
+hash = "b2a912f651b3c5fd0cf15daaa45c785710150280d783eb64e2a8b75f72173a37"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_starlight.geo.json"
+hash = "fc6fc35064cad98a22f427bd6d54064e57b6f30a8ee208668f0a2687627fe296"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_steeleaf.geo.json"
+hash = "d64d3a49834e3975bd001bf8accdf389aa55565e220060cc09daadbc1b6b2e4a"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_tin.geo.json"
+hash = "2b31ed3f5534984e0621ab2dbec0c695f4571f56ae0bca035969c628ad4cb2f4"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_uranium.geo.json"
+hash = "451044f457e29f1abe84b9cec505a504919b90fd550b2fcf8de03561779c36a6"
+
+[[files]]
+file = "resources/resourcefulbees/geckolib/models/mystic_void_metal.geo.json"
+hash = "73f8068e1e96c688477d6db8988b3480150241eaba8494f5c2ac8ae7019e8c78"
+
+[[files]]
+file = "resources/resourcefulbees/lang/en_us.lang"
+hash = "d29d1c8da4f387181059e28e96e79b8fe4ef20f62dc9c39483638005e2a347aa"
+
+[[files]]
+file = "resources/resourcefulbees/lang/zh_cn.lang"
+hash = "73f8d73bbc1f4a277207466f82a5ecc79157838bb14f5d30dcc4b9da71ddf32b"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/aluminum.png"
+hash = "8d2ff019004b137a2957bbfce1aa55c8fc86a2b3dfa7dea202b5c99294a9cd9d"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/aluminum_angry.png"
+hash = "74924761d6bcd9ce7b05291ba067df4ce9fd42fe712864e12b4f15b7d1b0121c"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/andesite_alloy.png"
+hash = "ceb2a12336865da0c51960f2a81cc4b84d352f2ff93ddf6ed28c0dde740b11f8"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/andesite_alloy_angry.png"
+hash = "3c03765f898bfebf7e2668f95dce93646b41cc11a73e8348c8a7787be1168fc7"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/brass.png"
+hash = "91de1f3ec4aafda4985126b1187f62fa6e5e95c7b76d22a98a04f00ca1bb12c5"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/brass_angry.png"
+hash = "3fdac727438158de079d90449341a81b7ca2b9fe09a105607da0536f6816c032"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/copper.png"
+hash = "5318f11630084f43de980d43063c3f6066f47e611e19f557dc010c83cbd8b628"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/copper_angry.png"
+hash = "e3739d57aabd593e05578af54b426180220a6b4fb4712d8bd40389fdaba7d519"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/fiery.png"
+hash = "7df80cd04a2be52f345d4f79e9ec5b4781a8e167ad01f7c056cce8b0398c6193"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/fiery_angry.png"
+hash = "79615dc0c29d055c0a6853097468d25f84f0d0031260052a1902663c66b7c3e4"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/glowstone.png"
+hash = "bf49a2c7d1e7289147118a40ff91d52f855b921746d93b472ea337d89baa1b05"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/glowstone_angry.png"
+hash = "3724406d9786855c84481f2271e99b09f9d104d69793083d42453aa2cb873e1a"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/infinity.png"
+hash = "f071ed7c7022ab3a887807baa0cb0155ce9027dea90650cd97ecf98c595c7737"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/infinity_angry.png"
+hash = "af4245131d8aa609ba11c40cf30f699659876b04e27bb91b864aab067b35313b"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/infinity_glow.png"
+hash = "c47a55bdcbe753268a64f625891f5e98311885096009d1bbbeb30b49c905ac28"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/iridium.png"
+hash = "7f3f004f46407a8471d67cd0fc87a4862bbdcdf696b602ba5bab448c9ee05e30"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/iridium_angry.png"
+hash = "9b66c808f9f0c4dee126064b1229dfcb5d7e1307f20fa1f1446fb5f6d534845a"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/ironwood.png"
+hash = "9fe3fded5493cc17a221f876de0661759a5ef0d2f522f258e0f29958aa238bb2"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/ironwood_angry.png"
+hash = "b3946e19fd5c1f39d5c2671273b5f60e8fe8d14c8765cdb6e52300fa03e9a1c2"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/irradium.png"
+hash = "e3b084e35b70e62fd5cee6109fe24c6ced11a2837b7ebf3affd412ad183f4029"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/irradium_angry.png"
+hash = "16b3eb90c094d6ff5d4f95b54bb3fe4fbf82f03eac02cacde7b542c40fedf76f"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/knightmetal.png"
+hash = "af93d46c8fcbcfd54e263d42ae44cd409d180caca7f006b0ef838481c96d5d5b"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/knightmetal_angry.png"
+hash = "015539386003a1b433384ce7b50ec010cd61e777654279af210203b724b73a98"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/lead.png"
+hash = "4baefff3814d9e42ebc533bcd6448b8721556039f52b7dbb0bcd07a268bbdbc4"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/lead_angry.png"
+hash = "b67da5f82347289bf69ce0892e8c41d23a81555823a7316daa0d5fec81a8ff26"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/mithril.png"
+hash = "02a0712fbcedd81c07ec17a41f992843ffba5aed46122c50cb781019989906d8"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/mithril_angry.png"
+hash = "60894e55ae0a64af1d4f1ecaaa6868928cfe8c4ba987fdce10f9b08d40e665b5"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/neutronium.png"
+hash = "4586401ea39e920930934ca6592c88631fe645b4694e29b9290591cd2a020f1b"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/neutronium_angry.png"
+hash = "2f36858647e4c12b34c5c9974f62c4ab1ca912f4103b4382e5aa26801ba05e9b"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/nickel.png"
+hash = "5d0b4ee61700d9b709a430a493e7214681ed855d48d1010785f169795382234d"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/nickel_angry.png"
+hash = "1a98eaf252bf3270b211bd7cf30ca617724e3e00a60968cae20a3252c30333d3"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/obsidian.png"
+hash = "1274b7b577059cb5bd8bbd2b551642b2c3440102d53ebcb582e404e390fb30cb"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/obsidian_angry.png"
+hash = "c1d1b039311c63c745fb14dad43623e83602807e81250470fc57ab28fc8442b0"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/osmium.png"
+hash = "22c6794bc4d60180a03472cd3064ec861c1dc67e2e05b6988c0fa37ef70e9a0c"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/osmium_angry.png"
+hash = "3f30565e8b6e161e1e103581c347ac93c795857d25d2c340eab9b40d1947c97f"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/platinum.png"
+hash = "c7e20369d0150899f8e9dcaaeb49524c49ad3109f27e12f0746e645e40cf8295"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/platinum_angry.png"
+hash = "55f6c25308c3c7277541d60eb6f0f9a61078d02ad848e5f94a5aa60d86ca7136"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/refined_glowstone.png"
+hash = "6530bbde38162fd3d09bd2512d8972c60ded97fc0d41a614e5f2976e23908690"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/refined_glowstone_angry.png"
+hash = "18c9e4fba6112016e025456997936399807a86f32d865858037682fe1f03d4cd"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/refined_obsidian.png"
+hash = "e645ed225dba35d33876a121133fac9211ff02095ef93eac98e59d0f5c53b116"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/refined_obsidian_angry.png"
+hash = "7f236b00103acd3114b1909f0243ca139290e5598d37f6ae23c68930077204f7"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/silver.png"
+hash = "cb15ea2f192866b09fc6e91f8cf47b299f1a71386f7ff0cb3fab7607fa66c604"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/silver_angry.png"
+hash = "e88eb723fc88a63d42c7eb59f7cbd94be3bb8009e2591607843cd22b742d8ce0"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/starlight.png"
+hash = "5de57c38835b8f8fa871444cf9838506f2ae34b5cd39df3be60531926873aa49"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/starlight_angry.png"
+hash = "caf3b9ee2b5d52b4db2d4264f951999e121c7c9cb5fc1869f2123ffc2753f3b3"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/steeleaf.png"
+hash = "cbaea092de246ee611947a373b7c90954760f2366e83a021ac1c04bed77f78d6"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/steeleaf_angry.png"
+hash = "fea19f15d0f3c1631f999922a741d393c442a6c802dd0de7c3542585a00cfd69"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/tin.png"
+hash = "f4f6ed1c79e08e125dc9fd785f25b32ca5cafe0ef1faff28c6e7748499e3ffc9"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/tin_angry.png"
+hash = "90be5c0e9b90c944f44343ff2ebf6cf0637e6403f1b3e3eeb884cc6c26c3f5f6"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/uranium.png"
+hash = "f0aa36fefdf732951f5dd577c08973a75ee794e138fe199334d949db05959d82"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/uranium_angry.png"
+hash = "8fe467c72a59da537f9e74b3a7fa5a953bd9894628b2ca7d3c50c0cefb7669ad"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/void_metal.png"
+hash = "c0099ee5b28d37bcd86153dc617145839b5e904afad796fe2b9b27285d48f92a"
+
+[[files]]
+file = "resources/resourcefulbees/textures/entity/mystic/void_metal_angry.png"
+hash = "3b1ef05fa370577332eebcfc20c440932134de2c034e864e32a213277734663b"
+
+[[files]]
 file = "resources/super_solar_panels/lang/zh_CN.lang"
 hash = "7b63d1c1e3b719d1eb7e0b7f6eb7fcf30e557c013f265f483ed611679f2b64f2"
 
@@ -11840,6 +12536,14 @@ hash = "388ea98ae0e41d35f3c316e0dc6524f0641fbcf9f9032f3917f86ffcb57a9968"
 [[files]]
 file = "scripts/NuclearCraft/NC-Separator.zs"
 hash = "d07c3ce555e0cf149a1ddefa79406d85a08f5d9c6743be2046be2e658bc25412"
+
+[[files]]
+file = "scripts/ResourcefulBees/Centrifuge.zs"
+hash = "9a535ee8ca751f4d45104096a231f0972271762c6ac734686eff0d2fd382c330"
+
+[[files]]
+file = "scripts/ResourcefulBees/HoneycombBlock.zs"
+hash = "0aaad31aa3385c721b22fb3bd6d6a5a4c3ae8453ac34de0d20d6ff229e1a9f14"
 
 [[files]]
 file = "scripts/Thaumcraft/TC-ArcaneWorkbench.zs"

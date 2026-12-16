@@ -1,0 +1,18 @@
+{
+  "honeycomb": {
+    "color": "#b1ee56",
+    "edible": false,
+    "block": true
+  },
+  "variations": [
+    {
+      "identifier": "uranium",
+      "defaultComb": {
+        "id": "resourcefulbees:uranium_honeycomb"
+      },
+      "defaultCombBlock": {
+        "id": "resourcefulbees:uranium_honeycomb_block"
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "honeycomb": {
+    "color": "#f89554",
+    "edible": false,
+    "block": true
+  },
+  "variations": [
+    {
+      "identifier": "copper",
+      "defaultComb": {
+        "id": "resourcefulbees:copper_honeycomb"
+      },
+      "defaultCombBlock": {
+        "id": "resourcefulbees:copper_honeycomb_block"
+      }
+    }
+  ]
+}

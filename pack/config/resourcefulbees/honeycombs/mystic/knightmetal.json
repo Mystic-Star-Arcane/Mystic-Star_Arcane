@@ -1,0 +1,18 @@
+{
+  "honeycomb": {
+    "color": "#c4d6ae",
+    "edible": false,
+    "block": true
+  },
+  "variations": [
+    {
+      "identifier": "knightmetal",
+      "defaultComb": {
+        "id": "resourcefulbees:knightmetal_honeycomb"
+      },
+      "defaultCombBlock": {
+        "id": "resourcefulbees:knightmetal_honeycomb_block"
+      }
+    }
+  ]
+}

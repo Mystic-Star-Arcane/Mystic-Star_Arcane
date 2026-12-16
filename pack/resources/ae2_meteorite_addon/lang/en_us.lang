@@ -54,3 +54,12 @@ item.ae2_meteorite_addon.liquid_quartz.name=Liquid Quartz Crystal
 item.ae2_meteorite_addon.liquid_quartz_dust.name=Liquid Quartz Dust
 item.ae2_meteorite_addon.liquid_quartz_charged.name=Charged Liquid Quartz Crystal
 item.ae2_meteorite_addon.purified_liquid_quartz_crystal.name=Pure Liquid Quartz Crystal
+
+tile.ae2_meteorite_addon.budding_magic_crystal.0.name=Flawless Budding Magic Crystal
+tile.ae2_meteorite_addon.budding_magic_crystal.1.name=Flawed Budding Magic Crystal
+tile.ae2_meteorite_addon.budding_magic_crystal.2.name=Chipped Budding Magic Crystal
+tile.ae2_meteorite_addon.budding_magic_crystal.3.name=Damaged Budding Magic Crystal
+tile.ae2_meteorite_addon.magic_crystal_bud_0.name=Small Magic Crystal Bud
+tile.ae2_meteorite_addon.magic_crystal_bud_1.name=Medium Magic Crystal Bud
+tile.ae2_meteorite_addon.magic_crystal_bud_2.name=Large Magic Crystal Bud
+tile.ae2_meteorite_addon.magic_crystal_bud_3.name=Magic Crystal Cluster

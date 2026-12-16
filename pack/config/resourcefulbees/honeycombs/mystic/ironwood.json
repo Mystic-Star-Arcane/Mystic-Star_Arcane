@@ -1,0 +1,18 @@
+{
+  "honeycomb": {
+    "color": "#ab9f91",
+    "edible": false,
+    "block": true
+  },
+  "variations": [
+    {
+      "identifier": "ironwood",
+      "defaultComb": {
+        "id": "resourcefulbees:ironwood_honeycomb"
+      },
+      "defaultCombBlock": {
+        "id": "resourcefulbees:ironwood_honeycomb_block"
+      }
+    }
+  ]
+}

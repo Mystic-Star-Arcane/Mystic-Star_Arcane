@@ -118,5 +118,29 @@
     "item": "ae2_meteorite_addon:liquid_quartz",
     "count": 4,
     "fortuneBonus": true
+  },
+  {
+    "block": "ae2_meteorite_addon:magic_crystal_bud_0",
+    "item": "ebwizardry:crystal_shard",
+    "count": 1,
+    "fortuneBonus": false
+  },
+  {
+    "block": "ae2_meteorite_addon:magic_crystal_bud_1",
+    "item": "ebwizardry:crystal_shard",
+    "count": 1,
+    "fortuneBonus": false
+  },
+  {
+    "block": "ae2_meteorite_addon:magic_crystal_bud_2",
+    "item": "ebwizardry:crystal_shard",
+    "count": 1,
+    "fortuneBonus": false
+  },
+  {
+    "block": "ae2_meteorite_addon:magic_crystal_bud_3",
+    "item": "ebwizardry:magic_crystal",
+    "count": 4,
+    "fortuneBonus": true
   }
 ]

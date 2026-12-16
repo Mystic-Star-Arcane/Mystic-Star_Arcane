@@ -1,0 +1,18 @@
+{
+  "honeycomb": {
+    "color": "#9498b0",
+    "edible": false,
+    "block": true
+  },
+  "variations": [
+    {
+      "identifier": "neutronium",
+      "defaultComb": {
+        "id": "resourcefulbees:neutronium_honeycomb"
+      },
+      "defaultCombBlock": {
+        "id": "resourcefulbees:neutronium_honeycomb_block"
+      }
+    }
+  ]
+}

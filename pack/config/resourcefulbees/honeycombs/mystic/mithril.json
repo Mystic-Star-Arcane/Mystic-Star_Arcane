@@ -1,0 +1,18 @@
+{
+  "honeycomb": {
+    "color": "#63bcff",
+    "edible": false,
+    "block": true
+  },
+  "variations": [
+    {
+      "identifier": "mithril",
+      "defaultComb": {
+        "id": "resourcefulbees:mithril_honeycomb"
+      },
+      "defaultCombBlock": {
+        "id": "resourcefulbees:mithril_honeycomb_block"
+      }
+    }
+  ]
+}

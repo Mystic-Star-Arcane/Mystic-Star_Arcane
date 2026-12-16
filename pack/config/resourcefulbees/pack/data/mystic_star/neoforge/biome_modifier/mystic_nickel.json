@@ -1,0 +1,13 @@
+{
+  "type": "resourcefulbees:spawns",
+  "whitelist": "#minecraft:is_overworld",
+  "spawnPredicate": {
+    "dimensionId": 0
+  },
+  "spawn": {
+    "type": "resourcefulbees:nickel_bee",
+    "weight": 2,
+    "count": 1
+  },
+  "blacklist": "#minecraft:is_ocean"
+}

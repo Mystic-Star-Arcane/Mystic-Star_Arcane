@@ -1,0 +1,34 @@
+{
+  "resourcefulbees:core/v1": {
+    "flower": [
+      "thermalfoundation:storage/meta/2"
+    ],
+    "honeycombVariation": "silver",
+    "maxTimeInHive": 800
+  },
+  "resourcefulbees:rendering/v1": {
+    "texture": "mystic/silver",
+    "model": "resourcefulbees:mystic_silver",
+    "layers": [
+      {
+        "isPollen": true,
+        "color": "#e6f4ff",
+        "texture": "custom_nectar"
+      }
+    ],
+    "colors": {
+      "spawnEgg": "#e6f4ff",
+      "jarColor": "#e6f4ff"
+    }
+  },
+  "resourcefulbees:breeding/v1": {
+    "feedItems": "minecraft:poppy",
+    "families": [
+      {
+        "parent1": "resourcefulbees:silver_bee",
+        "parent2": "resourcefulbees:silver_bee",
+        "chance": 1
+      }
+    ]
+  }
+}
