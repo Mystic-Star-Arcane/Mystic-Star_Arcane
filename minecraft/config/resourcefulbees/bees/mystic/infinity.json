@@ -1,0 +1,39 @@
+{
+  "resourcefulbees:core/v1": {
+    "flower": [
+      "more_avaritia:compressned_infinity_block"
+    ],
+    "honeycombVariation": "infinity",
+    "maxTimeInHive": 6000
+  },
+  "resourcefulbees:rendering/v1": {
+    "texture": "mystic/infinity",
+    "model": "resourcefulbees:mystic_infinity",
+    "layers": [
+      {
+        "layerEffect": "GLOW",
+        "color": "rainbow",
+        "texture": "mystic/infinity_glow"
+      },
+      {
+        "isPollen": true,
+        "color": "#ffffce",
+        "texture": "custom_nectar"
+      }
+    ],
+    "colors": {
+      "spawnEgg": "rainbow",
+      "jarColor": "rainbow"
+    }
+  },
+  "resourcefulbees:breeding/v1": {
+    "feedItems": "minecraft:poppy",
+    "families": [
+      {
+        "parent1": "resourcefulbees:neutronium_bee",
+        "parent2": "resourcefulbees:starlight_bee",
+        "chance": 0.05
+      }
+    ]
+  }
+}

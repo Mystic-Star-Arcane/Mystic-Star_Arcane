@@ -53,5 +53,16 @@
     ],
     "growChance": 0.2,
     "spawnInMeteorite": false
+  },
+  {
+    "buddingBlock": "ae2_meteorite_addon:budding_magic_crystal",
+    "budStages": [
+      {"bud": "ae2_meteorite_addon:magic_crystal_bud", "meta": 0},
+      {"bud": "ae2_meteorite_addon:magic_crystal_bud", "meta": 1},
+      {"bud": "ae2_meteorite_addon:magic_crystal_bud", "meta": 2},
+      {"bud": "ae2_meteorite_addon:magic_crystal_bud", "meta": 3}
+    ],
+    "growChance": 0.2,
+    "spawnInMeteorite": false
   }
 ]

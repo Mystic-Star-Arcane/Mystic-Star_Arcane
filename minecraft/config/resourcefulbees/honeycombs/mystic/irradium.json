@@ -1,0 +1,18 @@
+{
+  "honeycomb": {
+    "color": "#e9fc8a",
+    "edible": false,
+    "block": true
+  },
+  "variations": [
+    {
+      "identifier": "irradium",
+      "defaultComb": {
+        "id": "resourcefulbees:irradium_honeycomb"
+      },
+      "defaultCombBlock": {
+        "id": "resourcefulbees:irradium_honeycomb_block"
+      }
+    }
+  ]
+}

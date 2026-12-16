@@ -1,0 +1,2926 @@
+{
+  "mystic_star:centrifuge/aluminum_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_aluminium",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_aluminium",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_aluminium",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_aluminium",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_aluminium",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_aluminium",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:aluminum_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/aluminum": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_aluminium",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_aluminium",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_aluminium",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_aluminium",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_aluminium",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_aluminium",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:aluminum_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/andesite_alloy_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "cogworkbridge:andesite_alloy",
+            4,
+            1
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "cogworkbridge:andesite_alloy",
+            4,
+            1
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:andesite_alloy_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/andesite_alloy": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "cogworkbridge:andesite_alloy",
+            1,
+            1
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "cogworkbridge:andesite_alloy",
+            1,
+            1
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:andesite_alloy_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/brass_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "thaumcraft:nugget:8",
+            24,
+            5
+          ],
+          [
+            "thaumcraft:nugget:8",
+            12,
+            25
+          ],
+          [
+            "thaumcraft:nugget:8",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "thaumcraft:nugget:8",
+            24,
+            5
+          ],
+          [
+            "thaumcraft:nugget:8",
+            12,
+            25
+          ],
+          [
+            "thaumcraft:nugget:8",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:brass_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/brass": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "thaumcraft:nugget:8",
+            6,
+            5
+          ],
+          [
+            "thaumcraft:nugget:8",
+            3,
+            25
+          ],
+          [
+            "thaumcraft:nugget:8",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "thaumcraft:nugget:8",
+            6,
+            5
+          ],
+          [
+            "thaumcraft:nugget:8",
+            3,
+            25
+          ],
+          [
+            "thaumcraft:nugget:8",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:brass_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/copper_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_copper",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_copper",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_copper",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_copper",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_copper",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_copper",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:copper_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/copper": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_copper",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_copper",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_copper",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_copper",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_copper",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_copper",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:copper_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/fiery_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "moretcon:dustfiery:0",
+            24,
+            5
+          ],
+          [
+            "moretcon:dustfiery:0",
+            12,
+            25
+          ],
+          [
+            "moretcon:dustfiery:0",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "moretcon:dustfiery:0",
+            24,
+            5
+          ],
+          [
+            "moretcon:dustfiery:0",
+            12,
+            25
+          ],
+          [
+            "moretcon:dustfiery:0",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:fiery_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/fiery": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "moretcon:dustfiery:0",
+            6,
+            5
+          ],
+          [
+            "moretcon:dustfiery:0",
+            3,
+            25
+          ],
+          [
+            "moretcon:dustfiery:0",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "moretcon:dustfiery:0",
+            6,
+            5
+          ],
+          [
+            "moretcon:dustfiery:0",
+            3,
+            25
+          ],
+          [
+            "moretcon:dustfiery:0",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:fiery_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/glowstone_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "minecraft:glowstone_dust",
+            24,
+            5
+          ],
+          [
+            "minecraft:glowstone_dust",
+            12,
+            25
+          ],
+          [
+            "minecraft:glowstone_dust",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "minecraft:glowstone_dust",
+            24,
+            5
+          ],
+          [
+            "minecraft:glowstone_dust",
+            12,
+            25
+          ],
+          [
+            "minecraft:glowstone_dust",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:glowstone_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/glowstone": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "minecraft:glowstone_dust",
+            6,
+            5
+          ],
+          [
+            "minecraft:glowstone_dust",
+            3,
+            25
+          ],
+          [
+            "minecraft:glowstone_dust",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "minecraft:glowstone_dust",
+            6,
+            5
+          ],
+          [
+            "minecraft:glowstone_dust",
+            3,
+            25
+          ],
+          [
+            "minecraft:glowstone_dust",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:glowstone_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/infinity_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "contenttweaker:infinity_nugget",
+            24,
+            5
+          ],
+          [
+            "contenttweaker:infinity_nugget",
+            12,
+            25
+          ],
+          [
+            "contenttweaker:infinity_nugget",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "contenttweaker:infinity_nugget",
+            24,
+            5
+          ],
+          [
+            "contenttweaker:infinity_nugget",
+            12,
+            25
+          ],
+          [
+            "contenttweaker:infinity_nugget",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:infinity_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/infinity": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "contenttweaker:infinity_nugget",
+            6,
+            5
+          ],
+          [
+            "contenttweaker:infinity_nugget",
+            3,
+            25
+          ],
+          [
+            "contenttweaker:infinity_nugget",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "contenttweaker:infinity_nugget",
+            6,
+            5
+          ],
+          [
+            "contenttweaker:infinity_nugget",
+            3,
+            25
+          ],
+          [
+            "contenttweaker:infinity_nugget",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:infinity_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/iridium_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_iridium",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_iridium",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_iridium",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_iridium",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_iridium",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_iridium",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:iridium_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/iridium": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_iridium",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_iridium",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_iridium",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_iridium",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_iridium",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_iridium",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:iridium_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/ironwood_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "moretcon:dustironwood:0",
+            24,
+            5
+          ],
+          [
+            "moretcon:dustironwood:0",
+            12,
+            25
+          ],
+          [
+            "moretcon:dustironwood:0",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "moretcon:dustironwood:0",
+            24,
+            5
+          ],
+          [
+            "moretcon:dustironwood:0",
+            12,
+            25
+          ],
+          [
+            "moretcon:dustironwood:0",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:ironwood_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/ironwood": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "moretcon:dustironwood:0",
+            6,
+            5
+          ],
+          [
+            "moretcon:dustironwood:0",
+            3,
+            25
+          ],
+          [
+            "moretcon:dustironwood:0",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "moretcon:dustironwood:0",
+            6,
+            5
+          ],
+          [
+            "moretcon:dustironwood:0",
+            3,
+            25
+          ],
+          [
+            "moretcon:dustironwood:0",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:ironwood_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/irradium_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_irradium",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_irradium",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_irradium",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_irradium",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_irradium",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_irradium",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:irradium_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/irradium": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_irradium",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_irradium",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_irradium",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_irradium",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_irradium",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_irradium",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:irradium_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/knightmetal_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "moretcon:dustknightmetal:0",
+            24,
+            5
+          ],
+          [
+            "moretcon:dustknightmetal:0",
+            12,
+            25
+          ],
+          [
+            "moretcon:dustknightmetal:0",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "moretcon:dustknightmetal:0",
+            24,
+            5
+          ],
+          [
+            "moretcon:dustknightmetal:0",
+            12,
+            25
+          ],
+          [
+            "moretcon:dustknightmetal:0",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:knightmetal_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/knightmetal": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "moretcon:dustknightmetal:0",
+            6,
+            5
+          ],
+          [
+            "moretcon:dustknightmetal:0",
+            3,
+            25
+          ],
+          [
+            "moretcon:dustknightmetal:0",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "moretcon:dustknightmetal:0",
+            6,
+            5
+          ],
+          [
+            "moretcon:dustknightmetal:0",
+            3,
+            25
+          ],
+          [
+            "moretcon:dustknightmetal:0",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:knightmetal_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/lead_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_lead",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_lead",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_lead",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_lead",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_lead",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_lead",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:lead_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/lead": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_lead",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_lead",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_lead",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_lead",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_lead",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_lead",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:lead_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/mithril_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_mithril",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_mithril",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_mithril",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_mithril",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_mithril",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_mithril",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:mithril_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/mithril": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_mithril",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_mithril",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_mithril",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_mithril",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_mithril",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_mithril",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:mithril_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/neutronium_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "avaritia:resource:3",
+            24,
+            5
+          ],
+          [
+            "avaritia:resource:3",
+            12,
+            25
+          ],
+          [
+            "avaritia:resource:3",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "avaritia:resource:3",
+            24,
+            5
+          ],
+          [
+            "avaritia:resource:3",
+            12,
+            25
+          ],
+          [
+            "avaritia:resource:3",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:neutronium_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/neutronium": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "avaritia:resource:3",
+            6,
+            5
+          ],
+          [
+            "avaritia:resource:3",
+            3,
+            25
+          ],
+          [
+            "avaritia:resource:3",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "avaritia:resource:3",
+            6,
+            5
+          ],
+          [
+            "avaritia:resource:3",
+            3,
+            25
+          ],
+          [
+            "avaritia:resource:3",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:neutronium_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/nickel_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_nickel",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_nickel",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_nickel",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_nickel",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_nickel",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_nickel",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:nickel_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/nickel": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_nickel",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_nickel",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_nickel",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_nickel",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_nickel",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_nickel",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:nickel_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/obsidian_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "minecraft:obsidian",
+            24,
+            5
+          ],
+          [
+            "minecraft:obsidian",
+            12,
+            25
+          ],
+          [
+            "minecraft:obsidian",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "minecraft:obsidian",
+            24,
+            5
+          ],
+          [
+            "minecraft:obsidian",
+            12,
+            25
+          ],
+          [
+            "minecraft:obsidian",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:obsidian_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/obsidian": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "minecraft:obsidian",
+            6,
+            5
+          ],
+          [
+            "minecraft:obsidian",
+            3,
+            25
+          ],
+          [
+            "minecraft:obsidian",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "minecraft:obsidian",
+            6,
+            5
+          ],
+          [
+            "minecraft:obsidian",
+            3,
+            25
+          ],
+          [
+            "minecraft:obsidian",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:obsidian_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/osmium_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_osmium",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_osmium",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_osmium",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_osmium",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_osmium",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_osmium",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:osmium_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/osmium": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_osmium",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_osmium",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_osmium",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_osmium",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_osmium",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_osmium",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:osmium_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/platinum_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_platinum",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_platinum",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_platinum",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_platinum",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_platinum",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_platinum",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:platinum_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/platinum": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_platinum",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_platinum",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_platinum",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_platinum",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_platinum",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_platinum",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:platinum_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/refined_glowstone_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "mekanism:ingot:3",
+            24,
+            5
+          ],
+          [
+            "mekanism:ingot:3",
+            12,
+            25
+          ],
+          [
+            "mekanism:ingot:3",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "mekanism:nugget:3",
+            24,
+            5
+          ],
+          [
+            "mekanism:nugget:3",
+            12,
+            25
+          ],
+          [
+            "mekanism:nugget:3",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:refined_glowstone_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/refined_glowstone": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "mekanism:ingot:3",
+            6,
+            5
+          ],
+          [
+            "mekanism:ingot:3",
+            3,
+            25
+          ],
+          [
+            "mekanism:ingot:3",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "mekanism:nugget:3",
+            6,
+            5
+          ],
+          [
+            "mekanism:nugget:3",
+            3,
+            25
+          ],
+          [
+            "mekanism:nugget:3",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:refined_glowstone_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/refined_obsidian_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "mekanism:ingot:0",
+            24,
+            5
+          ],
+          [
+            "mekanism:ingot:0",
+            12,
+            25
+          ],
+          [
+            "mekanism:ingot:0",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "mekanism:nugget:0",
+            24,
+            5
+          ],
+          [
+            "mekanism:nugget:0",
+            12,
+            25
+          ],
+          [
+            "mekanism:nugget:0",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:refined_obsidian_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/refined_obsidian": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "mekanism:ingot:0",
+            6,
+            5
+          ],
+          [
+            "mekanism:ingot:0",
+            3,
+            25
+          ],
+          [
+            "mekanism:ingot:0",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "mekanism:nugget:0",
+            6,
+            5
+          ],
+          [
+            "mekanism:nugget:0",
+            3,
+            25
+          ],
+          [
+            "mekanism:nugget:0",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:refined_obsidian_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/silver_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_silver",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_silver",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_silver",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_silver",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_silver",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_silver",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:silver_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/silver": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_silver",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_silver",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_silver",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_silver",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_silver",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_silver",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:silver_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/starlight_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_astral_starmetal",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_astral_starmetal",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_astral_starmetal",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_astral_starmetal",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_astral_starmetal",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_astral_starmetal",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:starlight_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/starlight": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_astral_starmetal",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_astral_starmetal",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_astral_starmetal",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_astral_starmetal",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_astral_starmetal",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_astral_starmetal",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:starlight_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/steeleaf_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "twilightforest:steeleaf_ingot",
+            24,
+            5
+          ],
+          [
+            "twilightforest:steeleaf_ingot",
+            12,
+            25
+          ],
+          [
+            "twilightforest:steeleaf_ingot",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "twilightforest:steeleaf_ingot",
+            24,
+            5
+          ],
+          [
+            "twilightforest:steeleaf_ingot",
+            12,
+            25
+          ],
+          [
+            "twilightforest:steeleaf_ingot",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:steeleaf_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/steeleaf": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "twilightforest:steeleaf_ingot",
+            6,
+            5
+          ],
+          [
+            "twilightforest:steeleaf_ingot",
+            3,
+            25
+          ],
+          [
+            "twilightforest:steeleaf_ingot",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "twilightforest:steeleaf_ingot",
+            6,
+            5
+          ],
+          [
+            "twilightforest:steeleaf_ingot",
+            3,
+            25
+          ],
+          [
+            "twilightforest:steeleaf_ingot",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:steeleaf_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/tin_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_tin",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_tin",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_tin",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_tin",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_tin",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_tin",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:tin_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/tin": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_tin",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_tin",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_tin",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_tin",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_tin",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_tin",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:tin_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/uranium_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_uranium",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_uranium",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_uranium",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_uranium",
+            24,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_uranium",
+            12,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_uranium",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:uranium_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/uranium": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "farmers_future_delight:raw_uranium",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_uranium",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_uranium",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "farmers_future_delight:raw_uranium",
+            6,
+            5
+          ],
+          [
+            "farmers_future_delight:raw_uranium",
+            3,
+            25
+          ],
+          [
+            "farmers_future_delight:raw_uranium",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:uranium_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/void_metal_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "thaumcraft:nugget:7",
+            24,
+            5
+          ],
+          [
+            "thaumcraft:nugget:7",
+            12,
+            25
+          ],
+          [
+            "thaumcraft:nugget:7",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "thaumcraft:nugget:7",
+            24,
+            5
+          ],
+          [
+            "thaumcraft:nugget:7",
+            12,
+            25
+          ],
+          [
+            "thaumcraft:nugget:7",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:void_metal_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/void_metal": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "thaumcraft:nugget:7",
+            6,
+            5
+          ],
+          [
+            "thaumcraft:nugget:7",
+            3,
+            25
+          ],
+          [
+            "thaumcraft:nugget:7",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "thaumcraft:nugget:7",
+            6,
+            5
+          ],
+          [
+            "thaumcraft:nugget:7",
+            3,
+            25
+          ],
+          [
+            "thaumcraft:nugget:7",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:void_metal_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  }
+}

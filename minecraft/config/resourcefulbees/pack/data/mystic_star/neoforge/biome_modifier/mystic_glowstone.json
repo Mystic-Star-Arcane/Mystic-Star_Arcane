@@ -1,0 +1,12 @@
+{
+  "type": "resourcefulbees:spawns",
+  "whitelist": "#minecraft:is_nether",
+  "spawnPredicate": {
+    "dimensionId": -1
+  },
+  "spawn": {
+    "type": "resourcefulbees:glowstone_bee",
+    "weight": 7,
+    "count": 1
+  }
+}

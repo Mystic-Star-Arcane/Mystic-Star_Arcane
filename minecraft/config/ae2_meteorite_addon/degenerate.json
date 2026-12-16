@@ -98,5 +98,25 @@
     "source": "ae2_meteorite_addon:budding_liquid_quartz:3",
     "probability": 0.0833,
     "target": "contenttweaker:liquid_quartz_block"
+  },
+  {
+    "source": "ae2_meteorite_addon:budding_magic_crystal:0",
+    "probability": 0.0,
+    "target": "ae2_meteorite_addon:budding_magic_crystal:0"
+  },
+  {
+    "source": "ae2_meteorite_addon:budding_magic_crystal:1",
+    "probability": 0.0833,
+    "target": "ae2_meteorite_addon:budding_magic_crystal:2"
+  },
+  {
+    "source": "ae2_meteorite_addon:budding_magic_crystal:2",
+    "probability": 0.0833,
+    "target": "ae2_meteorite_addon:budding_magic_crystal:3"
+  },
+  {
+    "source": "ae2_meteorite_addon:budding_magic_crystal:3",
+    "probability": 0.0833,
+    "target": "ebwizardry:crystal_block"
   }
 ]

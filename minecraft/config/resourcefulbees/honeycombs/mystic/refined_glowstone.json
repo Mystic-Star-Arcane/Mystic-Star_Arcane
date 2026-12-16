@@ -1,0 +1,18 @@
+{
+  "honeycomb": {
+    "color": "#fff7ac",
+    "edible": false,
+    "block": true
+  },
+  "variations": [
+    {
+      "identifier": "refined_glowstone",
+      "defaultComb": {
+        "id": "resourcefulbees:refined_glowstone_honeycomb"
+      },
+      "defaultCombBlock": {
+        "id": "resourcefulbees:refined_glowstone_honeycomb_block"
+      }
+    }
+  ]
+}

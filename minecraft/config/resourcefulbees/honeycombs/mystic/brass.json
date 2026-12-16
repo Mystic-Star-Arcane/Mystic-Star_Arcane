@@ -1,0 +1,18 @@
+{
+  "honeycomb": {
+    "color": "#e1bc80",
+    "edible": false,
+    "block": true
+  },
+  "variations": [
+    {
+      "identifier": "brass",
+      "defaultComb": {
+        "id": "resourcefulbees:brass_honeycomb"
+      },
+      "defaultCombBlock": {
+        "id": "resourcefulbees:brass_honeycomb_block"
+      }
+    }
+  ]
+}

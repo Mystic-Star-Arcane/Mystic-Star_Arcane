@@ -1,0 +1,12 @@
+{
+  "type": "resourcefulbees:spawns",
+  "whitelist": "#minecraft:is_nether",
+  "spawnPredicate": {
+    "dimensionId": -1
+  },
+  "spawn": {
+    "type": "resourcefulbees:obsidian_bee",
+    "weight": 4,
+    "count": 1
+  }
+}

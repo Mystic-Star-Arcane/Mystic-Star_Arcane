@@ -1,0 +1,18 @@
+{
+  "honeycomb": {
+    "color": "#3b2754",
+    "edible": false,
+    "block": true
+  },
+  "variations": [
+    {
+      "identifier": "obsidian",
+      "defaultComb": {
+        "id": "resourcefulbees:obsidian_honeycomb"
+      },
+      "defaultCombBlock": {
+        "id": "resourcefulbees:obsidian_honeycomb_block"
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "resourcefulbees:spawns",
+  "whitelist": "twilightforest:*",
+  "spawnPredicate": {
+    "dimensionId": 7
+  },
+  "spawn": {
+    "type": "resourcefulbees:ironwood_bee",
+    "weight": 6,
+    "count": 1
+  }
+}

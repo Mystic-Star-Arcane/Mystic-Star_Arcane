@@ -54,3 +54,12 @@ item.ae2_meteorite_addon.liquid_quartz.name=流体石英水晶
 item.ae2_meteorite_addon.liquid_quartz_dust.name=流体石英粉
 item.ae2_meteorite_addon.liquid_quartz_charged.name=充能流体石英水晶
 item.ae2_meteorite_addon.purified_liquid_quartz_crystal.name=高纯流体石英水晶
+
+tile.ae2_meteorite_addon.budding_magic_crystal.0.name=无瑕的魔法水晶母岩
+tile.ae2_meteorite_addon.budding_magic_crystal.1.name=有瑕的魔法水晶母岩
+tile.ae2_meteorite_addon.budding_magic_crystal.2.name=开裂的魔法水晶母岩
+tile.ae2_meteorite_addon.budding_magic_crystal.3.name=损坏的魔法水晶母岩
+tile.ae2_meteorite_addon.magic_crystal_bud_0.name=小型魔法水晶芽
+tile.ae2_meteorite_addon.magic_crystal_bud_1.name=中型魔法水晶芽
+tile.ae2_meteorite_addon.magic_crystal_bud_2.name=大型魔法水晶芽
+tile.ae2_meteorite_addon.magic_crystal_bud_3.name=魔法水晶簇

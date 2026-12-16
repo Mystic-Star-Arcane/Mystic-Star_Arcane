@@ -1,0 +1,39 @@
+{
+  "resourcefulbees:core/v1": {
+    "flower": [
+      "minecraft:glowstone"
+    ],
+    "honeycombVariation": "glowstone",
+    "maxTimeInHive": 600
+  },
+  "resourcefulbees:rendering/v1": {
+    "texture": "mystic/glowstone",
+    "model": "resourcefulbees:mystic_glowstone",
+    "layers": [
+      {
+        "isPollen": true,
+        "color": "#ffbc5e",
+        "texture": "custom_nectar"
+      }
+    ],
+    "colors": {
+      "spawnEgg": "#ffbc5e",
+      "jarColor": "#ffbc5e"
+    }
+  },
+  "resourcefulbees:breeding/v1": {
+    "feedItems": "minecraft:poppy",
+    "families": [
+      {
+        "parent1": "resourcefulbees:glowstone_bee",
+        "parent2": "resourcefulbees:glowstone_bee",
+        "chance": 1
+      }
+    ]
+  },
+  "resourcefulbees:trait/v1": {
+    "traits": [
+      "resourcefulbees:nether"
+    ]
+  }
+}

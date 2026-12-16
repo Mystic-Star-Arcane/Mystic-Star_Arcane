@@ -1,0 +1,18 @@
+{
+  "honeycomb": {
+    "color": "#90b7e4",
+    "edible": false,
+    "block": true
+  },
+  "variations": [
+    {
+      "identifier": "osmium",
+      "defaultComb": {
+        "id": "resourcefulbees:osmium_honeycomb"
+      },
+      "defaultCombBlock": {
+        "id": "resourcefulbees:osmium_honeycomb_block"
+      }
+    }
+  ]
+}
