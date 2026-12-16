@@ -7749,8 +7749,9 @@ hash = "c1fb189ad08a9630c596e8609f90f2a7f7a19eb6a0bfdbb4841bd7c6a477e4fc"
 metafile = true
 
 [[files]]
-file = "mods/shrunkgateway-1.12.2-1.1.1.jar"
-hash = "81a6ecce20db574e79f6a39765f833b72ba3c9875e4f197a9eddc34f2b56fdae"
+file = "mods/shrunkgateway.pw.toml"
+hash = "6bacfd259f53aa67e63a5a5c4b0efcdb9df19aab05493f43df0c276c390336e9"
+metafile = true
 
 [[files]]
 file = "mods/simple-void-world.pw.toml"
