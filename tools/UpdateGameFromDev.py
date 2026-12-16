@@ -342,6 +342,10 @@ class Sync:
             if matches:
                 key, candidates = next(iter(matches.items()))
                 entry = target[key] if target.get(key) in candidates else candidates[0]
+                # A previously bundled release can appear on CurseForge later.
+                if self.args.push_only and not disabled and not entry.metadata and target.get(key) == entry:
+                    unknown.append((key, replace(entry, source=path), path, set()))
+                    continue
                 put_once(result, key, Installed(entry, path))
                 continue
             expected = by_name.get(name, {})
@@ -360,7 +364,10 @@ class Sync:
                 # Keep the existing storage folder; use the new filename for renamed versions.
                 folder = raw_ancestor.pack.rsplit("/", 1)[0]
                 entry = replace(entry, pack=folder + "/" + path.name, game=MODS + path.name)
-                put_once(result, key, Installed(entry, path))
+                if self.args.push_only:
+                    unknown.append((key, entry, path, set()))
+                else:
+                    put_once(result, key, Installed(entry, path))
             else:
                 unknown.append((key, entry, path, {k for k, e in expected.items() if e.metadata}))
         changed_mods = {k: e.payload for k, e in base.items() if e.game.startswith(MODS)} != {
@@ -370,7 +377,10 @@ class Sync:
             discovered = self.detect(unknown, pinned) if not self.args.pull_only or changed_mods or hydrate else {}
             for key, entry, path, expected in unknown:
                 if path in discovered:
-                    key, entry = discovered[path]
+                    detected_key, entry = discovered[path]
+                    # Migrate the existing raw entry in place, including renamed versions.
+                    if key not in target or target[key].metadata:
+                        key = detected_key
                 if expected and key not in expected:
                     if path in discovered or len(expected) != 1:
                         raise ValueError(f"无法判断 {path.name} 要替换哪个 Packwiz 模组。")
@@ -391,7 +401,7 @@ class Sync:
         folder = self.mod_workspace("detect")
         for _, _, path, _ in unknown:
             shutil.copyfile(path, folder / "mods" / path.name)
-        print(f"正在使用 CurseForge 检查 {len(unknown)} 个新增或替换的 JAR……", flush=True)
+        print(f"正在使用 CurseForge 检查 {len(unknown)} 个本地 JAR……", flush=True)
         command = [self.args.packwiz, "curseforge", "detect", "--yes"]
         detection = subprocess.run(command, cwd=folder, timeout=300, stdin=subprocess.DEVNULL,
                                    stdout=subprocess.PIPE, stderr=subprocess.STDOUT, encoding="utf-8", errors="replace")

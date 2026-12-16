@@ -7452,6 +7452,11 @@ hash = "b9ba7738ccaa5769db8373a50e3e16570e18460cc9ada94e5d7936c6263cf185"
 metafile = true
 
 [[files]]
+file = "mods/farmers-future-delight.pw.toml"
+hash = "5b16668a1d1e1028a76da586608e2626e9e45fdb7c48c4984e6598b3996970e5"
+metafile = true
+
+[[files]]
 file = "mods/faster-ladder-climbing.pw.toml"
 hash = "2412145ac3688d33a36efc242c766ea7f598761ef1672c2629541b332f4a78c6"
 metafile = true
@@ -7629,6 +7634,11 @@ metafile = true
 [[files]]
 file = "mods/konkrete.pw.toml"
 hash = "35d4f2d6f3ee79b918349a01c16e8c7f5c4ffc7c057e1ee1ac2cd5095ee1a8c1"
+metafile = true
+
+[[files]]
+file = "mods/laggoggles-reborn.pw.toml"
+hash = "7c7398cc15481313feff09569de00e755d7e1172654930646e0273a6d1d2b906"
 metafile = true
 
 [[files]]
@@ -7934,6 +7944,11 @@ metafile = true
 [[files]]
 file = "mods/resource-loader.pw.toml"
 hash = "5b23fff02027846cadc887ffe26fce12a4e20bdee2cc0c06732897a44f364357"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-bees-vintage.pw.toml"
+hash = "6424ce5a824e4c447c5d7936effb56d95493288d18683f872d7fdf135e49c58c"
 metafile = true
 
 [[files]]
