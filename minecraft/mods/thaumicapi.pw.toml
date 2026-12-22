@@ -1,13 +1,13 @@
 name = "ThaumicAPI"
-filename = "thaumicapi-1.3.1.jar"
+filename = "thaumicapi-1.4.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "71b47bfb6b4fa6c486dfce8cbd6c96d7eaa398db"
+hash = "d2107acc51b1cce5a7aadfac5b949f4bf3039c77"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10284673
+file-id = 10506370
 project-id = 1533287

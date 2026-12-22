@@ -1,13 +1,13 @@
 name = "AE2FluidCraft-Rework-Unofficial"
-filename = "ae2fc-2.7.11-unofficial.jar"
+filename = "ae2fc-2.7.12-unofficial.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "6ddbe85b4be5dd81609dd21c0d4d4c50d3f26bed"
+hash = "0d5e5fccaf9c4839f6abea53ea0ca2b4973fd426"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9205999
+file-id = 10437916
 project-id = 1404390

@@ -16,22 +16,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_copper", 6, 5],
-                    ["farmers_future_delight:raw_copper", 3, 25],
-                    ["farmers_future_delight:raw_copper", 1, 50]
+                    [<farmers_future_delight:raw_copper>, 6, 5],
+                    [<farmers_future_delight:raw_copper>, 3, 25],
+                    [<farmers_future_delight:raw_copper>, 1, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_copper", 6, 5],
-                    ["farmers_future_delight:raw_copper", 3, 25],
-                    ["farmers_future_delight:raw_copper", 1, 50]
+                    [<farmers_future_delight:raw_copper>, 6, 5],
+                    [<farmers_future_delight:raw_copper>, 3, 25],
+                    [<farmers_future_delight:raw_copper>, 1, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 100]]
+            "pool": [[<liquid:honey>, 100]]
         }],
         "time": 200
     }
@@ -46,22 +46,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_copper", 24, 5],
-                    ["farmers_future_delight:raw_copper", 12, 25],
-                    ["farmers_future_delight:raw_copper", 4, 50]
+                    [<farmers_future_delight:raw_copper>, 24, 5],
+                    [<farmers_future_delight:raw_copper>, 12, 25],
+                    [<farmers_future_delight:raw_copper>, 4, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_copper", 24, 5],
-                    ["farmers_future_delight:raw_copper", 12, 25],
-                    ["farmers_future_delight:raw_copper", 4, 50]
+                    [<farmers_future_delight:raw_copper>, 24, 5],
+                    [<farmers_future_delight:raw_copper>, 12, 25],
+                    [<farmers_future_delight:raw_copper>, 4, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 400]]
+            "pool": [[<liquid:honey>, 400]]
         }],
         "time": 800
     }
@@ -76,22 +76,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_tin", 6, 5],
-                    ["farmers_future_delight:raw_tin", 3, 25],
-                    ["farmers_future_delight:raw_tin", 1, 50]
+                    [<farmers_future_delight:raw_tin>, 6, 5],
+                    [<farmers_future_delight:raw_tin>, 3, 25],
+                    [<farmers_future_delight:raw_tin>, 1, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_tin", 6, 5],
-                    ["farmers_future_delight:raw_tin", 3, 25],
-                    ["farmers_future_delight:raw_tin", 1, 50]
+                    [<farmers_future_delight:raw_tin>, 6, 5],
+                    [<farmers_future_delight:raw_tin>, 3, 25],
+                    [<farmers_future_delight:raw_tin>, 1, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 100]]
+            "pool": [[<liquid:honey>, 100]]
         }],
         "time": 200
     }
@@ -106,22 +106,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_tin", 24, 5],
-                    ["farmers_future_delight:raw_tin", 12, 25],
-                    ["farmers_future_delight:raw_tin", 4, 50]
+                    [<farmers_future_delight:raw_tin>, 24, 5],
+                    [<farmers_future_delight:raw_tin>, 12, 25],
+                    [<farmers_future_delight:raw_tin>, 4, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_tin", 24, 5],
-                    ["farmers_future_delight:raw_tin", 12, 25],
-                    ["farmers_future_delight:raw_tin", 4, 50]
+                    [<farmers_future_delight:raw_tin>, 24, 5],
+                    [<farmers_future_delight:raw_tin>, 12, 25],
+                    [<farmers_future_delight:raw_tin>, 4, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 400]]
+            "pool": [[<liquid:honey>, 400]]
         }],
         "time": 800
     }
@@ -136,22 +136,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_silver", 6, 5],
-                    ["farmers_future_delight:raw_silver", 3, 25],
-                    ["farmers_future_delight:raw_silver", 1, 50]
+                    [<farmers_future_delight:raw_silver>, 6, 5],
+                    [<farmers_future_delight:raw_silver>, 3, 25],
+                    [<farmers_future_delight:raw_silver>, 1, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_silver", 6, 5],
-                    ["farmers_future_delight:raw_silver", 3, 25],
-                    ["farmers_future_delight:raw_silver", 1, 50]
+                    [<farmers_future_delight:raw_silver>, 6, 5],
+                    [<farmers_future_delight:raw_silver>, 3, 25],
+                    [<farmers_future_delight:raw_silver>, 1, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 100]]
+            "pool": [[<liquid:honey>, 100]]
         }],
         "time": 200
     }
@@ -166,22 +166,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_silver", 24, 5],
-                    ["farmers_future_delight:raw_silver", 12, 25],
-                    ["farmers_future_delight:raw_silver", 4, 50]
+                    [<farmers_future_delight:raw_silver>, 24, 5],
+                    [<farmers_future_delight:raw_silver>, 12, 25],
+                    [<farmers_future_delight:raw_silver>, 4, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_silver", 24, 5],
-                    ["farmers_future_delight:raw_silver", 12, 25],
-                    ["farmers_future_delight:raw_silver", 4, 50]
+                    [<farmers_future_delight:raw_silver>, 24, 5],
+                    [<farmers_future_delight:raw_silver>, 12, 25],
+                    [<farmers_future_delight:raw_silver>, 4, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 400]]
+            "pool": [[<liquid:honey>, 400]]
         }],
         "time": 800
     }
@@ -196,22 +196,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_lead", 6, 5],
-                    ["farmers_future_delight:raw_lead", 3, 25],
-                    ["farmers_future_delight:raw_lead", 1, 50]
+                    [<farmers_future_delight:raw_lead>, 6, 5],
+                    [<farmers_future_delight:raw_lead>, 3, 25],
+                    [<farmers_future_delight:raw_lead>, 1, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_lead", 6, 5],
-                    ["farmers_future_delight:raw_lead", 3, 25],
-                    ["farmers_future_delight:raw_lead", 1, 50]
+                    [<farmers_future_delight:raw_lead>, 6, 5],
+                    [<farmers_future_delight:raw_lead>, 3, 25],
+                    [<farmers_future_delight:raw_lead>, 1, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 100]]
+            "pool": [[<liquid:honey>, 100]]
         }],
         "time": 200
     }
@@ -226,22 +226,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_lead", 24, 5],
-                    ["farmers_future_delight:raw_lead", 12, 25],
-                    ["farmers_future_delight:raw_lead", 4, 50]
+                    [<farmers_future_delight:raw_lead>, 24, 5],
+                    [<farmers_future_delight:raw_lead>, 12, 25],
+                    [<farmers_future_delight:raw_lead>, 4, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_lead", 24, 5],
-                    ["farmers_future_delight:raw_lead", 12, 25],
-                    ["farmers_future_delight:raw_lead", 4, 50]
+                    [<farmers_future_delight:raw_lead>, 24, 5],
+                    [<farmers_future_delight:raw_lead>, 12, 25],
+                    [<farmers_future_delight:raw_lead>, 4, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 400]]
+            "pool": [[<liquid:honey>, 400]]
         }],
         "time": 800
     }
@@ -256,22 +256,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_aluminium", 6, 5],
-                    ["farmers_future_delight:raw_aluminium", 3, 25],
-                    ["farmers_future_delight:raw_aluminium", 1, 50]
+                    [<farmers_future_delight:raw_aluminium>, 6, 5],
+                    [<farmers_future_delight:raw_aluminium>, 3, 25],
+                    [<farmers_future_delight:raw_aluminium>, 1, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_aluminium", 6, 5],
-                    ["farmers_future_delight:raw_aluminium", 3, 25],
-                    ["farmers_future_delight:raw_aluminium", 1, 50]
+                    [<farmers_future_delight:raw_aluminium>, 6, 5],
+                    [<farmers_future_delight:raw_aluminium>, 3, 25],
+                    [<farmers_future_delight:raw_aluminium>, 1, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 100]]
+            "pool": [[<liquid:honey>, 100]]
         }],
         "time": 200
     }
@@ -286,22 +286,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_aluminium", 24, 5],
-                    ["farmers_future_delight:raw_aluminium", 12, 25],
-                    ["farmers_future_delight:raw_aluminium", 4, 50]
+                    [<farmers_future_delight:raw_aluminium>, 24, 5],
+                    [<farmers_future_delight:raw_aluminium>, 12, 25],
+                    [<farmers_future_delight:raw_aluminium>, 4, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_aluminium", 24, 5],
-                    ["farmers_future_delight:raw_aluminium", 12, 25],
-                    ["farmers_future_delight:raw_aluminium", 4, 50]
+                    [<farmers_future_delight:raw_aluminium>, 24, 5],
+                    [<farmers_future_delight:raw_aluminium>, 12, 25],
+                    [<farmers_future_delight:raw_aluminium>, 4, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 400]]
+            "pool": [[<liquid:honey>, 400]]
         }],
         "time": 800
     }
@@ -316,22 +316,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_nickel", 6, 5],
-                    ["farmers_future_delight:raw_nickel", 3, 25],
-                    ["farmers_future_delight:raw_nickel", 1, 50]
+                    [<farmers_future_delight:raw_nickel>, 6, 5],
+                    [<farmers_future_delight:raw_nickel>, 3, 25],
+                    [<farmers_future_delight:raw_nickel>, 1, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_nickel", 6, 5],
-                    ["farmers_future_delight:raw_nickel", 3, 25],
-                    ["farmers_future_delight:raw_nickel", 1, 50]
+                    [<farmers_future_delight:raw_nickel>, 6, 5],
+                    [<farmers_future_delight:raw_nickel>, 3, 25],
+                    [<farmers_future_delight:raw_nickel>, 1, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 100]]
+            "pool": [[<liquid:honey>, 100]]
         }],
         "time": 200
     }
@@ -346,22 +346,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_nickel", 24, 5],
-                    ["farmers_future_delight:raw_nickel", 12, 25],
-                    ["farmers_future_delight:raw_nickel", 4, 50]
+                    [<farmers_future_delight:raw_nickel>, 24, 5],
+                    [<farmers_future_delight:raw_nickel>, 12, 25],
+                    [<farmers_future_delight:raw_nickel>, 4, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_nickel", 24, 5],
-                    ["farmers_future_delight:raw_nickel", 12, 25],
-                    ["farmers_future_delight:raw_nickel", 4, 50]
+                    [<farmers_future_delight:raw_nickel>, 24, 5],
+                    [<farmers_future_delight:raw_nickel>, 12, 25],
+                    [<farmers_future_delight:raw_nickel>, 4, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 400]]
+            "pool": [[<liquid:honey>, 400]]
         }],
         "time": 800
     }
@@ -376,22 +376,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_platinum", 6, 5],
-                    ["farmers_future_delight:raw_platinum", 3, 25],
-                    ["farmers_future_delight:raw_platinum", 1, 50]
+                    [<farmers_future_delight:raw_platinum>, 6, 5],
+                    [<farmers_future_delight:raw_platinum>, 3, 25],
+                    [<farmers_future_delight:raw_platinum>, 1, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_platinum", 6, 5],
-                    ["farmers_future_delight:raw_platinum", 3, 25],
-                    ["farmers_future_delight:raw_platinum", 1, 50]
+                    [<farmers_future_delight:raw_platinum>, 6, 5],
+                    [<farmers_future_delight:raw_platinum>, 3, 25],
+                    [<farmers_future_delight:raw_platinum>, 1, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 100]]
+            "pool": [[<liquid:honey>, 100]]
         }],
         "time": 200
     }
@@ -406,22 +406,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_platinum", 24, 5],
-                    ["farmers_future_delight:raw_platinum", 12, 25],
-                    ["farmers_future_delight:raw_platinum", 4, 50]
+                    [<farmers_future_delight:raw_platinum>, 24, 5],
+                    [<farmers_future_delight:raw_platinum>, 12, 25],
+                    [<farmers_future_delight:raw_platinum>, 4, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_platinum", 24, 5],
-                    ["farmers_future_delight:raw_platinum", 12, 25],
-                    ["farmers_future_delight:raw_platinum", 4, 50]
+                    [<farmers_future_delight:raw_platinum>, 24, 5],
+                    [<farmers_future_delight:raw_platinum>, 12, 25],
+                    [<farmers_future_delight:raw_platinum>, 4, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 400]]
+            "pool": [[<liquid:honey>, 400]]
         }],
         "time": 800
     }
@@ -436,22 +436,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_iridium", 6, 5],
-                    ["farmers_future_delight:raw_iridium", 3, 25],
-                    ["farmers_future_delight:raw_iridium", 1, 50]
+                    [<farmers_future_delight:raw_iridium>, 6, 5],
+                    [<farmers_future_delight:raw_iridium>, 3, 25],
+                    [<farmers_future_delight:raw_iridium>, 1, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_iridium", 6, 5],
-                    ["farmers_future_delight:raw_iridium", 3, 25],
-                    ["farmers_future_delight:raw_iridium", 1, 50]
+                    [<farmers_future_delight:raw_iridium>, 6, 5],
+                    [<farmers_future_delight:raw_iridium>, 3, 25],
+                    [<farmers_future_delight:raw_iridium>, 1, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 100]]
+            "pool": [[<liquid:honey>, 100]]
         }],
         "time": 200
     }
@@ -466,22 +466,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_iridium", 24, 5],
-                    ["farmers_future_delight:raw_iridium", 12, 25],
-                    ["farmers_future_delight:raw_iridium", 4, 50]
+                    [<farmers_future_delight:raw_iridium>, 24, 5],
+                    [<farmers_future_delight:raw_iridium>, 12, 25],
+                    [<farmers_future_delight:raw_iridium>, 4, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_iridium", 24, 5],
-                    ["farmers_future_delight:raw_iridium", 12, 25],
-                    ["farmers_future_delight:raw_iridium", 4, 50]
+                    [<farmers_future_delight:raw_iridium>, 24, 5],
+                    [<farmers_future_delight:raw_iridium>, 12, 25],
+                    [<farmers_future_delight:raw_iridium>, 4, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 400]]
+            "pool": [[<liquid:honey>, 400]]
         }],
         "time": 800
     }
@@ -496,22 +496,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_mithril", 6, 5],
-                    ["farmers_future_delight:raw_mithril", 3, 25],
-                    ["farmers_future_delight:raw_mithril", 1, 50]
+                    [<farmers_future_delight:raw_mithril>, 6, 5],
+                    [<farmers_future_delight:raw_mithril>, 3, 25],
+                    [<farmers_future_delight:raw_mithril>, 1, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_mithril", 6, 5],
-                    ["farmers_future_delight:raw_mithril", 3, 25],
-                    ["farmers_future_delight:raw_mithril", 1, 50]
+                    [<farmers_future_delight:raw_mithril>, 6, 5],
+                    [<farmers_future_delight:raw_mithril>, 3, 25],
+                    [<farmers_future_delight:raw_mithril>, 1, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 100]]
+            "pool": [[<liquid:honey>, 100]]
         }],
         "time": 200
     }
@@ -526,22 +526,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_mithril", 24, 5],
-                    ["farmers_future_delight:raw_mithril", 12, 25],
-                    ["farmers_future_delight:raw_mithril", 4, 50]
+                    [<farmers_future_delight:raw_mithril>, 24, 5],
+                    [<farmers_future_delight:raw_mithril>, 12, 25],
+                    [<farmers_future_delight:raw_mithril>, 4, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_mithril", 24, 5],
-                    ["farmers_future_delight:raw_mithril", 12, 25],
-                    ["farmers_future_delight:raw_mithril", 4, 50]
+                    [<farmers_future_delight:raw_mithril>, 24, 5],
+                    [<farmers_future_delight:raw_mithril>, 12, 25],
+                    [<farmers_future_delight:raw_mithril>, 4, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 400]]
+            "pool": [[<liquid:honey>, 400]]
         }],
         "time": 800
     }
@@ -556,22 +556,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_uranium", 6, 5],
-                    ["farmers_future_delight:raw_uranium", 3, 25],
-                    ["farmers_future_delight:raw_uranium", 1, 50]
+                    [<farmers_future_delight:raw_uranium>, 6, 5],
+                    [<farmers_future_delight:raw_uranium>, 3, 25],
+                    [<farmers_future_delight:raw_uranium>, 1, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_uranium", 6, 5],
-                    ["farmers_future_delight:raw_uranium", 3, 25],
-                    ["farmers_future_delight:raw_uranium", 1, 50]
+                    [<farmers_future_delight:raw_uranium>, 6, 5],
+                    [<farmers_future_delight:raw_uranium>, 3, 25],
+                    [<farmers_future_delight:raw_uranium>, 1, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 100]]
+            "pool": [[<liquid:honey>, 100]]
         }],
         "time": 200
     }
@@ -586,22 +586,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_uranium", 24, 5],
-                    ["farmers_future_delight:raw_uranium", 12, 25],
-                    ["farmers_future_delight:raw_uranium", 4, 50]
+                    [<farmers_future_delight:raw_uranium>, 24, 5],
+                    [<farmers_future_delight:raw_uranium>, 12, 25],
+                    [<farmers_future_delight:raw_uranium>, 4, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_uranium", 24, 5],
-                    ["farmers_future_delight:raw_uranium", 12, 25],
-                    ["farmers_future_delight:raw_uranium", 4, 50]
+                    [<farmers_future_delight:raw_uranium>, 24, 5],
+                    [<farmers_future_delight:raw_uranium>, 12, 25],
+                    [<farmers_future_delight:raw_uranium>, 4, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 400]]
+            "pool": [[<liquid:honey>, 400]]
         }],
         "time": 800
     }
@@ -616,22 +616,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_osmium", 6, 5],
-                    ["farmers_future_delight:raw_osmium", 3, 25],
-                    ["farmers_future_delight:raw_osmium", 1, 50]
+                    [<farmers_future_delight:raw_osmium>, 6, 5],
+                    [<farmers_future_delight:raw_osmium>, 3, 25],
+                    [<farmers_future_delight:raw_osmium>, 1, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_osmium", 6, 5],
-                    ["farmers_future_delight:raw_osmium", 3, 25],
-                    ["farmers_future_delight:raw_osmium", 1, 50]
+                    [<farmers_future_delight:raw_osmium>, 6, 5],
+                    [<farmers_future_delight:raw_osmium>, 3, 25],
+                    [<farmers_future_delight:raw_osmium>, 1, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 100]]
+            "pool": [[<liquid:honey>, 100]]
         }],
         "time": 200
     }
@@ -646,22 +646,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_osmium", 24, 5],
-                    ["farmers_future_delight:raw_osmium", 12, 25],
-                    ["farmers_future_delight:raw_osmium", 4, 50]
+                    [<farmers_future_delight:raw_osmium>, 24, 5],
+                    [<farmers_future_delight:raw_osmium>, 12, 25],
+                    [<farmers_future_delight:raw_osmium>, 4, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_osmium", 24, 5],
-                    ["farmers_future_delight:raw_osmium", 12, 25],
-                    ["farmers_future_delight:raw_osmium", 4, 50]
+                    [<farmers_future_delight:raw_osmium>, 24, 5],
+                    [<farmers_future_delight:raw_osmium>, 12, 25],
+                    [<farmers_future_delight:raw_osmium>, 4, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 400]]
+            "pool": [[<liquid:honey>, 400]]
         }],
         "time": 800
     }
@@ -676,22 +676,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_irradium", 6, 5],
-                    ["farmers_future_delight:raw_irradium", 3, 25],
-                    ["farmers_future_delight:raw_irradium", 1, 50]
+                    [<farmers_future_delight:raw_irradium>, 6, 5],
+                    [<farmers_future_delight:raw_irradium>, 3, 25],
+                    [<farmers_future_delight:raw_irradium>, 1, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_irradium", 6, 5],
-                    ["farmers_future_delight:raw_irradium", 3, 25],
-                    ["farmers_future_delight:raw_irradium", 1, 50]
+                    [<farmers_future_delight:raw_irradium>, 6, 5],
+                    [<farmers_future_delight:raw_irradium>, 3, 25],
+                    [<farmers_future_delight:raw_irradium>, 1, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 100]]
+            "pool": [[<liquid:honey>, 100]]
         }],
         "time": 200
     }
@@ -706,22 +706,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_irradium", 24, 5],
-                    ["farmers_future_delight:raw_irradium", 12, 25],
-                    ["farmers_future_delight:raw_irradium", 4, 50]
+                    [<farmers_future_delight:raw_irradium>, 24, 5],
+                    [<farmers_future_delight:raw_irradium>, 12, 25],
+                    [<farmers_future_delight:raw_irradium>, 4, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_irradium", 24, 5],
-                    ["farmers_future_delight:raw_irradium", 12, 25],
-                    ["farmers_future_delight:raw_irradium", 4, 50]
+                    [<farmers_future_delight:raw_irradium>, 24, 5],
+                    [<farmers_future_delight:raw_irradium>, 12, 25],
+                    [<farmers_future_delight:raw_irradium>, 4, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 400]]
+            "pool": [[<liquid:honey>, 400]]
         }],
         "time": 800
     }
@@ -736,22 +736,22 @@ ResourcefulBees.addRecipe(
                 {
                     "chance": 0.8,
                     "pool": [
-                        ["minecraft:obsidian", 6, 5],
-                        ["minecraft:obsidian", 3, 25],
-                        ["minecraft:obsidian", 1, 50]
+                        [<minecraft:obsidian>, 6, 5],
+                        [<minecraft:obsidian>, 3, 25],
+                        [<minecraft:obsidian>, 1, 50]
                     ]
                 },
                 {
                     "chance": 0.3,
                     "pool": [
-                        ["minecraft:obsidian", 6, 5],
-                        ["minecraft:obsidian", 3, 25],
-                        ["minecraft:obsidian", 1, 50]
+                        [<minecraft:obsidian>, 6, 5],
+                        [<minecraft:obsidian>, 3, 25],
+                        [<minecraft:obsidian>, 1, 50]
                     ]
                 }
             ],
             "fluidOutputs": [{
-                "pool": [["resourcefulbees:honey_fluid_source", 100]]
+                "pool": [[<liquid:honey>, 100]]
             }],
             "time": 200
         }
@@ -766,22 +766,22 @@ ResourcefulBees.addRecipe(
                 {
                     "chance": 0.8,
                     "pool": [
-                        ["minecraft:obsidian", 24, 5],
-                        ["minecraft:obsidian", 12, 25],
-                        ["minecraft:obsidian", 4, 50]
+                        [<minecraft:obsidian>, 24, 5],
+                        [<minecraft:obsidian>, 12, 25],
+                        [<minecraft:obsidian>, 4, 50]
                     ]
                 },
                 {
                     "chance": 0.3,
                     "pool": [
-                        ["minecraft:obsidian", 24, 5],
-                        ["minecraft:obsidian", 12, 25],
-                        ["minecraft:obsidian", 4, 50]
+                        [<minecraft:obsidian>, 24, 5],
+                        [<minecraft:obsidian>, 12, 25],
+                        [<minecraft:obsidian>, 4, 50]
                     ]
                 }
             ],
             "fluidOutputs": [{
-                "pool": [["resourcefulbees:honey_fluid_source", 400]]
+                "pool": [[<liquid:honey>, 400]]
             }],
             "time": 800
         }
@@ -796,22 +796,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["minecraft:glowstone_dust", 6, 5],
-                    ["minecraft:glowstone_dust", 3, 25],
-                    ["minecraft:glowstone_dust", 1, 50]
+                    [<minecraft:glowstone_dust>, 6, 5],
+                    [<minecraft:glowstone_dust>, 3, 25],
+                    [<minecraft:glowstone_dust>, 1, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["minecraft:glowstone_dust", 6, 5],
-                    ["minecraft:glowstone_dust", 3, 25],
-                    ["minecraft:glowstone_dust", 1, 50]
+                    [<minecraft:glowstone_dust>, 6, 5],
+                    [<minecraft:glowstone_dust>, 3, 25],
+                    [<minecraft:glowstone_dust>, 1, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 100]]
+            "pool": [[<liquid:honey>, 100]]
         }],
         "time": 200
     }
@@ -826,22 +826,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["minecraft:glowstone_dust", 24, 5],
-                    ["minecraft:glowstone_dust", 12, 25],
-                    ["minecraft:glowstone_dust", 4, 50]
+                    [<minecraft:glowstone_dust>, 24, 5],
+                    [<minecraft:glowstone_dust>, 12, 25],
+                    [<minecraft:glowstone_dust>, 4, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["minecraft:glowstone_dust", 24, 5],
-                    ["minecraft:glowstone_dust", 12, 25],
-                    ["minecraft:glowstone_dust", 4, 50]
+                    [<minecraft:glowstone_dust>, 24, 5],
+                    [<minecraft:glowstone_dust>, 12, 25],
+                    [<minecraft:glowstone_dust>, 4, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 400]]
+            "pool": [[<liquid:honey>, 400]]
         }],
         "time": 800
     }
@@ -872,7 +872,7 @@ if (!oreDict.get("dustIronwood").empty) {
                 }
             ],
             "fluidOutputs": [{
-                "pool": [["resourcefulbees:honey_fluid_source", 100]]
+                "pool": [[<liquid:honey>, 100]]
             }],
             "time": 200
         }
@@ -904,7 +904,7 @@ if (!oreDict.get("dustIronwood").empty) {
                 }
             ],
             "fluidOutputs": [{
-                "pool": [["resourcefulbees:honey_fluid_source", 400]]
+                "pool": [[<liquid:honey>, 400]]
             }],
             "time": 800
         }
@@ -936,7 +936,7 @@ if (!oreDict.get("dustFiery").empty) {
                 }
             ],
             "fluidOutputs": [{
-                "pool": [["resourcefulbees:honey_fluid_source", 100]]
+                "pool": [[<liquid:honey>, 100]]
             }],
             "time": 200
         }
@@ -968,7 +968,7 @@ if (!oreDict.get("dustFiery").empty) {
                 }
             ],
             "fluidOutputs": [{
-                "pool": [["resourcefulbees:honey_fluid_source", 400]]
+                "pool": [[<liquid:honey>, 400]]
             }],
             "time": 800
         }
@@ -1000,7 +1000,7 @@ if (!oreDict.get("dustKnightmetal").empty) {
                 }
             ],
             "fluidOutputs": [{
-                "pool": [["resourcefulbees:honey_fluid_source", 100]]
+                "pool": [[<liquid:honey>, 100]]
             }],
             "time": 200
         }
@@ -1032,7 +1032,7 @@ if (!oreDict.get("dustKnightmetal").empty) {
                 }
             ],
             "fluidOutputs": [{
-                "pool": [["resourcefulbees:honey_fluid_source", 400]]
+                "pool": [[<liquid:honey>, 400]]
             }],
             "time": 800
         }
@@ -1048,22 +1048,22 @@ if (!oreDict.get("dustKnightmetal").empty) {
                 {
                     "chance": 0.8,
                     "pool": [
-                        ["twilightforest:steeleaf_ingot", 6, 5],
-                        ["twilightforest:steeleaf_ingot", 3, 25],
-                        ["twilightforest:steeleaf_ingot", 1, 50]
+                        [<twilightforest:steeleaf_ingot>, 6, 5],
+                        [<twilightforest:steeleaf_ingot>, 3, 25],
+                        [<twilightforest:steeleaf_ingot>, 1, 50]
                     ]
                 },
                 {
                     "chance": 0.3,
                     "pool": [
-                        ["twilightforest:steeleaf_ingot", 6, 5],
-                        ["twilightforest:steeleaf_ingot", 3, 25],
-                        ["twilightforest:steeleaf_ingot", 1, 50]
+                        [<twilightforest:steeleaf_ingot>, 6, 5],
+                        [<twilightforest:steeleaf_ingot>, 3, 25],
+                        [<twilightforest:steeleaf_ingot>, 1, 50]
                     ]
                 }
             ],
             "fluidOutputs": [{
-                "pool": [["resourcefulbees:honey_fluid_source", 100]]
+                "pool": [[<liquid:honey>, 100]]
             }],
             "time": 200
         }
@@ -1078,22 +1078,22 @@ if (!oreDict.get("dustKnightmetal").empty) {
                 {
                     "chance": 0.8,
                     "pool": [
-                        ["twilightforest:steeleaf_ingot", 24, 5],
-                        ["twilightforest:steeleaf_ingot", 12, 25],
-                        ["twilightforest:steeleaf_ingot", 4, 50]
+                        [<twilightforest:steeleaf_ingot>, 24, 5],
+                        [<twilightforest:steeleaf_ingot>, 12, 25],
+                        [<twilightforest:steeleaf_ingot>, 4, 50]
                     ]
                 },
                 {
                     "chance": 0.3,
                     "pool": [
-                        ["twilightforest:steeleaf_ingot", 24, 5],
-                        ["twilightforest:steeleaf_ingot", 12, 25],
-                        ["twilightforest:steeleaf_ingot", 4, 50]
+                        [<twilightforest:steeleaf_ingot>, 24, 5],
+                        [<twilightforest:steeleaf_ingot>, 12, 25],
+                        [<twilightforest:steeleaf_ingot>, 4, 50]
                     ]
                 }
             ],
             "fluidOutputs": [{
-                "pool": [["resourcefulbees:honey_fluid_source", 400]]
+                "pool": [[<liquid:honey>, 400]]
             }],
             "time": 800
         }
@@ -1108,22 +1108,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_astral_starmetal", 6, 5],
-                    ["farmers_future_delight:raw_astral_starmetal", 3, 25],
-                    ["farmers_future_delight:raw_astral_starmetal", 1, 50]
+                    [<farmers_future_delight:raw_astral_starmetal>, 6, 5],
+                    [<farmers_future_delight:raw_astral_starmetal>, 3, 25],
+                    [<farmers_future_delight:raw_astral_starmetal>, 1, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_astral_starmetal", 6, 5],
-                    ["farmers_future_delight:raw_astral_starmetal", 3, 25],
-                    ["farmers_future_delight:raw_astral_starmetal", 1, 50]
+                    [<farmers_future_delight:raw_astral_starmetal>, 6, 5],
+                    [<farmers_future_delight:raw_astral_starmetal>, 3, 25],
+                    [<farmers_future_delight:raw_astral_starmetal>, 1, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 100]]
+            "pool": [[<liquid:honey>, 100]]
         }],
         "time": 200
     }
@@ -1138,22 +1138,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["farmers_future_delight:raw_astral_starmetal", 24, 5],
-                    ["farmers_future_delight:raw_astral_starmetal", 12, 25],
-                    ["farmers_future_delight:raw_astral_starmetal", 4, 50]
+                    [<farmers_future_delight:raw_astral_starmetal>, 24, 5],
+                    [<farmers_future_delight:raw_astral_starmetal>, 12, 25],
+                    [<farmers_future_delight:raw_astral_starmetal>, 4, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["farmers_future_delight:raw_astral_starmetal", 24, 5],
-                    ["farmers_future_delight:raw_astral_starmetal", 12, 25],
-                    ["farmers_future_delight:raw_astral_starmetal", 4, 50]
+                    [<farmers_future_delight:raw_astral_starmetal>, 24, 5],
+                    [<farmers_future_delight:raw_astral_starmetal>, 12, 25],
+                    [<farmers_future_delight:raw_astral_starmetal>, 4, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 400]]
+            "pool": [[<liquid:honey>, 400]]
         }],
         "time": 800
     }
@@ -1168,22 +1168,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["mekanism:ingot:0", 6, 5],
-                    ["mekanism:ingot:0", 3, 25],
-                    ["mekanism:ingot:0", 1, 50]
+                    [<mekanism:ingot:0>, 6, 5],
+                    [<mekanism:ingot:0>, 3, 25],
+                    [<mekanism:ingot:0>, 1, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["mekanism:nugget:0", 6, 5],
-                    ["mekanism:nugget:0", 3, 25],
-                    ["mekanism:nugget:0", 1, 50]
+                    [<mekanism:nugget:0>, 6, 5],
+                    [<mekanism:nugget:0>, 3, 25],
+                    [<mekanism:nugget:0>, 1, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 100]]
+            "pool": [[<liquid:honey>, 100]]
         }],
         "time": 200
     }
@@ -1198,22 +1198,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["mekanism:ingot:0", 24, 5],
-                    ["mekanism:ingot:0", 12, 25],
-                    ["mekanism:ingot:0", 4, 50]
+                    [<mekanism:ingot:0>, 24, 5],
+                    [<mekanism:ingot:0>, 12, 25],
+                    [<mekanism:ingot:0>, 4, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["mekanism:nugget:0", 24, 5],
-                    ["mekanism:nugget:0", 12, 25],
-                    ["mekanism:nugget:0", 4, 50]
+                    [<mekanism:nugget:0>, 24, 5],
+                    [<mekanism:nugget:0>, 12, 25],
+                    [<mekanism:nugget:0>, 4, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 400]]
+            "pool": [[<liquid:honey>, 400]]
         }],
         "time": 800
     }
@@ -1228,22 +1228,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["mekanism:ingot:3", 6, 5],
-                    ["mekanism:ingot:3", 3, 25],
-                    ["mekanism:ingot:3", 1, 50]
+                    [<mekanism:ingot:3>, 6, 5],
+                    [<mekanism:ingot:3>, 3, 25],
+                    [<mekanism:ingot:3>, 1, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["mekanism:nugget:3", 6, 5],
-                    ["mekanism:nugget:3", 3, 25],
-                    ["mekanism:nugget:3", 1, 50]
+                    [<mekanism:nugget:3>, 6, 5],
+                    [<mekanism:nugget:3>, 3, 25],
+                    [<mekanism:nugget:3>, 1, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 100]]
+            "pool": [[<liquid:honey>, 100]]
         }],
         "time": 200
     }
@@ -1258,22 +1258,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["mekanism:ingot:3", 24, 5],
-                    ["mekanism:ingot:3", 12, 25],
-                    ["mekanism:ingot:3", 4, 50]
+                    [<mekanism:ingot:3>, 24, 5],
+                    [<mekanism:ingot:3>, 12, 25],
+                    [<mekanism:ingot:3>, 4, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["mekanism:nugget:3", 24, 5],
-                    ["mekanism:nugget:3", 12, 25],
-                    ["mekanism:nugget:3", 4, 50]
+                    [<mekanism:nugget:3>, 24, 5],
+                    [<mekanism:nugget:3>, 12, 25],
+                    [<mekanism:nugget:3>, 4, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 400]]
+            "pool": [[<liquid:honey>, 400]]
         }],
         "time": 800
     }
@@ -1288,22 +1288,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["thaumcraft:nugget:7", 6, 5],
-                    ["thaumcraft:nugget:7", 3, 25],
-                    ["thaumcraft:nugget:7", 1, 50]
+                    [<thaumcraft:nugget:7>, 6, 5],
+                    [<thaumcraft:nugget:7>, 3, 25],
+                    [<thaumcraft:nugget:7>, 1, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["thaumcraft:nugget:7", 6, 5],
-                    ["thaumcraft:nugget:7", 3, 25],
-                    ["thaumcraft:nugget:7", 1, 50]
+                    [<thaumcraft:nugget:7>, 6, 5],
+                    [<thaumcraft:nugget:7>, 3, 25],
+                    [<thaumcraft:nugget:7>, 1, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 100]]
+            "pool": [[<liquid:honey>, 100]]
         }],
         "time": 200
     }
@@ -1318,22 +1318,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["thaumcraft:nugget:7", 24, 5],
-                    ["thaumcraft:nugget:7", 12, 25],
-                    ["thaumcraft:nugget:7", 4, 50]
+                    [<thaumcraft:nugget:7>, 24, 5],
+                    [<thaumcraft:nugget:7>, 12, 25],
+                    [<thaumcraft:nugget:7>, 4, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["thaumcraft:nugget:7", 24, 5],
-                    ["thaumcraft:nugget:7", 12, 25],
-                    ["thaumcraft:nugget:7", 4, 50]
+                    [<thaumcraft:nugget:7>, 24, 5],
+                    [<thaumcraft:nugget:7>, 12, 25],
+                    [<thaumcraft:nugget:7>, 4, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 400]]
+            "pool": [[<liquid:honey>, 400]]
         }],
         "time": 800
     }
@@ -1348,22 +1348,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["thaumcraft:nugget:8", 6, 5],
-                    ["thaumcraft:nugget:8", 3, 25],
-                    ["thaumcraft:nugget:8", 1, 50]
+                    [<thaumcraft:nugget:8>, 6, 5],
+                    [<thaumcraft:nugget:8>, 3, 25],
+                    [<thaumcraft:nugget:8>, 1, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["thaumcraft:nugget:8", 6, 5],
-                    ["thaumcraft:nugget:8", 3, 25],
-                    ["thaumcraft:nugget:8", 1, 50]
+                    [<thaumcraft:nugget:8>, 6, 5],
+                    [<thaumcraft:nugget:8>, 3, 25],
+                    [<thaumcraft:nugget:8>, 1, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 100]]
+            "pool": [[<liquid:honey>, 100]]
         }],
         "time": 200
     }
@@ -1378,22 +1378,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["thaumcraft:nugget:8", 24, 5],
-                    ["thaumcraft:nugget:8", 12, 25],
-                    ["thaumcraft:nugget:8", 4, 50]
+                    [<thaumcraft:nugget:8>, 24, 5],
+                    [<thaumcraft:nugget:8>, 12, 25],
+                    [<thaumcraft:nugget:8>, 4, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["thaumcraft:nugget:8", 24, 5],
-                    ["thaumcraft:nugget:8", 12, 25],
-                    ["thaumcraft:nugget:8", 4, 50]
+                    [<thaumcraft:nugget:8>, 24, 5],
+                    [<thaumcraft:nugget:8>, 12, 25],
+                    [<thaumcraft:nugget:8>, 4, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 400]]
+            "pool": [[<liquid:honey>, 400]]
         }],
         "time": 800
     }
@@ -1408,18 +1408,18 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["cogworkbridge:andesite_alloy", 1, 1]
+                    [<cogworkbridge:andesite_alloy>, 1, 1]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["cogworkbridge:andesite_alloy", 1, 1]
+                    [<cogworkbridge:andesite_alloy>, 1, 1]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 100]]
+            "pool": [[<liquid:honey>, 100]]
         }],
         "time": 200
     }
@@ -1434,18 +1434,18 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["cogworkbridge:andesite_alloy", 4, 1]
+                    [<cogworkbridge:andesite_alloy>, 4, 1]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["cogworkbridge:andesite_alloy", 4, 1]
+                    [<cogworkbridge:andesite_alloy>, 4, 1]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 400]]
+            "pool": [[<liquid:honey>, 400]]
         }],
         "time": 800
     }
@@ -1460,22 +1460,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["avaritia:resource:3", 6, 5],
-                    ["avaritia:resource:3", 3, 25],
-                    ["avaritia:resource:3", 1, 50]
+                    [<avaritia:resource:3>, 6, 5],
+                    [<avaritia:resource:3>, 3, 25],
+                    [<avaritia:resource:3>, 1, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["avaritia:resource:3", 6, 5],
-                    ["avaritia:resource:3", 3, 25],
-                    ["avaritia:resource:3", 1, 50]
+                    [<avaritia:resource:3>, 6, 5],
+                    [<avaritia:resource:3>, 3, 25],
+                    [<avaritia:resource:3>, 1, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 100]]
+            "pool": [[<liquid:honey>, 100]]
         }],
         "time": 200
     }
@@ -1490,22 +1490,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["avaritia:resource:3", 24, 5],
-                    ["avaritia:resource:3", 12, 25],
-                    ["avaritia:resource:3", 4, 50]
+                    [<avaritia:resource:3>, 24, 5],
+                    [<avaritia:resource:3>, 12, 25],
+                    [<avaritia:resource:3>, 4, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["avaritia:resource:3", 24, 5],
-                    ["avaritia:resource:3", 12, 25],
-                    ["avaritia:resource:3", 4, 50]
+                    [<avaritia:resource:3>, 24, 5],
+                    [<avaritia:resource:3>, 12, 25],
+                    [<avaritia:resource:3>, 4, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 400]]
+            "pool": [[<liquid:honey>, 400]]
         }],
         "time": 800
     }
@@ -1520,22 +1520,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["contenttweaker:infinity_nugget", 6, 5],
-                    ["contenttweaker:infinity_nugget", 3, 25],
-                    ["contenttweaker:infinity_nugget", 1, 50]
+                    [<contenttweaker:infinity_nugget>, 6, 5],
+                    [<contenttweaker:infinity_nugget>, 3, 25],
+                    [<contenttweaker:infinity_nugget>, 1, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["contenttweaker:infinity_nugget", 6, 5],
-                    ["contenttweaker:infinity_nugget", 3, 25],
-                    ["contenttweaker:infinity_nugget", 1, 50]
+                    [<contenttweaker:infinity_nugget>, 6, 5],
+                    [<contenttweaker:infinity_nugget>, 3, 25],
+                    [<contenttweaker:infinity_nugget>, 1, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 100]]
+            "pool": [[<liquid:honey>, 100]]
         }],
         "time": 200
     }
@@ -1550,22 +1550,22 @@ ResourcefulBees.addRecipe(
             {
                 "chance": 0.8,
                 "pool": [
-                    ["contenttweaker:infinity_nugget", 24, 5],
-                    ["contenttweaker:infinity_nugget", 12, 25],
-                    ["contenttweaker:infinity_nugget", 4, 50]
+                    [<contenttweaker:infinity_nugget>, 24, 5],
+                    [<contenttweaker:infinity_nugget>, 12, 25],
+                    [<contenttweaker:infinity_nugget>, 4, 50]
                 ]
             },
             {
                 "chance": 0.3,
                 "pool": [
-                    ["contenttweaker:infinity_nugget", 24, 5],
-                    ["contenttweaker:infinity_nugget", 12, 25],
-                    ["contenttweaker:infinity_nugget", 4, 50]
+                    [<contenttweaker:infinity_nugget>, 24, 5],
+                    [<contenttweaker:infinity_nugget>, 12, 25],
+                    [<contenttweaker:infinity_nugget>, 4, 50]
                 ]
             }
         ],
         "fluidOutputs": [{
-            "pool": [["resourcefulbees:honey_fluid_source", 400]]
+            "pool": [[<liquid:honey>, 400]]
         }],
         "time": 800
     }

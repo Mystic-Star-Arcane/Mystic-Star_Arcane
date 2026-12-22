@@ -5,6 +5,19 @@
       "name": "Nyonio",
       "uniqueId": "29d92d9b-89f6-39b7-bf5f-9533c240398b"
     },
+    "time": 1797934229795,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/kPAuTsR0jZ"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "Nyonio",
+      "uniqueId": "29d92d9b-89f6-39b7-bf5f-9533c240398b"
+    },
     "time": 1795223024413,
     "type": "Profiler",
     "data": {
