@@ -1,13 +1,13 @@
 name = "Resourceful Bees Vintage"
-filename = "ResourcefulBeesVintage-0.1.2.jar"
+filename = "ResourcefulBeesVintage-0.2.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "5249c02b5741d79e633e62f4f594e3150bc26d8e"
+hash = "78d8803f07df72601f35b2044201f73166fdee81"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10322413
+file-id = 10518830
 project-id = 1871154

@@ -193,17 +193,17 @@
         "chance": 0.8,
         "pool": [
           [
-            "thaumcraft:nugget:8",
+            "thaumcraft:nugget/meta/8",
             24,
             5
           ],
           [
-            "thaumcraft:nugget:8",
+            "thaumcraft:nugget/meta/8",
             12,
             25
           ],
           [
-            "thaumcraft:nugget:8",
+            "thaumcraft:nugget/meta/8",
             4,
             50
           ]
@@ -213,17 +213,17 @@
         "chance": 0.3,
         "pool": [
           [
-            "thaumcraft:nugget:8",
+            "thaumcraft:nugget/meta/8",
             24,
             5
           ],
           [
-            "thaumcraft:nugget:8",
+            "thaumcraft:nugget/meta/8",
             12,
             25
           ],
           [
-            "thaumcraft:nugget:8",
+            "thaumcraft:nugget/meta/8",
             4,
             50
           ]
@@ -250,17 +250,17 @@
         "chance": 0.8,
         "pool": [
           [
-            "thaumcraft:nugget:8",
+            "thaumcraft:nugget/meta/8",
             6,
             5
           ],
           [
-            "thaumcraft:nugget:8",
+            "thaumcraft:nugget/meta/8",
             3,
             25
           ],
           [
-            "thaumcraft:nugget:8",
+            "thaumcraft:nugget/meta/8",
             1,
             50
           ]
@@ -270,17 +270,17 @@
         "chance": 0.3,
         "pool": [
           [
-            "thaumcraft:nugget:8",
+            "thaumcraft:nugget/meta/8",
             6,
             5
           ],
           [
-            "thaumcraft:nugget:8",
+            "thaumcraft:nugget/meta/8",
             3,
             25
           ],
           [
-            "thaumcraft:nugget:8",
+            "thaumcraft:nugget/meta/8",
             1,
             50
           ]
@@ -1447,17 +1447,17 @@
         "chance": 0.8,
         "pool": [
           [
-            "avaritia:resource:3",
+            "avaritia:resource/meta/3",
             24,
             5
           ],
           [
-            "avaritia:resource:3",
+            "avaritia:resource/meta/3",
             12,
             25
           ],
           [
-            "avaritia:resource:3",
+            "avaritia:resource/meta/3",
             4,
             50
           ]
@@ -1467,17 +1467,17 @@
         "chance": 0.3,
         "pool": [
           [
-            "avaritia:resource:3",
+            "avaritia:resource/meta/3",
             24,
             5
           ],
           [
-            "avaritia:resource:3",
+            "avaritia:resource/meta/3",
             12,
             25
           ],
           [
-            "avaritia:resource:3",
+            "avaritia:resource/meta/3",
             4,
             50
           ]
@@ -1504,17 +1504,17 @@
         "chance": 0.8,
         "pool": [
           [
-            "avaritia:resource:3",
+            "avaritia:resource/meta/3",
             6,
             5
           ],
           [
-            "avaritia:resource:3",
+            "avaritia:resource/meta/3",
             3,
             25
           ],
           [
-            "avaritia:resource:3",
+            "avaritia:resource/meta/3",
             1,
             50
           ]
@@ -1524,17 +1524,17 @@
         "chance": 0.3,
         "pool": [
           [
-            "avaritia:resource:3",
+            "avaritia:resource/meta/3",
             6,
             5
           ],
           [
-            "avaritia:resource:3",
+            "avaritia:resource/meta/3",
             3,
             25
           ],
           [
-            "avaritia:resource:3",
+            "avaritia:resource/meta/3",
             1,
             50
           ]
@@ -2017,17 +2017,17 @@
         "chance": 0.8,
         "pool": [
           [
-            "mekanism:ingot:3",
+            "mekanism:ingot/meta/3",
             24,
             5
           ],
           [
-            "mekanism:ingot:3",
+            "mekanism:ingot/meta/3",
             12,
             25
           ],
           [
-            "mekanism:ingot:3",
+            "mekanism:ingot/meta/3",
             4,
             50
           ]
@@ -2037,17 +2037,17 @@
         "chance": 0.3,
         "pool": [
           [
-            "mekanism:nugget:3",
+            "mekanism:nugget/meta/3",
             24,
             5
           ],
           [
-            "mekanism:nugget:3",
+            "mekanism:nugget/meta/3",
             12,
             25
           ],
           [
-            "mekanism:nugget:3",
+            "mekanism:nugget/meta/3",
             4,
             50
           ]
@@ -2074,17 +2074,17 @@
         "chance": 0.8,
         "pool": [
           [
-            "mekanism:ingot:3",
+            "mekanism:ingot/meta/3",
             6,
             5
           ],
           [
-            "mekanism:ingot:3",
+            "mekanism:ingot/meta/3",
             3,
             25
           ],
           [
-            "mekanism:ingot:3",
+            "mekanism:ingot/meta/3",
             1,
             50
           ]
@@ -2094,17 +2094,17 @@
         "chance": 0.3,
         "pool": [
           [
-            "mekanism:nugget:3",
+            "mekanism:nugget/meta/3",
             6,
             5
           ],
           [
-            "mekanism:nugget:3",
+            "mekanism:nugget/meta/3",
             3,
             25
           ],
           [
-            "mekanism:nugget:3",
+            "mekanism:nugget/meta/3",
             1,
             50
           ]
@@ -2131,17 +2131,17 @@
         "chance": 0.8,
         "pool": [
           [
-            "mekanism:ingot:0",
+            "mekanism:ingot",
             24,
             5
           ],
           [
-            "mekanism:ingot:0",
+            "mekanism:ingot",
             12,
             25
           ],
           [
-            "mekanism:ingot:0",
+            "mekanism:ingot",
             4,
             50
           ]
@@ -2151,17 +2151,17 @@
         "chance": 0.3,
         "pool": [
           [
-            "mekanism:nugget:0",
+            "mekanism:nugget",
             24,
             5
           ],
           [
-            "mekanism:nugget:0",
+            "mekanism:nugget",
             12,
             25
           ],
           [
-            "mekanism:nugget:0",
+            "mekanism:nugget",
             4,
             50
           ]
@@ -2188,17 +2188,17 @@
         "chance": 0.8,
         "pool": [
           [
-            "mekanism:ingot:0",
+            "mekanism:ingot",
             6,
             5
           ],
           [
-            "mekanism:ingot:0",
+            "mekanism:ingot",
             3,
             25
           ],
           [
-            "mekanism:ingot:0",
+            "mekanism:ingot",
             1,
             50
           ]
@@ -2208,17 +2208,17 @@
         "chance": 0.3,
         "pool": [
           [
-            "mekanism:nugget:0",
+            "mekanism:nugget",
             6,
             5
           ],
           [
-            "mekanism:nugget:0",
+            "mekanism:nugget",
             3,
             25
           ],
           [
-            "mekanism:nugget:0",
+            "mekanism:nugget",
             1,
             50
           ]
@@ -2815,17 +2815,17 @@
         "chance": 0.8,
         "pool": [
           [
-            "thaumcraft:nugget:7",
+            "thaumcraft:nugget/meta/7",
             24,
             5
           ],
           [
-            "thaumcraft:nugget:7",
+            "thaumcraft:nugget/meta/7",
             12,
             25
           ],
           [
-            "thaumcraft:nugget:7",
+            "thaumcraft:nugget/meta/7",
             4,
             50
           ]
@@ -2835,17 +2835,17 @@
         "chance": 0.3,
         "pool": [
           [
-            "thaumcraft:nugget:7",
+            "thaumcraft:nugget/meta/7",
             24,
             5
           ],
           [
-            "thaumcraft:nugget:7",
+            "thaumcraft:nugget/meta/7",
             12,
             25
           ],
           [
-            "thaumcraft:nugget:7",
+            "thaumcraft:nugget/meta/7",
             4,
             50
           ]
@@ -2872,17 +2872,17 @@
         "chance": 0.8,
         "pool": [
           [
-            "thaumcraft:nugget:7",
+            "thaumcraft:nugget/meta/7",
             6,
             5
           ],
           [
-            "thaumcraft:nugget:7",
+            "thaumcraft:nugget/meta/7",
             3,
             25
           ],
           [
-            "thaumcraft:nugget:7",
+            "thaumcraft:nugget/meta/7",
             1,
             50
           ]
@@ -2892,17 +2892,17 @@
         "chance": 0.3,
         "pool": [
           [
-            "thaumcraft:nugget:7",
+            "thaumcraft:nugget/meta/7",
             6,
             5
           ],
           [
-            "thaumcraft:nugget:7",
+            "thaumcraft:nugget/meta/7",
             3,
             25
           ],
           [
-            "thaumcraft:nugget:7",
+            "thaumcraft:nugget/meta/7",
             1,
             50
           ]
