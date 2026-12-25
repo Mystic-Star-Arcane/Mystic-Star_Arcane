@@ -354,3 +354,27 @@ Recipes.addApplication(
     <thaumicwonders:panacea>,
     false
 );
+Recipes.addApplication(
+    "item_application",
+    "mystic_star/deploying/ae2_meteorite_addonbudding_magic_crystal3",
+    <ebwizardry:crystal_block>,
+    <ae2_meteorite_addon:budding_magic_crystal:3>,
+    <ebwizardry:crystal_shard>,
+    false
+);
+Recipes.addApplication(
+    "item_application",
+    "mystic_star/deploying/ae2_meteorite_addonbudding_magic_crystal2",
+    <ae2_meteorite_addon:budding_magic_crystal:3>,
+    <ae2_meteorite_addon:budding_magic_crystal:2>,
+    <ebwizardry:magic_crystal>,
+    false
+);
+Recipes.addApplication(
+    "item_application",
+    "mystic_star/deploying/ae2_meteorite_addonbudding_magic_crystal1",
+    <ae2_meteorite_addon:budding_magic_crystal:2>,
+    <ae2_meteorite_addon:budding_magic_crystal:1>,
+    <ebwizardry:grand_crystal>,
+    false
+);

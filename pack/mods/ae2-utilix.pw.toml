@@ -1,13 +1,13 @@
 name = "AE2 Utilix"
-filename = "ae2_utilix-1.3.2.jar"
+filename = "ae2_utilix-1.4.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "8d4020e14d8ff062d97a7ef9ba2bd92ccf82b8e5"
+hash = "e1b21e61288ac59d0a9c6b3fc51294353d04e804"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10077847
+file-id = 10595082
 project-id = 1567410
