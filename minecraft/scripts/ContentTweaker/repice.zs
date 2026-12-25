@@ -72,9 +72,9 @@ recipes.addShapeless(<contenttweaker:refined_bare_glass>* 3,[<contenttweaker:pre
 recipes.addShapeless(<contenttweaker:fiberglass>,[<contenttweaker:precision_cutting_machine:*>.transformDamage(),<contenttweaker:refined_bare_glass>]);
 
 //工程师螺丝刀
-recipes.addShaped(<contenttweaker:engineers_screwdriver>,[[null,null,<immersiveengineering:material:1>],[null,<immersiveengineering:material:1>,null],[<tconstruct:tough_tool_rod>.withTag({Material: "treatedwood"}),null,null]]);
+recipes.addShaped(<contenttweaker:engineers_screwdriver>,[[null,null,<ore:stickIron>],[null,<ore:stickIron>,null],[<tconstruct:tough_tool_rod>.withTag({Material: "treatedwood"}),null,null]]);
 recipes.addShapeless("contenttweakerengineers_screwdriver",<contenttweaker:engineers_screwdriver>,
-[<contenttweaker:engineers_screwdriver:*>.onlyDamaged().marked("p"),<immersiveengineering:material:1>],
+[<contenttweaker:engineers_screwdriver:*>.onlyDamaged().marked("p"),<ore:stickIron>],
 function(out, ins, cInfo){
     return ins.p.withDamage(max(0,ins.p.damage - 400));
 },
@@ -101,10 +101,10 @@ recipes.addShaped(<contenttweaker:eager_letter>,[[<minecraft:string>,<minecraft:
 recipes.addShaped(<contenttweaker:base_engineering_block>,[[<minecraft:iron_ingot>,<immersiveengineering:material:8>,<minecraft:iron_ingot>],[<thermalfoundation:material:131>,<minecraft:gold_nugget>,<thermalfoundation:material:323>],[<minecraft:iron_ingot>,<immersiveengineering:material:8>,<minecraft:iron_ingot>]]);
 
 //未装配的电解核心
-recipes.addShaped(<contenttweaker:unassembled_electrolytic_core>,[[<thermalfoundation:material:160>,<thermalfoundation:material:324>,<thermalfoundation:material:160>],[<immersiveengineering:material:23>,null,<immersiveengineering:material:23>],[<minecraft:gold_nugget>,null,<minecraft:gold_nugget>]]);
+recipes.addShaped(<contenttweaker:unassembled_electrolytic_core>,[[<ore:ingotSteel>,<thermalfoundation:material:324>,<ore:ingotSteel>],[<immersiveengineering:material:23>,null,<immersiveengineering:material:23>],[<minecraft:gold_nugget>,null,<minecraft:gold_nugget>]]);
 
 //电烙铁
-recipes.addShaped(<contenttweaker:electric_soldering_iron>,[[<thermalfoundation:material:32>,<thermalfoundation:material:32>,null],[<minecraft:lever>,<immersiveengineering:material:1>,<immersiveengineering:wirecoil:5>],[<minecraft:redstone_block>,null,null]]);
+recipes.addShaped(<contenttweaker:electric_soldering_iron>,[[<thermalfoundation:material:32>,<thermalfoundation:material:32>,null],[<minecraft:lever>,<ore:stickIron>,<immersiveengineering:wirecoil:5>],[<minecraft:redstone_block>,null,null]]);
 recipes.addShapeless("contenttweakerelectric_soldering_iron_a",<contenttweaker:electric_soldering_iron>,
 [<contenttweaker:electric_soldering_iron:*>.onlyDamaged().marked("p"),<minecraft:redstone>],
 function(out, ins, cInfo){

@@ -5,10 +5,12 @@ Inscriber.addRecipe(IItemStack output, IItemStack input, boolean inscribe, @Opti
 */
 //Inscriber.addRecipe(, , , , );
 //线
-Inscriber.addRecipe(<immersiveengineering:material:20> * 2, <thermalfoundation:material:128>, true, <immersiveengineering:mold:4>);
-Inscriber.addRecipe(<immersiveengineering:material:21> * 2, <thermalfoundation:material:161>, true, <immersiveengineering:mold:4>);
+Inscriber.addRecipe(<cogwork_bridge_crafts_additions:copper_wire> * 2, <thermalfoundation:material:128>, true, <immersiveengineering:mold:4>);
+Inscriber.addRecipe(<cogwork_bridge_crafts_additions:electrum_wire> * 2, <thermalfoundation:material:161>, true, <immersiveengineering:mold:4>);
 Inscriber.addRecipe(<immersiveengineering:material:22> * 2, <thermalfoundation:material:132>, true, <immersiveengineering:mold:4>);
-Inscriber.addRecipe(<immersiveengineering:material:23> * 2, <thermalfoundation:material:160>, true, <immersiveengineering:mold:4>);
+Inscriber.addRecipe(<immersiveengineering:material:23> * 2, <ore:ingotSteel>, true, <immersiveengineering:mold:4>);
+Inscriber.addRecipe(<cogwork_bridge_crafts_additions:gold_wire> * 2, <minecraft:gold_ingot>, true, <immersiveengineering:mold:4>);
+Inscriber.addRecipe(<cogwork_bridge_crafts_additions:iron_wire> * 2, <minecraft:iron_ingot>, true, <immersiveengineering:mold:4>);
 //板
 Inscriber.addRecipe(<ic2:plate:4>, <minecraft:dye:4>, true, <immersiveengineering:mold>);
 Inscriber.addRecipe(<thermalfoundation:material:32>, <minecraft:iron_ingot>, true, <immersiveengineering:mold>);
@@ -22,7 +24,7 @@ Inscriber.addRecipe(<thermalfoundation:material:325>, <thermalfoundation:materia
 Inscriber.addRecipe(<thermalfoundation:material:326>, <thermalfoundation:material:134>, true, <immersiveengineering:mold>);
 Inscriber.addRecipe(<thermalfoundation:material:327>, <thermalfoundation:material:135>, true, <immersiveengineering:mold>);
 Inscriber.addRecipe(<thermalfoundation:material:328>, <thermalfoundation:material:136>, true, <immersiveengineering:mold>);
-Inscriber.addRecipe(<thermalfoundation:material:352>, <thermalfoundation:material:160>, true, <immersiveengineering:mold>);
+Inscriber.addRecipe(<thermalfoundation:material:352>, <ore:ingotSteel>, true, <immersiveengineering:mold>);
 Inscriber.addRecipe(<thermalfoundation:material:353>, <thermalfoundation:material:161>, true, <immersiveengineering:mold>);
 Inscriber.addRecipe(<thermalfoundation:material:354>, <thermalfoundation:material:162>, true, <immersiveengineering:mold>);
 Inscriber.addRecipe(<thermalfoundation:material:355>, <thermalfoundation:material:163>, true, <immersiveengineering:mold>);

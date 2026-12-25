@@ -649,6 +649,10 @@ file = "config/cofh/world/config.cfg"
 hash = "2eef631ebe2a9534bcb660ec2f1878159efbdfb41c1d61dc98cdc7f68142fa75"
 
 [[files]]
+file = "config/cogwork_bridge_crafts_additions.cfg"
+hash = "e217679987545564ac755c65c9c36a4e5c48b8037daebd1dced1b010d27c786d"
+
+[[files]]
 file = "config/cogworkbridge/crushed_ores.cfg"
 hash = "26c3299ba1daef92ac44dc876a1711ac815f14091584234d4ec29e5cb88427d5"
 
@@ -6846,7 +6850,7 @@ hash = "521e8d70aab1ddc5de3df5a94884cc1691ae6cd3a6f65c6b6969e2aba523fa2f"
 
 [[files]]
 file = "config/unidict/UniDict.cfg"
-hash = "93d066d2e42b35839304672cbf185b4a018471fc99be1fc1c2d01dca64fadd70"
+hash = "2290ccb2b6f31fea4c93a4a7544295c32674ac52fd8a9c510ab9228da4c96c25"
 
 [[files]]
 file = "config/unidict/jsonFormatGuide.txt"
@@ -6854,7 +6858,7 @@ hash = "6d09626fae7a11ff0f91afe5e168a6a8a89b53a38c111f57b5fb6f43a53f2d70"
 
 [[files]]
 file = "config/unidict/specificEntrySorting.json"
-hash = "92c23e15e04c1a5604a7055076eaf39ad32d3327ba65616ea29fe777d0df7f3b"
+hash = "63f4243de633148bb5d51e8ffd19b8ef1d4d22b906c39ba65af8435244aa19ea"
 
 [[files]]
 file = "config/valkyrielib/main.cfg"
@@ -9304,11 +9308,11 @@ hash = "a935dbbcc70cd6b8919d0da2880246064dd1d3805ae0bd1149085b50208e6c73"
 
 [[files]]
 file = "resources/contenttweaker/lang/en_us.lang"
-hash = "f1bffb7397029dba534c4d01edbc4e479b89e23234fc7a35a30f21cec0297cf6"
+hash = "725fc33fe428ec7342818268594e27f8a5b248ab44b652aa0e82b9c10e4cd897"
 
 [[files]]
 file = "resources/contenttweaker/lang/zh_cn.lang"
-hash = "4f4dae4a8fbcee720b1bd59c0eaf21b67985ac275c252855e2dd3f54e59bbd4b"
+hash = "a2d62b589afab4f512db676ba485f502e7179421a7d628d482781f9d0cf75b84"
 
 [[files]]
 file = "resources/contenttweaker/models/item/Advanced_compressedcarbon.json"
@@ -10939,10 +10943,6 @@ file = "resources/contenttweaker/textures/items/constantan_stick.png"
 hash = "c9c0b13ff068b23461299bc7d8c61a494a15a4b2833f6bddee778a6b2969fc5d"
 
 [[files]]
-file = "resources/contenttweaker/textures/items/copper_stick.png"
-hash = "5790ab27fc9df8811df5431b45031879ddce762f8fa01fe500670790a9134c70"
-
-[[files]]
 file = "resources/contenttweaker/textures/items/crushed.png"
 hash = "4ed98be865f0c1c71a9ae48b6ca749bed0a985684fd81e11a7562e718f484ce8"
 
@@ -10999,10 +10999,6 @@ file = "resources/contenttweaker/textures/items/electric_soldering_iron.png"
 hash = "207d19535c93a4118acf4af92b0d11edaa3cd180b33e93b05e239466d3596019"
 
 [[files]]
-file = "resources/contenttweaker/textures/items/electrum_stick.png"
-hash = "e9dc5653f22655112a8500756fd789430644243097817fc5a63c4fd927abf5fa"
-
-[[files]]
 file = "resources/contenttweaker/textures/items/electrumflux_stick.png"
 hash = "cb1c9edbf8f56d17144defd2f7b0905e17921c484cb7473d5d0ce14051a5b01d"
 
@@ -11029,10 +11025,6 @@ hash = "e9b8025fde1b09b0a4d2a38427b04f98f28a593045be6d177eb2b29164c872b0"
 [[files]]
 file = "resources/contenttweaker/textures/items/goggles.png"
 hash = "140e4110c22362f59d9f2b17c68b42adfeff4f8ed6b3287bb86f847e968aa159"
-
-[[files]]
-file = "resources/contenttweaker/textures/items/gold_stick.png"
-hash = "9d168f383f9893b9fb718170cb2ae4bf71bd02a3c8fbc4b25c0d00c37d7254b7"
 
 [[files]]
 file = "resources/contenttweaker/textures/items/infinity_nugget.png"
@@ -12380,7 +12372,7 @@ hash = "7ebe903e82be468d534fe7a6ddcc81107b7fef7c7f49255b739079d74149442c"
 
 [[files]]
 file = "scripts/AppliedEnergistics2/AE2-Inscriber.zs"
-hash = "eafec40c314c6fbeae59c3a3c37486ae2170c9cd45676edbac2b8744a204b40c"
+hash = "574d93de4428ed60ccf4c3983dd419a0f9a325ecbd7f016c041d4c98139a7b9e"
 
 [[files]]
 file = "scripts/AppliedEnergistics2/AE2Utilix/CrystalGrowthChamber.zs"
@@ -12456,7 +12448,11 @@ hash = "1eefa2cc36c024f4b0fc96f5592ba8950750b392430eb7743c59531a7d92af84"
 
 [[files]]
 file = "scripts/Cogworkbridge/Assembly_line.zs"
-hash = "153941f1f66b820429b871923124b49f303ab2b075abbe156e5f2f362fe65429"
+hash = "e0691842448b6999caa211e4bd57cabe12b2f33f928bde726bdfac18a136c139"
+
+[[files]]
+file = "scripts/Cogworkbridge/Cogwork-Bridge-Crafts-Additions.zs"
+hash = "acdefa8c8bbdcbdfb7c1caec6c10addb5850da9d453b3cfb7c95f55784c34580"
 
 [[files]]
 file = "scripts/Cogworkbridge/Crushing_wheel.zs"
@@ -12492,7 +12488,7 @@ hash = "c5b9feca52e02fe201d77f333dc4e2b3ce86bd47b9f7f524c391140d6e138b98"
 
 [[files]]
 file = "scripts/ContentTweaker/item.zs"
-hash = "f4315d8c66579bfe0739a4ec5f9eb1643c0a4e7daf94456a11de4348d26a4c84"
+hash = "be09a237efbba83362f87b5aab88df11a28fbb0e1b0520e81484f60a48330af8"
 
 [[files]]
 file = "scripts/ContentTweaker/rawOre.zs"
@@ -12500,7 +12496,7 @@ hash = "6fc87394877b7fa29debda8b479617c12cc8a42f52eb0e09f739cfc5e7c1f861"
 
 [[files]]
 file = "scripts/ContentTweaker/repice.zs"
-hash = "4d8197af0579993813f7505cddd6cde3502e313a69f60ea2ba45e20c2e0cb750"
+hash = "403f97abb12b0c3223935f151c2f6ba8d52f3eee17a1b042b4a1a7fad0137301"
 
 [[files]]
 file = "scripts/DeepMobLearning/ModelCrushing.zs"
@@ -12572,7 +12568,7 @@ hash = "9ae0ef69fea761e5d7a663fa398dbf44750cba40ed634565f3a079a7a0e76cbb"
 
 [[files]]
 file = "scripts/Immersiveengineering/MetalPress.zs"
-hash = "9d946b510a97af4424ad67c617293f2694c891747cfa58e924c2935b0ae9ac7c"
+hash = "a4ef03317c56ca0a03d66b7f1d7b6a74a7211e14c02fa87635787c6e3310049f"
 
 [[files]]
 file = "scripts/Immersiveengineering/Refinery.zs"
@@ -12600,7 +12596,7 @@ hash = "3ee1ae126efa0f69d7f74580ebf832e3ed2e1514da00105db3e7a1178c18e97a"
 
 [[files]]
 file = "scripts/IndustrialCraft2/IC2-MetalFormer.zs"
-hash = "5587d50222bda6b9f8161bfa5e48d086b6bdaa1850941af1a2954fda9a450eca"
+hash = "7fbf81a727a2aa9cd5e1c48848cb2fecace9e131a53a5d6b9eb46bb222cda056"
 
 [[files]]
 file = "scripts/IndustrialCraft2/IC2-OreWasher.zs"
@@ -12668,7 +12664,7 @@ hash = "913ec63551b34d3f2422fe9d8de0379ab8005d8d32c87fa76cd6068b9319264a"
 
 [[files]]
 file = "scripts/Mekanism/Mek-Turning.zs"
-hash = "7e59006df3f2b89036d853b1404f204b28bc8942bae54e4bb8eb1c9af55817f5"
+hash = "119c23095ebb144be04113ff760f5a02dc5a198cfe493129a355df457d6ba24a"
 
 [[files]]
 file = "scripts/Mekanism/Mek-fusioncooling.zs"
@@ -12728,7 +12724,7 @@ hash = "df6e07a1a166c7978a23b2c4d794c8e19b0c9a4df42abace0a380ffd7714dba3"
 
 [[files]]
 file = "scripts/Misc/Remove.zs"
-hash = "012a71cc38754ab45cdbe579232d018b7f235fc6c60c290c81ae678673967112"
+hash = "ed79e8b1e11d4360bfe9659bdfbc11f8391b98b8bec32a4fc318eb6f9359d1e2"
 
 [[files]]
 file = "scripts/Misc/Tooptips.zs"
@@ -12736,7 +12732,7 @@ hash = "3b6b5caed8df196ce7a5c7741c2b72872670ad20379f30e5e6186824a2334de1"
 
 [[files]]
 file = "scripts/Misc/Tweaker.zs"
-hash = "3c92f22612d8d6a584167824252037f8271df70a3e6c96b6f10c667032a09c91"
+hash = "878f45d426ff8f3c5b488ae9d90031ffd9c79f2bda6eea19f3b785aaad302720"
 
 [[files]]
 file = "scripts/Misc/Undisappear.zs"
@@ -12792,7 +12788,7 @@ hash = "c28c2d8374f1e97259ff68d084b64ed7cf78826bcfcbb64d2fc090e42089e897"
 
 [[files]]
 file = "scripts/NuclearCraft/NC-AlloyFurnace.zs"
-hash = "ccf7f7ac335b33fdaea0a0b13c292ae836eb6d5127b355f24543f56c71e14101"
+hash = "b3766d65cbe18628575ed0b52abcd6d6e5e03de15e805524b45d6c7cbb72fdd1"
 
 [[files]]
 file = "scripts/NuclearCraft/NC-FuelReprocessor.zs"
@@ -12896,7 +12892,7 @@ hash = "6e9513daa0209cf27968e8275bbb39f1aa346af33812538cad6b7cc58ba8a045"
 
 [[files]]
 file = "scripts/TinkersConstruct/Casting.zs"
-hash = "41e9b645bd71a71137ccda5ca1c6df9226b55785004aed5d3847ad94764270ff"
+hash = "152f632247dd88bed4583ac6bc42cbcd10686def8a189e8d0370a8f9ee5de578"
 
 [[files]]
 file = "scripts/TinkersConstruct/Drying.zs"

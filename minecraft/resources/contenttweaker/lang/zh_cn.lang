@@ -167,15 +167,12 @@ item.contenttweaker.unassembled_electrolytic_core.name=未装配的电解核心
 item.contenttweaker.enginee_s_toolbox.name=工程师工具箱
 
 item.contenttweaker.electrumflux_stick.name=红石琥珀金棒
-item.contenttweaker.gold_stick.name=金棒
-item.contenttweaker.copper_stick.name=铜棒
 item.contenttweaker.silver_stick.name=银棒
 item.contenttweaker.lead_stick.name=铅棒
 item.contenttweaker.nickel_stick.name=镍棒
 item.contenttweaker.platinum_stick.name=铂棒
 item.contenttweaker.iridium_stick.name=铱棒
 item.contenttweaker.mithril_stick.name=秘银棒
-item.contenttweaker.electrum_stick.name=琥珀金棒
 item.contenttweaker.invar_stick.name=殷钢棒
 item.contenttweaker.bronze_stick.name=青铜棒
 item.contenttweaker.constantan_stick.name=康铜棒

@@ -18,7 +18,7 @@ Assembly.add(
 Recipes.addFilling(
     "mystic_star/spout/fluxed_electrum_ingot",
     <redstonearsenal:material:32>,
-    <thermalfoundation:material:161>,
+    <ore:ingotElectrum>,
     <liquid:redstone> * 200
 );
 

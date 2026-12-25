@@ -46,15 +46,15 @@ mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:1>, <tconevo:m
 mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:1>, <tconevo:metal:44>, <liquid:steel>, 720, true);
 
 mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:2>, <contenttweaker:electrumflux_stick>, <liquid:steel>, 720, true);
-mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:2>, <contenttweaker:gold_stick>, <liquid:steel>, 720, true);
-mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:2>, <contenttweaker:copper_stick>, <liquid:steel>, 720, true);
+mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:2>, <ore:stickGold>, <liquid:steel>, 720, true);
+mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:2>, <ore:stickCopper>, <liquid:steel>, 720, true);
 mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:2>, <contenttweaker:silver_stick>, <liquid:steel>, 720, true);
 mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:2>, <contenttweaker:lead_stick>, <liquid:steel>, 720, true);
 mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:2>, <contenttweaker:nickel_stick>, <liquid:steel>, 720, true);
 mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:2>, <contenttweaker:platinum_stick>, <liquid:steel>, 720, true);
 mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:2>, <contenttweaker:iridium_stick>, <liquid:steel>, 720, true);
 mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:2>, <contenttweaker:mithril_stick>, <liquid:steel>, 720, true);
-mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:2>, <contenttweaker:electrum_stick>, <liquid:steel>, 720, true);
+mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:2>, <ore:stickElectrum>, <liquid:steel>, 720, true);
 mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:2>, <contenttweaker:invar_stick>, <liquid:steel>, 720, true);
 mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:2>, <contenttweaker:bronze_stick>, <liquid:steel>, 720, true);
 mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:2>, <contenttweaker:constantan_stick>, <liquid:steel>, 720, true);
@@ -64,7 +64,9 @@ mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:2>, <contenttw
 mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:2>, <contenttweaker:tin_stick>, <liquid:steel>, 720, true);
 mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:2>, <tconstruct:stone_stick>, <liquid:steel>, 720, true);
 mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:3>, <immersiveengineering:bullet>, <liquid:steel>, 720, true);
-mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:4>, <immersiveengineering:material:20>, <liquid:steel>, 720, true);
-mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:4>, <immersiveengineering:material:21>, <liquid:steel>, 720, true);
+mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:4>, <ore:wireCopper>, <liquid:steel>, 720, true);
+mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:4>, <ore:wireElectrum>, <liquid:steel>, 720, true);
 mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:4>, <immersiveengineering:material:22>, <liquid:steel>, 720, true);
 mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:4>, <immersiveengineering:material:23>, <liquid:steel>, 720, true);
+mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:4>, <ore:wireGold>, <liquid:steel>, 720, true);
+mods.tconstruct.Casting.addTableRecipe(<immersiveengineering:mold:4>, <ore:wireIron>, <liquid:steel>, 720, true);

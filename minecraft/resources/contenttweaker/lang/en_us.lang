@@ -183,15 +183,12 @@ item.contenttweaker.unassembled_electrolytic_core.name=Unassembled Electrolytic 
 item.contenttweaker.enginee_s_toolbox.name=Engineer's Toolbox
 
 item.contenttweaker.electrumflux_stick.name=Redstone Electrum Stick
-item.contenttweaker.gold_stick.name=Gold Stick
-item.contenttweaker.copper_stick.name=Copper Stick
 item.contenttweaker.silver_stick.name=Silver Stick
 item.contenttweaker.lead_stick.name=Lead Stick
 item.contenttweaker.nickel_stick.name=Nickel Stick
 item.contenttweaker.platinum_stick.name=Platinum Stick
 item.contenttweaker.iridium_stick.name=Iridium Stick
 item.contenttweaker.mithril_stick.name=Mithril Stick
-item.contenttweaker.electrum_stick.name=Electrum Stick
 item.contenttweaker.invar_stick.name=Invar Stick
 item.contenttweaker.bronze_stick.name=Bronze Stick
 item.contenttweaker.constantan_stick.name=Constantan Stick

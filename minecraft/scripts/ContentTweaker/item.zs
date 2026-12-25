@@ -176,15 +176,12 @@ regItem("enginee_s_toolbox");
 
 //金属棒
 regItem("electrumflux_stick");
-regItem("gold_stick");
-regItem("copper_stick");
 regItem("silver_stick");
 regItem("lead_stick");
 regItem("nickel_stick");
 regItem("platinum_stick");
 regItem("iridium_stick");
 regItem("mithril_stick");
-regItem("electrum_stick");
 regItem("invar_stick");
 regItem("bronze_stick");
 regItem("constantan_stick");
