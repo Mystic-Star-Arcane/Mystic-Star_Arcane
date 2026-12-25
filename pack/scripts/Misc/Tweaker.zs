@@ -290,7 +290,7 @@ recipes.addShapeless(<immersiveengineering:graphite_electrode>,[<immersiveengine
 //制作组件
 recipes.addShapeless(<immersiveengineering:material:8>,[<thermalfoundation:material:32>,<thermalfoundation:material:32>,<thermalfoundation:material:128>,<immersiveengineering:blueprint>.withTag({blueprint: "components"}).reuse()]);
 recipes.addShapeless(<immersiveengineering:material:9>,[<thermalfoundation:material:352>,<thermalfoundation:material:352>,<thermalfoundation:material:128>,<immersiveengineering:blueprint>.withTag({blueprint: "components"}).reuse()]);
-recipes.addShapeless(<immersiveengineering:material:26> * 3,[<ore:blockGlass>,<thermalfoundation:material:325>,<immersiveengineering:material:20>,<minecraft:redstone>,<immersiveengineering:blueprint>.withTag({blueprint: "components"}).reuse()]);
+recipes.addShapeless(<immersiveengineering:material:26> * 3,[<ore:blockGlass>,<thermalfoundation:material:325>,<ore:wireCopper>,<minecraft:redstone>,<immersiveengineering:blueprint>.withTag({blueprint: "components"}).reuse()]);
 recipes.addShapeless(<immersiveengineering:material:27>,[<immersiveengineering:stone_decoration:8>,<thermalfoundation:material:320>,<immersiveengineering:material:26>,<immersiveengineering:material:26>,<immersiveengineering:blueprint>.withTag({blueprint: "components"}).reuse()]);
 
 //普通子弹
@@ -325,19 +325,19 @@ recipes.addShapeless(<immersiveengineering:shield>.withTag({Unbreakable: 1 as by
 recipes.addShapeless(<immersiveengineering:revolver>.withTag({upgrades: {melee: 60.0 as float, bullets: 6, electro: 100 as byte}}),[<immersiveengineering:revolver>,<immersiveengineering:toolupgrade:4>,<immersiveengineering:toolupgrade:5>,<immersiveengineering:toolupgrade:6>]);
 
 //PCB 板c
-recipes.addShaped(<contenttweaker:pcb_board>,[[<immersiveengineering:material:26>,<immersiveengineering:material:21>,<immersiveengineering:material:26>],[<appliedenergistics2:material:43>,<opencomputers:material:4>,<appliedenergistics2:material:43>]]);
+recipes.addShaped(<contenttweaker:pcb_board>,[[<immersiveengineering:material:26>,<ore:wireElectrum>,<immersiveengineering:material:26>],[<appliedenergistics2:material:43>,<opencomputers:material:4>,<appliedenergistics2:material:43>]]);
 
 //未加工电路板
 recipes.addShaped(<opencomputers:material:2> * 2,[[<ore:dyeGreen>,<appliedenergistics2:material:46>,<ore:dyeGreen>],[<minecraft:clay_ball>,<thermalfoundation:material:33>,<minecraft:clay_ball>],[<ore:dyeGreen>,<appliedenergistics2:material:46>,<ore:dyeGreen>]]);
 
 //印刷电路板(PCB)
-recipes.addShaped(<opencomputers:material:4>,[[<opencomputers:material:6>,<opencomputers:material:7>,<opencomputers:material:6>],[<minecraft:blaze_powder>,<opencomputers:material:2>,<minecraft:blaze_powder>],[<appliedenergistics2:material:16>,<contenttweaker:copper_stick>,<appliedenergistics2:material:16>]]);
+recipes.addShaped(<opencomputers:material:4>,[[<opencomputers:material:6>,<opencomputers:material:7>,<opencomputers:material:6>],[<minecraft:blaze_powder>,<opencomputers:material:2>,<minecraft:blaze_powder>],[<appliedenergistics2:material:16>,<ore:stickCopper>,<appliedenergistics2:material:16>]]);
 
 //ic2 电路板
 recipes.addShaped(<ic2:crafting:1>,[[<minecraft:repeater>,<minecraft:comparator>,<minecraft:repeater>],[<thermalfoundation:material:32>,<contenttweaker:pcb_board>,<thermalfoundation:material:32>],[<ic2:crafting>,<ic2:crafting>,<ic2:crafting>]]);
 
 //轻型工程块
-recipes.addShaped(<immersiveengineering:metal_decoration0:4>,[[<minecraft:iron_ingot>,<immersiveengineering:material:8>,<minecraft:iron_ingot>],[<immersiveengineering:material:20>,<thermalfoundation:material:197>,<thermalfoundation:material:128>],[<minecraft:iron_ingot>,<immersiveengineering:material:8>,<minecraft:iron_ingot>]]);
+recipes.addShaped(<immersiveengineering:metal_decoration0:4>,[[<minecraft:iron_ingot>,<immersiveengineering:material:8>,<minecraft:iron_ingot>],[<ore:wireCopper>,<thermalfoundation:material:197>,<thermalfoundation:material:128>],[<minecraft:iron_ingot>,<immersiveengineering:material:8>,<minecraft:iron_ingot>]]);
 
 //基础工程块
 
@@ -560,7 +560,7 @@ recipes.addShapeless("deepmoblearningdatamodelttt16", <deepmoblearning:data_mode
 ]);
 
 //裂变反应堆外壳
-recipes.addShaped(<mekanismgenerators:generator2> * 1, [[<mekanism:cosmicalloy>, <thermalfoundation:material:131>, <mekanism:cosmicalloy>], [<thermalfoundation:material:131>, <thermalfoundation:material:160>, <thermalfoundation:material:131>],[<mekanism:cosmicalloy>, <thermalfoundation:material:131>, <mekanism:cosmicalloy>]]);
+recipes.addShaped(<mekanismgenerators:generator2> * 1, [[<mekanism:cosmicalloy>, <thermalfoundation:material:131>, <mekanism:cosmicalloy>], [<thermalfoundation:material:131>, <ore:ingotSteel>, <thermalfoundation:material:131>],[<mekanism:cosmicalloy>, <thermalfoundation:material:131>, <mekanism:cosmicalloy>]]);
 
 //控制棒组件
 recipes.addShaped(<mekanismgenerators:generator2:3> * 1, [[<thermalfoundation:storage:3>, <super_solar_panels:crafting:15>, <thermalfoundation:storage:3>], [<nuclearcraft:part:18>, <thermalfoundation:storage:3>, <nuclearcraft:part:18>],[<nuclearcraft:part:18>, <mekanism:basicblock:8>, <nuclearcraft:part:18>]]);
@@ -686,7 +686,7 @@ recipes.addShaped(<minecraft:furnace>,[[<ore:cobblestone>,<ore:cobblestone>,<ore
 recipes.addShaped(<minecraft:furnace>,[[<ore:stone>,<ore:stone>,<ore:stone>],[<minecraft:stone_slab>,<minecraft:stone_pressure_plate>,<minecraft:stone_slab>],[<ore:stone>,<farmers_future_delight:campfire>,<ore:stone>]]);
 
 //铁质机械零件
-recipes.addShaped(<immersiveengineering:material:8>,[[<thermalfoundation:material:32>,<thermalfoundation:material:321>,<thermalfoundation:material:32>],[<immersiveengineering:material:20>,<immersiveengineering:material:20>,<immersiveengineering:tool>],[<contenttweaker:engineers_screwdriver:*>.transformDamage(),<thermalfoundation:material:32>,<immersiveengineering:material:20>]]);
+recipes.addShaped(<immersiveengineering:material:8>,[[<thermalfoundation:material:32>,<thermalfoundation:material:321>,<thermalfoundation:material:32>],[<ore:wireCopper>,<ore:wireCopper>,<immersiveengineering:tool>],[<contenttweaker:engineers_screwdriver:*>.transformDamage(),<thermalfoundation:material:32>,<ore:wireCopper>]]);
 
 //冶金灌注机
 recipes.addShaped(<mekanism:machineblock:8>,[[<mekanism:ingot:1>,<mekanism:ingot:1>,<mekanism:ingot:1>],[<mekanism:gastank>.withTag({tier: 0}),<mekanism:electrolyticcore>,<thermalfoundation:material:769>],[<mekanism:ingot:1>,<mekanism:ingot:1>,<mekanism:ingot:1>]]);
@@ -698,7 +698,7 @@ recipes.addShaped(<mekanismgenerators:generator:6>,[[<mekanism:ingot:1>,<ic2:cra
 recipes.addShaped(<thermalexpansion:frame>,[[<thermalfoundation:material:321>,<ore:blockGlassHardened>,<thermalfoundation:material:321>],[<ore:blockGlassHardened>,<thermalfoundation:material:256>,<ore:blockGlassHardened>],[<thermalfoundation:material:321>,<ore:blockGlassHardened>,<thermalfoundation:material:321>]]);
 
 //电解核心
-recipes.addShaped(<mekanism:electrolyticcore>,[[<immersiveengineering:material:23>,<thermalfoundation:material:160>,<immersiveengineering:material:23>],[<immersiveengineering:material:23>,<immersiveengineering:wirecoil:2>,<immersiveengineering:material:23>],[<thermalfoundation:material:160>,<thermalfoundation:material:1>,<thermalfoundation:material:160>]]);
+recipes.addShaped(<mekanism:electrolyticcore>,[[<immersiveengineering:material:23>,<ore:ingotSteel>,<immersiveengineering:material:23>],[<immersiveengineering:material:23>,<immersiveengineering:wirecoil:2>,<immersiveengineering:material:23>],[<ore:ingotSteel>,<thermalfoundation:material:1>,<ore:ingotSteel>]]);
 recipes.addShaped(<mekanism:electrolyticcore>,[[null,<thermalfoundation:material:224>,<contenttweaker:electric_soldering_iron:*>.transformDamage()],[<contenttweaker:unassembled_electrolytic_core>,<thermalfoundation:material:224>,<contenttweaker:unassembled_electrolytic_core>],[<contenttweaker:engineers_screwdriver:*>.transformDamage(),<thermalfoundation:material:224>,null]]);
 
 //数控冲床
@@ -711,7 +711,7 @@ recipes.addShaped(<mekanism:mekafishingrod>,[[<ore:circuitUltimate>,<mekanism:co
 recipes.addShaped(<thermalexpansion:augment:337>,[[null,<immersiveengineering:mold:1>,null],[<thermalfoundation:material:322>,<thermalfoundation:material:512>,<thermalfoundation:material:322>],[null,<minecraft:piston>,null]]);
 
 //活塞
-recipes.addShaped(<minecraft:piston>,[[<ore:plankWood>,<ore:plankWood>,<ore:plankWood>],[<ore:cobblestone>,<immersiveengineering:material:1>,<ore:cobblestone>],[<ore:cobblestone>,<minecraft:redstone>,<ore:cobblestone>]]);
+recipes.addShaped(<minecraft:piston>,[[<ore:plankWood>,<ore:plankWood>,<ore:plankWood>],[<ore:cobblestone>,<ore:stickIron>,<ore:cobblestone>],[<ore:cobblestone>,<minecraft:redstone>,<ore:cobblestone>]]);
 
 //发电机系列
 //火力发电机
@@ -721,9 +721,9 @@ recipes.addShaped(<ic2:te:4>,[[<thermalfoundation:material:32>,<immersiveenginee
 //动能发电机
 recipes.addShaped(<ic2:te:5>,[[null,<thermalfoundation:material:32>,null],[<thermalfoundation:material:32>,<thermalexpansion:frame>,<thermalfoundation:material:32>],[null,<immersiveengineering:connector>,null]]);
 //水力发电机
-recipes.addShaped(<ic2:te:10>,[[<thermalfoundation:material:32>,<immersiveengineering:connector>,null],[<immersiveengineering:material:20>,<thermalexpansion:frame>,<immersiveengineering:material:20>],[null,null,<thermalfoundation:material:32>]]);
+recipes.addShaped(<ic2:te:10>,[[<thermalfoundation:material:32>,<immersiveengineering:connector>,null],[<ore:wireCopper>,<thermalexpansion:frame>,<ore:wireCopper>],[null,null,<thermalfoundation:material:32>]]);
 //风力发电机
-recipes.addShaped(<ic2:te:11>,[[<thermalfoundation:material:32>,<immersiveengineering:connector>,<immersiveengineering:wirecoil>],[<immersiveengineering:material:20>,<thermalexpansion:frame>,<immersiveengineering:material:20>],[<immersiveengineering:wirecoil>,null,<thermalfoundation:material:32>]]);
+recipes.addShaped(<ic2:te:11>,[[<thermalfoundation:material:32>,<immersiveengineering:connector>,<immersiveengineering:wirecoil>],[<ore:wireCopper>,<thermalexpansion:frame>,<ore:wireCopper>],[<immersiveengineering:wirecoil>,null,<thermalfoundation:material:32>]]);
 //热力发电机
 recipes.addShaped(<mekanismgenerators:generator>,[[<minecraft:redstone>,<ic2:te:132>,<minecraft:redstone>],[<minecraft:redstone>,<mekanism:ingot:1>,<minecraft:redstone>],[<mekanism:ingot:1>,<minecraft:furnace>,<mekanism:ingot:1>]]);
 //太阳能发电机
@@ -741,7 +741,7 @@ recipes.addShapeless(<thermalfoundation:material:356>,[<thermalfoundation:materi
 //青铜板
 recipes.addShapeless(<thermalfoundation:material:355>,[<thermalfoundation:material:163>,<immersiveengineering:tool>]);
 //镍板
-recipes.addShapeless(<thermalfoundation:material:353>,[<thermalfoundation:material:161>,<ic2:forge_hammer:*>.transformDamage()]);
+recipes.addShapeless(<thermalfoundation:material:353>,[<ore:ingotElectrum>,<ic2:forge_hammer:*>.transformDamage()]);
 //铝板
 recipes.addShapeless(<thermalfoundation:material:324>,[<thermalfoundation:material:132>,<ic2:forge_hammer:*>.transformDamage()]);
 
@@ -764,7 +764,7 @@ recipes.addShaped(<appliedenergistics2:crank>,[
 //重型工程块
 recipes.addShaped(<immersiveengineering:metal_decoration0:5>*4,[
     [<minecraft:iron_ingot>,<immersiveengineering:material:9>,<minecraft:iron_ingot>],
-    [<thermalfoundation:material:131>,<immersiveengineering:material:20>,<thermalfoundation:material:323>],
+    [<thermalfoundation:material:131>,<ore:wireCopper>,<thermalfoundation:material:323>],
     [<minecraft:iron_ingot>,<immersiveengineering:material:9>,<minecraft:iron_ingot>]
 ]);
 
@@ -808,9 +808,9 @@ recipes.addShaped(<thermalfoundation:material:514>,[
 
 //线圈
 recipes.addShaped(<ic2:crafting:5>,[
-    [<immersiveengineering:material:20>,<immersiveengineering:material:20>,<thermalfoundation:material:192>],
-    [<immersiveengineering:material:20>,<contenttweaker:copper_stick>,<immersiveengineering:material:20>],
-    [<thermalfoundation:material:192>,<immersiveengineering:material:20>,<immersiveengineering:material:20>]
+    [<ore:wireCopper>,<ore:wireCopper>,<thermalfoundation:material:192>],
+    [<ore:wireCopper>,<ore:stickCopper>,<ore:wireCopper>],
+    [<thermalfoundation:material:192>,<ore:wireCopper>,<ore:wireCopper>]
 ]);
 
 //涂蜡铜块

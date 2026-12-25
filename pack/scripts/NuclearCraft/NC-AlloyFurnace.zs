@@ -8,5 +8,5 @@ mods.nuclearcraft.AlloyFurnace.addRecipe(, , , , , );
 
 mods.nuclearcraft.AlloyFurnace.addRecipe(<thermalfoundation:material:770> * 4, <thermalfoundation:material:67>, <thermalfoundation:glass:3>, 1.0, 1.0, 0.0);
 mods.nuclearcraft.AlloyFurnace.addRecipe(<ore:blockGlassHardened>, <thermalfoundation:material:67>, <thermalfoundation:glass:3>, 1.0, 1.0, 0.0);
-mods.nuclearcraft.AlloyFurnace.addRecipe(<thermalfoundation:material:161>, <minecraft:redstone> * 2, <redstonearsenal:material:32>, 1.0, 1.0, 0.0);
+mods.nuclearcraft.AlloyFurnace.addRecipe(<ore:ingotElectrum>, <minecraft:redstone> * 2, <redstonearsenal:material:32>, 1.0, 1.0, 0.0);
 mods.nuclearcraft.AlloyFurnace.addRecipe(<thermalfoundation:storage_alloy:1>, <minecraft:redstone_block> * 2, <redstonearsenal:storage>, 9.0, 9.0, 0.0);

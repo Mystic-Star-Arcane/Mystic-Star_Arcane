@@ -28,6 +28,8 @@ import mods.nuclearcraft.IngotFormer;
 import mods.astralsorcery.Altar;
 import mods.immersiveengineering.ArcFurnace;
 import mods.nuclearcraft.AlloyFurnace;
+import mods.cogwork_bridge_crafts_additions.TeslaCoil;
+import mods.cogwork_bridge_crafts_additions.RollingMill;
 
 //合成
 val recipeItems as IItemStack[] = [
@@ -867,3 +869,26 @@ for recipeItem in chemicalcrystallizer{
 
 //富集仓
 mods.mekanism.enrichment.removeRecipe(<mekanism_extras:raw_naquadah>);
+
+//特斯拉线圈
+val TeslaCoil as IItemStack[] = [
+<minecraft:gold_block>,
+<minecraft:gold_ingot>,
+<minecraft:gold_nugget>,
+<cogwork_bridge_crafts_additions:gold_rod>,
+<cogworkbridge:golden_sheet>,
+<cogwork_bridge_crafts_additions:gold_wire>,
+];
+
+for recipeItem in TeslaCoil{
+    mods.cogwork_bridge_crafts_additions.TeslaCoil.removeByInput(recipeItem);
+}
+
+//轧机
+val RollingMill as IItemStack[] = [
+
+];
+
+for recipeItem in RollingMill{
+    mods.cogwork_bridge_crafts_additions.RollingMill.removeByOutput(recipeItem);
+}

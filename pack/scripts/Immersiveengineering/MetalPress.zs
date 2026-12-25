@@ -16,14 +16,14 @@ mods.immersiveengineering.MetalPress.addRecipe(<appliedenergistics2:material:18>
 mods.immersiveengineering.MetalPress.addRecipe(<appliedenergistics2:material:20>, <nuclearcraft:gem:6>, <appliedenergistics2:material:19>, 200000);
 
 mods.immersiveengineering.MetalPress.addRecipe(<contenttweaker:electrumflux_stick> * 2, <redstonearsenal:material:32>, <immersiveengineering:mold:2>, 2480);
-mods.immersiveengineering.MetalPress.addRecipe(<contenttweaker:gold_stick> * 2, <minecraft:gold_ingot>, <immersiveengineering:mold:2>, 2480);
-mods.immersiveengineering.MetalPress.addRecipe(<contenttweaker:copper_stick> * 2, <thermalfoundation:material:128>, <immersiveengineering:mold:2>, 2480);
+mods.immersiveengineering.MetalPress.addRecipe(<cogwork_bridge_crafts_additions:gold_rod> * 2, <minecraft:gold_ingot>, <immersiveengineering:mold:2>, 2480);
+mods.immersiveengineering.MetalPress.addRecipe(<cogwork_bridge_crafts_additions:copper_rod> * 2, <thermalfoundation:material:128>, <immersiveengineering:mold:2>, 2480);
 mods.immersiveengineering.MetalPress.addRecipe(<contenttweaker:silver_stick> * 2, <thermalfoundation:material:130>, <immersiveengineering:mold:2>, 2480);
 mods.immersiveengineering.MetalPress.addRecipe(<contenttweaker:lead_stick> * 2, <thermalfoundation:material:131>, <immersiveengineering:mold:2>, 2480);
 mods.immersiveengineering.MetalPress.addRecipe(<contenttweaker:nickel_stick> * 2, <thermalfoundation:material:133>, <immersiveengineering:mold:2>, 2480);
 mods.immersiveengineering.MetalPress.addRecipe(<contenttweaker:iridium_stick> * 2, <thermalfoundation:material:135>, <immersiveengineering:mold:2>, 2480);
 mods.immersiveengineering.MetalPress.addRecipe(<contenttweaker:mithril_stick> * 2, <thermalfoundation:material:136>, <immersiveengineering:mold:2>, 2480);
-mods.immersiveengineering.MetalPress.addRecipe(<contenttweaker:electrum_stick> * 2, <thermalfoundation:material:161>, <immersiveengineering:mold:2>, 2480);
+mods.immersiveengineering.MetalPress.addRecipe(<cogwork_bridge_crafts_additions:electrum_rod> * 2, <ore:ingotElectrum>, <immersiveengineering:mold:2>, 2480);
 mods.immersiveengineering.MetalPress.addRecipe(<contenttweaker:invar_stick> * 2, <thermalfoundation:material:162>, <immersiveengineering:mold:2>, 2480);
 mods.immersiveengineering.MetalPress.addRecipe(<contenttweaker:bronze_stick> * 2, <thermalfoundation:material:163>, <immersiveengineering:mold:2>, 2480);
 mods.immersiveengineering.MetalPress.addRecipe(<contenttweaker:constantan_stick> * 2, <thermalfoundation:material:164>, <immersiveengineering:mold:2>, 2480);
