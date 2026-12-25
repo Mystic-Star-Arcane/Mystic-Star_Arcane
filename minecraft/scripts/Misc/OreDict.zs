@@ -10,7 +10,8 @@ val Record as IItemStack[] = [
 <farmers_future_delight:music_disc_otherside>,
 <farmers_future_delight:music_disc_pigstep>,
 <farmers_future_delight:music_disc_5>,
-<farmers_future_delight:music_disc_relic>
+<farmers_future_delight:music_disc_relic>,
+<farmers_future_delight:music_disc_bounce>
 ];
 
 for recipeItem in Record {
@@ -100,3 +101,9 @@ for recipeItem in toolKnife{
 
 //石头
 <ore:stone>.remove(<farmers_future_delight:tuff>);
+
+//鸡蛋
+<ore:egg>.add(<farmers_future_delight:blue_egg>);
+<ore:egg>.add(<farmers_future_delight:brown_egg>);
+<ore:listAllEgg>.add(<farmers_future_delight:blue_egg>);
+<ore:listAllEgg>.add(<farmers_future_delight:brown_egg>);

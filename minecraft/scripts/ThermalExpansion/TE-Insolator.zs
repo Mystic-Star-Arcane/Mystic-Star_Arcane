@@ -16,3 +16,11 @@ mods.thermalexpansion.Insolator.addRecipe(<farmers_future_delight:warped_stem> *
 mods.thermalexpansion.Insolator.addRecipe(<farmers_future_delight:cherry_log> * 3 , <farmers_future_delight:cherry_sapling> , <thermalfoundation:fertilizer>, 4800, <farmers_future_delight:cherry_sapling>, 100 , 1200 );
 mods.thermalexpansion.Insolator.addRecipe(<farmers_future_delight:cherry_log> * 6 , <farmers_future_delight:cherry_sapling> , <thermalfoundation:fertilizer:1>, 7200, <farmers_future_delight:cherry_sapling>, 125 , 1200 );
 mods.thermalexpansion.Insolator.addRecipe(<farmers_future_delight:cherry_log> * 9 , <farmers_future_delight:cherry_sapling> , <thermalfoundation:fertilizer:2>, 9600, <farmers_future_delight:cherry_sapling>, 150 , 1200 );
+
+mods.thermalexpansion.Insolator.addRecipe(<farmers_future_delight:pale_oak_log> * 3 , <farmers_future_delight:pale_oak_sapling> , <thermalfoundation:fertilizer>, 4800, <farmers_future_delight:pale_oak_sapling>, 100 , 1200 );
+mods.thermalexpansion.Insolator.addRecipe(<farmers_future_delight:pale_oak_log> * 6 , <farmers_future_delight:pale_oak_sapling> , <thermalfoundation:fertilizer:1>, 7200, <farmers_future_delight:pale_oak_sapling>, 125 , 1200 );
+mods.thermalexpansion.Insolator.addRecipe(<farmers_future_delight:pale_oak_log> * 9 , <farmers_future_delight:pale_oak_sapling> , <thermalfoundation:fertilizer:2>, 9600, <farmers_future_delight:pale_oak_sapling>, 150 , 1200 );
+
+mods.thermalexpansion.Insolator.addRecipe(<farmers_future_delight:poplar_log> * 3 , <farmers_future_delight:poplar_sapling> , <thermalfoundation:fertilizer>, 4800, <farmers_future_delight:poplar_sapling>, 100 , 1200 );
+mods.thermalexpansion.Insolator.addRecipe(<farmers_future_delight:poplar_log> * 6 , <farmers_future_delight:poplar_sapling> , <thermalfoundation:fertilizer:1>, 7200, <farmers_future_delight:poplar_sapling>, 125 , 1200 );
+mods.thermalexpansion.Insolator.addRecipe(<farmers_future_delight:poplar_log> * 9 , <farmers_future_delight:poplar_sapling> , <thermalfoundation:fertilizer:2>, 9600, <farmers_future_delight:poplar_sapling>, 150 , 1200 );

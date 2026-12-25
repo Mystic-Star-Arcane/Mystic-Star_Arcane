@@ -1,13 +1,13 @@
 name = "CustomSkinLoader"
-filename = "CustomSkinLoader_Universal-15.1.jar"
+filename = "CustomSkinLoader_Universal-15.2.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "324e6921ecd576e44875981466e7f22170b6541a"
+hash = "3f9da8a0969866b264eab3519638e4a31c1e6c6f"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9023814
+file-id = 10414648
 project-id = 286924

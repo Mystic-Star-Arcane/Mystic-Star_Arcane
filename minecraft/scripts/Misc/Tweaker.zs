@@ -904,7 +904,7 @@ recipes.addShaped(<infinite_upgrade_card:super_infinite_upgrade>,[
 //分子装配室
 recipes.addShaped(<appliedenergistics2:molecular_assembler>,[
     [<minecraft:iron_ingot>,<appliedenergistics2:quartz_glass>,<minecraft:iron_ingot>],
-    [<appliedenergistics2:material:44>,<crafter:crafter>,<appliedenergistics2:material:43>],
+    [<appliedenergistics2:material:44>,<farmers_future_delight:crafter>,<appliedenergistics2:material:43>],
     [<minecraft:iron_ingot>,<appliedenergistics2:quartz_glass>,<minecraft:iron_ingot>]
 ]);
 
