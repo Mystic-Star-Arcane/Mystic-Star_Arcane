@@ -25,5 +25,18 @@ TeslaCoil.addRecipe(<contenttweaker:electrumflux_stick>, <ore:stickElectrum>, 18
 RollingMill.addRecipe(输出, 输入);
 RollingMill.addRecipe(, );
 */
-
+RollingMill.addRecipe(<contenttweaker:electrumflux_stick>, <redstonearsenal:material:32>);
+RollingMill.addRecipe(<contenttweaker:silver_stick>, <thermalfoundation:material:130>);
+RollingMill.addRecipe(<contenttweaker:lead_stick>, <thermalfoundation:material:131>);
+RollingMill.addRecipe(<contenttweaker:nickel_stick>, <thermalfoundation:material:133>);
+RollingMill.addRecipe(<contenttweaker:iridium_stick>, <thermalfoundation:material:135>);
+RollingMill.addRecipe(<contenttweaker:mithril_stick>, <thermalfoundation:material:136>);
+RollingMill.addRecipe(<contenttweaker:invar_stick>, <thermalfoundation:material:162>);
+RollingMill.addRecipe(<contenttweaker:bronze_stick>, <thermalfoundation:material:163>);
+RollingMill.addRecipe(<contenttweaker:constantan_stick>, <thermalfoundation:material:164>);
+RollingMill.addRecipe(<contenttweaker:signalum_stick>, <thermalfoundation:material:165>);
+RollingMill.addRecipe(<contenttweaker:lumium_stick>, <thermalfoundation:material:166>);
+RollingMill.addRecipe(<contenttweaker:platinum_stick>, <thermalfoundation:material:134>);
+RollingMill.addRecipe(<contenttweaker:enderium_stick>, <thermalfoundation:material:167>);
+RollingMill.addRecipe(<contenttweaker:tin_stick>, <thermalfoundation:material:129>);
 

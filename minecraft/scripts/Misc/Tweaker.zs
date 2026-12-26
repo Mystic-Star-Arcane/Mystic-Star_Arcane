@@ -702,7 +702,7 @@ recipes.addShaped(<mekanism:electrolyticcore>,[[<immersiveengineering:material:2
 recipes.addShaped(<mekanism:electrolyticcore>,[[null,<thermalfoundation:material:224>,<contenttweaker:electric_soldering_iron:*>.transformDamage()],[<contenttweaker:unassembled_electrolytic_core>,<thermalfoundation:material:224>,<contenttweaker:unassembled_electrolytic_core>],[<contenttweaker:engineers_screwdriver:*>.transformDamage(),<thermalfoundation:material:224>,null]]);
 
 //数控冲床
-recipes.addShaped(<mekanism:machineblock4>,[[<contenttweaker:enginee_s_toolbox>,<minecraft:piston>,<contenttweaker:enginee_s_toolbox>],[<ore:circuitBasic>,<ore:blockSteel>,<ore:circuitBasic>],[<ore:blockSteel>,<mekanism:basicblock:8>,<ore:blockSteel>]]);
+recipes.addShaped(<mekanism:machineblock4>,[[<contenttweaker:enginee_s_toolbox>,<cogworkbridge:mechanical_press>,<contenttweaker:enginee_s_toolbox>],[<ore:circuitBasic>,<ore:blockSteel>,<ore:circuitBasic>],[<ore:blockSteel>,<mekanism:basicblock:8>,<ore:blockSteel>]]);
 
 //Meka钓鱼竿
 recipes.addShaped(<mekanism:mekafishingrod>,[[<ore:circuitUltimate>,<mekanism:configurator>,<ore:circuitUltimate>],[<mekanism:hdpe_sheet>,<minecraft:fishing_rod>,<mekanism:hdpe_sheet>],[<mekanism:poloniumpellet>,<contenttweaker:plasma>,<mekanism:poloniumpellet>]]);
@@ -1067,6 +1067,36 @@ recipes.addShaped(<farmersdelight:mangrove_cabinet>,[
     [<farmers_future_delight:mangrove_slab>,<farmers_future_delight:mangrove_slab>,<farmers_future_delight:mangrove_slab>]
 ]);
 
+recipes.addShapeless(<cogwork_bridge_crafts_additions:copper_wire>,[<ore:plateCopper>,<immersiveengineering:tool:1>]);
+recipes.addShapeless(<cogwork_bridge_crafts_additions:electrum_wire>,[<ore:plateElectrum>,<immersiveengineering:tool:1>]);
+recipes.addShapeless(<cogwork_bridge_crafts_additions:copper_wire>,[<ore:plateCopper>,<minecraft:shears:*>.transformDamage()]);
+recipes.addShapeless(<cogwork_bridge_crafts_additions:electrum_wire>,[<ore:plateElectrum>,<minecraft:shears:*>.transformDamage()]);
+
+//网对网端口
+recipes.addShaped(<ae2_utilix:w2w_io_port>,[
+    [<appliedenergistics2:io_port>,<appliedenergistics2:part:220>,<appliedenergistics2:part:36>],
+    [<appliedenergistics2:part:240>,<appliedenergistics2:material:24>,<appliedenergistics2:part:240>],
+    [<appliedenergistics2:part:36>,<appliedenergistics2:part:220>,<appliedenergistics2:io_port>]
+]);
+
+//压印器
+recipes.addShaped(<appliedenergistics2:inscriber>,[
+    [<cogworkbridge:shaft>,<cogworkbridge:mechanical_press>,<cogworkbridge:shaft>],
+    [<appliedenergistics2:material:22>,<minecraft:iron_block>,<appliedenergistics2:material:23>],
+    [<contenttweaker:mechanical_induction_rotor>,<cogworkbridge:shaft>,<contenttweaker:mechanical_induction_rotor>]
+]);
+
+//机械感应转子
+recipes.addShaped(<contenttweaker:mechanical_induction_rotor> * 2,[
+    [null,<cogworkbridge:andesite_alloy>,null],
+    [<cogworkbridge:andesite_alloy>,<cogworkbridge:shaft>,<cogworkbridge:andesite_alloy>],
+    [null,<cogworkbridge:andesite_alloy>,null]
+]);
+
+//
+recipes.addShapeless(<cogworkbridge:andesite_scaffolding>,[<cogworkbridge:andesite_alloy>,<farmers_future_delight:scaffolding>]);
+recipes.addShapeless(<cogworkbridge:brass_scaffolding>,[<ore:ingotBrass>,<farmers_future_delight:scaffolding>]);
+recipes.addShapeless(<cogworkbridge:copper_scaffolding>,[<ore:ingotCopper>,<farmers_future_delight:scaffolding>]);
 /*
 //
 recipes.addShaped(,[

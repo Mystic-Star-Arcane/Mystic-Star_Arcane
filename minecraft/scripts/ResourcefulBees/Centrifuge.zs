@@ -1570,3 +1570,127 @@ ResourcefulBees.addRecipe(
         "time": 800
     }
 );
+
+ResourcefulBees.addRecipe(
+    "mystic_star:centrifuge/andesite_alloy_honeycomb",
+    {
+        "type": "resourcefulbees:centrifuge",
+        "ingredient": "resourcefulbees:andesite_alloy_honeycomb",
+        "itemOutputs": [
+            {
+                "chance": 0.8,
+                "pool": [
+                    [<cogworkbridge:andesite_alloy>, 6, 5],
+                    [<cogworkbridge:andesite_alloy>, 3, 25],
+                    [<cogworkbridge:andesite_alloy>, 1, 50]
+                ]
+            },
+            {
+                "chance": 0.3,
+                "pool": [
+                    [<cogworkbridge:andesite_alloy>, 6, 5],
+                    [<cogworkbridge:andesite_alloy>, 3, 25],
+                    [<cogworkbridge:andesite_alloy>, 1, 50]
+                ]
+            }
+        ],
+        "fluidOutputs": [{
+            "pool": [[<liquid:honey>, 100]]
+        }],
+        "time": 200
+    }
+);
+
+ResourcefulBees.addRecipe(
+    "mystic_star:centrifuge/andesite_alloy_honeycomb_block",
+    {
+        "type": "resourcefulbees:centrifuge",
+        "ingredient": "resourcefulbees:andesite_alloy_honeycomb_block",
+        "itemOutputs": [
+            {
+                "chance": 0.8,
+                "pool": [
+                    [<cogworkbridge:andesite_alloy>, 24, 5],
+                    [<cogworkbridge:andesite_alloy>, 12, 25],
+                    [<cogworkbridge:andesite_alloy>, 4, 50]
+                ]
+            },
+            {
+                "chance": 0.3,
+                "pool": [
+                    [<cogworkbridge:andesite_alloy>, 24, 5],
+                    [<cogworkbridge:andesite_alloy>, 12, 25],
+                    [<cogworkbridge:andesite_alloy>, 4, 50]
+                ]
+            }
+        ],
+        "fluidOutputs": [{
+            "pool": [[<liquid:honey>, 400]]
+        }],
+        "time": 800
+    }
+);
+
+ResourcefulBees.addRecipe(
+    "mystic_star:centrifuge/starry_honeycomb",
+    {
+        "type": "resourcefulbees:centrifuge",
+        "ingredient": "resourcefulbees:starry_honeycomb",
+        "itemOutputs": [
+            {
+                "chance": 0.4,
+                "pool": [
+                    [<astralsorcery:itemcraftingcomponent>, 5, 1000],
+                    [<minecraft:nether_star>, 1, 4],
+                    [<astralsorcery:itemcraftingcomponent:2>, 1, 50],
+                    [<advanced_botany:itemabresource:6>, 2, 10]
+                ]
+            },
+            {
+                "chance": 0.1,
+                "pool": [
+                    [<astralsorcery:itemcraftingcomponent>, 5, 1000],
+                    [<minecraft:nether_star>, 1, 4],
+                    [<astralsorcery:itemcraftingcomponent:2>, 1, 50],
+                    [<advanced_botany:itemabresource:6>, 2, 10]
+                ]
+            }
+        ],
+        "fluidOutputs": [{
+            "pool": [[<liquid:resourcefulbees_starry_honey>, 100]]
+        }],
+        "time": 200
+    }
+);
+
+ResourcefulBees.addRecipe(
+    "mystic_star:centrifuge/starry_honeycomb_block",
+    {
+        "type": "resourcefulbees:centrifuge",
+        "ingredient": "resourcefulbees:starry_honeycomb_block",
+        "itemOutputs": [
+            {
+                "chance": 0.4,
+                "pool": [
+                    [<astralsorcery:itemcraftingcomponent>, 20, 1000],
+                    [<minecraft:nether_star>, 4, 4],
+                    [<astralsorcery:itemcraftingcomponent:2>, 4, 50],
+                    [<advanced_botany:itemabresource:6>, 8, 10]
+                ]
+            },
+            {
+                "chance": 0.1,
+                "pool": [
+                    [<astralsorcery:itemcraftingcomponent>, 20, 1000],
+                    [<minecraft:nether_star>, 4, 4],
+                    [<astralsorcery:itemcraftingcomponent:2>, 4, 50],
+                    [<advanced_botany:itemabresource:6>, 8, 10]
+                ]
+            }
+        ],
+        "fluidOutputs": [{
+            "pool": [[<liquid:resourcefulbees_starry_honey>, 400]]
+        }],
+        "time": 800
+    }
+);

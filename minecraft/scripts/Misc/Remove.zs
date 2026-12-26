@@ -397,6 +397,11 @@ val recipeItems as IItemStack[] = [
     <advanced_solar_panels:crafting:3>,
     <tconstruct:soil>,
     <opencomputers:cable>,
+    <immersiveengineering:material:20>,
+    <immersiveengineering:material:21>,
+    <cogworkbridge:andesite_scaffolding>,
+    <cogworkbridge:brass_scaffolding>,
+    <cogworkbridge:copper_scaffolding>,
 ];
 
 for recipeItem in recipeItems {
@@ -877,6 +882,7 @@ val TeslaCoil as IItemStack[] = [
 <minecraft:gold_nugget>,
 <cogwork_bridge_crafts_additions:gold_rod>,
 <cogworkbridge:golden_sheet>,
+<thermalfoundation:material:33>,
 <cogwork_bridge_crafts_additions:gold_wire>,
 ];
 
@@ -891,4 +897,13 @@ val RollingMill as IItemStack[] = [
 
 for recipeItem in RollingMill{
     mods.cogwork_bridge_crafts_additions.RollingMill.removeByOutput(recipeItem);
+}
+
+//车削工厂
+val mekanismturning as IItemStack[] = [
+    <immersiveengineering:material:1>
+];
+
+for recipeItems in mekanismturning{
+    mods.mekanism.turning.removeRecipe(recipeItems);
 }

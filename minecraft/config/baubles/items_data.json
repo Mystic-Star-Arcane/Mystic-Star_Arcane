@@ -24,7 +24,8 @@
       "extrabotany:cosmetic:6",
       "thaumcraft:goggles",
       "botania:monocle",
-      "thaumicwonders:night_vision_goggles"
+      "thaumicwonders:night_vision_goggles",
+      "cogworkbridge:goggles"
     ],
     "types": "baubles:glasses"
   },
