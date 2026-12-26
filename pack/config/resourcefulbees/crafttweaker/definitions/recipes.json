@@ -2922,5 +2922,253 @@
         ]
       }
     ]
+  },
+  "mystic_star:centrifuge/andesite_alloy_honeycomb": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "cogworkbridge:andesite_alloy",
+            6,
+            5
+          ],
+          [
+            "cogworkbridge:andesite_alloy",
+            3,
+            25
+          ],
+          [
+            "cogworkbridge:andesite_alloy",
+            1,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "cogworkbridge:andesite_alloy",
+            6,
+            5
+          ],
+          [
+            "cogworkbridge:andesite_alloy",
+            3,
+            25
+          ],
+          [
+            "cogworkbridge:andesite_alloy",
+            1,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:andesite_alloy_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/andesite_alloy_honeycomb_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.8,
+        "pool": [
+          [
+            "cogworkbridge:andesite_alloy",
+            24,
+            5
+          ],
+          [
+            "cogworkbridge:andesite_alloy",
+            12,
+            25
+          ],
+          [
+            "cogworkbridge:andesite_alloy",
+            4,
+            50
+          ]
+        ]
+      },
+      {
+        "chance": 0.3,
+        "pool": [
+          [
+            "cogworkbridge:andesite_alloy",
+            24,
+            5
+          ],
+          [
+            "cogworkbridge:andesite_alloy",
+            12,
+            25
+          ],
+          [
+            "cogworkbridge:andesite_alloy",
+            4,
+            50
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:andesite_alloy_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:honey_fluid_source",
+            400
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/starry_honeycomb": {
+    "itemOutputs": [
+      {
+        "chance": 0.4,
+        "pool": [
+          [
+            "astralsorcery:itemcraftingcomponent",
+            5,
+            1000
+          ],
+          [
+            "minecraft:nether_star",
+            1,
+            4
+          ],
+          [
+            "astralsorcery:itemcraftingcomponent/meta/2",
+            1,
+            50
+          ],
+          [
+            "advanced_botany:itemabresource/meta/6",
+            2,
+            10
+          ]
+        ]
+      },
+      {
+        "chance": 0.1,
+        "pool": [
+          [
+            "astralsorcery:itemcraftingcomponent",
+            5,
+            1000
+          ],
+          [
+            "minecraft:nether_star",
+            1,
+            4
+          ],
+          [
+            "astralsorcery:itemcraftingcomponent/meta/2",
+            1,
+            50
+          ],
+          [
+            "advanced_botany:itemabresource/meta/6",
+            2,
+            10
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:starry_honeycomb",
+    "time": 200,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:resourcefulbees_starry_honey",
+            100
+          ]
+        ]
+      }
+    ]
+  },
+  "mystic_star:centrifuge/starry_honeycomb_block": {
+    "itemOutputs": [
+      {
+        "chance": 0.4,
+        "pool": [
+          [
+            "astralsorcery:itemcraftingcomponent",
+            20,
+            1000
+          ],
+          [
+            "minecraft:nether_star",
+            4,
+            4
+          ],
+          [
+            "astralsorcery:itemcraftingcomponent/meta/2",
+            4,
+            50
+          ],
+          [
+            "advanced_botany:itemabresource/meta/6",
+            8,
+            10
+          ]
+        ]
+      },
+      {
+        "chance": 0.1,
+        "pool": [
+          [
+            "astralsorcery:itemcraftingcomponent",
+            20,
+            1000
+          ],
+          [
+            "minecraft:nether_star",
+            4,
+            4
+          ],
+          [
+            "astralsorcery:itemcraftingcomponent/meta/2",
+            4,
+            50
+          ],
+          [
+            "advanced_botany:itemabresource/meta/6",
+            8,
+            10
+          ]
+        ]
+      }
+    ],
+    "ingredient": "resourcefulbees:starry_honeycomb_block",
+    "time": 800,
+    "type": "resourcefulbees:centrifuge",
+    "fluidOutputs": [
+      {
+        "pool": [
+          [
+            "resourcefulbees:resourcefulbees_starry_honey",
+            400
+          ]
+        ]
+      }
+    ]
   }
 }

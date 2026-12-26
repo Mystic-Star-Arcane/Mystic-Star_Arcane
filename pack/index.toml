@@ -10,7 +10,7 @@ hash = "9a6bd2374e1d85d4cd74363ac18ec8372303d88538a186d77ee34c34cfdee238"
 
 [[files]]
 file = "config/AncientSpellcraft.cfg"
-hash = "c4aec4138c7af4991fa0b745871ae937fd475d0425cf579eedb98d922e709c35"
+hash = "d0d6b46e6d600b72b69a3306c427a075ac8e28e3361d236475d41ae110f7798d"
 
 [[files]]
 file = "config/AppliedEnergistics2/AppliedEnergistics2.cfg"
@@ -382,7 +382,7 @@ hash = "6b07d912612fa348a3765283d9373a1a5b3459f2ac4721f56bdd0a0c0e8a4c94"
 
 [[files]]
 file = "config/astralsorcery/amulet_enchantments.cfg"
-hash = "fd917c06c6de76dc8845cc91067805cf7c0fc8568c5f2b42ca445714e4f8554e"
+hash = "724f33e738790eaf1a253d14a5f41c96851c3c9e346e3bc8d1c963b85e7a3048"
 
 [[files]]
 file = "config/astralsorcery/fluid_rarities.cfg"
@@ -418,7 +418,7 @@ hash = "c400f3783658d81bebf851487f1b560a5d575f024ee489024ac8f5ea35745b54"
 
 [[files]]
 file = "config/baubles/items_data.json"
-hash = "b53105c97b216c25f1e60d53bcbca17ba06d9c51a5875da63e54376849f8800d"
+hash = "ed764817ea3f77cd53c03f400093fb3da693b1eab4ed96835e47fbea9e6f894b"
 
 [[files]]
 file = "config/baubles/module_data.json"
@@ -714,7 +714,7 @@ hash = "c27f441b1af3a65ac2f06a917b9e6e5286855a57d563ea50c5759bde217824e5"
 
 [[files]]
 file = "config/ebwizardry/ebwizardry.cfg"
-hash = "9032b02221c3ac2a42be0041f5a70486a2cdfc4178eee34ec29014c4a20b2a82"
+hash = "2d383e744e1e10cb2a877cbb1ec0e5fc0fb549283403fa896f2c368d4a9a4414"
 
 [[files]]
 file = "config/ebwizardry/wizardryutils_artefacts.cfg"
@@ -5350,7 +5350,7 @@ hash = "bc67475a11100901add903f39b4b4e9610d2f3bed5532565548f13f986f4afb1"
 
 [[files]]
 file = "config/gemma/gemma.cfg"
-hash = "652c6ce1b2ee7c895fff7c1b4516fd0c35a7c0586b0f564a2eaaa7ebfe05b228"
+hash = "5d57f34947bb3c8f21016aace5e6dc7f115e3606b0f1b6da5a67af7d1761642e"
 
 [[files]]
 file = "config/gemma/server-data.cfg"
@@ -6230,7 +6230,7 @@ hash = "7d5ff52863440fa93d36dae115c0f3273f48777ab246acd79a807352f85fb45c"
 
 [[files]]
 file = "config/resourcefulbees/crafttweaker/definitions/recipes.json"
-hash = "0eeb9d85a13d83187e8f546ac4b2e753630e5d495c21b14b68b2886746c878bc"
+hash = "4e0301d057eaa433d435c128cd7f3acaf7079fd5e2861169b5ff164cf654964c"
 
 [[files]]
 file = "config/resourcefulbees/crafttweaker/removed/recipes.json"
@@ -7009,7 +7009,7 @@ metafile = true
 
 [[files]]
 file = "mods/ancient-spellcraft.pw.toml"
-hash = "d3f0cddb15ab002b461e35bee1268bfab2031d31bd356dc47f3823b5a4e0fe1f"
+hash = "0a27b00154792f36f0de5dd0c321576031ebb6595d9bf1f22774dd9a139ed12f"
 metafile = true
 
 [[files]]
@@ -7024,7 +7024,7 @@ metafile = true
 
 [[files]]
 file = "mods/arcane_core-1.0.0.jar"
-hash = "40bb5ddba1d6fd103c6f7dcf0811b55d67ffb19cadf374e635ec2ff8f5ef2654"
+hash = "ed0898cee87d8ac6ea54fb79376d33e68e295221b4b051c50b9599a378e0b342"
 
 [[files]]
 file = "mods/armory-expansion.pw.toml"
@@ -7171,12 +7171,12 @@ hash = "197949c14af1c110c380e62e1cbd735fcb46927a95e6b9d6bc8435646632870d"
 metafile = true
 
 [[files]]
-file = "mods/cogwork-bridge-crafts-additions-1.12.2-0.1.3-alpha.jar"
-hash = "6f83b2b4f142452f79968231b85fed2b631550ff5d216b75686c8804ebe84275"
+file = "mods/cogwork-bridge-crafts-additions-1.12.2-0.1.0.jar"
+hash = "9b072a2e36ff9bec248b338bf0a2f342e08002265615d45883509148e34605e0"
 
 [[files]]
 file = "mods/cogworkbridge-forge-0.1.0-alpha.jar"
-hash = "e89119c01f16e890c6d192085430c1c66bd2db121d69b360207eb14e64548313"
+hash = "3fe365261bd3962c84e7a110e901f01c140f0a48863bf0f3aa17057b50d234b6"
 
 [[files]]
 file = "mods/collective.pw.toml"
@@ -7345,7 +7345,7 @@ metafile = true
 
 [[files]]
 file = "mods/forgelin-continuous.pw.toml"
-hash = "115f3bcdb098f1e39561e2d22f3d0e1e0c9bb57ba5cea457ba9fb777a43fa7d6"
+hash = "535f9703d8d9e570b7e358bfa7bcde6396b3f663e41072d3fada6078521b61ad"
 metafile = true
 
 [[files]]
@@ -12187,7 +12187,7 @@ hash = "e0691842448b6999caa211e4bd57cabe12b2f33f928bde726bdfac18a136c139"
 
 [[files]]
 file = "scripts/Cogworkbridge/Cogwork-Bridge-Crafts-Additions.zs"
-hash = "acdefa8c8bbdcbdfb7c1caec6c10addb5850da9d453b3cfb7c95f55784c34580"
+hash = "b7484edb3e3cd193dc73d2cdc454e5fe97c6a604f9071420093d210b9cfae209"
 
 [[files]]
 file = "scripts/Cogworkbridge/Crushing_wheel.zs"
@@ -12200,6 +12200,10 @@ hash = "5f758d61ff476c9e25ba78a7ab2b1f5d75fc2d6c60ced8f7e36657366b8f4897"
 [[files]]
 file = "scripts/Cogworkbridge/Import_Crushing_Recipes.zs"
 hash = "3613a373827ae6cc0d5a26c0c9cdb159e2f5637410836b2860660157fcd24924"
+
+[[files]]
+file = "scripts/Cogworkbridge/Mechanical_Press.zs"
+hash = "3db0402d4a983865b520e397669a435aa0eb20bc0e7df21ad95a96476f4fb4d2"
 
 [[files]]
 file = "scripts/Cogworkbridge/Mixer.zs"
@@ -12399,7 +12403,7 @@ hash = "913ec63551b34d3f2422fe9d8de0379ab8005d8d32c87fa76cd6068b9319264a"
 
 [[files]]
 file = "scripts/Mekanism/Mek-Turning.zs"
-hash = "119c23095ebb144be04113ff760f5a02dc5a198cfe493129a355df457d6ba24a"
+hash = "9750c9da5368e085409521e58923e4b32c03c8bc616ae2a1f0360f675c4853c0"
 
 [[files]]
 file = "scripts/Mekanism/Mek-fusioncooling.zs"
@@ -12455,7 +12459,7 @@ hash = "df6e07a1a166c7978a23b2c4d794c8e19b0c9a4df42abace0a380ffd7714dba3"
 
 [[files]]
 file = "scripts/Misc/Remove.zs"
-hash = "ed79e8b1e11d4360bfe9659bdfbc11f8391b98b8bec32a4fc318eb6f9359d1e2"
+hash = "90ba8570407df910deec7ca8c1f34d0a6d8046dad3388a29dd265d7ac9b391b8"
 
 [[files]]
 file = "scripts/Misc/Tooptips.zs"
@@ -12463,7 +12467,7 @@ hash = "3b6b5caed8df196ce7a5c7741c2b72872670ad20379f30e5e6186824a2334de1"
 
 [[files]]
 file = "scripts/Misc/Tweaker.zs"
-hash = "878f45d426ff8f3c5b488ae9d90031ffd9c79f2bda6eea19f3b785aaad302720"
+hash = "e1e30550b6ddc88c52f54ab8ccf9c4e3a4d9df9ec5a44a89d825c7738bce3451"
 
 [[files]]
 file = "scripts/Misc/Undisappear.zs"
@@ -12551,11 +12555,11 @@ hash = "d07c3ce555e0cf149a1ddefa79406d85a08f5d9c6743be2046be2e658bc25412"
 
 [[files]]
 file = "scripts/ResourcefulBees/Centrifuge.zs"
-hash = "e8c11743201b6840f1f17ff21bf58921db7bdd6012c75b4a457df89c539018f7"
+hash = "46d81ef635a6e54d08d7bf4a591d181828ba6e95d219da67d6adbedd7d5a15d8"
 
 [[files]]
 file = "scripts/ResourcefulBees/HoneycombBlock.zs"
-hash = "0aaad31aa3385c721b22fb3bd6d6a5a4c3ae8453ac34de0d20d6ff229e1a9f14"
+hash = "82e66e03c1f3a422c0487e51ff827a07115dc2566140e3a6c510b921c3fb29f4"
 
 [[files]]
 file = "scripts/Thaumcraft/TC-ArcaneWorkbench.zs"

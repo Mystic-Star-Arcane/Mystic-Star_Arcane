@@ -5,12 +5,12 @@ mods.mekanism.turning.addRecipe( ,);
 */
 
 mods.mekanism.turning.addRecipe(<redstonearsenal:material:32>,<contenttweaker:electrumflux_stick>*4);
+mods.mekanism.turning.addRecipe(<minecraft:iron_ingot>,<cogwork_bridge_crafts_additions:iron_rod>*4);
 mods.mekanism.turning.addRecipe(<minecraft:gold_ingot>,<cogwork_bridge_crafts_additions:gold_rod>*4);
 mods.mekanism.turning.addRecipe(<thermalfoundation:material:128>,<cogwork_bridge_crafts_additions:copper_rod>*4);
 mods.mekanism.turning.addRecipe(<thermalfoundation:material:130>,<contenttweaker:silver_stick>*4);
 mods.mekanism.turning.addRecipe(<thermalfoundation:material:131>,<contenttweaker:lead_stick>*4);
 mods.mekanism.turning.addRecipe(<thermalfoundation:material:133>,<contenttweaker:nickel_stick>*4);
-mods.mekanism.turning.addRecipe(<thermalfoundation:material:129>,<contenttweaker:platinum_stick>*4);
 mods.mekanism.turning.addRecipe(<thermalfoundation:material:135>,<contenttweaker:iridium_stick>*4);
 mods.mekanism.turning.addRecipe(<thermalfoundation:material:136>,<contenttweaker:mithril_stick>*4);
 mods.mekanism.turning.addRecipe(<ore:ingotElectrum>,<cogwork_bridge_crafts_additions:electrum_rod>*4);
