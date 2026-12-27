@@ -7024,7 +7024,7 @@ metafile = true
 
 [[files]]
 file = "mods/arcane_core-1.0.0.jar"
-hash = "ed0898cee87d8ac6ea54fb79376d33e68e295221b4b051c50b9599a378e0b342"
+hash = "1ad82ab7d333653233a5bac3be10ca53d0303a5c0fbc27cd9005c7aaed2fa700"
 
 [[files]]
 file = "mods/armory-expansion.pw.toml"
