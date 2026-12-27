@@ -161,11 +161,6 @@ recipes.addShapeless("minecraftnetherwart2", <minecraft:nether_wart> * 4, [
     <deepmoblearning:living_matter_hellish>,<minecraft:red_mushroom>
 ]);
 
-//  浮空凋灵菟葵
-recipes.addShapeless("botaniafloatingspecialflowerwithTagtypewitheraconite", <botania:floatingspecialflower>.withTag({type: "wither_aconite"}), [
-    <botania:specialflower>.withTag({type: "wither_aconite"}),<botania:miniisland:*>
-]);
-
 // 水槽
 recipes.addShaped(<cookingforblockheads:sink> * 1, [[<ore:ingotIron>,<ore:ingotIron>,<ore:ingotIron>], [<minecraft:water_bucket>,<minecraft:bucket>,<minecraft:water_bucket>],[<minecraft:hardened_clay>,<nuclearcraft:salt_mixer>,<minecraft:hardened_clay>]]);
 recipes.addShapeless(<cookingforblockheads:sink>,[<extendedae:infinity_cell>.withTag({r: {FluidName: "water", Count: 0 as byte, Cnt: 1 as long, Req: 0 as long, Craft: 0 as byte}, t: "f"})]);
@@ -1093,10 +1088,40 @@ recipes.addShaped(<contenttweaker:mechanical_induction_rotor> * 2,[
     [null,<cogworkbridge:andesite_alloy>,null]
 ]);
 
-//
+//脚手架
 recipes.addShapeless(<cogworkbridge:andesite_scaffolding>,[<cogworkbridge:andesite_alloy>,<farmers_future_delight:scaffolding>]);
 recipes.addShapeless(<cogworkbridge:brass_scaffolding>,[<ore:ingotBrass>,<farmers_future_delight:scaffolding>]);
 recipes.addShapeless(<cogworkbridge:copper_scaffolding>,[<ore:ingotCopper>,<farmers_future_delight:scaffolding>]);
+
+//光谱太阳能
+recipes.addShaped(<super_solar_panels:machines:2>,[
+    [<advanced_solar_panels:machines:5>,<contenttweaker:plasma>,<advanced_solar_panels:machines:5>],
+    [<flux_applied:flux_storage_component_256k>,<super_solar_panels:crafting:6>,<flux_applied:flux_storage_component_256k>],
+    [<advanced_solar_panels:machines:5>,<flux_applied:flux_storage_component_256k>,<advanced_solar_panels:machines:5>]
+]);
+
+//奇异太阳能
+recipes.addShaped(<super_solar_panels:machines:3>,[
+    [<super_solar_panels:machines:2>,<contenttweaker:plasma>,<super_solar_panels:machines:2>],
+    [<flux_applied:flux_storage_component_1m>,<super_solar_panels:crafting:5>,<flux_applied:flux_storage_component_1m>],
+    [<super_solar_panels:machines:2>,<flux_applied:flux_storage_component_1m>,<super_solar_panels:machines:2>]
+]);
+
+//管理员太阳能
+recipes.addShaped(<super_solar_panels:machines:4>,[
+    [<contenttweaker:plasma>,<flux_applied:energy_port>,<contenttweaker:plasma>],
+    [<super_solar_panels:machines:3>,<super_solar_panels:crafting:10>,<super_solar_panels:machines:3>],
+    [<contenttweaker:plasma>,<super_solar_panels:machines:3>,<contenttweaker:plasma>]
+]);
+
+//光子太阳能
+recipes.addShaped(<super_solar_panels:machines:5>,[
+    [<super_solar_panels:machines:4>,<super_solar_panels:machines:4>,<super_solar_panels:machines:4>],
+    [<super_solar_panels:machines:4>,<super_solar_panels:crafting:9>,<super_solar_panels:machines:4>],
+    [<super_solar_panels:machines:4>,<super_solar_panels:machines:4>,<super_solar_panels:machines:4>]
+]);
+
+
 /*
 //
 recipes.addShaped(,[

@@ -12,7 +12,7 @@ Recipes.addFilling(
     "mystic_star/spout/plasma",
     <contenttweaker:plasma>,
     <mekanism:emptycrystals>,
-    <liquid:plasma_> * 1000
+    <liquid:plasma_> * 100
 );
 Recipes.addFilling(
     "mystic_star/spout/covered_cable_white",

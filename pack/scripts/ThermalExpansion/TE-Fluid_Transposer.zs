@@ -5,7 +5,7 @@ mods.thermalexpansion.Transposer.addFillRecipe(IItemStack output, IItemStack inp
 mods.thermalexpansion.Transposer.addFillRecipe(, , , );
 */
 
-mods.thermalexpansion.Transposer.addFillRecipe(<contenttweaker:plasma>, <mekanism:emptycrystals>, <liquid:plasma_> * 1000, 20000);
+mods.thermalexpansion.Transposer.addFillRecipe(<contenttweaker:plasma>, <mekanism:emptycrystals>, <liquid:plasma_> * 100, 20000);
 mods.thermalexpansion.Transposer.addFillRecipe(<contenttweaker:control_rod_assembly>, <contenttweaker:null_control_rod_assembly>, <liquid:californium_252> * 1440, 200000000);
 mods.thermalexpansion.Transposer.addFillRecipe(<redstonearsenal:material:32>, <thermalfoundation:material:161>, <liquid:redstone> * 200, 6000);
 

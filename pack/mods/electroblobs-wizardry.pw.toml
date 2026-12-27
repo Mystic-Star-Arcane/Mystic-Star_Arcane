@@ -1,13 +1,13 @@
 name = "Electroblob's Wizardry"
-filename = "ElectroblobsWizardry-4.3.19.jar"
+filename = "ElectroblobsWizardry-4.3.20.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "21fe1357a056e468b01b420f37c1edeaa8c03ba6"
+hash = "21c34b7ebf96b9f721f7e0025993e7cec2559e62"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 8320066
+file-id = 10632523
 project-id = 265642

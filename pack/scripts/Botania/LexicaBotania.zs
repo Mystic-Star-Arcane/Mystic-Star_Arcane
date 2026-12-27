@@ -7,25 +7,6 @@ mods.botania.Lexicon.removeCategory("botania.category.botaniverse");
 mods.botania.Lexicon.removePage("botania.entry.flightTiara",4);
 mods.botania.Lexicon.removeEntry("botania.entry.lebethronSpreader");
 
-//凋灵
-mods.botania.Lexicon.addEntry(
-    "Wither Aconite",
-    "botania.category.generationFlowers", 
-    <botania:specialflower>.withTag({type: "wither_aconite"})
-);
-
-mods.botania.Lexicon.addTextPage(
-    "WitherAconite_Description",
-    "Wither Aconite",
-    0
-);
-
-mods.botania.Lexicon.addRecipeMapping(
-    <botania:specialflower>.withTag({type: "wither_aconite"}),
-    "Wither Aconite",
-    0
-);
-
 //寰宇植物学
 mods.botania.Lexicon.addCategory
 (

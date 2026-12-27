@@ -61,10 +61,6 @@ tile.contenttweaker.reedBlock.name=Sugar Cane Block
 
 tile.contenttweaker.Imprint_Catalyst.name=Imprint Catalyst
 
-#植物魔法花
-tile.botania:flower.wither_aconite.name=Wither Aconite
-tile.botania:flower.wither_aconite.reference=I Saw a Shooting Star
-
 #印记
 item.contenttweaker.NilfheimUpgrade.name=Nilfheim Seal
 item.contenttweaker.MuspelheimUpgrade.name=Muspelheim Seal

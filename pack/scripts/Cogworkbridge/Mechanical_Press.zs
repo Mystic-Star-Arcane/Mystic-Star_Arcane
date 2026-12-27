@@ -117,3 +117,9 @@ Recipes.add(
     <thermalfoundation:material:359>,
     <ore:ingotEnderium>
 );
+
+Recipes.add(
+    "pressing", "mystic_star/pressing/plateLapis",
+    <ic2:plate:4>,
+    <ore:gemLapis>
+);
