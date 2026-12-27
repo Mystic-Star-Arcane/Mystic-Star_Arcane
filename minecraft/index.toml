@@ -722,7 +722,7 @@ hash = "c27f441b1af3a65ac2f06a917b9e6e5286855a57d563ea50c5759bde217824e5"
 
 [[files]]
 file = "config/ebwizardry/ebwizardry.cfg"
-hash = "2d383e744e1e10cb2a877cbb1ec0e5fc0fb549283403fa896f2c368d4a9a4414"
+hash = "f115b993de688417b56a88f6a15d987f8a3983057816dcfbb3f59730ed968c78"
 
 [[files]]
 file = "config/ebwizardry/wizardryutils_artefacts.cfg"
@@ -7400,7 +7400,7 @@ metafile = true
 
 [[files]]
 file = "mods/electroblobs-wizardry.pw.toml"
-hash = "9fd87301637ffc3871933b5d7d8610d68b46bdfc34d09c98c847e83c2406d129"
+hash = "98f5650b3eb9147b77dcb39116c6e4f8732ff68bdd86e2385a92ecf5b5a56caf"
 metafile = true
 
 [[files]]
@@ -9152,11 +9152,11 @@ hash = "679f524fa05f47a67901222ff13e314a1ddf4ce489b9a77cdd503555986747d7"
 
 [[files]]
 file = "resources/botania/lang/en_us.lang"
-hash = "d10c66e74fabc8959e47cf6a0231e95fa36853966723d1415615149f375664ac"
+hash = "78e67a101329bf14e1509e624960700fd4e0105884da9ea8f4e52304f3242bdf"
 
 [[files]]
 file = "resources/botania/lang/zh_cn.lang"
-hash = "30bd29d36f90f9a401aca0f3fa7759a054e7b68200968364876c4ae4db177ca0"
+hash = "7a9f112b8ed78049d0ffd31bff88effba8ad9f1f955f8e88f38644192ffd4ea6"
 
 [[files]]
 file = "resources/botania/textures/gui/lexicon/categories/botaniverse.png"
@@ -9308,11 +9308,11 @@ hash = "a935dbbcc70cd6b8919d0da2880246064dd1d3805ae0bd1149085b50208e6c73"
 
 [[files]]
 file = "resources/contenttweaker/lang/en_us.lang"
-hash = "725fc33fe428ec7342818268594e27f8a5b248ab44b652aa0e82b9c10e4cd897"
+hash = "3a463c3e7cb345b69f8793f9a634f4eb9eb7f2dc1d1a427a16a7492f9564e329"
 
 [[files]]
 file = "resources/contenttweaker/lang/zh_cn.lang"
-hash = "a2d62b589afab4f512db676ba485f502e7179421a7d628d482781f9d0cf75b84"
+hash = "01bd77e215b5aeef2fac542f28ee2fcf95d54734ad484bf2158c20a84bbcccb3"
 
 [[files]]
 file = "resources/contenttweaker/models/item/Advanced_compressedcarbon.json"
@@ -12412,7 +12412,7 @@ hash = "8a5e0bee39512391169ffddf27a3eed701932f7909fe2ab8da66dce6ca6344c0"
 
 [[files]]
 file = "scripts/Botania/LexicaBotania.zs"
-hash = "cd87655b19de736a19f42c0edb9e57cab579700d534cd83b85925c9b9ff81930"
+hash = "97658243ebe4c6b1fffec67c6bebc0ef5bac90b4e70bd156ccaeffb05f207685"
 
 [[files]]
 file = "scripts/Botania/ManaInfusion.zs"
@@ -12435,10 +12435,6 @@ file = "scripts/Botania/PetalApothecary.zs"
 hash = "62e77767f7fc099d14a799dfc18158b8c8b5cf325c42493e1e6a7f6f297c5ffd"
 
 [[files]]
-file = "scripts/Botania/RandomTweaker/Wither_Aconite.zs"
-hash = "facd7b86f486f6eec875e11460f4d621bb6dbcd8b253206e7c5411fac85f4801"
-
-[[files]]
 file = "scripts/Botania/RuneAltar.zs"
 hash = "61fd45105162ec887843c4ce2cb4c8cec45215f52c10d2cb64847ef7d7da8618"
 
@@ -12452,7 +12448,7 @@ hash = "e0691842448b6999caa211e4bd57cabe12b2f33f928bde726bdfac18a136c139"
 
 [[files]]
 file = "scripts/Cogworkbridge/Cogwork-Bridge-Crafts-Additions.zs"
-hash = "b7484edb3e3cd193dc73d2cdc454e5fe97c6a604f9071420093d210b9cfae209"
+hash = "71b09a809f86094fd4d469224df0a6a19e9e735c5d25b1fcf95fb34aeb57cb3e"
 
 [[files]]
 file = "scripts/Cogworkbridge/Crushing_wheel.zs"
@@ -12468,7 +12464,7 @@ hash = "3613a373827ae6cc0d5a26c0c9cdb159e2f5637410836b2860660157fcd24924"
 
 [[files]]
 file = "scripts/Cogworkbridge/Mechanical_Press.zs"
-hash = "3db0402d4a983865b520e397669a435aa0eb20bc0e7df21ad95a96476f4fb4d2"
+hash = "c5faa3a36b5b2c34ef3258e90fb21674de39d4a29628356729b5733de4f5f503"
 
 [[files]]
 file = "scripts/Cogworkbridge/Mixer.zs"
@@ -12476,7 +12472,7 @@ hash = "c249eaac8fbfab77e6074453d11f2036fee0870a6ad770cdd4b4afa33bddf3b8"
 
 [[files]]
 file = "scripts/Cogworkbridge/Spout.zs"
-hash = "47c97865af204a6b1219cc7568e9ea8f8efe0f7fc3947e5741a4df77ecad85be"
+hash = "6cbc92f02982a6f7066ace9e43601b17df3d3457436450bddb392e6cc6b2133d"
 
 [[files]]
 file = "scripts/ContentTweaker/Cot.zs"
@@ -12736,7 +12732,7 @@ hash = "3b6b5caed8df196ce7a5c7741c2b72872670ad20379f30e5e6186824a2334de1"
 
 [[files]]
 file = "scripts/Misc/Tweaker.zs"
-hash = "e1e30550b6ddc88c52f54ab8ccf9c4e3a4d9df9ec5a44a89d825c7738bce3451"
+hash = "bbfe3ef115cf2eb93b29a5fd9af56db6f66caf0a664ac9bbf8a9450a8cd44f2e"
 
 [[files]]
 file = "scripts/Misc/Undisappear.zs"
@@ -12855,6 +12851,10 @@ file = "scripts/Thaumcraft/ThaumicWondersUnofficial/Catalyzation_Chamber.zs"
 hash = "283f80934d314e90fe0e9326e8838777494f5b62aa09e4a752202ea54e0f544f"
 
 [[files]]
+file = "scripts/ThermalExpansion/TE-Alchemical_Imbuer.zs"
+hash = "0e4ce965caf6552fa35e941e8809b415c97982a1004d44230b6c68b2b2a00058"
+
+[[files]]
 file = "scripts/ThermalExpansion/TE-CentrifugalSeperator.zs"
 hash = "7aae6b920d0aa87ec052605fd83ff9fa301dca2079bb8abafbc9c4d5b65ba434"
 
@@ -12864,7 +12864,7 @@ hash = "bdebcd0546c6e7a099f7cdde869c98a9bae0abbb4a810471175ed705f9c0be5d"
 
 [[files]]
 file = "scripts/ThermalExpansion/TE-Crucible.zs"
-hash = "54aa5f867aea939b3cdf5bb5e70b8177c2c6d2d39465fd1d67bcd9c5823e0021"
+hash = "7fe9d2df7a5f6f95a5a262d1adb8eb32f75e2180bf13ec2e126331b0819a9522"
 
 [[files]]
 file = "scripts/ThermalExpansion/TE-Factorizer.zs"
@@ -12872,7 +12872,7 @@ hash = "353667a24cbf21f293e4e4c335ef15b27023ad25aac3ec71f461ea40ee4e4f89"
 
 [[files]]
 file = "scripts/ThermalExpansion/TE-Fluid_Transposer.zs"
-hash = "11c7926d84f3b2eef700982122acbf6ab3a96bb372e613ceae5529848827fe2b"
+hash = "b87cf57baea7becaf76a28609a863904328f2251e7a5859bb17906f6c8458f56"
 
 [[files]]
 file = "scripts/ThermalExpansion/TE-InductionSmelter.zs"

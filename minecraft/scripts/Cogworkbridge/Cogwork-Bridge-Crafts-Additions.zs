@@ -19,6 +19,8 @@ TeslaCoil.addRecipe(<redstonearsenal:material:96>, <ore:gearElectrum>, 144000, 3
 TeslaCoil.addRecipe(<redstonearsenal:material:128>, <ore:plateElectrum>, 36000, 360);
 TeslaCoil.addRecipe(<redstonearsenal:storage>, <ore:blockElectrum>, 324000, 360);
 TeslaCoil.addRecipe(<contenttweaker:electrumflux_stick>, <ore:stickElectrum>, 18000, 360);
+TeslaCoil.addRecipe(<contenttweaker:plasma>, <mekanism:emptycrystals>, 1000000, 2000);
+
 
 // 轧机
 /*
