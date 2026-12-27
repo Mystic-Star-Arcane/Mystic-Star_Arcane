@@ -15,3 +15,5 @@
 如果某个 CurseForge 文件提示需要手动下载，可按 Packwiz 报错给出的链接下载准确版本，保存到服务端目录的 `mods/`，然后再次运行。也可以把 `MYSTIC_CLIENT_MODS` 环境变量设为已有客户端的 `mods` 目录，安装时会复用校验值与 `mods-lock.tsv` 相同的 JAR。
 
 `Server` 从 `BUILD.txt` 所记录的 `dev` 提交生成。升级前先备份服务端，解压新版到新目录，再按需要迁移存档、服务器设置和权限名单。
+
+首次安装时，启动器会自动检查服务端同级的 `.minecraft/versions/Mystic Star_Arcane/mods` 或 `.minecraft/versions/Mystic Star Arcane/mods`，只复用与服务端清单 SHA-1 一致的文件。也可通过 `MYSTIC_CLIENT_MODS` 指定客户端模组目录。独立机器若缺少 [Passable Leaves 2.0.0](https://www.curseforge.com/minecraft/mc-mods/passable-leaves/files/2566522)，请先将 `PassableLeaves-1.12.2-2.0.0.jar` 放入服务端 `mods` 目录。

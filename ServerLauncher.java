@@ -75,6 +75,18 @@ class ServerLauncher {
         if (clientMods != null && !clientMods.isBlank()) {
             progress.stage(10, "Checking local mod files");
             reuseClientMods(Path.of(clientMods));
+        } else {
+            Path root = Path.of("").toAbsolutePath().getParent();
+            if (root != null) {
+                for (String instance : new String[]{"Mystic Star_Arcane", "Mystic Star Arcane"}) {
+                    Path mods = root.resolve(".minecraft").resolve("versions").resolve(instance).resolve("mods");
+                    if (Files.isDirectory(mods)) {
+                        progress.stage(10, "Checking nearby client mods");
+                        reuseClientMods(mods);
+                        break;
+                    }
+                }
+            }
         }
 
         progress.stage(20, "Installing pack files");
