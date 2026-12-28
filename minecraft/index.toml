@@ -34,7 +34,7 @@ hash = "681a8b1aceddebda9a641435c44cd553eccf368d57fc14e4081b9283f221ab83"
 
 [[files]]
 file = "config/DummyCore.cfg"
-hash = "fe92f28ff725e3733402f57e1e56fcd80f0444b27c96cab4eeb9cff5d1b9137a"
+hash = "f9e6e92afc3a4798bc9c0e64535befe3e4f8a3e74f47658965c81abac3560844"
 
 [[files]]
 file = "config/HadEnoughCharacters.cfg"
@@ -450,7 +450,7 @@ hash = "b4750f7ca6e62b86a1c46aa6852edcb4de1c682410cc5a9ab2c322cb52940fde"
 
 [[files]]
 file = "config/better_quest_popup/completed-cache/192.168.1.51-25565"
-hash = "45a874b75f759efb47c1d2375f38dbb3ccb0d07ab9798a7ad3a62bd03e56eb3e"
+hash = "a3369cd7904a3c80dbecff25b272ece92a745994d0f5fd9b43417c5d5c606723"
 
 [[files]]
 file = "config/betterbeaconplacement.cfg"
@@ -1134,7 +1134,7 @@ hash = "7947a6f9f1ee1611cc52e1bf88bec915253676cbb07e3661079474997cef3c64"
 
 [[files]]
 file = "config/farmers_future_delight.cfg"
-hash = "739c68854c5b57561d24e4fbd20e996c45c43a664693b6c1e2c1c2cd43e5bb1b"
+hash = "f81e6223fecea50a5262efe47ab33a2334fd503aa890608e8ba785ce05b40b42"
 
 [[files]]
 file = "config/farmers_future_delight/client-options.cfg"
@@ -7115,11 +7115,6 @@ metafile = true
 [[files]]
 file = "mods/akashic-tome.pw.toml"
 hash = "965be564aa6d4f69905817140576e58a42a69b2e6ffc881c800b8d8f790c77bb"
-metafile = true
-
-[[files]]
-file = "mods/allow-disconnect.pw.toml"
-hash = "98be78d0ebcde53d09a95d5c475efd39107d18a745d2b9ceff932975631983e5"
 metafile = true
 
 [[files]]
