@@ -1088,11 +1088,6 @@ recipes.addShaped(<contenttweaker:mechanical_induction_rotor> * 2,[
     [null,<cogworkbridge:andesite_alloy>,null]
 ]);
 
-//脚手架
-recipes.addShapeless(<cogworkbridge:andesite_scaffolding>,[<cogworkbridge:andesite_alloy>,<farmers_future_delight:scaffolding>]);
-recipes.addShapeless(<cogworkbridge:brass_scaffolding>,[<ore:ingotBrass>,<farmers_future_delight:scaffolding>]);
-recipes.addShapeless(<cogworkbridge:copper_scaffolding>,[<ore:ingotCopper>,<farmers_future_delight:scaffolding>]);
-
 //光谱太阳能
 recipes.addShaped(<super_solar_panels:machines:2>,[
     [<advanced_solar_panels:machines:5>,<contenttweaker:plasma>,<advanced_solar_panels:machines:5>],

@@ -449,6 +449,10 @@ file = "config/better_quest_popup.cfg"
 hash = "b4750f7ca6e62b86a1c46aa6852edcb4de1c682410cc5a9ab2c322cb52940fde"
 
 [[files]]
+file = "config/better_quest_popup/completed-cache/192.168.1.51-25565"
+hash = "45a874b75f759efb47c1d2375f38dbb3ccb0d07ab9798a7ad3a62bd03e56eb3e"
+
+[[files]]
 file = "config/betterbeaconplacement.cfg"
 hash = "290e3e43590d006d003e66d13f623b41b4caf97fa79b950f59b0dc2672404d12"
 
@@ -1130,7 +1134,7 @@ hash = "7947a6f9f1ee1611cc52e1bf88bec915253676cbb07e3661079474997cef3c64"
 
 [[files]]
 file = "config/farmers_future_delight.cfg"
-hash = "edca73dc3acf72e18bb46a148c80d9c180e849d2fa9b72536e5a00b57451d6b2"
+hash = "739c68854c5b57561d24e4fbd20e996c45c43a664693b6c1e2c1c2cd43e5bb1b"
 
 [[files]]
 file = "config/farmers_future_delight/client-options.cfg"
@@ -7340,7 +7344,7 @@ metafile = true
 
 [[files]]
 file = "mods/crafttweaker.pw.toml"
-hash = "1d187a9b6683bf109ba8b18af0974d237d9c18a17392e66d07ecd1ef8c3802ab"
+hash = "e7de23c4b777ace9554b3780fd0783c739ef474c44e2ee11fee271235b71ab3c"
 metafile = true
 
 [[files]]
@@ -7460,7 +7464,7 @@ metafile = true
 
 [[files]]
 file = "mods/farmers-future-delight.pw.toml"
-hash = "1fde7140b0ca51e3fb5dc0b29f04c5e526e3618b8d75e637d03c656985ec9c8c"
+hash = "4f654c383d8f73add05d87f1959621e467839069560d12a2386e325d83ec2529"
 metafile = true
 
 [[files]]
@@ -7550,7 +7554,7 @@ metafile = true
 
 [[files]]
 file = "mods/groovyscript.pw.toml"
-hash = "bba0815c63da654cac9de85d5eed98f314501eecc62b7d70af91bb847157b9c7"
+hash = "aab5553e6c7a63ea112023a2e16ea156dc8f319f99e13691a2f64e98aa458796"
 metafile = true
 
 [[files]]
@@ -8265,7 +8269,7 @@ metafile = true
 
 [[files]]
 file = "mods/xnet-additions.pw.toml"
-hash = "71d8c254ef6f64e54645b8175cdb16ef8ac18c174727032348f1f5b30191d7b3"
+hash = "62bde51e64dedc577bf7baffaa82338b6706166debfd2da374a57d45e27934b4"
 metafile = true
 
 [[files]]
@@ -12527,6 +12531,10 @@ file = "scripts/Forestry/Forestry-ThermionicFabricator.zs"
 hash = "08d3539c3141d9eab44197848330192809e488df1ec8ee0e4ceafa8ac562b456"
 
 [[files]]
+file = "scripts/FromTheFuture/FFD/farmersfuturedelight.Stonecutter.zs"
+hash = "705293584bae95fc1b89d833fa6b8df7c3273151198b4db01d76591529cbebe5"
+
+[[files]]
 file = "scripts/FromTheFuture/farmers_delight_recipes.zs"
 hash = "c564da72c12131c1b5496395ca9fcafcee38a754b8963351ffb8567e3e03a399"
 
@@ -12724,7 +12732,7 @@ hash = "df6e07a1a166c7978a23b2c4d794c8e19b0c9a4df42abace0a380ffd7714dba3"
 
 [[files]]
 file = "scripts/Misc/Remove.zs"
-hash = "90ba8570407df910deec7ca8c1f34d0a6d8046dad3388a29dd265d7ac9b391b8"
+hash = "3c19ff1cb6995c1747a4a8fef4edb765889c1d3ad5ad097b4cc80655349effe0"
 
 [[files]]
 file = "scripts/Misc/Tooptips.zs"
@@ -12732,7 +12740,7 @@ hash = "3b6b5caed8df196ce7a5c7741c2b72872670ad20379f30e5e6186824a2334de1"
 
 [[files]]
 file = "scripts/Misc/Tweaker.zs"
-hash = "bbfe3ef115cf2eb93b29a5fd9af56db6f66caf0a664ac9bbf8a9450a8cd44f2e"
+hash = "1c5a9a2fdbd9c83fe6d9cdf744b412bdb695cb6f505dc1be66d9e6c81458a9e6"
 
 [[files]]
 file = "scripts/Misc/Undisappear.zs"
