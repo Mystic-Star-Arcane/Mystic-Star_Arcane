@@ -107,8 +107,6 @@ class ServerLauncher {
         } finally {
             progress.endLine();
         }
-        progress.stage(71, "Applying server fixes");
-        ServerFixes.apply();
 
         if (!loaderInstalled) {
             progress.stage(75, "Preparing Cleanroom " + CLEANROOM);
