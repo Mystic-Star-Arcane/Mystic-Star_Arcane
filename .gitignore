@@ -3,7 +3,6 @@
 !/.gitattributes
 !/BUILD.txt
 !/README.md
-!/ServerFixes.java
 !/ServerLauncher.java
 !/StartServer.cmd
 !/StartServer.sh
