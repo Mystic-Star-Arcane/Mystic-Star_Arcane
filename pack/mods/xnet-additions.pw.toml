@@ -1,13 +1,13 @@
 name = "XNet: Additions"
-filename = "XNetAdditions-0.3.6.jar"
+filename = "XNetAdditions-0.3.7.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "63e26019d86d8f47ef5f1555a996b01bcc94d556"
+hash = "2e88a18a95d18372240ddbc143b3eae910dba3fe"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9259193
+file-id = 10665156
 project-id = 1504502

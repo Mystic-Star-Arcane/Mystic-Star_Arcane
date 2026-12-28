@@ -399,9 +399,6 @@ val recipeItems as IItemStack[] = [
     <opencomputers:cable>,
     <immersiveengineering:material:20>,
     <immersiveengineering:material:21>,
-    <cogworkbridge:andesite_scaffolding>,
-    <cogworkbridge:brass_scaffolding>,
-    <cogworkbridge:copper_scaffolding>,
 ];
 
 for recipeItem in recipeItems {
