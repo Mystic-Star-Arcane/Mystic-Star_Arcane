@@ -1,4 +1,4 @@
-name: Package Server
+name: 自动构建的服务端
 
 on:
   push:

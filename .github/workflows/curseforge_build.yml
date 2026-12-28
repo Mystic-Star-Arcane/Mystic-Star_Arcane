@@ -1,4 +1,4 @@
-name: Build dev CurseForge pack
+name: 自动构建的客户端
 
 on:
   push:
