@@ -231,7 +231,7 @@ enable_redirector_class_dump = false
 # Window mode (OFF, EXCLUSIVE or BORDERLESS).
 fullscreen_mode = "OFF"
 # Fullscreen mode to restore (EXCLUSIVE or BORDERLESS).
-last_fullscreen_mode = "BORDERLESS"
+last_fullscreen_mode = "EXCLUSIVE"
 # Prefer MAILBOX presentation when VSync is enabled.
 prefer_mailbox = false
 

@@ -204,7 +204,6 @@ for recipeItem in wand{
     <immersiveengineering:wooden_device0:2>.addTooltip("不可用，请使用工作台代替");
     <contenttweaker:nyonio>.addTooltip("§d奇怪的事情什么的不要啊");
     <threng:machine:4>.addTooltip("§f建议使用 §2“ME通用缓存指令器”");
-    <enderstorage:ender_storage:1>.addTooltip("§a支持传输：流体、化学品、魔力（Mana）");
 
     <botania:specialflower>.withTag({type: "solegnoliaChibi"}).addTooltip("§8不想让自动化机器力的掉落物被吸走？试试§b“消磁器”§8吧！");
     <botania:specialflower>.withTag({type: "solegnolia"}).addTooltip("§8不想让自动化机器力的掉落物被吸走？试试§b“消磁器”§8吧！");
