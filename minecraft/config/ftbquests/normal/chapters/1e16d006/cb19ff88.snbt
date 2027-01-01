@@ -1,0 +1,17 @@
+{
+	x: -2.0d,
+	y: 2.0d,
+	text: [
+		"植物魔法自动补给器是一个用于自动化处理附近产能花的方块，该方块拥有四个物品缓存与一个流体储罐，用于将物品或流体传输至附近的花朵。"
+	],
+	dependencies: [
+		"d1e6f4bf"
+	],
+	tasks: [{
+		uid: "38c62a74",
+		type: "item",
+		items: [{
+			item: "botaniccheater:botanic_cheater"
+		}]
+	}]
+}

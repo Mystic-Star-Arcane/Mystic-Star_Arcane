@@ -1,0 +1,44 @@
+{
+	title: "众神符文",
+	x: -2.0d,
+	y: -7.5d,
+	text: [
+		"我把四枚众神符文排开。",
+		"",
+		"阿斯加德是温正的，像被严格校准过的力量；华纳海姆偏润，带着一层醒着的潮意；米德加尔特沉实，像被无数脚步磨钝的石板；赫尔海姆冷而远，不怎么反光，像从深井里捞上来的东西。",
+		"",
+		"它们不催也不闹，只是各自从不同的方向压进一小块地基。我收起来时，觉得世界不止脚下这一层。"
+	],
+	dependencies: [
+		"1991e14c"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "8377d431",
+		type: "item",
+		items: [{
+			item: "botaniverse:morerune"
+		}]
+	},
+	{
+		uid: "08c09489",
+		type: "item",
+		items: [{
+			item: "botaniverse:morerune 1 1"
+		}]
+	},
+	{
+		uid: "14ba739d",
+		type: "item",
+		items: [{
+			item: "botaniverse:morerune 1 2"
+		}]
+	},
+	{
+		uid: "6da72d0e",
+		type: "item",
+		items: [{
+			item: "botaniverse:morerune 1 3"
+		}]
+	}]
+}

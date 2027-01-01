@@ -1,13 +1,13 @@
 name = "Actinium -  Vintage Optimization"
-filename = "Actinium-beta-0.2.2.jar"
+filename = "actinium-kosmickrisp-beta-0.2.3.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "a5ea58a73d001d09faab009b065027bd13bc011e"
+hash = "134fa76406669d69586f420dcc26eca9a46f97ac"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10497682
+file-id = 10704990
 project-id = 1650442

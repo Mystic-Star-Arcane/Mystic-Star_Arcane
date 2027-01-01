@@ -1,0 +1,13 @@
+name = "Cogwork Bridge"
+filename = "cogworkbridge-forge-0.1.0-alpha.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d2feb8482c31754cef14ee071102ea1ced233dec"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10729491
+project-id = 1918570
