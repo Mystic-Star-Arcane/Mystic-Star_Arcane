@@ -1,0 +1,68 @@
+{
+	title: "油脂蜡烛",
+	loot_size: 1,
+	rewards: [{
+		item: "thaumcraft:candle_white",
+		count: 20
+	},
+	{
+		item: "thaumcraft:candle_orange",
+		count: 20
+	},
+	{
+		item: "thaumcraft:candle_magenta",
+		count: 20
+	},
+	{
+		item: "thaumcraft:candle_lightblue",
+		count: 20
+	},
+	{
+		item: "thaumcraft:candle_yellow",
+		count: 20
+	},
+	{
+		item: "thaumcraft:candle_lime",
+		count: 20
+	},
+	{
+		item: "thaumcraft:candle_pink",
+		count: 20
+	},
+	{
+		item: "thaumcraft:candle_gray",
+		count: 20
+	},
+	{
+		item: "thaumcraft:candle_silver",
+		count: 20
+	},
+	{
+		item: "thaumcraft:candle_cyan",
+		count: 20
+	},
+	{
+		item: "thaumcraft:candle_purple",
+		count: 20
+	},
+	{
+		item: "thaumcraft:candle_blue",
+		count: 20
+	},
+	{
+		item: "thaumcraft:candle_brown",
+		count: 20
+	},
+	{
+		item: "thaumcraft:candle_green",
+		count: 20
+	},
+	{
+		item: "thaumcraft:candle_red",
+		count: 20
+	},
+	{
+		item: "thaumcraft:candle_black",
+		count: 20
+	}]
+}

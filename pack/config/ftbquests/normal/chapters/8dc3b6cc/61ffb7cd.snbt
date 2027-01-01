@@ -1,0 +1,58 @@
+{
+	x: 1.5d,
+	y: 6.0d,
+	text: [
+		"我把那身灵布盔甲拿在手里。摸上去还是布料，轻，垂顺，可每一根纤维里都吃进了极沉的东西。",
+		"",
+		"魔力布匹本来就兜得住魔能，灵液渗进去之后居然没起什么排斥，连额外的稳定剂都没用上。只有几颗钻石嵌在布纹间，冰凉、死硬，把里面那点过于活泛的劲儿稳稳钉住。",
+		"",
+		"套上身的时候没有铁甲那种磕碰声，贴着皮肤很服帖。抬起手，袖口跟着动，软得看不出防备。可心里清楚这东西近乎不朽，真有什么砸上来，先撞上的是一层扯不坏的死硬。",
+		"",
+		"我低头摸了摸胸口。灵宝做成工具的时候，一开始也只是耐磨、锋利，后来才醒出别的模式。现在这身防具已经够绝佳，可布料里的灵液安安静静待着，还没露半点锋芒。",
+		"",
+		"这大概还不是它的极限。"
+	],
+	dependencies: [
+		"e75eea2c"
+	],
+	tasks: [{
+		uid: "ef49af10",
+		type: "item",
+		items: [{
+			id: "thaumictinkerer:ichor_helm",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "b0485c30",
+		type: "item",
+		items: [{
+			id: "thaumictinkerer:ichor_chest",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "940eaf25",
+		type: "item",
+		items: [{
+			id: "thaumictinkerer:ichor_legs",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "592d9ced",
+		type: "item",
+		items: [{
+			id: "thaumictinkerer:ichor_boots",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

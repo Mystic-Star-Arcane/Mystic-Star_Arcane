@@ -1,13 +1,13 @@
 name = "Farmer's Future Delight(Future Version Backports)"
-filename = "farmers-future-delight-1.8.4.jar"
+filename = "farmers-future-delight-1.8.5.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "21fff30c2374559ff060cfe90afe27ce27a8f35f"
+hash = "9d9d4d0be2eb032779fac796272ade904f136a49"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10670510
+file-id = 10698736
 project-id = 1637097

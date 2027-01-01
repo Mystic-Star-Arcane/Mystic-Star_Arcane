@@ -1,0 +1,125 @@
+{
+	x: -2.5d,
+	y: 1.0d,
+	text: [
+		"我缝好最后一个角，把袋子翻过来看了看。它很轻，轻得让人怀疑到底能装什么。可往背包里一塞，走出去没几步，脚边刚打掉的一朵神秘花就自己滑了进去，没经过我的手。我又打了一朵，还是这样。只有把它攥在主手里时，它才不吭声——好像非得让我亲自捏着花瓣走一段路，才肯承认我是那个在采集的人。",
+		"",
+		"每种颜色一组，十六色。不多，但够我把散落在背包夹缝里的花瓣从“杂物”归成“库存”了。shift右键往箱子上一按，哗啦一下全倒出来，干净得像把春天从口袋里抖了出来。"
+	],
+	tasks: [{
+		uid: "e75a4906",
+		type: "item",
+		items: [{
+			item: "botania:flowerbag"
+		}],
+		consume_items: 1b,
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "daaf96a4",
+		type: "item",
+		title: "内部有各类神秘花各两朵。",
+		item: {
+			id: "botania:flowerbag",
+			tag: {
+				InvItems: [{
+					Slot: 0b,
+					id: "botania:flower",
+					Count: 2,
+					Damage: 0s
+				},
+				{
+					Slot: 1b,
+					id: "botania:flower",
+					Count: 2,
+					Damage: 1s
+				},
+				{
+					Slot: 2b,
+					id: "botania:flower",
+					Count: 2,
+					Damage: 2s
+				},
+				{
+					Slot: 3b,
+					id: "botania:flower",
+					Count: 2,
+					Damage: 3s
+				},
+				{
+					Slot: 4b,
+					id: "botania:flower",
+					Count: 2,
+					Damage: 4s
+				},
+				{
+					Slot: 5b,
+					id: "botania:flower",
+					Count: 2,
+					Damage: 5s
+				},
+				{
+					Slot: 6b,
+					id: "botania:flower",
+					Count: 2,
+					Damage: 6s
+				},
+				{
+					Slot: 7b,
+					id: "botania:flower",
+					Count: 2,
+					Damage: 7s
+				},
+				{
+					Slot: 8b,
+					id: "botania:flower",
+					Count: 2,
+					Damage: 8s
+				},
+				{
+					Slot: 9b,
+					id: "botania:flower",
+					Count: 2,
+					Damage: 9s
+				},
+				{
+					Slot: 10b,
+					id: "botania:flower",
+					Count: 2,
+					Damage: 10s
+				},
+				{
+					Slot: 11b,
+					id: "botania:flower",
+					Count: 2,
+					Damage: 11s
+				},
+				{
+					Slot: 12b,
+					id: "botania:flower",
+					Count: 2,
+					Damage: 12s
+				},
+				{
+					Slot: 13b,
+					id: "botania:flower",
+					Count: 2,
+					Damage: 13s
+				},
+				{
+					Slot: 14b,
+					id: "botania:flower",
+					Count: 2,
+					Damage: 14s
+				},
+				{
+					Slot: 15b,
+					id: "botania:flower",
+					Count: 2,
+					Damage: 15s
+				}]
+			}
+		}
+	}]
+}

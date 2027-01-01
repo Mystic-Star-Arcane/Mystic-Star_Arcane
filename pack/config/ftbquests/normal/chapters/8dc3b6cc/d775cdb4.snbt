@@ -1,0 +1,35 @@
+{
+	x: 1.5d,
+	y: 2.0d,
+	text: [
+		"我把灵气再生器放下去，等了半天，读数往上爬得比蜗牛还慢。要求倒是不少——咒波高一点它就不干活，放偏一点覆盖不够，一个不够用，多放几个，区块里的灵气流就开始发滞，像几十只手同时在空气里拽一根细线，机器一多，连走路都觉得周围黏糊糊的，整个世界都在跟着喘。",
+		"",
+		"用它少了没动静，用它多了又沉得拖不动。还得专门挑干净地方，咒波稍微擦点边它就装死。",
+		"",
+		"我站在那儿看它喷那点粉雾，越看越觉得亏。转头看了一眼角落里那几棵银树，不挑咒波，不要红石，不拖灵气，安安静静自己长着，长开了往周围吐灵气，一年一年都不吭声。",
+		"",
+		"我把再生器拆了。还是种树吧。"
+	],
+	dependencies: [
+		"0748a4b1"
+	],
+	tasks: [{
+		uid: "62a8ad8a",
+		type: "item",
+		items: [{
+			item: "thaumicaugmentation:vis_regenerator"
+		}]
+	}],
+	rewards: [{
+		uid: "9504aa38",
+		type: "item",
+		item: "thaumcraft:sapling_silverwood",
+		count: 8
+	},
+	{
+		uid: "301ead52",
+		type: "item",
+		item: "cogworkbridge:tree_fertilizer",
+		count: 8
+	}]
+}

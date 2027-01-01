@@ -1,0 +1,17 @@
+{
+	x: -7.0d,
+	y: -4.0d,
+	text: [
+		"使用源质钢武器击杀灾厄村民，都有概率掉落。"
+	],
+	dependencies: [
+		"cf350b2d"
+	],
+	tasks: [{
+		uid: "886a0f3a",
+		type: "item",
+		items: [{
+			item: "mythicbotany:alfsteel_template"
+		}]
+	}]
+}

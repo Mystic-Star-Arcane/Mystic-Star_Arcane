@@ -1,0 +1,65 @@
+{
+	title: "七宗罪符文",
+	x: -3.0d,
+	y: -6.5d,
+	text: [
+		"七枚符文排在一起，谁也没比谁更亮，只是各自带着一种方向。",
+		"",
+		"傲慢硬而烫，边缘不肯弯；暴怒闷，像冰面下还没冻死的水；暴食是温的，带着贪，像刚吃完还想要下一口；嫉妒凉得不均匀，一边冷一边没那么冷；懒惰薄得几乎没有重量，放在那里就不想动；贪婪是润的，但攥着不往外散；欲望轻而温，像被什么催着往外拽。",
+		"",
+		"祭坛安静下来。刚才那圈环绕、那阵闪电，都像它们在开口之前先彼此认了一遍。我收起来时，指尖还留着一点说不清是热还是躁的东西。"
+	],
+	dependencies: [
+		"e75b5c1a"
+	],
+	dependency_requirement: "one_started",
+	tasks: [{
+		uid: "918c77e6",
+		type: "item",
+		items: [{
+			item: "botania:rune 1 9"
+		}]
+	},
+	{
+		uid: "ce4acf6e",
+		type: "item",
+		items: [{
+			item: "botania:rune 1 10"
+		}]
+	},
+	{
+		uid: "898f8847",
+		type: "item",
+		items: [{
+			item: "botania:rune 1 11"
+		}]
+	},
+	{
+		uid: "90ca47b8",
+		type: "item",
+		items: [{
+			item: "botania:rune 1 12"
+		}]
+	},
+	{
+		uid: "e2cc20d5",
+		type: "item",
+		items: [{
+			item: "botania:rune 1 13"
+		}]
+	},
+	{
+		uid: "bbcadb99",
+		type: "item",
+		items: [{
+			item: "botania:rune 1 14"
+		}]
+	},
+	{
+		uid: "b66c2284",
+		type: "item",
+		items: [{
+			item: "botania:rune 1 15"
+		}]
+	}]
+}

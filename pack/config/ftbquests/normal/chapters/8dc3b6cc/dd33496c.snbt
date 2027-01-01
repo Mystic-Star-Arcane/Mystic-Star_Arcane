@@ -1,0 +1,30 @@
+{
+	x: -5.0d,
+	y: 0.0d,
+	text: [
+		"我把罐子拿在手里，对着光看了一下。玻璃是透的，封口收得很紧，空着的时候轻得几乎没重量。它装不了太多，二百五十点，一种要素，装满了就得换。可它装的是已经拆干净的东西——从冶炼厂里被蒸馏器提上来，分好类，搁进罐子里，静静地待着，等注魔台要用的时候再被抽走。它不拆东西，不炼东西，只是让那些拆好的要素有个地方待着，不散，不混，不变回黏浆。",
+		"",
+		"我把罐子搁在冶炼厂旁边，空着。等蒸馏器把它灌满，再换下一个。"
+	],
+	dependencies: [
+		"9c4757a8"
+	],
+	tasks: [{
+		uid: "9d34ce03",
+		type: "item",
+		items: [{
+			item: "thaumcraft:jar_normal"
+		}]
+	}],
+	rewards: [{
+		uid: "6db1f7ca",
+		type: "item",
+		item: "thaumcraft:jar_normal",
+		count: 7
+	},
+	{
+		uid: "08cc0800",
+		type: "item",
+		item: "thaumcraft:jar_void"
+	}]
+}

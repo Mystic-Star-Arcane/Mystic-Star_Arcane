@@ -228,7 +228,7 @@ mods.thaumcraft.Infusion.registerRecipe(
     0, 
     [<aspect:aqua> * 10,<aspect:ignis> * 10,<aspect:terra> * 10,<aspect:aer> *10], 
     <botania:storage>,
-    [<minecraft:lapis_block>,<minecraft:lapis_block>,<minecraft:lapis_block>,<botania:rune>,<botania:rune:1>,<botania:rune:3>,<botania:rune:8>]
+    [<minecraft:lapis_block>,<minecraft:lapis_block>,<minecraft:lapis_block>,<botania:rune>,<botania:rune:1>,<botania:rune:3>,<botania:rune:2>,<botania:rune:8>]
 );
 
 //自然水晶

@@ -1,0 +1,53 @@
+{
+	title: "灵宝工具",
+	x: 0.0d,
+	y: 6.0d,
+	text: [
+		"把灵宝合出来的时候，账面上的贵才真正落到手里。",
+		"",
+		"这种合金道理上不难懂，可材料压进去的分量太重。做成刃和头之后，暗沉的金属透着一股不肯磨损的死硬。我给它们装上银树的手柄，木头纹理细密，拿在手里轻，却刚好能把合金里的力量稳稳导上来。",
+		"",
+		"挥动的时候几乎没有阻滞。泥土、石头、木头，在刃口下像本来就不该赖在原地一样散开。我停下来看刃口，一点卷边都没有，连划痕都没留下。近乎不朽，效率也高得有些过分，像一件本来不该属于日常劳作的器具。",
+		"",
+		"我把它们并排搁在桌上。手柄是活的木头，刃口是死沉的合金，接在一起反倒挑不出毛病。可我盯着看了一会儿，脑子里冒出来的是书页最后那句话：这真的是它的极限吗。如果灵宝只能用来做工具，那未免太看得起工具了。它能承住的，应该不止是挥出去的那点力气。"
+	],
+	dependencies: [
+		"e75eea2c"
+	],
+	tasks: [{
+		uid: "c29531bb",
+		type: "item",
+		items: [{
+			item: "thaumictinkerer:ichorium_axe"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "82c9bfbd",
+		type: "item",
+		items: [{
+			item: "thaumictinkerer:ichorium_sword"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "fad4eee1",
+		type: "item",
+		items: [{
+			item: "thaumictinkerer:ichorium_shovel"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "d4a9c023",
+		type: "item",
+		items: [{
+			item: "thaumictinkerer:ichorium_pick"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}]
+}

@@ -1,0 +1,74 @@
+{
+	title: "神话符文",
+	x: -4.5d,
+	y: -6.5d,
+	text: [
+		"我把神话符文收进袋子。九枚，轻的像要飘，重的硌手，有的温正，有的闷烫，有的冷得很远。它们不解释自己，只是各自沉在那里，像九个方向被压进了石头。"
+	],
+	dependencies: [
+		"1991e14c"
+	],
+	tasks: [{
+		uid: "5593a51f",
+		type: "item",
+		items: [{
+			item: "mythicbotany:asgard_rune"
+		}]
+	},
+	{
+		uid: "c3a1e77a",
+		type: "item",
+		items: [{
+			item: "mythicbotany:vanaheim_rune"
+		}]
+	},
+	{
+		uid: "f8e20209",
+		type: "item",
+		items: [{
+			item: "mythicbotany:alfheim_rune"
+		}]
+	},
+	{
+		uid: "54ee138f",
+		type: "item",
+		items: [{
+			item: "mythicbotany:midgard_rune"
+		}]
+	},
+	{
+		uid: "0806a6a1",
+		type: "item",
+		items: [{
+			item: "mythicbotany:joetunheim_rune"
+		}]
+	},
+	{
+		uid: "ff3a85c3",
+		type: "item",
+		items: [{
+			item: "mythicbotany:muspelheim_rune"
+		}]
+	},
+	{
+		uid: "39771cd3",
+		type: "item",
+		items: [{
+			item: "mythicbotany:niflheim_rune"
+		}]
+	},
+	{
+		uid: "8f973467",
+		type: "item",
+		items: [{
+			item: "mythicbotany:nidavellir_rune"
+		}]
+	},
+	{
+		uid: "ce305894",
+		type: "item",
+		items: [{
+			item: "mythicbotany:helheim_rune"
+		}]
+	}]
+}

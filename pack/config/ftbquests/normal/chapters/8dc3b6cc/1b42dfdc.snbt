@@ -1,0 +1,103 @@
+{
+	title: "虚空神秘使套装",
+	icon: {
+		id: "thaumcraft:void_robe_helm",
+		tag: {}
+	},
+	x: -1.5d,
+	y: 2.5d,
+	text: [
+		"我把它们一件一件拿起来。兜帽、长袍、护腿、靴子，还有那副嵌在兜帽里的护目镜。虚空金属在祭坛的光下几乎不反光，暗得像是把照上去的亮度全吃进去了，只有换个角度，边缘才露出一丝冷灰。",
+		"",
+		"先戴兜帽。镜片贴上来的时候，我没有再去摸原先那副护目镜。视野里那层熟悉的东西直接铺开了，石头、铁锭、空气里的要素，安安静静地浮在那里。它把揭示的眼睛缝进了衣服里，省掉了一道事，也把“看”这件事固定在了头上。",
+		"",
+		"整套穿好之后，比预想的轻。可那份轻不太一样，不是黄铜或者布料的轻，是密度被压得很实之后的轻，像在身上裹了一层很薄、很稳的空。袖口垂下来，几乎没有摩擦的声响。",
+		"",
+		"我抬手动了动指节。周围那些咒波的低语还在，但好像隔了一层东西，没那么容易贴到皮肤上。它不替我消掉这笔账，只是把那些伸过来的手挡在衣服外面。",
+		"",
+		"我低头看了一眼胸口。暗灰偏黑的料子，连火光落上去都显得发闷。穿着它，等于是把一小块从裂口里掉出来的东西贴身裹住了。它替我挡着外面，也一直提醒我，这些东西是从哪儿来的。"
+	],
+	hide_dependency_lines: 1b,
+	dependencies: [
+		"65631d30",
+		"5e616dda"
+	],
+	tasks: [{
+		uid: "63fbd204",
+		type: "item",
+		items: [{
+			id: "thaumcraft:goggles",
+			tag: {}
+		}],
+		consume_items: 1b,
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "3a8ad8a0",
+		type: "item",
+		items: [{
+			id: "thaumcraft:cloth_chest",
+			tag: {}
+		}],
+		consume_items: 1b,
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "41740d82",
+		type: "item",
+		items: [{
+			id: "thaumcraft:cloth_legs",
+			tag: {}
+		}],
+		consume_items: 1b,
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	},
+	{
+		uid: "bdc3a508",
+		type: "item",
+		items: [{
+			id: "thaumcraft:cloth_boots",
+			tag: {}
+		}],
+		consume_items: 1b,
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "3e4416fe",
+		type: "item",
+		item: {
+			id: "thaumcraft:void_robe_helm",
+			tag: {}
+		}
+	},
+	{
+		uid: "de92d029",
+		type: "item",
+		item: {
+			id: "thaumcraft:void_robe_chest",
+			tag: {}
+		}
+	},
+	{
+		uid: "9dba28e9",
+		type: "item",
+		item: {
+			id: "thaumcraft:void_robe_legs",
+			tag: {}
+		}
+	},
+	{
+		uid: "f9a3fa5c",
+		type: "item",
+		item: {
+			id: "thaumicaugmentation:void_boots",
+			tag: {
+				color: 6961280
+			}
+		}
+	}]
+}

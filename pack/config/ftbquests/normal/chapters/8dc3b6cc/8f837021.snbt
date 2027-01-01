@@ -1,0 +1,29 @@
+{
+	x: 3.0d,
+	y: 7.5d,
+	text: [
+		"把火之元素封进护腿里，布面上透出一股压着的热。",
+		"",
+		"我走到火边，把脚迈了进去。火舌卷上来，皮肉没痛，只有一阵温热顺着小腿往里钻。原本该撕开皮肉的劲道被护腿截在半路，转了个弯，反倒把身上那些细小的暗伤一点点熨平了。",
+		"",
+		"火本来只认烧，现在撞上我，倒像是把催命的力气折成了修补。站在火里不躲，甚至有点贪那点暖，总觉得这件事挺不讲道理的。"
+	],
+	dependencies: [
+		"61ffb7cd"
+	],
+	tasks: [{
+		uid: "58f07a2c",
+		type: "item",
+		items: [{
+			id: "thaumictinkerer:kami_legs",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "241fc91b",
+		type: "item",
+		item: "thaumictinkerer:gas_remover"
+	}]
+}

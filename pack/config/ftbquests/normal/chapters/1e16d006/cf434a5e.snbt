@@ -1,0 +1,32 @@
+{
+	x: -1.5d,
+	y: 0.5d,
+	text: [
+		"我把白雏菊种在石台边上，它白得几乎没有杂色，像把“纯净”这个词开成了一朵花。它不产魔力，也不吃魔力——这一点我特意确认过。它只是安静地待着，让旁边的圆石慢慢褪掉死气，边缘软下来，纹理变成活石那种温润的脉络；原木也一点点换掉年轮，成了活木。我蹲在旁边看，觉得它不像在生产什么，更像在替自然做一次很轻的呼吸。石头和木头都不会说话，可它们确实变了。白雏菊也不催，只是开着，等下一块该被唤醒的东西。"
+	],
+	dependencies: [
+		"4cd0e7c1"
+	],
+	tasks: [{
+		uid: "2c6f9ed2",
+		type: "item",
+		items: [{
+			id: "botania:specialflower",
+			tag: {
+				type: "puredaisy"
+			}
+		}]
+	}],
+	rewards: [{
+		uid: "7c782249",
+		type: "item",
+		item: "minecraft:stone",
+		count: 4
+	},
+	{
+		uid: "4bd0c543",
+		type: "item",
+		item: "minecraft:log",
+		count: 4
+	}]
+}

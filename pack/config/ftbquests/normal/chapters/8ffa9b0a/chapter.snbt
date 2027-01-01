@@ -1,7 +1,0 @@
-{
-	title: "机械…动力？",
-	icon: "contenttweaker:precisionmechanism",
-	always_invisible: 0b,
-	group: 0,
-	default_quest_shape: ""
-}
